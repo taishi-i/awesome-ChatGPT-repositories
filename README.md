@@ -11,7 +11,7 @@ A tool for searching these repositories is [available](https://huggingface.co/sp
 
 Your contributions are always welcome! Before contributing, please read [the guidelines](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/contributing.md).
 
-##Table of contents
+## Table of contents
  * [Awesome-lists](#Awesome-lists)
  * [Prompts](#Prompts)
  * [Chatbots](#Chatbots)
@@ -40,8 +40,6 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/reorx/awesome-chatgpt-api?style=social)|
 |[awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)|HTML|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/f/awesome-chatgpt-prompts?style=social)|
@@ -52,7 +50,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[awesome-chatgpt-plugins](https://github.com/imaurer/awesome-chatgpt-plugins)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/imaurer/awesome-chatgpt-plugins?style=social)|
 |[awesome-chatgpt](https://github.com/openmindclub/awesome-chatgpt)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/OpenMindClub/awesome-chatgpt?style=social)|
 |[awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/awesome-chatgpt?style=social)|
-</details>
 
 ## Prompts
 
@@ -90,8 +87,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan) - ChatGPT DAN, Jailbreaks prompt
  * [ResearchChatGPT](https://github.com/hollobit/researchchatgpt) - 50 use cases of ChatGPT for research work
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mpoon/gpt-repository-loader?style=social)|
 |[myGPTReader](https://github.com/madawei2699/mygptreader)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/madawei2699/myGPTReader?style=social)|
@@ -128,7 +123,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[squidgy-prompts](https://github.com/squidgyai/squidgy-prompts)|-|Creative Commons Attribution Share Alike 4.0 International|![GitHub Repo stars](https://img.shields.io/github/stars/squidgyai/squidgy-prompts?style=social)|
 |[ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/0xk1h0/ChatGPT_DAN?style=social)|
 |[ResearchChatGPT](https://github.com/hollobit/researchchatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/hollobit/ResearchChatGPT?style=social)|
-</details>
 
 ## Chatbots
 
@@ -189,8 +183,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [askgpt.vim](https://github.com/macrat/askgpt.vim) - A plugin for Vim that incorporates ChatGPT to allow you to ask questions about your code.
  * [wechatbot](https://github.com/djun/wechatbot) - 为个人微信接入ChatGPT
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[gpt4all](https://github.com/nomic-ai/gpt4all)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all?style=social)|
 |[Open-Assistant](https://github.com/laion-ai/open-assistant)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/LAION-AI/Open-Assistant?style=social)|
@@ -257,7 +249,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[HeyChatGPT](https://github.com/ynagatomo/heychatgpt)|Swift|-|![GitHub Repo stars](https://img.shields.io/github/stars/ynagatomo/HeyChatGPT?style=social)|
 |[askgpt.vim](https://github.com/macrat/askgpt.vim)|Vim Script|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/macrat/askgpt.vim?style=social)|
 |[wechatbot](https://github.com/djun/wechatbot)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/djun/wechatbot?style=social)|
-</details>
 
 ## Browser-extensions
 
@@ -287,8 +278,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [ChatGPT](https://github.com/wieslawsoltes/chatgpt) - A ChatGPT C# client for MacOS, Windows, Linux, Android, iOS and Browser. Powered by Avalonia UI framework.
  * [openai-chatgpt-everywhere-extension](https://github.com/1997roylee/openai-chatgpt-everywhere-extension) - Sample CSV file
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/wong2/chat-gpt-google-extension?style=social)|
 |[natbot](https://github.com/nat/natbot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nat/natbot?style=social)|
@@ -317,7 +306,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[ChatGPT_Extension](https://github.com/kazuki-sf/chatgpt_extension)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kazuki-sf/ChatGPT_Extension?style=social)|
 |[ChatGPT](https://github.com/wieslawsoltes/chatgpt)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/wieslawsoltes/ChatGPT?style=social)|
 |[openai-chatgpt-everywhere-extension](https://github.com/1997roylee/openai-chatgpt-everywhere-extension)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/1997roylee/openai-chatgpt-everywhere-extension?style=social)|
-</details>
 
 ## CLIs
 
@@ -362,8 +350,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - Master the command line, in one page
  * [hfuzz](https://github.com/thehlopster/hfuzz) - Wordlist for web fuzzing, made from a variety of reliable sources including: result from my pentests, git.rip, ChatGPT, Lex, nuclei templates, web-scanners, seclist, bo0m, and more.
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[ChatGPT](https://github.com/acheong08/chatgpt)|Python|GNU General Public License v2.0|![GitHub Repo stars](https://img.shields.io/github/stars/acheong08/ChatGPT?style=social)|
 |[shell_gpt](https://github.com/ther1d/shell_gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TheR1D/shell_gpt?style=social)|
@@ -418,7 +404,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[openai-java](https://github.com/theokanning/openai-java)|Java|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TheoKanning/openai-java?style=social)|
 |[the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jlevy/the-art-of-command-line?style=social)|
 |[hfuzz](https://github.com/thehlopster/hfuzz)|-|The Unlicense|![GitHub Repo stars](https://img.shields.io/github/stars/thehlopster/hfuzz?style=social)|
-</details>
 
 ## Reimplementations
 
@@ -433,8 +418,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp) - C++ implementation for BLOOM
  * Other Transformers coming soon!
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[PaLM-rlhf-pytorch](https://github.com/lucidrains/palm-rlhf-pytorch)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/lucidrains/PaLM-rlhf-pytorch?style=social)|
 |[minGPT](https://github.com/karpathy/mingpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/karpathy/minGPT?style=social)|
@@ -447,7 +430,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[large-model-parallelism](https://github.com/hundredblocks/large-model-parallelism)|Jupyter Notebook|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/hundredblocks/large-model-parallelism?style=social)|
 |[bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/NouamaneTazi/bloomz.cpp?style=social)|
 |[swift-coreml-transformers](https://github.com/huggingface/swift-coreml-transformers)|Swift|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/swift-coreml-transformers?style=social)|
-</details>
 
 ## Tutorials
 
@@ -456,14 +438,11 @@ The code that builds this repository was written with AI tools. No model output 
  * [gpt4all-colab](https://github.com/camenduru/gpt4all-colab) - 🔥gpt4all (the best chatgpt clone) running locally and on colab tutorial -  -  to @camenduru's colab -  
  * [X-Decoder](https://github.com/microsoft/x-decoder) - Tutorials and programming exercises for learning Q# and quantum computing
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[Hello-Python](https://github.com/mouredev/hello-python)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/mouredev/Hello-Python?style=social)|
 |[notebooks](https://github.com/dataflowr/notebooks)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/dataflowr/notebooks?style=social)|
 |[gpt4all-colab](https://github.com/camenduru/gpt4all-colab)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/camenduru/gpt4all-colab?style=social)|
 |[X-Decoder](https://github.com/microsoft/x-decoder)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/X-Decoder?style=social)|
-</details>
 
 ## NLP
 
@@ -523,8 +502,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [siri-chatgpt](https://github.com/liujch1998/siri-chatgpt) - now you can transform siri into the real #chatgpt! simply download this shortcut (link in repo ⬇️) to your iphone, edit its script in the shortcuts app (i.e. paste your api key into the text box), and say, "hey siri, chatgpt". ask your favorite question! 
  * [practical-llms](https://github.com/aggregate-intellect/practical-llms) - #aiscllmworkshopa quick way to go from zero to dangerous (like, be able to confidently bullshit like chatgpt, but also quickly ramp up on how to go from idea to product with the latest &amp; greatest in llm, with 9 continuous hours of hour-long presentations! 
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/chatgpt-retrieval-plugin?style=social)|
 |[BioGPT](https://github.com/microsoft/biogpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/BioGPT?style=social)|
@@ -590,7 +567,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[gpt-3](https://github.com/openai/gpt-3)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/openai/gpt-3?style=social)|
 |[siri-chatgpt](https://github.com/liujch1998/siri-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/liujch1998/siri-chatgpt?style=social)|
 |[practical-llms](https://github.com/aggregate-intellect/practical-llms)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/Aggregate-Intellect/practical-llms?style=social)|
-</details>
 
 ## Langchain
 
@@ -616,8 +592,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [llama-dl](https://github.com/shawwn/llama-dl) - High-speed download of LLaMA, Facebook's 65B parameter GPT model
  * [dalai](https://github.com/cocktailpeanut/dalai) - The simplest way to run LLaMA on your local machine
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[langchain](https://github.com/hwchase17/langchain)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/hwchase17/langchain?style=social)|
 |[text-generation-webui](https://github.com/oobabooga/text-generation-webui)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/oobabooga/text-generation-webui?style=social)|
@@ -642,7 +616,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[llama.cpp](https://github.com/ggerganov/llama.cpp)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ggerganov/llama.cpp?style=social)|
 |[llama-dl](https://github.com/shawwn/llama-dl)|Shell|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/shawwn/llama-dl?style=social)|
 |[dalai](https://github.com/cocktailpeanut/dalai)|CSS|-|![GitHub Repo stars](https://img.shields.io/github/stars/cocktailpeanut/dalai?style=social)|
-</details>
 
 ## Unity
 
@@ -653,8 +626,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [ChatGPT-API-unity](https://github.com/mochi-neko/chatgpt-api-unity) - Binds ChatGPT chat completion API to pure C# on Unity.
  * [UnityChatGPT](https://github.com/dilmerv/unitychatgpt) - Few examples with Chat GPT In Unity
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[ChatAI](https://github.com/diegocambiaso/chatai)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/diegocambiaso/ChatAI?style=social)|
 |[llama-hub](https://github.com/emptycrown/llama-hub)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/emptycrown/llama-hub?style=social)|
@@ -663,7 +634,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[ChatGPT-API-unity](https://github.com/mochi-neko/chatgpt-api-unity)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mochi-neko/ChatGPT-API-unity?style=social)|
 |[OpenAI-Unity](https://github.com/srcnalt/openai-unity)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/srcnalt/OpenAI-Unity?style=social)|
 |[UnityChatGPT](https://github.com/dilmerv/unitychatgpt)|C#|-|![GitHub Repo stars](https://img.shields.io/github/stars/dilmerv/UnityChatGPT?style=social)|
-</details>
 
 ## Openai
 
@@ -725,8 +695,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt) - Chat with ChatGPT via GitHub issue comments.
  * [berri_ai](https://github.com/clerkieai/berri_ai) - @0xskay @openai @gpt_index @jerryjliu0 @ravithejads are you asking why am i using openai? oh it's just the 80% case, and just want to make sure the pipes work for the broad use case feel free to test  any other endpoint and let me know if you face issues.
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[BlenderGPT](https://github.com/gd3kr/blendergpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/gd3kr/BlenderGPT?style=social)|
 |[evals](https://github.com/openai/evals)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/evals?style=social)|
@@ -791,7 +759,6 @@ The code that builds this repository was written with AI tools. No model output 
 |[bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/reewardius/bbFuzzing.txt?style=social)|
 |[chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/second-state/chat-with-chatgpt?style=social)|
 |[berri_ai](https://github.com/clerkieai/berri_ai)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ClerkieAI/berri_ai?style=social)|
-</details>
 
 ## Others
 
@@ -931,8 +898,6 @@ The code that builds this repository was written with AI tools. No model output 
  * [minlora](https://github.com/cccntu/minlora) - 🚀 exciting news! i just released my new repo, minlora 🎉 this powerful library lets you apply lora to *any* pytorch model in a few lines of code. from @huggingface's transformers, diffusers, to @karpathy's nanogpt. check it out now at  
  * [bms](https://github.com/hedcet/bms) - #topgunmaverick #jan20fri collection 13,689₹, 35% occupancy (117/331), 2 shows, 2 cinemas #nationalcapitalregionncr  
 
-<details>
-<summary>Language/License/GitHub Stars</summary>
 -|-|-|-
 |[visual-chatgpt](https://github.com/microsoft/visual-chatgpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/visual-chatgpt?style=social)|
 |[nanoGPT](https://github.com/karpathy/nanogpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/karpathy/nanoGPT?style=social)|
@@ -1076,5 +1041,4 @@ The code that builds this repository was written with AI tools. No model output 
 |[feishu-chatGpt](https://github.com/leizhenpeng/feishu-chatgpt)|-|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/Leizhenpeng/feishu-chatGpt?style=social)|
 |[minlora](https://github.com/cccntu/minlora)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cccntu/minlora?style=social)|
 |[bms](https://github.com/hedcet/bms)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/HedCET/bms?style=social)|
-</details>
 
