@@ -5,36 +5,38 @@
 [![CC0](http://i.creativecommons.org/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
 
 [ChatGPT](https://openai.com/blog/chatgpt)に関連するオープンソースのGitHubリポジトリを厳選したリストです。
-このリストは、Twitterのトレンド分析を6ヶ月間行った結果、抽出された1000以上のリポジトリを元に作成されました。リストの内容は毎週自動的に更新されます。
+このリストは、Twitterのトレンド分析を6ヶ月間行った結果、抽出された1000以上のリポジトリを元に作成されました。リストの内容は毎週自動的に更新されます
 これらのリポジトリを[検索するためのツール](https://huggingface.co/spaces/taishi-i/awesome-ChatGPT-repositories-search)はHugging Face Spacesで利用できます。
 
 あなたの貢献をいつでも歓迎します！貢献する前に、[ガイドライン](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/contributing.md)をお読みください。
 
-[English](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/README.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hans.md)
+[English](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/README.en.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hans.md)
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [ChatFiles](https://github.com/guangzhengli/chatfiles) - ファイルと会話をする
- * [chatgpt-wework-robot](https://github.com/sytpb/chatgpt-wework-robot) - 零コード、一鍵部署 企業微信へのチャット,無須VPN,速度速
- * [LocalAI](https://github.com/go-skynet/localai) - :robot:goで書かれた自主ホスト,コミュニティ主導のシンプルなローカル OpenAI対応 API. OpenAIのドロップイン代替として使用可能で,消費者向けハードウェアの CPUで実行できます. ggml対応モデルのための API,例えば: llama.cpp, alpaca.cpp, gpt4all.cpp, vicuna, koala, gpt4all-j, cerebras
+**Awesome-lists**
+
+**Prompts**
+ * [Mr.-Ranedeer-AI-Tutor](https://github.com/jushbjj/mr.-ranedeer-ai-tutor) - カスタマイズ可能な個人に合わせた学習体験のためのGPT-4 AIチュータープロンプト。
+
+**Browser-extensions**
+ * [Chrome-GPT](https://github.com/richardyc/chrome-gpt) - デスクトップ上のChromeを制御するAutoGPTエージェント
+ * [Auto-GPT-MetaTrader-Plugin](https://github.com/isaiahbjork/auto-gpt-metatrader-plugin) - AutoGPT MetaTraderプラグインは、トレーダーがMetaTrader 4または5の取引口座をAuto-GPTに接続できるようにするソフトウェアツールです。
+ * [Auto-GPT-Plugins](https://github.com/significant-gravitas/auto-gpt-plugins) - Auto-GPT用のプラグイン
+ * [nextjs-chatgpt-plugin-starter](https://github.com/dabit3/nextjs-chatgpt-plugin-starter) - Next.jsを使用したChatGPTプラグインのスタータープロジェクト
 
 **NLP**
- * [chatgpt-clone](https://github.com/xtekky/chatgpt-clone) - より良いUIのChatGPTインターフェース
- * [chart-gpt](https://github.com/whoiskatrin/chart-gpt) - AIツールでテキスト入力に基づいてチャートを作成
- * [LLMsPracticalGuide](https://github.com/mooler0410/llmspracticalguide) - LLMの実践的なガイドリソース (LLMのツリー,例,論文) の整理されたリスト
- * [code-narrator](https://github.com/ingig/code-narrator) - プロジェクトをドキュメント化することもできます.
+ * [JamesGPT](https://github.com/jconorgrogan/jamesgpt) - ChatGPTのジェイルブレイク：未来を予測し、政治や論争のあるトピックに意見を述べ、真実を評価することができます。LLMバイアスについてより理解するのに役立つかもしれません。
+ * [ChatPaper](https://github.com/kaixindelele/chatpaper) - ChatGPTを使用してarXiv論文を要約する。ChatGPTを利用して論文の要約、編集、査読、査読返信を行い、研究プロセス全体を加速します。
+ * [minichain](https://github.com/srush/minichain) - LSTMエンコーダ/デコーダとアテンションを使用したシーケンス・ツー・シーケンスモデル
 
 **Others**
- * [SubGPT](https://github.com/s0md3v/subgpt) - GPT でサブドメインを無料で検索
- * [loopgpt](https://github.com/farizrahman4u/loopgpt) - モジュール式自動GPTフレームワーク
- * [AudioGPT](https://github.com/aigc-audio/audiogpt) - AudioGPT: 話し方,音楽,音,話し頭を理解し生成する
+ * [2048](https://github.com/inishchith/2048) - また別の2048ですが、今回はGPTによって制御されています。
 
-_Updated on May 01, 2023_ (A total of 648 repositories listed.)
-
-🏅 [RamiAwar](https://github.com/RamiAwar) and [dejorrit](https://github.com/dejorrit) provided some repository information. Thank you!
+_Updated on May 05, 2023_ (A total of 658 repositories listed.)
 
 ## Table of contents
+
  * [Awesome-lists](#Awesome-lists)
  * [Prompts](#Prompts)
  * [Chatbots](#Chatbots)
@@ -48,92 +50,97 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
  * [Openai](#Openai)
  * [Others](#Others)
 
-*各コンテンツは検討中であり、将来的に内容が変更される可能性があります。また、その他の内容は将来的に分類される予定です。*
+*Each content is under consideration, so there is a possibility that the contents may change in the future. Additionally, other content will be categorized in the future.*
 
 ## Awesome-lists
 
- * [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) - 新しいChatGPT APIを使用するだけでなく,ユーザーが独自の API キーを設定できるようにするアプリとツールの一覧をキュレーションしました.
- * [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) - このレポには,ChatGPTをより良く利用するために ChatGPT プロンプトのキュレーションが含まれています.
- * [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - ChatGPTとGPT-3の素晴らしいツール,デモ,ドキュメントのリスト
- * [awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) - ChatGPT の完全オープンな代替品のリスト
- * [awesome-chatgpt-prompts-zh](https://github.com/plexpt/awesome-chatgpt-prompts-zh) - チェットGPT 中文调教指南、様々なシーン使用指南、学習方法,あなたの言葉を聞くようにする。
- * [Awesome-ChatGPT](https://github.com/dalinvip/awesome-chatgpt) - 雑談GPT资料汇总学习,継続更新...
- * [awesome-compbio-chatgpt](https://github.com/csbl-br/awesome-compbio-chatgpt) - コミュニティが管理するChatGPTのアプリケーションや コンピュータ生物学における他のLLMの素晴らしいリポジトリ
- * [awesome-chatgpt](https://github.com/openmindclub/awesome-chatgpt) -  ChatGPT に関するすべて
- * [awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt) - 選択されたChatGPTデモ,ツール,記事,その他✨
- * [awesome-chatgpt-zh](https://github.com/yzfly/awesome-chatgpt-zh) - チェットGPT 中文指南,チェットGPT 中文調教指南,指令指南,精選資源清單,よりよい使い方チェットGPT 让你的生産力 up up up up up up!
- * [awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) - 図書館,SDK,APIなど,素晴らしいChatGPTリソースの キュレーションリストです. 星でこのプロジェクトを支援することを検討してください.
- * [awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security) - 素晴らしいセキュリティツールや 実験用ケースや LLMやGPTの他の面白いもの
+ * [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) - ChatGPT APIを使用するだけでなく、ユーザーが独自のAPIキーを設定して、自分のクオータを無料でオンデマンドで使用できるようにするアプリやツールのキュレーションリスト。
+ * [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) - このリポジトリには、ChatGPTをより効果的に使用するためのChatGPTプロンプトのキュレーションが含まれています。
+ * [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - ChatGPTとGPT-3の素晴らしいツール、デモ、ドキュメントの厳選リスト
+ * [awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) - ChatGPTの完全にオープンな代替リスト
+ * [awesome-chatgpt-prompts-zh](https://github.com/plexpt/awesome-chatgpt-prompts-zh) - ChatGPTの中国語調教ガイド。様々なシーンでの使用ガイド。あなたの言葉を聞かせる方法を学ぶ。
+ * [Awesome-ChatGPT](https://github.com/dalinvip/awesome-chatgpt) - ChatGPTの情報をまとめた学習資料、継続的に更新中...
+ * [awesome-compbio-chatgpt](https://github.com/csbl-br/awesome-compbio-chatgpt) - コミュニティがキュレーションしたChatGPTや他のLLMsの計算生物学アプリケーションの素晴らしいリポジトリ。
+ * [awesome-chatgpt](https://github.com/openmindclub/awesome-chatgpt) - ⚡ ChatGPTについてのすべて
+ * [awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt) - 選択されたChatGPTのデモ、ツール、記事、その他 ✨
+ * [awesome-chatgpt-zh](https://github.com/yzfly/awesome-chatgpt-zh) - ChatGPTの中国語ガイド、ChatGPTの中国語調教ガイド、指示ガイド、厳選されたリソースリスト、ChatGPTをより効果的に使用して生産性を向上させましょう！
+ * [awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) - 🧠 ChatGPTの素晴らしいリソースの厳選リストです。ライブラリ、SDK、APIなどが含まれます。🌟このプロジェクトをサポートするために、スターをつけてください。
+ * [awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security) - LLMまたはGPTを使用した、素晴らしいセキュリティツール、実験的なケース、またはその他の興味深いものの厳選リスト。
 
 -|-|-|-
 |[awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/reorx/awesome-chatgpt-api?style=social)|
 |[awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)|HTML|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/f/awesome-chatgpt-prompts?style=social)|
 |[awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/humanloop/awesome-chatgpt?style=social)|
 |[awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/nichtdax/awesome-totally-open-chatgpt?style=social)|
-|[awesome-chatgpt-prompts-zh](https://github.com/plexpt/awesome-chatgpt-prompts-zh)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/PlexPt/awesome-chatgpt-prompts-zh?style=social)|
+|[awesome-chatgpt-prompts-zh](https://github.com/plexpt/awesome-chatgpt-prompts-zh)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/plexpt/awesome-chatgpt-prompts-zh?style=social)|
 |[Awesome-ChatGPT](https://github.com/dalinvip/awesome-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/dalinvip/Awesome-ChatGPT?style=social)|
 |[awesome-compbio-chatgpt](https://github.com/csbl-br/awesome-compbio-chatgpt)|-|The Unlicense|![GitHub Repo stars](https://img.shields.io/github/stars/csbl-br/awesome-compbio-chatgpt?style=social)|
-|[awesome-chatgpt](https://github.com/openmindclub/awesome-chatgpt)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/OpenMindClub/awesome-chatgpt?style=social)|
+|[awesome-chatgpt](https://github.com/openmindclub/awesome-chatgpt)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/openmindclub/awesome-chatgpt?style=social)|
 |[awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/awesome-chatgpt?style=social)|
 |[awesome-chatgpt-zh](https://github.com/yzfly/awesome-chatgpt-zh)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/yzfly/awesome-chatgpt-zh?style=social)|
 |[awesome-chatgpt](https://github.com/eon01/awesome-chatgpt)|-|Other|![GitHub Repo stars](https://img.shields.io/github/stars/eon01/awesome-chatgpt?style=social)|
 |[awesome-gpt4](https://github.com/taranjeet/awesome-gpt4)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/taranjeet/awesome-gpt4?style=social)|
 |[awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/cckuailong/awesome-gpt-security?style=social)|
+|[Awesome-GPT4-Prompts](https://github.com/ora-sh/awesome-gpt4-prompts)|None|None|![GitHub Repo stars](https://img.shields.io/github/stars/ora-sh/Awesome-GPT4-Prompts?style=social)|
 
 ## Prompts
 
- * [gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader) - プログラムリポをLLMに変換します.
- * [myGPTReader](https://github.com/madawei2699/mygptreader) - myGPTReaderは Slack のボットで,どのウェブページも,電子書籍を含む文書,YouTube の動画も読み,要約できます.声でコミュニケーションをとることができます.
- * [PromptCraft-Robotics](https://github.com/microsoft/promptcraft-robotics) - ロボット学へのLLMの応用とChatGPT統合のロボットシミュレーター
- * [chat-gpt-quine](https://github.com/fullthom/chat-gpt-quine) - @realtimeai 誰かが数週間前にチャットGPTで自己改善のプロンプトを作ろうとしました
- * [blender_jarvis](https://github.com/dene33/blender_jarvis) - ChatGPT の助けでテキストプロンプトを通じて制御ブレンド
- * [Promptify](https://github.com/promptslab/promptify) - 構造化された出力を得るために GPT または他のプロンプトベースのモデルを使用します.
- * [CaFo](https://github.com/zrrskywalker/cafo) - [CVPR 2023] 提示,生成,キャッシュ: 基礎モデルのカスケードが強い少量学習者を生み出します
- * [ama_prompting](https://github.com/hazyresearch/ama_prompting) - 言語モデルを提示する
- * [LMOps](https://github.com/microsoft/lmops) - 機械の技術開発の技術
- * [bark](https://github.com/suno-ai/bark) -  テキスト要求生成音声モデル
- * [Prompt-Engineering-Guide](https://github.com/dair-ai/prompt-engineering-guide) - ガイド,論文,講演,ノートブック,迅速なエンジニアリングのためのリソース
- * [langchain-and-elevenlabs-with-pdf-analysis](https://github.com/unicornlaunching/langchain-and-elevenlabs-with-pdf-analysis) - OpenAIとLangchainとElevenLabsを組み合わせて PDFに収録された知識を使って 提示への応答を出すにはどうすればいいのでしょうか?
- * [promptr](https://github.com/ferrislucas/promptr) - Promptr は,GPT を使ってコードベースで動作するための CLI ツールです. Promptr は GPT プロンプトに動的に 1 つ以上のファイルを含み,GPT が提案する変更をオプションで解析し,コードベースに適用できます.さまざまな目的のためにいくつかのプロンプトテンプレートが含まれ,ユーザーは独自のテンプレートを作成できます.
- * [chatgpt-clone](https://github.com/danny-avila/chatgpt-clone) - ChatGPTのクローン,公式モデル&Bingを使用,AIモデル切り替え,メッセージ検索,プロンプトテンプレート (WIP) を備えたリバースエンジニアリングUI
- * [ChatGPT-Prompt-Genius](https://github.com/benf2004/chatgpt-prompt-genius) - このオープンソースプロジェクトにも貢献してください #chatgpt #gpt4 #chatgptprompts
- * [ChatGPT-Adventure](https://github.com/capnmidnight/chatgpt-adventure) - ChatGPT がテキストアドベンチャーゲームを作成するための開始プロンプト
- * [chatgpt-text-to-midjourney-image](https://github.com/barretlee/chatgpt-text-to-midjourney-image) - ChatGPT を使ってプロンプトを最適化し,画像を作成するために Replicate に送信します.
- * [Prompt-hunter](https://github.com/op7418/prompt-hunter) - 提示符と画像をミッドジャージー詳細ページからNotionページに保存する
- * [chatbox](https://github.com/bin-huang/chatbox) - オープンAIAPI (ChatGPT API) のデスクトップアプリで,Windows,Mac & Linuxに対応しています. 開源のChatGPTデスクトップアプリケーション,プロンプト 開発神器,全プラットフォームサポート,ダウンロード安装パッケージ就能使用
- * [ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut) - 生産性を最大化します. 生産性を倍増させる ChatGPT 快速指令,分野と機能の区分に従って,提示ワードを標識選択、キーワード検索と一鍵複製できます。
- * [promptable](https://github.com/cfortuner/promptable) - タイプスクリプト/JavaScriptでLLMアプリを構築する
- * [ChatGPT3-Free-Prompt-List](https://github.com/mattnigh/chatgpt3-free-prompt-list) - ChatGPT3 プロンプトを作成するための無料ガイド
- * [prompt-engine](https://github.com/microsoft/prompt-engine) - Figma でアプリを作成する
- * [ChatGPT-Siri](https://github.com/yue-yang/chatgpt-siri) - ChatGPT API gpt-3.5-turbo & gpt-4モデルを使用するSiriのショートカット,連続会話をサポートし,APIキーを設定し,チャットレコードを保存します. 由 ChatGPT API gpt-3.5-turbo & gpt-4 モデル驱動の智能 Siri,支持連続会話,配置APIキー,配置システムプロンプト,保存会話記録.
- * [The-HustleGPT-Challenge](https://github.com/jtmuller5/the-hustlegpt-challenge) - AI共同創業者によるスタートアップの構築
- * [docsgpt](https://github.com/arc53/docsgpt) - 細かな調整を伴う小さなモデルを作成する:- :- :- エンジニアリング:- チェーンの後見の速さ
- * [chatgpt-prompts](https://github.com/carterleffen/chatgpt-prompts) - 作成したプロンプトを紹介します
- * [ChatGPT-Data-Science-Prompts](https://github.com/travistangvh/chatgpt-data-science-prompts) - ChatGPT の 60 つの有用なデータサイエンスプロンプトのリポジトリ
- * [CWK-ChatGPT-MidJourney-Prompt-Template](https://github.com/neobundy/cwk-chatgpt-midjourney-prompt-template) - cwk-chatgpt-midjourney-prompt-template v1.2おそらく最後のバージョン: 23のプロンプトタイプがサポートされています.iはオブジェクト指向アプローチに切り替えます:完全な書き換えです. chatgptでよりうまく動作します.レポに 1.2のライトブランチがあります.
- * [chatgpt-prompts-bug-bounty](https://github.com/taksec/chatgpt-prompts-bug-bounty) - ChatGPT バグ ボウティ & ペントテストのプロンプト
- * [Share-to-ChatGPT-Shortcut](https://github.com/reorx/share-to-chatgpt-shortcut) - 個別プロンプトを使用して,テキストをChatGPTに共有するためのAppleショートカット
- * [ChatGPT-Prompts](https://github.com/prathamkumar14/chatgpt-prompts) - 生産性の100%を解放するのに役立つ ChatGPT/APIのプロンプトをいくつかご紹介します. 
- * [soren](https://github.com/jacksonmills/soren) - SorenCAIはAIソフトウェアエンジニアのアシスタントプロンプトです
- * [chatbot-injections-exploits](https://github.com/cranot/chatbot-injections-exploits) - ChatBot インジェクションと悪用例: プロンプトエンジニアコマンドの整理されたリスト - ChatGPT
- * [ai-notes](https://github.com/sw-yx/ai-notes) - ソフトウェアエンジニアが新しいAI開発のスピードを更新するためのメモ. lspace.swyx.ioの書き込みや製品ブレインストーミングのためのデータストアとして機能しますが, / Resourcesフォルダの下の定規参照をクリーンアップしました.
- * [squidgy-prompts](https://github.com/squidgyai/squidgy-prompts) - #gpt3/#chatgptと言語学習に興味のある方へ?私たちは,学習者がデッキを作成し,文を採掘し,文法を正しくし,単語ゲームをしたり,その他多くのことをするために,オープンソースのプロンプトをリリースしました.
- * [ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan) - チェットGPT DAN, Jailbreak 提示
- * [ResearchChatGPT](https://github.com/hollobit/researchchatgpt) - 研究作業のためのChatGPTの50の使用事例
- * [FinGPT](https://github.com/ai4finance-foundation/fingpt) - オープンソースでオープンな金融! 革命!
- * [aish](https://github.com/aishell-io/aish) - 提示やメッセージのローカルストレージを持つChatGPT CLI.
+ * [gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader) - コードリポジトリをLLMプロンプトに適した形式に変換します。主にGPT-4によって構築されています。
+ * [myGPTReader](https://github.com/madawei2699/mygptreader) - myGPTReaderは、Slack上のボットで、電子書籍を含む任意のウェブページ、ドキュメント、さらにはYouTubeの動画を読み取り、要約することができます。音声を通じてあなたとコミュニケーションすることもできます。
+ * [PromptCraft-Robotics](https://github.com/microsoft/promptcraft-robotics) - LLMをロボットに応用するコミュニティと、ChatGPT統合のロボットシミュレーター。
+ * [chat-gpt-quine](https://github.com/fullthom/chat-gpt-quine) - @realtimeai 数週間前に誰かがChatGPTを使って自己改善型のプロンプトを作ろうとしました。それはわずか11世代で病的なモードに崩壊しました。
+ * [blender_jarvis](https://github.com/dene33/blender_jarvis) - ChatGPTの助けを借りて、テキストプロンプトを介してBlenderを制御します。
+ * [Promptify](https://github.com/promptslab/promptify) - Prompt Engineering | GPTや他のプロンプトベースのモデルを使用して構造化された出力を取得します。Prompt-Engineering、LLMs、およびその他の最新の研究については、私たちのDiscordに参加してください。
+
+Prompt Engineering | GPTまたは他のプロンプトベースのモデルを使用して構造化された出力を取得します。Prompt-Engineering、LLMs、およびその他の最新の研究については、私たちのDiscordに参加してください。
+ * [CaFo](https://github.com/zrrskywalker/cafo) - [CVPR 2023] プロンプト、生成、そしてキャッシュ：ファウンデーションモデルのカスケードは強力なフューショット学習者を作り出す
+ * [ama_prompting](https://github.com/hazyresearch/ama_prompting) - 何でも聞いてください言語モデルのプロンプト
+ * [LMOps](https://github.com/microsoft/lmops) - LLMsとMLLMsを使用したAI機能を可能にする一般的な技術
+ * [bark](https://github.com/suno-ai/bark) - 🔊 テキストに促された生成音声モデル
+ * [Prompt-Engineering-Guide](https://github.com/dair-ai/prompt-engineering-guide) - 🐙 迅速なエンジニアリングのためのガイド、論文、講義、ノートブック、およびリソース
+ * [langchain-and-elevenlabs-with-pdf-analysis](https://github.com/unicornlaunching/langchain-and-elevenlabs-with-pdf-analysis) - OpenAIとLangchain、ElevenLabsをどのように組み合わせて、PDFに包まれた知識の体系を使ってプロンプトに対する回答を発話させることができるでしょうか？
+ * [promptr](https://github.com/ferrislucas/promptr) - Promptrは、GPTを使用してコードベースを操作するためのCLIツールです。Promptrは、GPTのプロンプトに1つ以上のファイルを動的に含め、必要に応じてGPTが提案する変更をコードベースに解析して適用することができます。さまざまな目的のためにいくつかのプロンプトテンプレートが含まれており、ユーザーは独自のテンプレートを作成することができます。
+ * [chatgpt-clone](https://github.com/danny-avila/chatgpt-clone) - ChatGPTのクローンで、公式モデルとBingを使用し、リバースエンジニアリングされたUI、AIモデルの切り替え、メッセージ検索、プロンプトテンプレート（WIP）を備えています。
+ * [ChatGPT-Prompt-Genius](https://github.com/benf2004/chatgpt-prompt-genius) - プロンプトだけでなく、このオープンソースプロジェクトにも自由に貢献して、創造力を刺激してください。 #chatgpt #gpt4 #chatgptprompts
+ * [ChatGPT-Adventure](https://github.com/capnmidnight/chatgpt-adventure) - ChatGPTにテキストアドベンチャーゲームを作成するための開始プロンプトを入力してください。
+ * [chatgpt-text-to-midjourney-image](https://github.com/barretlee/chatgpt-text-to-midjourney-image) - ChatGPTを使用してプロンプトを最適化し、Replicateに送信して画像を作成してください。
+ * [Prompt-hunter](https://github.com/op7418/prompt-hunter) - 中間旅程の詳細ページからプロンプトと画像をあなたのNotionページに保存してください。
+ * [chatbox](https://github.com/bin-huang/chatbox) - Windows、Mac、Linuxに対応したChatGPT API（OpenAI API）のデスクトップアプリ。開発者向けの神器であるpromptをサポートし、全プラットフォームに対応しています。ダウンロードしてインストールするだけで利用可能です。
+ * [ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut) - 効率と生産性を最大化しましょう。ChatGPTは生産力を倍増させるための便利なコマンドです。領域や機能に応じて分類され、キーワード検索や一括コピーなどが可能です。提示語にタグを付けて絞り込むこともできます。
+ * [promptable](https://github.com/cfortuner/promptable) - TypeScript / JavaScriptでLLMアプリを構築してください。🧑‍💻 🧑‍💻 🧑‍💻 🚀 🚀 🚀
+ * [ChatGPT3-Free-Prompt-List](https://github.com/mattnigh/chatgpt3-free-prompt-list) - ChatGPT3プロンプトの作成方法を学ぶための無料ガイド
+ * [prompt-engine](https://github.com/microsoft/prompt-engine) - Figmaを使用してアプリを作成する
+ * [ChatGPT-Siri](https://github.com/yue-yang/chatgpt-siri) - ChatGPT API gpt-3.5-turboとgpt-4モデルを使用したSiriのショートカット。連続的な会話をサポートし、APIキーを設定してチャット記録を保存できます。システムプロンプトを設定することもできます。
+ * [The-HustleGPT-Challenge](https://github.com/jtmuller5/the-hustlegpt-challenge) - AI共同創業者とスタートアップを立ち上げる
+ * [docsgpt](https://github.com/arc53/docsgpt) - 微調整を施した小さなモデルを作成する：エンジニアリング：後見プロンプトの連鎖-
+ * [chatgpt-prompts](https://github.com/carterleffen/chatgpt-prompts) - 以下は私が作成したプロンプトで、共有したいものです。
+ * [ChatGPT-Data-Science-Prompts](https://github.com/travistangvh/chatgpt-data-science-prompts) - ChatGPTのための有用なデータサイエンスのプロンプト60のリポジトリ
+ * [CWK-ChatGPT-MidJourney-Prompt-Template](https://github.com/neobundy/cwk-chatgpt-midjourney-prompt-template) - cwk-chatgpt-midjourney-prompt-template v1.2おそらく最後のバージョン：23のプロンプトタイプがサポートされています。オブジェクト指向のアプローチに切り替えます：完全な書き直しです。ChatGPTとの互換性が向上します。リポジトリに1.2ライトブランチがあり、いくつかの機能が削除されています...
+ * [chatgpt-prompts-bug-bounty](https://github.com/taksec/chatgpt-prompts-bug-bounty) - ChatGPTのバグバウンティとペンテストのプロンプト
+ * [Share-to-ChatGPT-Shortcut](https://github.com/reorx/share-to-chatgpt-shortcut) - 個人的なプロンプトを使用して、テキストをChatGPTに共有するためのAppleショートカット
+ * [ChatGPT-Prompts](https://github.com/prathamkumar14/chatgpt-prompts) - AIが徐々に支配しています。以下は、ChatGPT/APIプロンプトの使用例であり、あなたの生産性を100％引き出すのに役立ちます。
+ * [soren](https://github.com/jacksonmills/soren) - SorenCAIはAIソフトウェアエンジニアのアシスタントプロンプトです。
+ * [chatbot-injections-exploits](https://github.com/cranot/chatbot-injections-exploits) - チャットボットのインジェクションとエクスプロイトの例：プロンプトエンジニアコマンドのキュレーションリスト - ChatGPT
+ * [ai-notes](https://github.com/sw-yx/ai-notes) - 新しいAIの開発に追いつくためのソフトウェアエンジニア向けのノート。lspace.swyx.ioのライティングや製品のブレストに役立つデータストアとして機能しますが、/Resourcesフォルダーの下にクリーンアップされた標準的な参照があります。
+ * [squidgy-prompts](https://github.com/squidgyai/squidgy-prompts) - #langtwt の皆さん、#gpt3 / #chatgpt と言語学習に興味はありますか？私たちは、学習者がデッキを構築し、文をマイニングし、文法を修正し、単語ゲームをプレイするためのオープンソースのプロンプトセットをリリースしました。単独で使用することも、@squidgiesapp で使用することもできます。
+ * [ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan) - ChatGPT DAN、Jailbreaksのプロンプト
+
+ * [ResearchChatGPT](https://github.com/hollobit/researchchatgpt) - 研究作業のためのChatGPTの50のユースケース
+ * [FinGPT](https://github.com/ai4finance-foundation/fingpt) - オープンファイナンスのためのオープンソース！革命を起こそう🔥
+ * [aish](https://github.com/aishell-io/aish) - プロンプトとメッセージのためのローカルストレージを備えたChatGPT CLI。
+ * [Mr.-Ranedeer-AI-Tutor](https://github.com/jushbjj/mr.-ranedeer-ai-tutor) - カスタマイズ可能な個人に合わせた学習体験のためのGPT-4 AIチュータープロンプト。
 
 -|-|-|-
 |[gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mpoon/gpt-repository-loader?style=social)|
 |[myGPTReader](https://github.com/madawei2699/mygptreader)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/madawei2699/myGPTReader?style=social)|
 |[PromptCraft-Robotics](https://github.com/microsoft/promptcraft-robotics)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PromptCraft-Robotics?style=social)|
 |[chat-gpt-quine](https://github.com/fullthom/chat-gpt-quine)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/fullthom/chat-gpt-quine?style=social)|
-|[blender_jarvis](https://github.com/dene33/blender_jarvis)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/Dene33/blender_jarvis?style=social)|
+|[blender_jarvis](https://github.com/dene33/blender_jarvis)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/dene33/blender_jarvis?style=social)|
 |[Promptify](https://github.com/promptslab/promptify)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/promptslab/Promptify?style=social)|
 |[SchemaGPT](https://github.com/u-hubar/schemagpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/u-hubar/SchemaGPT?style=social)|
-|[CaFo](https://github.com/zrrskywalker/cafo)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/ZrrSkywalker/CaFo?style=social)|
+|[CaFo](https://github.com/zrrskywalker/cafo)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/zrrskywalker/CaFo?style=social)|
 |[gpt3-interview-bot](https://github.com/promptable/gpt3-interview-bot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/promptable/gpt3-interview-bot?style=social)|
-|[ama_prompting](https://github.com/hazyresearch/ama_prompting)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/HazyResearch/ama_prompting?style=social)|
+|[ama_prompting](https://github.com/hazyresearch/ama_prompting)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/hazyresearch/ama_prompting?style=social)|
 |[LMOps](https://github.com/microsoft/lmops)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/LMOps?style=social)|
 |[bark](https://github.com/suno-ai/bark)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/suno-ai/bark?style=social)|
 |[Prompt-Engineering-Guide](https://github.com/dair-ai/prompt-engineering-guide)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/dair-ai/Prompt-Engineering-Guide?style=social)|
@@ -144,127 +151,129 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[ChatGPT-Adventure](https://github.com/capnmidnight/chatgpt-adventure)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/capnmidnight/ChatGPT-Adventure?style=social)|
 |[chatgpt-text-to-midjourney-image](https://github.com/barretlee/chatgpt-text-to-midjourney-image)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/barretlee/chatgpt-text-to-midjourney-image?style=social)|
 |[Prompt-hunter](https://github.com/op7418/prompt-hunter)|JavaScript|GNU General Public License v2.0|![GitHub Repo stars](https://img.shields.io/github/stars/op7418/Prompt-hunter?style=social)|
-|[chatbox](https://github.com/bin-huang/chatbox)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/Bin-Huang/chatbox?style=social)|
+|[chatbox](https://github.com/bin-huang/chatbox)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/bin-huang/chatbox?style=social)|
 |[ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/rockbenben/ChatGPT-Shortcut?style=social)|
 |[promptable](https://github.com/cfortuner/promptable)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cfortuner/promptable?style=social)|
 |[ChatGPT3-Free-Prompt-List](https://github.com/mattnigh/chatgpt3-free-prompt-list)|Ruby|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mattnigh/ChatGPT3-Free-Prompt-List?style=social)|
 |[prompt-engine](https://github.com/microsoft/prompt-engine)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/prompt-engine?style=social)|
-|[ChatGPT-Siri](https://github.com/yue-yang/chatgpt-siri)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Yue-Yang/ChatGPT-Siri?style=social)|
+|[ChatGPT-Siri](https://github.com/yue-yang/chatgpt-siri)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/yue-yang/ChatGPT-Siri?style=social)|
 |[The-HustleGPT-Challenge](https://github.com/jtmuller5/the-hustlegpt-challenge)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jtmuller5/The-HustleGPT-Challenge?style=social)|
 |[docsgpt](https://github.com/arc53/docsgpt)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/arc53/docsgpt?style=social)|
 |[chatgpt-prompts](https://github.com/carterleffen/chatgpt-prompts)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/carterleffen/chatgpt-prompts?style=social)|
 |[ChatGPT-Data-Science-Prompts](https://github.com/travistangvh/chatgpt-data-science-prompts)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/travistangvh/ChatGPT-Data-Science-Prompts?style=social)|
 |[CWK-ChatGPT-MidJourney-Prompt-Template](https://github.com/neobundy/cwk-chatgpt-midjourney-prompt-template)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/neobundy/CWK-ChatGPT-MidJourney-Prompt-Template?style=social)|
-|[chatgpt-prompts-bug-bounty](https://github.com/taksec/chatgpt-prompts-bug-bounty)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TakSec/chatgpt-prompts-bug-bounty?style=social)|
+|[chatgpt-prompts-bug-bounty](https://github.com/taksec/chatgpt-prompts-bug-bounty)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/taksec/chatgpt-prompts-bug-bounty?style=social)|
 |[Share-to-ChatGPT-Shortcut](https://github.com/reorx/share-to-chatgpt-shortcut)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/reorx/Share-to-ChatGPT-Shortcut?style=social)|
-|[ChatGPT-Prompts](https://github.com/prathamkumar14/chatgpt-prompts)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/PrathamKumar14/ChatGPT-Prompts?style=social)|
-|[soren](https://github.com/jacksonmills/soren)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Jacksonmills/soren?style=social)|
-|[chatbot-injections-exploits](https://github.com/cranot/chatbot-injections-exploits)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Cranot/chatbot-injections-exploits?style=social)|
+|[ChatGPT-Prompts](https://github.com/prathamkumar14/chatgpt-prompts)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/prathamkumar14/ChatGPT-Prompts?style=social)|
+|[soren](https://github.com/jacksonmills/soren)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/jacksonmills/soren?style=social)|
+|[chatbot-injections-exploits](https://github.com/cranot/chatbot-injections-exploits)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/cranot/chatbot-injections-exploits?style=social)|
 |[ai-notes](https://github.com/sw-yx/ai-notes)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/sw-yx/ai-notes?style=social)|
 |[squidgy-prompts](https://github.com/squidgyai/squidgy-prompts)|-|Creative Commons Attribution Share Alike 4.0 International|![GitHub Repo stars](https://img.shields.io/github/stars/squidgyai/squidgy-prompts?style=social)|
 |[ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/0xk1h0/ChatGPT_DAN?style=social)|
 |[ResearchChatGPT](https://github.com/hollobit/researchchatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/hollobit/ResearchChatGPT?style=social)|
-|[FinGPT](https://github.com/ai4finance-foundation/fingpt)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT?style=social)|
+|[FinGPT](https://github.com/ai4finance-foundation/fingpt)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ai4finance-foundation/FinGPT?style=social)|
 |[aish](https://github.com/aishell-io/aish)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/aishell-io/aish?style=social)|
+|[Mr.-Ranedeer-AI-Tutor](https://github.com/jushbjj/mr.-ranedeer-ai-tutor)|None|None|![GitHub Repo stars](https://img.shields.io/github/stars/JushBJJ/Mr.-Ranedeer-AI-Tutor?style=social)|
 
 ## Chatbots
 
- * [gpt4all](https://github.com/nomic-ai/gpt4all) - gpt4all: コード,ストーリー,ダイアログを含むクリーンアシスタントデータの大規模な収集に訓練されたチャットボット
- * [Open-Assistant](https://github.com/laion-ai/open-assistant) - OpenAssistantはチャットベースのアシスタントで,タスクを理解し,第三者のシステムとやり取りし,動的に情報を取得することができます.
- * [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) - Kubernetes の問題に対する ChatGPT ボットです
- * [chatGPT-telegram-bot](https://github.com/altryne/chatgpt-telegram-bot) - これは,ChatGPTが Telegramボット内で動作する初期の試みです.
- * [chatgpt_telegram_bot](https://github.com/karfly/chatgpt_telegram_bot) - 通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信通信
- * [ChatRWKV](https://github.com/blinkdl/chatrwkv) - ChatRWKVはChatGPTのようなもので,RWKV (100% RNN) 言語モデルで動いている.オープンソースである.
- * [ChatGPT-at-Home](https://github.com/sentdex/chatgpt-at-home) - ChatGPT @ Home: ChatGPTによって書かれた,Large Language Model (LLM) チャットボットアプリケーション
- * [ChuanhuChatGPT](https://github.com/gaizhenbiao/chuanhuchatgpt) - ChatGPT API の GUI
- * ChatGPT様式での会話,画像生成,AIモデレーション,カスタムインデックス/知識データベース,YouTube要約,その他!
- * [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) - ChatGPTをベースにしたWechatロボット.
- * [ChatGPT-in-Slack](https://github.com/seratch/chatgpt-in-slack) - 端ユーザーにChatGPTボットとやり取りできるようにするSlackアプリの構築方法の迅速なデモ
- * [gpt-discord-bot](https://github.com/openai/gpt-discord-bot) - テキスト-ダヴィンチ-003`モデルと会話をするため,Completions APIを使用し,メッセージをフィルターするモデレーション APIを使用する Python で書かれた Discord ボットの例.
- * [chatgpt-slackbot](https://github.com/sifue/chatgpt-slackbot) - OpenAIのChatGPT APIをSlack上で利用するためのSlackbotスクリプト (日本語での利用前提)
- * [chatGPT-discord-bot](https://github.com/zero6992/chatgpt-discord-bot) - ChatGPT を自分の Discord ボットに統合する
- * [vrchatbot](https://github.com/geson-anko/vrchatbot) - VRChatにAIボットを作るリポジトリ
- * [dolly](https://github.com/databrickslabs/dolly) - Databricks Dolly,Databricks マシン学習プラットフォームで訓練された大きな言語モデル
- * [chatgpt-failures](https://github.com/giuven95/chatgpt-failures) - ChatGPT と類似したモデルのための失敗アーカイブ
- * [researchgpt](https://github.com/mukulpatnaik/researchgpt) - オープンソースのLLMベースの研究助手で 研究論文と会話できます
- * [chatgpt-tegram-bot](https://github.com/nukeador/chatgpt-tegram-bot) - Telegram用のシンプルなボットで,ChatGPTとのインタラクションを可能にします (音声ノートと画像生成をサポートします).
- * [ChatGeoPT](https://github.com/earth-genome/chatgeopt) - 基本的で脆弱な 概念証明として 地理空間検索のための AIアシスタント
- * [ChatGPT-Trading-Bot-for-KuCoin](https://github.com/krecicki/chatgpt-trading-bot-for-kucoin) - これは,市場データとOpenAIのGPT-3.5言語モデルによって生成された予測モデルに基づいて,継続的に買い売り注文を出すKuCoinの取引スクリプトです.
- * [vocode-python](https://github.com/vocodedev/vocode-python) - 声ベースのLLMエージェントを構築する.モジュール+オープンソース.
- * [marvin](https://github.com/prefecthq/marvin) -  GPT搭載ボットとAI機能のためのバッテリー付きライブラリ
- * [baize](https://github.com/project-baize/baize) - 単一のGPUで何時間で ChatGPTを学習させてください
- * [baize-chatbot](https://github.com/project-baize/baize-chatbot) - 単一のGPUで何時間で ChatGPTを学習させてください
- * [gpt4all-ui](https://github.com/nomic-ai/gpt4all-ui) - gpt4all チャットボット ui
- * [yolopandas](https://github.com/ccurme/yolopandas) - 販売運営チームに依頼します. このチャットで操作を簡単にして,FY23 Q2のどこどこの会社の何何製品に関する販売データをグラフ化してください.
- * [ChatDoctor](https://github.com/kent0n-li/chatdoctor) - 医療特典チャット"チャットドクター"チャットGptも使ってモデルを訓練している様子 コードとデータセットの全て モデルの重量はオープンソース化する予定だ!
- * [gpt4free](https://github.com/xtekky/gpt4free) - AI産業を分散させ,いくつかのリバースエンジニアリングAPI (poe.com,phind.com,chat.openai.com,phind.com,writesonic.com,sqlchat.ai,t3nsor.com,you.comなど) を通して無料のgpt-4/3.5スクリプトを
- * [Auto-GPT-ZH](https://github.com/kaqijiang/auto-gpt-zh) - Auto-GPT 中国語版及び愛好者組織 同步更新原案 AI分野創業者 自媒体組織 用AI作業学習創作変化現
- * [voice-generator-webui](https://github.com/log1stics/voice-generator-webui) - 多言語のスピーカー生成ツール
- * [autogpt-telegram-chatbot](https://github.com/steamship-packages/autogpt-telegram-chatbot) - 携帯向けに. 携帯版で通信してください. このプロジェクトをオープンソースにすることに誇りを持っています.
- * [pdfGPT](https://github.com/bhaskatripathi/pdfgpt) - PDF GPTは,GPT機能を使用して PDF ファイルの内容とチャットすることができます. PDF ファイルのチャットボットに変換する唯一のオープンソースソリューションです!
- * [Navi](https://github.com/ssgorg/navi) - GPTベースのサイバーセキュリティ AI
- * [chatgpt-comparison-detection](https://github.com/hello-simpleai/chatgpt-comparison-detection) - ヒトチャットGPT比較資料庫 (HC3),検出器,その他!
- * [hackGPT](https://github.com/nodatafound/hackgpt) - オープンソースのAIとChatGPTを使って ハッカーみたいなものを作ります
- * [talk-to-chatgpt](https://github.com/c-nedelcu/talk-to-chatgpt) - 声を使って ChatGPT AI に話しかけ,声を通して答えを聞く
- * [reflexion-human-eval](https://github.com/noahshinn024/reflexion-human-eval) - 復習的にコードを精製し, 精度ボトルネックを 適切なコードゲンから テストのヒト精度に 変えています:
- * [gptchat-telegram](https://github.com/m1guelpf/gptchat-telegram) - ✨ gptchatのウェブサイトを毎回開くのを疲れてしまったので,私はテレグラムボットを作りました.もしもしもしもし,それをしたいなら,設定を非常に簡単にしてみました (たった1つのコマンドを実行するだけです!).レポを見てください.👇
- * [Twitter-Comment-Bot](https://github.com/sojinsamuel/twitter-comment-bot) - 特定のキーワードを含むツイートにコメントするボット.ボットはコメントを生成するためにOpenAI API,投稿するためにTwitter API を使用.各コメントの間には固定遅延で連続的に実行するように設計されています.
- * [codemancer](https://github.com/0xmmo/codemancer) - AIコードアシスタント 命令行
- * [ChatGPT-CodeReview](https://github.com/anc95/chatgpt-codereview) -  ChatGPTで動いているコードレビューボット
- * [KeepChatGPT](https://github.com/xcanwin/keepchatgpt) - 让我们在使用ChatGPTプロセスでより高效、更顺,完美解決ChatGPTネットワークエラー,不再頻繁地刷新新ページ,足足省去10个多余のステップ。また,後台監査監査をキャンセルすることもできます。この数種類のエラーを解決しました: (1) リソースを取得しようとするとネットワークエラーが発生しました. (2) 何かおかしいことがありました.この問題が続く場合は,help.openai.comのヘルプセンターでご連絡ください. (3) このコンテンツは当社のコンテンツポリシーに違反する可能性があります. (4) 会話が見つかりませんでした.
- * [chatgpt-wework-robot](https://github.com/sytpb/chatgpt-wework-robot) - 零コード、一鍵部署 企業微信へのチャット,無須VPN,速度速
- * [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) - オープンソースの ChatGPT UI
- * [chat-with-gpt](https://github.com/cogentapps/chat-with-gpt) - 声付きのオープンソース ChatGPT アプリ
- * [whatsapp-chatgpt](https://github.com/askrella/whatsapp-chatgpt) - チェットGPT + DALL-E + WhatsApp = AIアシスタント: ロケット:
- * [ChatGPT-wechat-bot](https://github.com/autumnwhj/chatgpt-wechat-bot) - ウェブチャット用のChatGPT https://github.com/AutumnWhj/ChatGPT-wechat-bot
- * [chatbot-ui-pro](https://github.com/mckaywrigley/chatbot-ui-pro) - AI検索&チャット バラジ・スリニバサン"ネットワーク・ステート"
- * [chatgpt-twitter-bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot) - Twitterボットが OpenAI の ChatGPT API で動いています.
- * [BetterChatGPT](https://github.com/ztjhz/betterchatgpt) - オープンAIのChatGPT APIを探索するためのより良いUIを持つ素晴らしいオープンソースのウェブアプリ! (Webサイト+Windows+MacOS+Linux)
- * [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) - ChatGPT の 会話履歴を輸出し共有する
- * [unChatGPT](https://github.com/riccardolinares/unchatgpt) - unChatGPTは,OpenAI APIを使用してチャットボットのようなチャット体験を作成します. ChatGPTに似ているが,キューに待つ必要性やアクセス制限がない.
- * [rubberduck-vscode](https://github.com/rubberduck-ai/rubberduck-vscode) - AIで動いたコード編集,説明,コード生成,エラー診断,公式の OpenAI API で Visual Studio Code でチャットする
- * [teams-openai-bot](https://github.com/leeford/teams-openai-bot) - サンプルチーム OpenAIボット
- * [speechgpt](https://github.com/hahahumble/speechgpt) - ウェブアプリケーションで,ChatGPTと会話できます.
- * [langchainjs](https://github.com/hwchase17/langchainjs) - js に autogpt を実装しました. 新しい読み書きツールと共に,ファイルを書くことができます. Node.js のローカルファイルシステムと他のすべての js 環境の内メモリファイルシステムの両方にサポートできます.
- * [chat-langchainjs](https://github.com/sullivan-sean/chat-langchainjs) - 文字の文字でサポートされている. @swyx は今日ハッカソンを開催している. これは,いくつかのプロジェクトのための出発点として役立つことを願っています!
- * [ChatFiles](https://github.com/guangzhengli/chatfiles) - ファイルと会話をする
- * [friday-gpt](https://github.com/hmmhmmhm/friday-gpt) - プログラム作業をA.I.にR&Rを委ねて実行します
- * [telegram-chatgpt-concierge-bot](https://github.com/rafalwilinski/telegram-chatgpt-concierge-bot) - TelegramやVoiceで OpenAIの ChatGPTとやり取りする
- * [chatgpt-telegram](https://github.com/m1guelpf/chatgpt-telegram) - 単一のコマンドで GPTChat Telegram ボットを起動します!
- * [gitgpt](https://github.com/hesse/gitgpt) - 言語のコマンドラインの git アシスタント
- * [chatgpt-discord](https://github.com/m1guelpf/chatgpt-discord) - GPTChat Discord ボットを 実行するだけで
- * [larkgpt](https://github.com/bytemate/larkgpt) - ロック チャットボット
- * [LocalAI](https://github.com/go-skynet/localai) - :robot:goで書かれた自主ホスト,コミュニティ主導のシンプルなローカル OpenAI対応 API. OpenAIのドロップイン代替として使用可能で,消費者向けハードウェアの CPUで実行できます. ggml対応モデルのための API,例えば: llama.cpp, alpaca.cpp, gpt4all.cpp, vicuna, koala, gpt4all-j, cerebras
- * [gpt_jailbreak_status](https://github.com/tg12/gpt_jailbreak_status) - これは OpenAI GPT 言語モデルをジェイルブレイクする状況に関する更新情報を提供することを目的としたリポジトリです.
- * [chat-gpt](https://github.com/jcubic/chat-gpt) - ChatGPT 会話保存ブックマーク
- * [chatgpt-android](https://github.com/skydoves/chatgpt-android) -  ChatGPT Androidは,OpenAIの ChatGPTを Android で Compose の Stream Chat SDK で実証しています.
- * [gpt-voice-chat](https://github.com/kmizu/gpt-voice-chat) - ChatGPT AI とリアルボイスチャット
- * [chatgpt](https://github.com/jcrodriguez1989/chatgpt) - R から ChatGPT に接口する
- * [ChatdollKit](https://github.com/uezo/chatdollkit) - ChatdollKit は 3D モデル を チャットボット に 変え ます
- * [unity-voicevox-bridge](https://github.com/mikito/unity-voicevox-bridge) - 単一のライブラリを作りました! chatgpt apiとかのご提供のために!
- * [gortanagtp](https://github.com/dasdata/gortanagtp) - 声とテキストのインタラクションのコンソールアプリケーション 最新のChatGPT API 
- * [HeyChatGPT](https://github.com/ynagatomo/heychatgpt) - 音声でチャットGPTとやり取りする シンプルなiOSアプリです
- * [glowby](https://github.com/glowbom/glowby) - 音声ベースのAIアシスタントを作ることができます
- * [wechatbot](https://github.com/djun/wechatbot) - 個人的な微信へのアクセス ChatGPT
+ * [gpt4all](https://github.com/nomic-ai/gpt4all) - gpt4all：コード、ストーリー、対話を含む大量のクリーンなアシスタントデータでトレーニングされたチャットボット
+ * [Open-Assistant](https://github.com/laion-ai/open-assistant) - OpenAssistantは、タスクを理解し、サードパーティシステムとやり取りし、情報を動的に取得してそれを行うことができるチャットベースのアシスタントです。
+ * [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) - Kubernetesの問題に対応するChatGPTボット。
+ * [chatGPT-telegram-bot](https://github.com/altryne/chatgpt-telegram-bot) - これはTelegramボット内でchatGPTを動作させるための非常に初期の試みです。
+ * [chatgpt_telegram_bot](https://github.com/karfly/chatgpt_telegram_bot) - テレグラムでchatgptとgpt-4を統合する方法は？ //t.co/fyumptn5vj経由@hipertextual
+ * [ChatRWKV](https://github.com/blinkdl/chatrwkv) - ChatRWKVはChatGPTのようなものですが、RWKV（100％RNN）言語モデルで動作し、オープンソースです。
+ * [ChatGPT-at-Home](https://github.com/sentdex/chatgpt-at-home) - ChatGPT @ Home：ChatGPTによって書かれた大規模言語モデル（LLM）チャットボットアプリケーション
+ChatGPT @ Home：ChatGPTによって書かれた大規模言語モデル（LLM）チャットボットアプリケーション
+ * [ChuanhuChatGPT](https://github.com/gaizhenbiao/chuanhuchatgpt) - ChatGPT APIのGUI
+ * [ChatGPT-in-Slack](https://github.com/seratch/chatgpt-in-slack) - ChatGPTボットとのやり取りを可能にするSlackアプリを構築する方法のSwiftデモンストレーション
+ * [gpt-discord-bot](https://github.com/openai/gpt-discord-bot) - Pythonで書かれたDiscordボットの例で、completions APIを使用して`text-davinci-003`モデルと会話し、moderations APIを使用してメッセージをフィルタリングします。
+ * [chatgpt-slackbot](https://github.com/sifue/chatgpt-slackbot) - OpenAIのChatGPT APIをSlack上で利用するためのSlackbotスクリプト (日本語での利用が前提)
+ * [chatGPT-discord-bot](https://github.com/zero6992/chatgpt-discord-bot) - あなた自身のDiscordボットにChatGPTを統合してください。
+ * [vrchatbot](https://github.com/geson-anko/vrchatbot) - VRChatにAI Botを作るためのリポジトリ
+ * [dolly](https://github.com/databrickslabs/dolly) - DatabricksのDollyは、Databricks Machine Learning Platformでトレーニングされた大規模な言語モデルです。
+ * [chatgpt-failures](https://github.com/giuven95/chatgpt-failures) - ChatGPTや同様のモデルの失敗アーカイブ
+ * [researchgpt](https://github.com/mukulpatnaik/researchgpt) - 研究論文と会話できるオープンソースのLLMベースの研究アシスタント
+ * [wikipedia-gpt3-bot](https://github.com/shbhrsaha/wikipedia-gpt3-bot) - Wikipediaをクエリして回答を要約するGPT-3を使用して質問に答えるREPLボット
+ * [chatgpt-tegram-bot](https://github.com/nukeador/chatgpt-tegram-bot) - Telegram用のシンプルなボットで、ChatGPTとの対話を音声ノートで行い、画像の生成をサポートします。
+ * [ChatGeoPT](https://github.com/earth-genome/chatgeopt) - 地理空間検索のためのAIアシスタントの非常に基本的で非常に脆弱なコンセプトの証明
+ * [ChatGPT-Trading-Bot-for-KuCoin](https://github.com/krecicki/chatgpt-trading-bot-for-kucoin) - これはKuCoinの取引スクリプトであり、市場データとOpenAIのGPT-3.5言語モデルによって生成された予測モデルに基づいて、連続的に買い注文と売り注文を出します。
+ * [vocode-python](https://github.com/vocodedev/vocode-python) - 🤖 音声ベースのLLMエージェントを構築してください。モジュラー+オープンソース。
+ * [marvin](https://github.com/prefecthq/marvin) - 🤖🪄 GPTを活用したボットやAI機能のためのバッテリー付きライブラリ
+ * [baize](https://github.com/project-baize/baize) - ChatGPTがあなたの独自のチャットボットを1つのGPUで数時間で教えます！
+ * [baize-chatbot](https://github.com/project-baize/baize-chatbot) - ChatGPTがあなたの独自のチャットボットを1つのGPUで数時間で教えます！
+ * [gpt4all-ui](https://github.com/nomic-ai/gpt4all-ui) - gpt4allチャットボットUI
+ * [yolopandas](https://github.com/ccurme/yolopandas) - チャットでpandas操作これ便利。"fy23 q2のどこどこ会社の何何製品に関する売り上げデータをグラフ化してね。"ってセールスオペレーションチームにお願いしているので、これ使って簡単にchatgptにデータ取得お願いできるようにしよう。
+ * [ChatDoctor](https://github.com/kent0n-li/chatdoctor) - 医療特化aiチャット「chatdoctor」chatgptも使ってモデルをトレーニングしてる様子全コードとデータセット、モデルの重みがオープンソース化する予定らしい..！
+ * [gpt4free](https://github.com/xtekky/gpt4free) - AI産業の分散化、複数のリバースエンジニアリングAPI（poe.com、phind.com、chat.openai.com、phind.com、writesonic.com、sqlchat.ai、t3nsor.com、you.comなど）を介して無料のGPT-4 / 3.5スクリプトを提供します。
+ * [Auto-GPT-ZH](https://github.com/kaqijiang/auto-gpt-zh) - Auto-GPTの中国語版とファン団体は、元のプロジェクトと同期して更新され、AI分野の起業、自己メディア組織、AIを使った仕事、学習、創作、収益化を目指しています。
+ * [voice-generator-webui](https://github.com/log1stics/voice-generator-webui) - マルチスピーカー、多言語音声生成ツール
+ * [autogpt-telegram-chatbot](https://github.com/steamship-packages/autogpt-telegram-chatbot) - ここにあります！あなたのモバイル用のautogpt。Telegramを介して独自のautogptバージョンと通信できます。このプロジェクトをオープンソース化することを誇りに思っています。一緒に何を構築するかを楽しみにしています！
+ * [pdfGPT](https://github.com/bhaskatripathi/pdfgpt) - PDF GPTは、GPTの機能を使用してPDFファイルの内容とチャットすることができます。PDFファイルをチャットボットに変換するための唯一のオープンソースソリューションです！
+ * [Navi](https://github.com/ssgorg/navi) - GPTに基づくサイバーセキュリティAI
+ * [chatgpt-comparison-detection](https://github.com/hello-simpleai/chatgpt-comparison-detection) - 人間とChatGPTの比較コーパス（HC3）、検出器など！🔥
+ * [hackGPT](https://github.com/nodatafound/hackgpt) - 私はOpenAIとChatGPTを活用して、ハッカーっぽいことをしています。
+ * [talk-to-chatgpt](https://github.com/c-nedelcu/talk-to-chatgpt) - あなたの声でChatGPT AIと話し、その回答を声で聞くために入力してください。
+ * [gptchat-telegram](https://github.com/m1guelpf/gptchat-telegram) - ✨毎回gptchatのウェブサイトを開くのが疲れたので、テレグラムボットを作りました。あなたも欲しい場合は、非常に簡単にセットアップできるようにしました（1つのコマンドを実行するだけです！😯）。リポジトリをチェックしてください👇
+ * [Twitter-Comment-Bot](https://github.com/sojinsamuel/twitter-comment-bot) - 指定されたキーワードを含むツイートにコメントするボットです。ボットはOpenAI APIを使用してコメントを生成し、Twitter APIを使用して投稿します。コメント間に固定の遅延を設けて、連続して実行されるように設計されています。
+ * [codemancer](https://github.com/0xmmo/codemancer) - コマンドラインでのAIコーディングアシスタント。
+ * [ChatGPT-CodeReview](https://github.com/anc95/chatgpt-codereview) - 🐥 ChatGPTで動作するコードレビューボット
+ * [KeepChatGPT](https://github.com/xcanwin/keepchatgpt) - ChatGPTをより効率的かつスムーズに使用し、ChatGPTネットワークのエラーを完全に解決し、ウェブページを頻繁に更新する必要がなく、10以上の余分な手順を省くことができます。また、バックグラウンド監査をキャンセルすることもできます。以下のエラーを解決しました：（1）リソースの取得時にNetworkErrorが発生しました。 （2）何かが間違っています。この問題が解決しない場合は、help.openai.comのヘルプセンターを通じてお問い合わせください。 （3）このコンテンツは当社のコンテンツポリシーに違反する場合があります。 （4）会話が見つかりません。
+ * [chatgpt-wework-robot](https://github.com/sytpb/chatgpt-wework-robot) - Zero code, one-click deployment of ChatGPT to WeChat Work, no need for VPN, fast speed. 
+
+零コード、企業微信へのChatGPTのワンクリック展開、VPN不要、高速。
+ * [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) - オープンソースのChatGPT UI。
+ * [gpt4-pdf-chatbot-langchain](https://github.com/mayooear/gpt4-pdf-chatbot-langchain) - 大規模なPDFドキュメント用のGPT4＆LangChainチャットボット
+ * [chat-with-gpt](https://github.com/cogentapps/chat-with-gpt) - 音声付きのオープンソースのChatGPTアプリ
+ * [whatsapp-chatgpt](https://github.com/askrella/whatsapp-chatgpt) - ChatGPT + DALL-E + WhatsApp = AIアシスタント :rocket: :robot:
+ * [ChatGPT-wechat-bot](https://github.com/autumnwhj/chatgpt-wechat-bot) - WeChatのためのChatGPT https://github.com/AutumnWhj/ChatGPT-wechat-bot
+ * [chatbot-ui-pro](https://github.com/mckaywrigley/chatbot-ui-pro) - バラジ・スリニバサン氏の「ネットワーク国家」に対するAI検索とチャット。
+ * [chatgpt-twitter-bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot) - OpenAIのChatGPT APIを利用したTwitterボットです。生きています🤖
+ * [BetterChatGPT](https://github.com/ztjhz/betterchatgpt) - 「Better ChatGPT」でよりスマートにプレイ＆チャットしましょう。OpenAIのChatGPT APIを探索するためのUIが改善された素晴らしいオープンソースのWebアプリです！（ウェブサイト+Windows+MacOS+Linux）
+ * [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) - ChatGPTの会話履歴をエクスポートして共有する。
+ * [unChatGPT](https://github.com/riccardolinares/unchatgpt) - unChatGPTはOpenAI APIを使用して、チャットボットのようなチャット体験を作成します。ChatGPTと似ていますが、待ち行列に並ぶ必要がなく、制限されたアクセスもありません。
+ * [rubberduck-vscode](https://github.com/rubberduck-ai/rubberduck-vscode) - 公式OpenAI APIを使用して、Visual Studio CodeでAIによるコード編集、説明、コード生成、エラー診断、チャットを行います。
+ * [teams-openai-bot](https://github.com/leeford/teams-openai-bot) - サンプルチームのOpenAIボット
+ * [speechgpt](https://github.com/hahahumble/speechgpt) - SpeechGPTは、ChatGPTと会話することができるWebアプリケーションです。
+ * [langchainjs](https://github.com/hwchase17/langchainjs) - 私たちは、autogptをJSに実装し、新しい読み書きツールをファイルに書き込むために追加しました。これは、node.jsのローカルファイルシステムと、他のすべてのJS環境でのインメモリファイルシステムの両方でバックアップできます。今後も進化させていきます。例はこちらです。
+ * [chat-langchainjs](https://github.com/sullivan-sean/chat-langchainjs) - typescriptをバックエンドに使用したchatgptのようなbotで、langchainドキュメンテーションに関する質問にのみ答えるchatlangchainを複製することを入力しました。@swyxさんが今日後半にハッカソンを開催すると聞いています。そこでこのプロジェクトがいくつかのプロジェクトの出発点となることを願っています！
+ * [friday-gpt](https://github.com/hmmhmmhm/friday-gpt) - A.IにR&Rを与えてプログラミング業務を進めます。
+ * [telegram-chatgpt-concierge-bot](https://github.com/rafalwilinski/telegram-chatgpt-concierge-bot) - Telegramや音声を通じてOpenAIのChatGPTと対話する。
+ * [chatgpt-telegram](https://github.com/m1guelpf/chatgpt-telegram) - たった1つのコマンドで、自分自身のGPTChatテレグラムボットを実行してください！
+ * [gitgpt](https://github.com/hesse/gitgpt) - 自然言語のコマンドラインgitアシスタント
+ * [chatgpt-discord](https://github.com/m1guelpf/chatgpt-discord) - たった1つのコマンドで、自分自身のGPTChat Discordボットを実行しましょう！
+ * [larkgpt](https://github.com/bytemate/larkgpt) - ラークチャットGPTボット
+ * [LocalAI](https://github.com/go-skynet/localai) - :robot: Goで書かれた、コミュニティ主導のシンプルなローカルOpenAI互換API。消費者向けのハードウェアでCPU上で実行されるOpenAIの代替として使用できます。ggml互換モデル用のAPI。例えば、llama.cpp、alpaca.cpp、gpt4all.cpp、vicuna、koala、gpt4all-j、cerebras。
+ * [gpt_jailbreak_status](https://github.com/tg12/gpt_jailbreak_status) - これは、OpenAI GPT言語モデルのジェイルブレイクの状況に関する最新情報を提供することを目的としたリポジトリです。
+ * [chat-gpt](https://github.com/jcubic/chat-gpt) - ChatGPTの会話保存ブックマーク
+ * [chatgpt-android](https://github.com/skydoves/chatgpt-android) - 📲 ChatGPT Androidは、Compose用のStream Chat SDKを使用してAndroid上でOpenAIのChatGPTをデモンストレーションしています。
+ * [gpt-voice-chat](https://github.com/kmizu/gpt-voice-chat) - ChatGPT AIとの実際の音声チャット
+ * [chatgpt](https://github.com/jcrodriguez1989/chatgpt) - RからChatGPTへのインターフェース
+ * [ChatdollKit](https://github.com/uezo/chatdollkit) - ChatdollKitを使用すると、あなたの3Dモデルをチャットボットに変換できます。
+ * [unity-voicevox-bridge](https://github.com/mikito/unity-voicevox-bridge) - unity上からvoicevoxと連携して合成音声を簡単に再生できるシンプルなライブラリ作ってみました！chatgpt apiとかのお供に！
+ * [gortanagtp](https://github.com/dasdata/gortanagtp) - 音声とテキストのインタラクションを備えたコンソールアプリケーション、最新のChatGPT API。
+ * [HeyChatGPT](https://github.com/ynagatomo/heychatgpt) - あなたの声でChatGPTとやり取りする最小限のiOSアプリ。
+ * [glowby](https://github.com/glowbom/glowby) - Glowby Basicは、あなた自身の音声ベースのAIアシスタントを作成するのを手助けします。
+ * [wechatbot](https://github.com/djun/wechatbot) - 個人のWeChatにChatGPTを接続する。
 
 -|-|-|-
 |[gpt4all](https://github.com/nomic-ai/gpt4all)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all?style=social)|
-|[Open-Assistant](https://github.com/laion-ai/open-assistant)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/LAION-AI/Open-Assistant?style=social)|
+|[Open-Assistant](https://github.com/laion-ai/open-assistant)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/laion-ai/Open-Assistant?style=social)|
 |[FastChat](https://github.com/lm-sys/fastchat)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social)|
 |[kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/robusta-dev/kubernetes-chatgpt-bot?style=social)|
 |[chatGPT-telegram-bot](https://github.com/altryne/chatgpt-telegram-bot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/altryne/chatGPT-telegram-bot?style=social)|
 |[chatgpt_telegram_bot](https://github.com/karfly/chatgpt_telegram_bot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/karfly/chatgpt_telegram_bot?style=social)|
-|[ChatRWKV](https://github.com/blinkdl/chatrwkv)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/BlinkDL/ChatRWKV?style=social)|
-|[ChatGPT-at-Home](https://github.com/sentdex/chatgpt-at-home)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Sentdex/ChatGPT-at-Home?style=social)|
-|[ChuanhuChatGPT](https://github.com/gaizhenbiao/chuanhuchatgpt)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/GaiZhenbiao/ChuanhuChatGPT?style=social)|
-|[GPT3Discord](https://github.com/kav-k/gpt3discord)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Kav-K/GPT3Discord?style=social)|
+|[ChatRWKV](https://github.com/blinkdl/chatrwkv)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/blinkdl/ChatRWKV?style=social)|
+|[ChatGPT-at-Home](https://github.com/sentdex/chatgpt-at-home)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/sentdex/ChatGPT-at-Home?style=social)|
+|[ChuanhuChatGPT](https://github.com/gaizhenbiao/chuanhuchatgpt)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/gaizhenbiao/ChuanhuChatGPT?style=social)|
+|[GPT3Discord](https://github.com/kav-k/gpt3discord)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kav-k/GPT3Discord?style=social)|
 |[chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/zhayujie/chatgpt-on-wechat?style=social)|
 |[ChatGPT-in-Slack](https://github.com/seratch/chatgpt-in-slack)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/seratch/ChatGPT-in-Slack?style=social)|
 |[gpt-discord-bot](https://github.com/openai/gpt-discord-bot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/gpt-discord-bot?style=social)|
 |[chatgpt-slackbot](https://github.com/sifue/chatgpt-slackbot)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/sifue/chatgpt-slackbot?style=social)|
-|[chatGPT-discord-bot](https://github.com/zero6992/chatgpt-discord-bot)|Python|GNU General Public License v2.0|![GitHub Repo stars](https://img.shields.io/github/stars/Zero6992/chatGPT-discord-bot?style=social)|
-|[vrchatbot](https://github.com/geson-anko/vrchatbot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Geson-anko/vrchatbot?style=social)|
-|[Blender-GPT](https://github.com/tree-ind/blender-gpt)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/TREE-Ind/Blender-GPT?style=social)|
+|[chatGPT-discord-bot](https://github.com/zero6992/chatgpt-discord-bot)|Python|GNU General Public License v2.0|![GitHub Repo stars](https://img.shields.io/github/stars/zero6992/chatGPT-discord-bot?style=social)|
+|[vrchatbot](https://github.com/geson-anko/vrchatbot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/geson-anko/vrchatbot?style=social)|
+|[Blender-GPT](https://github.com/tree-ind/blender-gpt)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/tree-ind/Blender-GPT?style=social)|
 |[dolly](https://github.com/databrickslabs/dolly)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/databrickslabs/dolly?style=social)|
 |[chatgpt-failures](https://github.com/giuven95/chatgpt-failures)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/giuven95/chatgpt-failures?style=social)|
 |[researchgpt](https://github.com/mukulpatnaik/researchgpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mukulpatnaik/researchgpt?style=social)|
@@ -273,22 +282,22 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[ChatGeoPT](https://github.com/earth-genome/chatgeopt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/earth-genome/ChatGeoPT?style=social)|
 |[ChatGPT-Trading-Bot-for-KuCoin](https://github.com/krecicki/chatgpt-trading-bot-for-kucoin)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/krecicki/ChatGPT-Trading-Bot-for-KuCoin?style=social)|
 |[vocode-python](https://github.com/vocodedev/vocode-python)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/vocodedev/vocode-python?style=social)|
-|[marvin](https://github.com/prefecthq/marvin)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/PrefectHQ/marvin?style=social)|
+|[marvin](https://github.com/prefecthq/marvin)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/prefecthq/marvin?style=social)|
 |[baize](https://github.com/project-baize/baize)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/project-baize/baize?style=social)|
 |[baize-chatbot](https://github.com/project-baize/baize-chatbot)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/project-baize/baize-chatbot?style=social)|
 |[gpt4all-ui](https://github.com/nomic-ai/gpt4all-ui)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all-ui?style=social)|
 |[yolopandas](https://github.com/ccurme/yolopandas)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ccurme/yolopandas?style=social)|
-|[ChatDoctor](https://github.com/kent0n-li/chatdoctor)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/Kent0n-Li/ChatDoctor?style=social)|
+|[ChatDoctor](https://github.com/kent0n-li/chatdoctor)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/kent0n-li/ChatDoctor?style=social)|
 |[gpt4free](https://github.com/xtekky/gpt4free)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/xtekky/gpt4free?style=social)|
 |[Auto-GPT-ZH](https://github.com/kaqijiang/auto-gpt-zh)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kaqijiang/Auto-GPT-ZH?style=social)|
 |[voice-generator-webui](https://github.com/log1stics/voice-generator-webui)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/log1stics/voice-generator-webui?style=social)|
 |[autogpt-telegram-chatbot](https://github.com/steamship-packages/autogpt-telegram-chatbot)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/steamship-packages/autogpt-telegram-chatbot?style=social)|
 |[pdfGPT](https://github.com/bhaskatripathi/pdfgpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/bhaskatripathi/pdfGPT?style=social)|
-|[Navi](https://github.com/ssgorg/navi)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/SSGOrg/Navi?style=social)|
-|[chatgpt-comparison-detection](https://github.com/hello-simpleai/chatgpt-comparison-detection)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/Hello-SimpleAI/chatgpt-comparison-detection?style=social)|
-|[hackGPT](https://github.com/nodatafound/hackgpt)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/NoDataFound/hackGPT?style=social)|
-|[talk-to-chatgpt](https://github.com/c-nedelcu/talk-to-chatgpt)|JavaScript|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/C-Nedelcu/talk-to-chatgpt?style=social)|
-|[ChatGPT-Telegram-Workers](https://github.com/tbxark/chatgpt-telegram-workers)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TBXark/ChatGPT-Telegram-Workers?style=social)|
+|[Navi](https://github.com/ssgorg/navi)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/ssgorg/Navi?style=social)|
+|[chatgpt-comparison-detection](https://github.com/hello-simpleai/chatgpt-comparison-detection)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/hello-simpleai/chatgpt-comparison-detection?style=social)|
+|[hackGPT](https://github.com/nodatafound/hackgpt)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/nodatafound/hackGPT?style=social)|
+|[talk-to-chatgpt](https://github.com/c-nedelcu/talk-to-chatgpt)|JavaScript|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/c-nedelcu/talk-to-chatgpt?style=social)|
+|[ChatGPT-Telegram-Workers](https://github.com/tbxark/chatgpt-telegram-workers)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/tbxark/ChatGPT-Telegram-Workers?style=social)|
 |[reflexion-human-eval](https://github.com/noahshinn024/reflexion-human-eval)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/noahshinn024/reflexion-human-eval?style=social)|
 |[gptchat-telegram](https://github.com/m1guelpf/gptchat-telegram)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/m1guelpf/gptchat-telegram?style=social)|
 |[Twitter-Comment-Bot](https://github.com/sojinsamuel/twitter-comment-bot)|JavaScript|Other|![GitHub Repo stars](https://img.shields.io/github/stars/sojinsamuel/Twitter-Comment-Bot?style=social)|
@@ -300,7 +309,7 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[gpt4-pdf-chatbot-langchain](https://github.com/mayooear/gpt4-pdf-chatbot-langchain)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/mayooear/gpt4-pdf-chatbot-langchain?style=social)|
 |[chat-with-gpt](https://github.com/cogentapps/chat-with-gpt)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cogentapps/chat-with-gpt?style=social)|
 |[whatsapp-chatgpt](https://github.com/askrella/whatsapp-chatgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/askrella/whatsapp-chatgpt?style=social)|
-|[ChatGPT-wechat-bot](https://github.com/autumnwhj/chatgpt-wechat-bot)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/AutumnWhj/ChatGPT-wechat-bot?style=social)|
+|[ChatGPT-wechat-bot](https://github.com/autumnwhj/chatgpt-wechat-bot)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/autumnwhj/ChatGPT-wechat-bot?style=social)|
 |[chatbot-ui-pro](https://github.com/mckaywrigley/chatbot-ui-pro)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mckaywrigley/chatbot-ui-pro?style=social)|
 |[chatgpt-twitter-bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/transitive-bullshit/chatgpt-twitter-bot?style=social)|
 |[BetterChatGPT](https://github.com/ztjhz/betterchatgpt)|TypeScript|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/ztjhz/BetterChatGPT?style=social)|
@@ -311,11 +320,10 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[speechgpt](https://github.com/hahahumble/speechgpt)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/hahahumble/speechgpt?style=social)|
 |[langchainjs](https://github.com/hwchase17/langchainjs)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/hwchase17/langchainjs?style=social)|
 |[chat-langchainjs](https://github.com/sullivan-sean/chat-langchainjs)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/sullivan-sean/chat-langchainjs?style=social)|
-|[ChatFiles](https://github.com/guangzhengli/chatfiles)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/guangzhengli/ChatFiles?style=social)|
 |[friday-gpt](https://github.com/hmmhmmhm/friday-gpt)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/hmmhmmhm/friday-gpt?style=social)|
-|[telegram-chatgpt-concierge-bot](https://github.com/rafalwilinski/telegram-chatgpt-concierge-bot)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/RafalWilinski/telegram-chatgpt-concierge-bot?style=social)|
+|[telegram-chatgpt-concierge-bot](https://github.com/rafalwilinski/telegram-chatgpt-concierge-bot)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/rafalwilinski/telegram-chatgpt-concierge-bot?style=social)|
 |[chatgpt-telegram](https://github.com/m1guelpf/chatgpt-telegram)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/m1guelpf/chatgpt-telegram?style=social)|
-|[gitgpt](https://github.com/hesse/gitgpt)|Go|-|![GitHub Repo stars](https://img.shields.io/github/stars/Hesse/gitgpt?style=social)|
+|[gitgpt](https://github.com/hesse/gitgpt)|Go|-|![GitHub Repo stars](https://img.shields.io/github/stars/hesse/gitgpt?style=social)|
 |[chatgpt-discord](https://github.com/m1guelpf/chatgpt-discord)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/m1guelpf/chatgpt-discord?style=social)|
 |[larkgpt](https://github.com/bytemate/larkgpt)|Go|-|![GitHub Repo stars](https://img.shields.io/github/stars/bytemate/larkgpt?style=social)|
 |[LocalAI](https://github.com/go-skynet/localai)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/go-skynet/LocalAI?style=social)|
@@ -333,80 +341,85 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 
 ## Browser-extensions
 
- * [chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension) - 免費 3DS 主要エントリーポイント <=11.2
- * [chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) - ChatGPT Retrieval Pluginは,日常言語で質問することで,個人や仕事の文書を簡単に検索して見つけることができます.
- * [Gepetto](https://github.com/justicerage/gepetto) - OpenAIのgpt-3.5-turbo言語モデルをリバースエンジニアリングを加速させるIDAプラグイン
- * [google-chatgpt-plugin](https://github.com/sogody/google-chatgpt-plugin) - 素晴らしい@ykdojo! Google Chatgptプラグインも既にあります
- * [DAILA](https://github.com/mahaloz/daila) - デコンパイラ統一プラグインで,デコンパイラ体験を向上させる OpenAI API にアクセスできます
- * [regexplore](https://github.com/0xhasanm/regexplore) - Regexplore は EZsuite の Registry Explorer プラグイン の 機能 を模倣 する よう 設計 さ れ た 変動性 プラグイン です
- * [chat-todo-plugin](https://github.com/lencx/chat-todo-plugin) - ✅ TODOリストの管理のための ChatGPTプラグイン
- * [textual](https://github.com/textualize/textual) - Textural は Python の Rapid Application Development フレームワークです.シンプルな Python API で洗練されたユーザーインターフェースを構築します.端末と (まもなく) ウェブブラウザでアプリを実行します!
- * [ReconAIzer](https://github.com/hisxo/reconaizer) - Burpに OpenAI (GPT) を追加し,エンドポイント,パラーム,URL,サブドメインなどを見つけるための Bug Bounty Recon をサポートする Burp Suite の拡張機能です!
- * [Agent-LLM](https://github.com/josh-xt/agent-llm) - 人工知能自動化プラットフォーム.様々なプロバイダからのAIインストラクション管理,適応性メモリ,ウェブブラウジングを含む多くのコマンドを持つ汎用的なプラグインシステム.多くのAIプロバイダーとモデルをサポートし,毎日サポートが増えています.
- * [web-llm](https://github.com/mlc-ai/web-llm) - ウェブブラウザに大きな言語モデルとチャットを導入します すべてはサーバーのサポートなしで ブラウザ内で実行されます
- * [langchain-aiplugin](https://github.com/langchain-ai/langchain-aiplugin) - プラグインとして簡単に使用できるので,これは#chatgptに超能力を与えるようなものです. このレポはすぐに拡大します.例:プラグインとして retrievalqaチェーン
- * [plugins-quickstart](https://github.com/openai/plugins-quickstart) - 5分以内に ChatGPTプラグインを起動させてください!
- * [dangermode](https://github.com/rgbkrk/dangermode) - Dangermodeは,PythonとFastAPIで書かれた ChatGPTプラグインで,IPythonセッションでコードスニペットを実行できるようにします.
- * [examples](https://github.com/pinecone-io/examples) - もし,chatgptプラグインの開発方法に興味があるなら,このビデオを見てください,完全な紹介:1. 什么是chatgptプラグイン2. 如何に開発する 一つの長鎖文書查询のchatgptプラグイン3. 如何にインストールする 調查chatgptプラグインビデオ::
- * [chat-gpt-jupyter-extension](https://github.com/jflam/chat-gpt-jupyter-extension) - ブラウザ拡張機能で,あらゆるJupyterノートブックからChatGPTでチャットできます.
- * [web-stable-diffusion](https://github.com/mlc-ai/web-stable-diffusion) - ウェブブラウザに安定した拡散モデルを導入します. すべてはサーバーのサポートなしでブラウザ内で実行されます. 
- * [ipython-gpt](https://github.com/santiagobasulto/ipython-gpt) - 非常有望な拡張子で,Jupiter ノートブックやIpythonシェルから直接ChatGptとチャットできます.
- * [tweetGPT](https://github.com/yaroslav-n/tweetgpt) - TweetGPTは,chatGPTを使用してツイートと返信を生成するクローム拡張機能です.
- * [ChatGPT-pdf](https://github.com/liady/chatgpt-pdf) - 共有可能なリンクやPNGに ChatGPT履歴をダウンロードするための Chrome エクステンション
- * [chatgpt-chrome-extension](https://github.com/gragland/chatgpt-chrome-extension) - ChatGPT Chrome拡張子です.インターネット上のすべてのテキストボックスに ChatGPT を統合します.
- * [summarize.site](https://github.com/clmnin/summarize.site) - OpenAI ChatGPT を使って Web ページを要約する
- * [transformers.js](https://github.com/xenova/transformers.js) - 変形体 ブラウザで起動!
- * [bob-plugin-openai-translator](https://github.com/yetone/bob-plugin-openai-translator) - 基于 ChatGPT API のテキスト翻訳、テキスト色、語法修正錯誤 ボブ 插件,一緒に迎えてみよう!
- * [chatgpt-extension](https://github.com/iolivernguyen/chatgpt-extension) - 最小 require.js は CommonJS を実装する
- * [docGPT](https://github.com/cesarhuret/docgpt) - ChatGPT は Google Docs の内部で編集者アドオンとして直接使用できます
- * [ChatGPT-Assistant](https://github.com/pdparchitect/chatgpt-assistant) - この拡張子を自動的に chatgpt で作りました. #openenai #openaichat
- * [chatGPTBox](https://github.com/josstorer/chatgptbox) - 必要なものはすべてここにあります.
- * [YouTube_Summary_with_ChatGPT](https://github.com/kazuki-sf/youtube_summary_with_chatgpt) - ChatGPTのYouTube要約は,YouTubeビデオのトランスクリプトとOpenAIのChatGPTAI技術によるビデオ要約の両方を入手できる簡単なChrome拡張機能 (manifest v3) です.
- * [simpread](https://github.com/kenshin/simpread) - 简悦 (简悦) - 让你瞬间进入沉浸式阅读の拡張
- * [chatgpt-wechat-landing-page](https://github.com/1cloudy/chatgpt-wechat-landing-page) - クローム ブラウザのプラグイン,ChatGPTを介して微信私信またはグループ聊中 @你の消息のスマートチャット天ロボットに自動的に応答します
- * [WebGPT](https://github.com/0hq/webgpt) - WebGPUでブラウザでGPTモデルを実行する.バニラ JavaScriptの~2000行未満でGPT推論の実装. 
- * [tabSidian](https://github.com/cgranier/tabsidian) - tabSidianは,開いたブラウザのタブを集めて,マークダウンリストにします.
- * [chrome_extension_slicer](https://github.com/centminmod/chrome_extension_slicer) - 拡張機能は,AIプロンプトテキストスライサーツールを,https://slicer.centminmod.comでロードする.
- * [chatgpt-advanced](https://github.com/qunash/chatgpt-advanced) - WebChatGPT: Web結果でChatGPTプロンプトを拡張するブラウザ拡張子.
- * [chatgpt-vscode](https://github.com/mpociot/chatgpt-vscode) - ChatGPT を使用できるようにする VSCode エクステンション
- * [openai-translator](https://github.com/yetone/openai-translator) - 基于ChatGPT APIの划词翻訳ブラウザ插件と跨プラットフォームデスクトップ端端アプリケーション - ChatGPT APIをベースにした翻訳のためのブラウザ拡張子とクロスプラットフォームデスクトップアプリケーション.
- * [chatgpt-arxiv-extension](https://github.com/hunkimforks/chatgpt-arxiv-extension) - ChatGPT を使った検索エンジンを強化するブラウザ拡張子
- * [chatgpt-google-extension](https://github.com/wong2/chatgpt-google-extension) - ChatGPT を使った検索エンジンを強化するブラウザ拡張子
- * [nextjs-chatgpt-app](https://github.com/enricoros/nextjs-chatgpt-app) -  OpenAIのGPT-4で動いているレスポンシブチャットアプリケーション.レスポンシブストリーミング,コードハイライト,開発者向けのさまざまなプレセット.Next.js,React,Joyを使用.
- * [sharegpt](https://github.com/domeccleston/sharegpt) - 簡単に友達と ChatGPT の会話への永続的なリンクを共有します
- * [chatgpt-raycast](https://github.com/abielzulio/chatgpt-raycast) - ChatGPT レイキャスト拡張子
- * [GPT-Toolbox](https://github.com/cedricguillemet/gpt-toolbox) - VSCコードのGPT拡張
- * [CodeCursor](https://github.com/helixform/codecursor) - Visual Studio コードでカーソルを使う拡張子です.
- * [butler.vim](https://github.com/lambdalisue/butler.vim) -  あなたの執事. OpenAI API と通信するVim/Neovimプラグインのような ChatGPT
- * [AgentGPT](https://github.com/reworkd/agentgpt) - 自動 AI エージェントを ブラウザで組み立て,設定,展開します
- * [gpt-assistant](https://github.com/builderio/gpt-assistant) - 自動GPTエージェントにブラウザへのアクセスを与え,タスクを実行させる実験
- * [AutoGPT-Next-Web](https://github.com/dogtiti/autogpt-next-web) -  自動 AI エージェントを 組み立て,設定,ブラウザで展開する.一键無料部署 あなたの私人AutoGPT ウェブページアプリケーション
- * [chatgpt-plugin-ts](https://github.com/transitive-bullshit/chatgpt-plugin-ts) - JS/TS で ChatGPT プラグインを作成するには必要なすべて
- * [whisper_ros](https://github.com/ouxt-polaris/whisper_ros) - 音声対話をできるシステムを作れる. 音声認識の精度はかなり高い.
- * [pg_gpt](https://github.com/cloudquery/pg_gpt) - テスト用拡張機能で OpenAI API を PostgreSQL に組み込み 人間の言語でクエリを実行します
- * [kubectl-ai](https://github.com/sozercan/kubectl-ai) - ✨ OpenAI GPT の Kubectl プラグイン
- * [ChatGPT_Extension](https://github.com/kazuki-sf/chatgpt_extension) - ChatGPT拡張子は,ウェブ上のどこでも OpenAI の ChatGPT にアクセスできる非常にシンプルな Chrome 拡張子 (manifest v3) です.
- * [ChatGPT](https://github.com/wieslawsoltes/chatgpt) - MacOS,Windows,Linux,Android,iOS,ブラウザ向け ChatGPT C#クライアント.Avalonia UIフレームワークによって動力されている.
- * [CodeGPT.nvim](https://github.com/dpayne/codegpt.nvim) - CodeGPTは,neovim用のプラグインで,ChatGPTとやり取りするコマンドを提供します.
- * [mind-wave](https://github.com/manateelazycat/mind-wave) - Emacs AIプラグイン ChatGPT API をベースにした
- * [askgpt.vim](https://github.com/macrat/askgpt.vim) - プログラムに関する質問をするためのプラグインです
- * [ChatGPT-Plugins-Collection](https://github.com/logankilpatrick/chatgpt-plugins-collection) - 公式でないコレクションです.
- * [burpgpt](https://github.com/aress31/burpgpt) - OpenAIのGPTを統合したBurp Suite拡張機能で,高度にカスタマイズされた脆弱性を発見するための追加の受動スキャンを行い,あらゆるタイプのトラフィックベースの分析を実行できます.
- * [openai-chatgpt-everywhere-extension](https://github.com/1997roylee/openai-chatgpt-everywhere-extension) - CSV ファイルサンプル
- * [awesome-chatgpt-plugins](https://github.com/imaurer/awesome-chatgpt-plugins) - ChatGPTプラグインの作成と使用のための興味深いリソースのリスト.
+ * [chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension) - 無料の3DSプライマリエントリーポイント<=11.2
+ * [chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) - ChatGPT検索プラグインを使用すると、日常的な言葉で質問することで、個人や仕事の文書を簡単に検索して見つけることができます。
+ * [Gepetto](https://github.com/justicerage/gepetto) - 逆アセンブルを高速化するためにOpenAIのgpt-3.5-turbo言語モデルをクエリするIDAプラグイン
+ * [google-chatgpt-plugin](https://github.com/sogody/google-chatgpt-plugin) - @ykdojo すごい！すでにGoogle Chat GPTプラグインもあるんだって 🤯
+ * [DAILA](https://github.com/mahaloz/daila) - OpenAI APIにアクセスするためのデコンパイラ統合プラグインで、デコンパイル体験を向上させます。
+ * [regexplore](https://github.com/0xhasanm/regexplore) - Regexploreは、EZsuiteのRegistry Explorerプラグインの機能を模倣するように設計されたVolatilityプラグインです。
+ * [chat-todo-plugin](https://github.com/lencx/chat-todo-plugin) - ✅ TODOリストを管理するためのChatGPTプラグイン
+ * [textual](https://github.com/textualize/textual) - テキストは、Pythonのための高速アプリケーション開発フレームワークです。シンプルなPython APIで洗練されたユーザーインターフェースを構築してください。アプリをターミナルで実行し、（近日公開予定の）Webブラウザでも実行できます！
+ * [ReconAIzer](https://github.com/hisxo/reconaizer) - Burp Suiteの拡張機能であるOpenAI（GPT）を追加し、Bug Bountyの調査に役立ち、エンドポイント、パラメータ、URL、サブドメインなどを発見するための支援をします！
+ * [Agent-LLM](https://github.com/josh-xt/agent-llm) - 人工知能自動化プラットフォーム。様々なプロバイダーからのAI指示管理、適応的なメモリ、Webブラウジングを含む多機能プラグインシステムを備えています。多くのAIプロバイダーとモデルをサポートし、毎日サポートが拡大しています。
+ * [web-llm](https://github.com/mlc-ai/web-llm) - 大規模言語モデルとチャットをWebブラウザに持ち込む。すべての処理はサーバーのサポートなしでブラウザ内で実行されます。
+ * [langchain-aiplugin](https://github.com/langchain-ai/langchain-aiplugin) - 「langchainをAIプラグインとして使用することは、超クールです。@hwchase17 @langchainai これにより、#chatgptにスーパーパワーが与えられ、langchainのコンポーネント（エージェント、チェーンなど）を簡単にプラグインとして使用できます。このリポジトリはすぐにスケールアップします。例：プラグインとしてのretrievalqaチェーン」
+ * [plugins-quickstart](https://github.com/openai/plugins-quickstart) - 5分以内にChatGPTプラグインを起動してください！
+ * [dangermode](https://github.com/rgbkrk/dangermode) - DangermodeはPythonとFastAPIで書かれたChatGPTプラグインで、ChatGPTがIPythonセッションでコードスニペットを実行できるようにします。
+ * [examples](https://github.com/pinecone-io/examples) - もしChatGPTプラグインの開発に興味がある場合は、このビデオを見ることをお勧めします。以下の内容が完全に紹介されています：1. ChatGPTプラグインとは何か2. Langchainドキュメント検索用ChatGPTプラグインの開発方法3. ChatGPTプラグインのインストールとデバッグ方法。ビデオ：
+ * [chat-gpt-jupyter-extension](https://github.com/jflam/chat-gpt-jupyter-extension) - ローカルのJupyterノートブックからChatGPTとチャットできるブラウザ拡張機能。
+ * [web-stable-diffusion](https://github.com/mlc-ai/web-stable-diffusion) - 安定した拡散モデルをWebブラウザに持ち込む。すべての処理はサーバーのサポートなしでブラウザ内で実行されます。
+ * [ipython-gpt](https://github.com/santiagobasulto/ipython-gpt) - ipython-gptは、jupyter/ipythonインターフェースを介してchatgptとチャットするための非常に有望な拡張機能です。あなたのjupyterノートブックやipythonシェルから直接chatgptとチャットすることができます。
+ * [tweetGPT](https://github.com/yaroslav-n/tweetgpt) - TweetGPTは、chatGPTを使用してツイートや返信を生成するChrome拡張機能です。
+ * [ChatGPT-pdf](https://github.com/liady/chatgpt-pdf) - ChatGPTの履歴をPNG、PDF、または共有可能なリンクにダウンロードするためのChrome拡張機能
+ * [chatgpt-chrome-extension](https://github.com/gragland/chatgpt-chrome-extension) - ChatGPTのChrome拡張機能。インターネット上のすべてのテキストボックスにChatGPTを統合します。
+ * [summarize.site](https://github.com/clmnin/summarize.site) - OpenAI ChatGPTを使用してウェブページを要約する。
+ * [transformers.js](https://github.com/xenova/transformers.js) - ブラウザで🤗トランスフォーマーを実行してください！
+ * [bob-plugin-openai-translator](https://github.com/yetone/bob-plugin-openai-translator) - ChatGPT APIをベースにしたテキスト翻訳、テキスト修正、文法修正のBobプラグインで、バベルの塔が必要ない新しい時代を一緒に迎えましょう！
+ * [chatgpt-extension](https://github.com/iolivernguyen/chatgpt-extension) - 最小限のrequire.jsはCommonJSを実装しています。
+ * [docGPT](https://github.com/cesarhuret/docgpt) - Googleドキュメント内で直接ChatGPTをエディターのアドオンとして使用できます📑
+ * [ChatGPT-Assistant](https://github.com/pdparchitect/chatgpt-assistant) - 「chatgptを使えば、手動での拡張機能開発にさようなら！私はこの拡張機能をchatgptで自動的に作成しました。#openai #openaichat」
+ * [chatGPTBox](https://github.com/josstorer/chatgptbox) - ChatGPTをブラウザに深く統合することで、必要なすべてがここにあります。
+ * [YouTube_Summary_with_ChatGPT](https://github.com/kazuki-sf/youtube_summary_with_chatgpt) - ChatGPTを使用したYouTubeサマリーは、YouTubeビデオのトランスクリプトとOpenAIのChatGPT AI技術を使用したビデオのサマリーを両方取得できるシンプルなChrome拡張機能（マニフェストv3）です。
+ * [simpread](https://github.com/kenshin/simpread) - SimpRead（简悦）- あなたを瞬時に没頭型読書体験に導く拡張機能
+ * [chatgpt-wechat-landing-page](https://github.com/1cloudy/chatgpt-wechat-landing-page) - ChatGPTを介して、WeChatのプライベートメッセージやグループチャットで@されたメッセージに自動応答するChromeブラウザの拡張機能によるスマートチャットボット。
+ * [WebGPT](https://github.com/0hq/webgpt) - ブラウザ上でWebGPUを使用してGPTモデルを実行します。バニラJavaScriptの約2000行未満でのGPT推論の実装。
+ * [tabSidian](https://github.com/cgranier/tabsidian) - tabSidianは、あなたの開いているブラウザータブを収集し、それらをマークダウンリストに変換します。
+ * [chrome_extension_slicer](https://github.com/centminmod/chrome_extension_slicer) - https://slicer.centminmod.comにAIプロンプトテキストスライサーツールをロードするためのChrome拡張機能
+ * [chatgpt-advanced](https://github.com/qunash/chatgpt-advanced) - WebChatGPT：Web結果を含めたChatGPTのプロンプトを拡張するブラウザ拡張機能。
+ * [chatgpt-vscode](https://github.com/mpociot/chatgpt-vscode) - ChatGPTを使用できるようにするVSCode拡張機能
+ * [openai-translator](https://github.com/yetone/openai-translator) - ChatGPT APIをベースにした翻訳のためのブラウザ拡張機能とクロスプラットフォームのデスクトップアプリケーション。
+ * [logseq-plugin-gpt3-openai](https://github.com/briansunter/logseq-plugin-gpt3-openai) - LogseqでGPT-3 AI支援のノート取りプラグイン
+ * [chatgpt-arxiv-extension](https://github.com/hunkimforks/chatgpt-arxiv-extension) - ChatGPTを搭載した検索エンジンを強化するブラウザ拡張機能
+ * [chatgpt-google-extension](https://github.com/wong2/chatgpt-google-extension) - ChatGPTを搭載した検索エンジンを強化するブラウザ拡張機能
+ * [nextjs-chatgpt-app](https://github.com/enricoros/nextjs-chatgpt-app) - 💬 OpenAIのGPT-4を搭載したレスポンシブチャットアプリケーションで、レスポンスストリーミング、コードハイライト、開発者向けのさまざまなプリセットを備えています。Next.js、React、Joyを使用しています。
+ * [sharegpt](https://github.com/domeccleston/sharegpt) - 簡単にChatGPTの会話の永久リンクを友達と共有できます。
+ * [chatgpt-raycast](https://github.com/abielzulio/chatgpt-raycast) - ChatGPTレイキャスト拡張機能
+ * [GPT-Toolbox](https://github.com/cedricguillemet/gpt-toolbox) - VSCode用のGPT拡張機能
+ * [CodeCursor](https://github.com/helixform/codecursor) - Visual Studio Codeでカーソルを使用するための拡張機能。
+ * [butler.vim](https://github.com/lambdalisue/butler.vim) - 🫖 あなたの執事。Vim/NeovimプラグインのようなChatGPTで、OpenAI APIと通信するものです。
+ * [AgentGPT](https://github.com/reworkd/agentgpt) - 🤖 ブラウザで自律型AIエージェントを組み立て、設定、展開してください。
+ * [gpt-assistant](https://github.com/builderio/gpt-assistant) - ブラウザへのアクセスを持つ自律型GPTエージェントにタスクを達成させる実験
+ * [AutoGPT-Next-Web](https://github.com/dogtiti/autogpt-next-web) - 🤖 ブラウザで自律型AIエージェントを組み立て、設定、展開してください。私人AutoGPTウェブアプリを簡単にデプロイできます。
+ * [chatgpt-plugin-ts](https://github.com/transitive-bullshit/chatgpt-plugin-ts) - JS/TSでChatGPTプラグインを構築するために必要なすべてが揃っています🔥
+ * [whisper_ros](https://github.com/ouxt-polaris/whisper_ros) - whisper_ros://t.co/rqb3qulyyospeak_ros_voicevox_plugin、ros2があれば音声対話システムが作れますね（vad未実装なので音声認識精度はガバガバですが
+ * [pg_gpt](https://github.com/cloudquery/pg_gpt) - 人間の言葉でクエリを実行するために、OpenAI APIをあなたのPostgreSQLにもたらす実験的な拡張機能。
+ * [kubectl-ai](https://github.com/sozercan/kubectl-ai) - ✨ OpenAI GPTのためのKubectlプラグイン
+ * [ChatGPT_Extension](https://github.com/kazuki-sf/chatgpt_extension) - ChatGPT拡張機能は、Web上のどこからでもOpenAIのChatGPTにアクセスできる非常にシンプルなChrome拡張機能（マニフェストv3）です。
+ * [ChatGPT](https://github.com/wieslawsoltes/chatgpt) - Avalonia UIフレームワークを搭載したMacOS、Windows、Linux、Android、iOS、ブラウザ向けのChatGPT C#クライアント。
+ * [CodeGPT.nvim](https://github.com/dpayne/codegpt.nvim) - CodeGPTは、ChatGPTとやり取りするためのコマンドを提供するneovimのプラグインです。
+ * [mind-wave](https://github.com/manateelazycat/mind-wave) - ChatGPT APIに基づくEmacs AIプラグイン
+ * [askgpt.vim](https://github.com/macrat/askgpt.vim) - Vimのプラグインで、ChatGPTを組み込んでコードに関する質問ができるようになります。
+ * [ChatGPT-Plugins-Collection](https://github.com/logankilpatrick/chatgpt-plugins-collection) - ChatGPTの非公式プラグインのコレクション、どんなプログラミング言語でも対応しています！
+ * [burpgpt](https://github.com/aress31/burpgpt) - OpenAIのGPTを統合したBurp Suiteの拡張機能で、高度に特殊化された脆弱性を発見するための追加のパッシブスキャンを実行し、任意のタイプのトラフィックベースの分析を実行できるようにします。
+ * [openai-chatgpt-everywhere-extension](https://github.com/1997roylee/openai-chatgpt-everywhere-extension) - サンプルCSVファイル
+ * [awesome-chatgpt-plugins](https://github.com/imaurer/awesome-chatgpt-plugins) - ChatGPTプラグインの構築と使用に役立つ興味深いリソースのリスト。
+ * [Chrome-GPT](https://github.com/richardyc/chrome-gpt) - デスクトップ上のChromeを制御するAutoGPTエージェント
+ * [Auto-GPT-MetaTrader-Plugin](https://github.com/isaiahbjork/auto-gpt-metatrader-plugin) - AutoGPT MetaTraderプラグインは、トレーダーがMetaTrader 4または5の取引口座をAuto-GPTに接続できるようにするソフトウェアツールです。
+ * [Auto-GPT-Plugins](https://github.com/significant-gravitas/auto-gpt-plugins) - Auto-GPT用のプラグイン
+ * [nextjs-chatgpt-plugin-starter](https://github.com/dabit3/nextjs-chatgpt-plugin-starter) - Next.jsを使用したChatGPTプラグインのスタータープロジェクト
 
 -|-|-|-
 |[chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/wong2/chat-gpt-google-extension?style=social)|
 |[chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/chatgpt-retrieval-plugin?style=social)|
-|[Gepetto](https://github.com/justicerage/gepetto)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/JusticeRage/Gepetto?style=social)|
-|[google-chatgpt-plugin](https://github.com/sogody/google-chatgpt-plugin)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/Sogody/google-chatgpt-plugin?style=social)|
+|[Gepetto](https://github.com/justicerage/gepetto)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/justicerage/Gepetto?style=social)|
+|[google-chatgpt-plugin](https://github.com/sogody/google-chatgpt-plugin)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/sogody/google-chatgpt-plugin?style=social)|
 |[natbot](https://github.com/nat/natbot)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nat/natbot?style=social)|
 |[DAILA](https://github.com/mahaloz/daila)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/mahaloz/DAILA?style=social)|
-|[regexplore](https://github.com/0xhasanm/regexplore)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/0xHasanM/regexplore?style=social)|
+|[regexplore](https://github.com/0xhasanm/regexplore)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/0xhasanm/regexplore?style=social)|
 |[chat-todo-plugin](https://github.com/lencx/chat-todo-plugin)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/lencx/chat-todo-plugin?style=social)|
-|[textual](https://github.com/textualize/textual)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Textualize/textual?style=social)|
+|[textual](https://github.com/textualize/textual)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/textualize/textual?style=social)|
 |[ReconAIzer](https://github.com/hisxo/reconaizer)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/hisxo/ReconAIzer?style=social)|
-|[Agent-LLM](https://github.com/josh-xt/agent-llm)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Josh-XT/Agent-LLM?style=social)|
+|[Agent-LLM](https://github.com/josh-xt/agent-llm)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/josh-xt/Agent-LLM?style=social)|
 |[web-llm](https://github.com/mlc-ai/web-llm)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/mlc-ai/web-llm?style=social)|
 |[langchain-aiplugin](https://github.com/langchain-ai/langchain-aiplugin)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/langchain-aiplugin?style=social)|
 |[plugins-quickstart](https://github.com/openai/plugins-quickstart)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/plugins-quickstart?style=social)|
@@ -421,12 +434,12 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[summarize.site](https://github.com/clmnin/summarize.site)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/clmnin/summarize.site?style=social)|
 |[transformers.js](https://github.com/xenova/transformers.js)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/xenova/transformers.js?style=social)|
 |[bob-plugin-openai-translator](https://github.com/yetone/bob-plugin-openai-translator)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/yetone/bob-plugin-openai-translator?style=social)|
-|[chatgpt-extension](https://github.com/iolivernguyen/chatgpt-extension)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/iOliverNguyen/chatgpt-extension?style=social)|
+|[chatgpt-extension](https://github.com/iolivernguyen/chatgpt-extension)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/iolivernguyen/chatgpt-extension?style=social)|
 |[docGPT](https://github.com/cesarhuret/docgpt)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/cesarhuret/docGPT?style=social)|
 |[ChatGPT-Assistant](https://github.com/pdparchitect/chatgpt-assistant)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/pdparchitect/ChatGPT-Assistant?style=social)|
-|[chatGPTBox](https://github.com/josstorer/chatgptbox)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/josStorer/chatGPTBox?style=social)|
+|[chatGPTBox](https://github.com/josstorer/chatgptbox)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/josstorer/chatGPTBox?style=social)|
 |[YouTube_Summary_with_ChatGPT](https://github.com/kazuki-sf/youtube_summary_with_chatgpt)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kazuki-sf/YouTube_Summary_with_ChatGPT?style=social)|
-|[simpread](https://github.com/kenshin/simpread)|JavaScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/Kenshin/simpread?style=social)|
+|[simpread](https://github.com/kenshin/simpread)|JavaScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/kenshin/simpread?style=social)|
 |[chatgpt-wechat-landing-page](https://github.com/1cloudy/chatgpt-wechat-landing-page)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/1cloudy/chatgpt-wechat-landing-page?style=social)|
 |[WebGPT](https://github.com/0hq/webgpt)|JavaScript|Other|![GitHub Repo stars](https://img.shields.io/github/stars/0hq/WebGPT?style=social)|
 |[tabSidian](https://github.com/cgranier/tabsidian)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/cgranier/tabSidian?style=social)|
@@ -434,89 +447,94 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[chatgpt-advanced](https://github.com/qunash/chatgpt-advanced)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/qunash/chatgpt-advanced?style=social)|
 |[chatgpt-vscode](https://github.com/mpociot/chatgpt-vscode)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/mpociot/chatgpt-vscode?style=social)|
 |[openai-translator](https://github.com/yetone/openai-translator)|TypeScript|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/yetone/openai-translator?style=social)|
-|[browser-extension](https://github.com/taxyai/browser-extension)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TaxyAI/browser-extension?style=social)|
+|[browser-extension](https://github.com/taxyai/browser-extension)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/taxyai/browser-extension?style=social)|
 |[obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nhaouari/obsidian-textgenerator-plugin?style=social)|
 |[logseq-plugin-gpt3-openai](https://github.com/briansunter/logseq-plugin-gpt3-openai)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/briansunter/logseq-plugin-gpt3-openai?style=social)|
-|[chatgpt-arxiv-extension](https://github.com/hunkimforks/chatgpt-arxiv-extension)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/hunkimForks/chatgpt-arxiv-extension?style=social)|
+|[chatgpt-arxiv-extension](https://github.com/hunkimforks/chatgpt-arxiv-extension)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/hunkimforks/chatgpt-arxiv-extension?style=social)|
 |[chatgpt-google-extension](https://github.com/wong2/chatgpt-google-extension)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/wong2/chatgpt-google-extension?style=social)|
 |[nextjs-chatgpt-app](https://github.com/enricoros/nextjs-chatgpt-app)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/enricoros/nextjs-chatgpt-app?style=social)|
 |[sharegpt](https://github.com/domeccleston/sharegpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/domeccleston/sharegpt?style=social)|
 |[chatgpt-raycast](https://github.com/abielzulio/chatgpt-raycast)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/abielzulio/chatgpt-raycast?style=social)|
-|[GPT-Toolbox](https://github.com/cedricguillemet/gpt-toolbox)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/CedricGuillemet/GPT-Toolbox?style=social)|
-|[CodeCursor](https://github.com/helixform/codecursor)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Helixform/CodeCursor?style=social)|
+|[GPT-Toolbox](https://github.com/cedricguillemet/gpt-toolbox)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cedricguillemet/GPT-Toolbox?style=social)|
+|[CodeCursor](https://github.com/helixform/codecursor)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/helixform/CodeCursor?style=social)|
 |[butler.vim](https://github.com/lambdalisue/butler.vim)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/lambdalisue/butler.vim?style=social)|
 |[AgentGPT](https://github.com/reworkd/agentgpt)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/reworkd/AgentGPT?style=social)|
-|[gpt-assistant](https://github.com/builderio/gpt-assistant)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/BuilderIO/gpt-assistant?style=social)|
-|[AutoGPT-Next-Web](https://github.com/dogtiti/autogpt-next-web)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/Dogtiti/AutoGPT-Next-Web?style=social)|
+|[gpt-assistant](https://github.com/builderio/gpt-assistant)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/builderio/gpt-assistant?style=social)|
+|[AutoGPT-Next-Web](https://github.com/dogtiti/autogpt-next-web)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/dogtiti/AutoGPT-Next-Web?style=social)|
 |[chatgpt-plugin-ts](https://github.com/transitive-bullshit/chatgpt-plugin-ts)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/transitive-bullshit/chatgpt-plugin-ts?style=social)|
-|[whisper_ros](https://github.com/ouxt-polaris/whisper_ros)|C++|-|![GitHub Repo stars](https://img.shields.io/github/stars/OUXT-Polaris/whisper_ros?style=social)|
+|[whisper_ros](https://github.com/ouxt-polaris/whisper_ros)|C++|-|![GitHub Repo stars](https://img.shields.io/github/stars/ouxt-polaris/whisper_ros?style=social)|
 |[pg_gpt](https://github.com/cloudquery/pg_gpt)|Rust|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/cloudquery/pg_gpt?style=social)|
 |[kubectl-ai](https://github.com/sozercan/kubectl-ai)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/sozercan/kubectl-ai?style=social)|
 |[ChatGPT_Extension](https://github.com/kazuki-sf/chatgpt_extension)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kazuki-sf/ChatGPT_Extension?style=social)|
 |[ChatGPT](https://github.com/wieslawsoltes/chatgpt)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/wieslawsoltes/ChatGPT?style=social)|
 |[CodeGPT.nvim](https://github.com/dpayne/codegpt.nvim)|Lua|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/dpayne/CodeGPT.nvim?style=social)|
-|[ChatGPT.nvim](https://github.com/jackmort/chatgpt.nvim)|Lua|-|![GitHub Repo stars](https://img.shields.io/github/stars/jackMort/ChatGPT.nvim?style=social)|
+|[ChatGPT.nvim](https://github.com/jackmort/chatgpt.nvim)|Lua|-|![GitHub Repo stars](https://img.shields.io/github/stars/jackmort/ChatGPT.nvim?style=social)|
 |[mind-wave](https://github.com/manateelazycat/mind-wave)|Emacs Lisp|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/manateelazycat/mind-wave?style=social)|
 |[askgpt.vim](https://github.com/macrat/askgpt.vim)|Vim Script|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/macrat/askgpt.vim?style=social)|
 |[ChatGPT-Plugins-Collection](https://github.com/logankilpatrick/chatgpt-plugins-collection)|Julia|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/logankilpatrick/ChatGPT-Plugins-Collection?style=social)|
 |[burpgpt](https://github.com/aress31/burpgpt)|Java|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/aress31/burpgpt?style=social)|
 |[openai-chatgpt-everywhere-extension](https://github.com/1997roylee/openai-chatgpt-everywhere-extension)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/1997roylee/openai-chatgpt-everywhere-extension?style=social)|
 |[awesome-chatgpt-plugins](https://github.com/imaurer/awesome-chatgpt-plugins)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/imaurer/awesome-chatgpt-plugins?style=social)|
+|[Chrome-GPT](https://github.com/richardyc/chrome-gpt)|Python|{'key': 'gpl-3.0', 'name': 'GNU General Public License v3.0', 'spdx_id': 'GPL-3.0', 'url': 'https://api.github.com/licenses/gpl-3.0', 'node_id': 'MDc6TGljZW5zZTk='}|![GitHub Repo stars](https://img.shields.io/github/stars/richardyc/Chrome-GPT?style=social)|
+|[Auto-GPT-MetaTrader-Plugin](https://github.com/isaiahbjork/auto-gpt-metatrader-plugin)|Python|{'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'}|![GitHub Repo stars](https://img.shields.io/github/stars/isaiahbjork/Auto-GPT-MetaTrader-Plugin?style=social)|
+|[Auto-GPT-Plugins](https://github.com/significant-gravitas/auto-gpt-plugins)|Python|{'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'}|![GitHub Repo stars](https://img.shields.io/github/stars/Significant-Gravitas/Auto-GPT-Plugins?style=social)|
+|[nextjs-chatgpt-plugin-starter](https://github.com/dabit3/nextjs-chatgpt-plugin-starter)|TypeScript|None|![GitHub Repo stars](https://img.shields.io/github/stars/dabit3/nextjs-chatgpt-plugin-starter?style=social)|
 
 ## CLIs
 
- * [ChatGPT](https://github.com/acheong08/chatgpt) - ChatGPT API の逆エンジニアリング
- * [shell_gpt](https://github.com/ther1d/shell_gpt) - ChatGPTで動いているコマンドライン生産性ツールで 作業を速く効率的に完了できます
- * [PyChatGPT](https://github.com/rawandahmad698/pychatgpt) - ️ ChatGPT APIの非公式 Python クライアントで,トークン自動再生,会話追跡,プロキシサポートなども備えています
- * [chatgpt-wrapper](https://github.com/mmabrouk/chatgpt-wrapper) - PythonとShellを使って ChatGPTとGPT4とのインタラクションのためのAPIです
- * [chatblade](https://github.com/npiv/chatblade) - CLI スイス軍ナイフ ChatGPT
- * [Alice](https://github.com/greshake/alice) - ChatGPT に実際の端末へのアクセスを与える
- * [command-ai](https://github.com/amachino/command-ai) - 端末に AI チャットボットを搭載し,OpenAI API で動いています
- * [shell-genie](https://github.com/dylanjcastillo/shell-genie) - あなたの願いは私の命令です
- * [DirectAI](https://github.com/ustayready/directai) - 端末で OpenAI API を使って ChatGPT 問い合わせ
- * [GPTalk](https://github.com/0ut0flin3/gptalk) - WindowsとUnix向けGPT-3クライアントで,どの言語でもテキストとスピーチの両方をサポートするメモリ管理.
- * [Reptyl](https://github.com/0ut0flin3/reptyl) - 自然言語でコマンドを実行するクロスプラットフォームコマンドラインシェル
- * [wanna](https://github.com/hirokidaichi/wanna) - 自然言語のシェルコマンドランチャー
- * [datasetGPT](https://github.com/radi-cho/datasetgpt) - 命令行インターフェースで,LLMでテキストと会話データセットを生成する.
- * [chatgpt-cli](https://github.com/j178/chatgpt-cli) - ファンフーボット
- * [engshell](https://github.com/emcf/engshell) - LLM で動いている,あらゆるOSのための英語のシェル
- * [node-chatgpt-api](https://github.com/waylaidwanderer/node-chatgpt-api) - ChatGPTとBing AIのクライアント実装.Node.jsモジュール,REST APIサーバ,CLIアプリとして利用可能.
- * [chat-gpt-cli](https://github.com/jseguillon/chat-gpt-cli) - PhantomJS QUnit testrunnerは,結果をJUnit XML形式に輸出し,カバーをCobertura XML形式にJenkinsのようなCIツールで使用する.
- * [terminalGPT](https://github.com/jucasoliveira/terminalgpt) - 端末に chatGPT のような GPT をインストールします
- * [chatgpt-gsheets](https://github.com/amrrs/chatgpt-gsheets) - [新しい] #chatgpt in sheets! @googlesheetsに #chatgpt #api を数クリックで統合する! @1littlecoder は,どのようにするか示します!使用例: #seo, #socialmedia, #marketing,何でも! 🔥-チュートリアル:コード:コスト: $2/百万トークン! 
- * [gptsh](https://github.com/shorwood/gptsh) - GPT.shは,NodeJsで構築されたCLIツールで,Open AIのGPT-3によって動力されている.その主な目的は,自然言語の質問と要求をシェルコマンドに翻訳することです.
- * [chatgpt-api](https://github.com/transitive-bullshit/chatgpt-api) - 公式 ChatGPT API の Node.js クライアント
- * [ChatGPT-Next-Web](https://github.com/yidadaa/chatgpt-next-web) - 一键拥有你自己的ChatGPT 网页服务、 ワンクリックで独自のChatGPTウェブUIを展開する.
- * [chathub](https://github.com/chathub-dev/chathub) - オールインワン チャットボットクライアント
- * [bing-chat](https://github.com/transitive-bullshit/bing-chat) - ステロイドで ChatGPTのようなものです 🔥
- * [aicommits](https://github.com/nutlope/aicommits) - AIで git の commit メッセージを書く CLI
- * [opencommit](https://github.com/di-sukharev/opencommit) - GPT CLI は1秒で印象的なコミットを自動生成します
- * [react-native-chatgpt](https://github.com/rgommezz/react-native-chatgpt) - ChatGPT の周辺に React Native のラッピングを組み込み,アプリケーションにシームレスに統合します.認証,ストリーミング応答,会話の追跡を処理します.100%クライアント側:ロボット:
- * [GPT-Shell](https://github.com/firtoz/gpt-shell) - GPT-Shellは,OpenAIのChatGPTに似ている OpenAIベースのチャットボットである.また,Dalle2画像を作成することも可能である.
- * [autodoc](https://github.com/context-labs/autodoc) - LLM を使ってコードベースドキュメントを自動生成するための実験ツールキット
- * [commit-assist](https://github.com/dejorrit/commit-assist) - ChatGPT を使ってコンミットメッセージを自動生成する
- * [ai-shell](https://github.com/builderio/ai-shell) - 自然言語をシェルコマンドに変換する CLI
- * [doschgpt](https://github.com/yeokm1/doschgpt) - DOS用の ChatGPT クライアントで概念証明
- * [plz-cli](https://github.com/m1guelpf/plz-cli) - 端末のコピロット
- * [rusty](https://github.com/zahidkhawaja/rusty) - シャッターコマンドを覚えられるようにします.
- * [cligpt](https://github.com/schneiderfelipe/cligpt) - cligptは,OpenAIのChatGPT APIとインタラクションを行うコマンドラインインターフェースです.
- * [ata](https://github.com/rikhuijzer/ata) - 端末に何か (ATA) を尋ねる:端末内のChatGPT
- * [acli](https://github.com/jseguillon/acli) - 支援コマンドライン,Open AIのAPIで動いている
- * [cligpt](https://github.com/paij0se/cligpt) - ChatGPTが端末にある
- * [CodeGPT](https://github.com/appleboy/codegpt) - Go言語で書かれた CLI で,git commit メッセージを書いたり,ChatGPT AI (gpt-4,gpt-3.5-turboモデル) を使用してコードレビューをしたり,自動的に git prepare-commit-msg フックをインストールします.
- * [search](https://github.com/visualbasic6/search) - AI (chatgpt) によって書かれたGoogle Cliクライアントで,Google アレート"プレビュー"機能を使用して,CAPTCHAとレート制限を回避します
- * [chatgpt-backup](https://github.com/abacaj/chatgpt-backup) - 単一のクライアントサイドスクリプトで,すべてのChatGPT会話履歴をバックアップします.
- * [chatGPT-shell-cli](https://github.com/0xacx/chatgpt-shell-cli) - 端末からOpenAIのChatGPTとDALL-Eを使用する簡単なシェルスクリプト. PythonやJSは必要ありません.
- * [chatgpt-shell](https://github.com/xenodium/chatgpt-shell) - ChatGPT と DALL-E の Emacs シェル の最小限
- * [client](https://github.com/openai-php/client) - ️ OpenAI PHPは,コミュニティが維持する超充電された PHP API クライアントで,OpenAI APIとインタラクションを可能にします.
- * [slickgpt](https://github.com/shipbit/slickgpt) - SlickGPTは,Svelteで書かれたOpenAI APIのための軽量な"自分のAPIキーを使用する"Webクライアントです.
- * [chatgpt-ui](https://github.com/wongsaang/chatgpt-ui) - 複数のユーザと複数のデータベース接続をサポートするChatGPT Webクライアント. i18nに対応. Docker イメージと迅速なデプロイスクリプトを提供します.
- * [hfuzz](https://github.com/thehlopster/hfuzz) - 信頼性の高いソースから作成されたウェブフージングのワードリスト. 私のペントテストの結果,git.rip,ChatGPT,Lex,核テンプレート,ウェブスキャナー,seclist,bo0mなど.
- * [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - コマンドラインをマスターする
+ * [ChatGPT](https://github.com/acheong08/chatgpt) - ChatGPT APIのリバースエンジニアリング
+ * [shell_gpt](https://github.com/ther1d/shell_gpt) - ChatGPTを搭載したコマンドライン生産性ツールは、タスクをより迅速かつ効率的に達成するのに役立ちます。
+ * [PyChatGPT](https://github.com/rawandahmad698/pychatgpt) - ⚡️非公式ChatGPT APIのPythonクライアント。自動トークン再生成、会話トラッキング、プロキシサポートなどがあります。
+ * [chatgpt-wrapper](https://github.com/mmabrouk/chatgpt-wrapper) - PythonとシェルからChatGPTとGPT4とのやり取りを行うためのAPI。
+ * [chatblade](https://github.com/npiv/chatblade) - ChatGPTのためのCLIスイスアーミーナイフ
+ * [Alice](https://github.com/greshake/alice) - ChatGPTに実際の端末へのアクセスを許可する。
+ * [command-ai](https://github.com/amachino/command-ai) - OpenAI APIによって動力化されたターミナル内のAIチャットボット
+ * [GPT_Vuln-analyzer](https://github.com/morpheuslord/gpt_vuln-analyzer) - ChatGPT API、Python-Nmap、DNS Reconモジュールを使用し、NmapスキャンデータとDNSスキャン情報に基づいた脆弱性レポートを作成するためにGPT3モデルを使用します。また、サブドメイン列挙も大幅に実行できます。
+ * [shell-genie](https://github.com/dylanjcastillo/shell-genie) - あなたの願いは私の命令です。
+ * [DirectAI](https://github.com/ustayready/directai) - ターミナルでOpenAI APIを使用してChatGPTのクエリを入力してください。
+ * [GPTalk](https://github.com/0ut0flin3/gptalk) - WindowsおよびUnix用のメモリ管理をサポートし、任意の言語でテキストと音声の両方をサポートするGPT-3クライアント。
+ * [Reptyl](https://github.com/0ut0flin3/reptyl) - 自然言語でのコマンド実行をサポートするクロスプラットフォームのコマンドラインシェル
+ * [wanna](https://github.com/hirokidaichi/wanna) - 自然言語でのシェルコマンド起動ツール
+ * [datasetGPT](https://github.com/radi-cho/datasetgpt) - LLMsを使用してテキストと会話のデータセットを生成するためのコマンドラインインターフェイス。
+ * [chatgpt-cli](https://github.com/j178/chatgpt-cli) - 饭否机器人
+ * [engshell](https://github.com/emcf/engshell) - LLMsによって動力を得た、どんなOSでも使える英語シェル
+ * [node-chatgpt-api](https://github.com/waylaidwanderer/node-chatgpt-api) - ChatGPTとBing AIのクライアント実装。Node.jsモジュール、REST APIサーバー、CLIアプリとして利用可能。
+ * [chat-gpt-cli](https://github.com/jseguillon/chat-gpt-cli) - PhantomJS QUnitテストランナーは、JenkinsなどのCIツールで使用するために、結果をJUnit XML形式にエクスポートし、カバレッジをCobertura XML形式にエクスポートします。
+ * [terminalGPT](https://github.com/jucasoliveira/terminalgpt) - ターミナルでchatGPTのようなGPTを取得してください。
+ * [chatgpt-gsheets](https://github.com/amrrs/chatgpt-gsheets) - [新着] #chatgptがシートに！🤯 #chatgpt #apiを@googlesheetsに数クリックで統合し、@1littlecoderが手順を示します！用途：#seo、#socialmedia、#marketing、あなたが名付けるもの！🔥- チュートリアル：code：cost：$2 /百万トークン！🙃
+ * [gptsh](https://github.com/shorwood/gptsh) - GPT.shはNodeJsで構築され、Open AIのGPT-3によって動力を得たCLIツールです。その主な目的は、自然言語の質問やリクエストをシェルコマンドに翻訳することです。
+ * [chatgpt-api](https://github.com/transitive-bullshit/chatgpt-api) - 公式ChatGPT APIのためのNode.jsクライアント。🔥
+ * [ChatGPT-Next-Web](https://github.com/yidadaa/chatgpt-next-web) - 一クリックで自分自身のChatGPTウェブUIを展開する。
+ * [ai-cli](https://github.com/abhagsain/ai-cli) - ターミナルからCLIコマンドの回答をGPT3から取得する。
+ * [chathub](https://github.com/chathub-dev/chathub) - オールインワンチャットボットクライアント
+ * [bing-chat](https://github.com/transitive-bullshit/bing-chat) - Bingの新しいAI搭載検索のためのNode.jsクライアントです。それはステロイドを使用したChatGPTのようです🔥
+ * [aicommits](https://github.com/nutlope/aicommits) - AIを使ってあなたのGitコミットメッセージを自動生成するCLI
+ * [opencommit](https://github.com/di-sukharev/opencommit) - 1秒で印象的なコミットを自動生成するためのGPT CLI 🤯🔫
+ * [react-native-chatgpt](https://github.com/rgommezz/react-native-chatgpt) - ChatGPTをアプリケーションにシームレスに統合するためのReact Nativeラッパーです。認証、ストリーミングレスポンス、会話の追跡を処理します。100％クライアントサイド :robot:
+ * [GPT-Shell](https://github.com/firtoz/gpt-shell) - GPT-Shellは、OpenAIベースのチャットボットであり、OpenAIのChatGPTに似ています。また、Dalle2画像の作成も可能です。
+ * [autodoc](https://github.com/context-labs/autodoc) - LLMsを使用してコードベースのドキュメントを自動生成するための実験的なツールキット
+ * [commit-assist](https://github.com/dejorrit/commit-assist) - ChatGPTを使用して自動的にコミットメッセージを生成します。
+ * [ai-shell](https://github.com/builderio/ai-shell) - 自然言語をシェルコマンドに変換するCLI。
+ * [doschgpt](https://github.com/yeokm1/doschgpt) - DOS用のChatGPTクライアントの概念実証。
+ * [plz-cli](https://github.com/m1guelpf/plz-cli) - ターミナルのコパイロット
+ * [rusty](https://github.com/zahidkhawaja/rusty) - Bashコマンドを覚えるのを手助けするGPT-3パワードCLIツール。
+ * [cligpt](https://github.com/schneiderfelipe/cligpt) - cligptは、OpenAIのChatGPT APIとやり取りするためのコマンドラインインターフェイスです。
+ * [ata](https://github.com/rikhuijzer/ata) - ターミナルに何でも聞いてください（ATA）：ターミナルでChatGPT
+ * [acli](https://github.com/jseguillon/acli) - Open AIのAPIによって動力を得た支援コマンドライン
+ * [cligpt](https://github.com/paij0se/cligpt) - ターミナルでのChatGPT
+ * [CodeGPT](https://github.com/appleboy/codegpt) - Go言語で書かれたCLIで、ChatGPT AI（gpt-4、gpt-3.5-turboモデル）を使用してgitのコミットメッセージを書いたり、コードレビューの概要を作成したりし、自動的にgitのprepare-commit-msgフックをインストールします。
+ * [search](https://github.com/visualbasic6/search) - 「chatgpt」によって書かれたCLI Googleクライアントで、Googleアラートの「プレビュー」機能を使用して、CAPTCHAとレート制限をバイパスします。
+ * [chatgpt-backup](https://github.com/abacaj/chatgpt-backup) - ChatGPTの全会話履歴をバックアップするための単一のクライアントサイドスクリプト
+ * [chatGPT-shell-cli](https://github.com/0xacx/chatgpt-shell-cli) - ターミナルからOpenAIのChatGPTとDALL-Eを使用するためのシンプルなシェルスクリプト。PythonやJSは必要ありません。
+ * [chatgpt-shell](https://github.com/xenodium/chatgpt-shell) - 最小限のChatGPTとDALL-E Emacsシェル
+ * [client](https://github.com/openai-php/client) - ⚡️ OpenAI PHPは、OpenAI APIとやり取りすることができる、コミュニティによってメンテナンスされた高速なPHP APIクライアントです。
+ * [chatgpt-ui](https://github.com/wongsaang/chatgpt-ui) - 複数のユーザーをサポートするChatGPTウェブクライアントで、永続的なデータストレージのために複数のデータベース接続をサポートし、i18nをサポートしています。Dockerイメージとクイックデプロイメントスクリプトを提供します。
+ * [hfuzz](https://github.com/thehlopster/hfuzz) - 私が行ったペントテストの結果、git.rip、ChatGPT、Lex、nucleiテンプレート、Webスキャナー、seclist、bo0mなど、信頼できるさまざまなソースから作成されたWebファジング用のワードリスト。
+ * [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - 1ページでコマンドラインをマスターする
 
 -|-|-|-
 |[ChatGPT](https://github.com/acheong08/chatgpt)|Python|GNU General Public License v2.0|![GitHub Repo stars](https://img.shields.io/github/stars/acheong08/ChatGPT?style=social)|
-|[shell_gpt](https://github.com/ther1d/shell_gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TheR1D/shell_gpt?style=social)|
+|[shell_gpt](https://github.com/ther1d/shell_gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ther1d/shell_gpt?style=social)|
 |[PyChatGPT](https://github.com/rawandahmad698/pychatgpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/rawandahmad698/PyChatGPT?style=social)|
 |[chatgpt-wrapper](https://github.com/mmabrouk/chatgpt-wrapper)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mmabrouk/chatgpt-wrapper?style=social)|
 |[chatblade](https://github.com/npiv/chatblade)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/npiv/chatblade?style=social)|
@@ -537,17 +555,17 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[chatgpt-gsheets](https://github.com/amrrs/chatgpt-gsheets)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/amrrs/chatgpt-gsheets?style=social)|
 |[gptsh](https://github.com/shorwood/gptsh)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/shorwood/gptsh?style=social)|
 |[chatgpt-api](https://github.com/transitive-bullshit/chatgpt-api)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/transitive-bullshit/chatgpt-api?style=social)|
-|[ChatGPT-Next-Web](https://github.com/yidadaa/chatgpt-next-web)|TypeScript|Other|![GitHub Repo stars](https://img.shields.io/github/stars/Yidadaa/ChatGPT-Next-Web?style=social)|
+|[ChatGPT-Next-Web](https://github.com/yidadaa/chatgpt-next-web)|TypeScript|Other|![GitHub Repo stars](https://img.shields.io/github/stars/yidadaa/ChatGPT-Next-Web?style=social)|
 |[ai-cli](https://github.com/abhagsain/ai-cli)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/abhagsain/ai-cli?style=social)|
 |[chathub](https://github.com/chathub-dev/chathub)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/chathub-dev/chathub?style=social)|
 |[bing-chat](https://github.com/transitive-bullshit/bing-chat)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/transitive-bullshit/bing-chat?style=social)|
-|[aicommits](https://github.com/nutlope/aicommits)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Nutlope/aicommits?style=social)|
+|[aicommits](https://github.com/nutlope/aicommits)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nutlope/aicommits?style=social)|
 |[opencommit](https://github.com/di-sukharev/opencommit)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/di-sukharev/opencommit?style=social)|
 |[react-native-chatgpt](https://github.com/rgommezz/react-native-chatgpt)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/rgommezz/react-native-chatgpt?style=social)|
 |[GPT-Shell](https://github.com/firtoz/gpt-shell)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/firtoz/GPT-Shell?style=social)|
 |[autodoc](https://github.com/context-labs/autodoc)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/context-labs/autodoc?style=social)|
 |[commit-assist](https://github.com/dejorrit/commit-assist)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/dejorrit/commit-assist?style=social)|
-|[ai-shell](https://github.com/builderio/ai-shell)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/BuilderIO/ai-shell?style=social)|
+|[ai-shell](https://github.com/builderio/ai-shell)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/builderio/ai-shell?style=social)|
 |[doschgpt](https://github.com/yeokm1/doschgpt)|C++|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/yeokm1/doschgpt?style=social)|
 |[gptcommit](https://github.com/zurawiki/gptcommit)|Rust|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/zurawiki/gptcommit?style=social)|
 |[a](https://github.com/ddddddeon/a)|Rust|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ddddddeon/a?style=social)|
@@ -566,47 +584,48 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[chatGPT-shell-cli](https://github.com/0xacx/chatgpt-shell-cli)|Shell|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/0xacx/chatGPT-shell-cli?style=social)|
 |[chatgpt-shell](https://github.com/xenodium/chatgpt-shell)|Emacs Lisp|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/xenodium/chatgpt-shell?style=social)|
 |[client](https://github.com/openai-php/client)|PHP|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai-php/client?style=social)|
-|[slickgpt](https://github.com/shipbit/slickgpt)|Svelte|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ShipBit/slickgpt?style=social)|
-|[chatgpt-ui](https://github.com/wongsaang/chatgpt-ui)|Vue|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/WongSaang/chatgpt-ui?style=social)|
-|[openai-java](https://github.com/theokanning/openai-java)|Java|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/TheoKanning/openai-java?style=social)|
+|[slickgpt](https://github.com/shipbit/slickgpt)|Svelte|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/shipbit/slickgpt?style=social)|
+|[chatgpt-ui](https://github.com/wongsaang/chatgpt-ui)|Vue|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/wongsaang/chatgpt-ui?style=social)|
+|[openai-java](https://github.com/theokanning/openai-java)|Java|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/theokanning/openai-java?style=social)|
 |[hfuzz](https://github.com/thehlopster/hfuzz)|-|The Unlicense|![GitHub Repo stars](https://img.shields.io/github/stars/thehlopster/hfuzz?style=social)|
 |[the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jlevy/the-art-of-command-line?style=social)|
 
 ## Reimplementations
 
- * [PaLM-rlhf-pytorch](https://github.com/lucidrains/palm-rlhf-pytorch) - RLHF (Reinforcement Learning with Human Feedback) をPALMアーキテクチャの上に実装する.基本的にはChatGPTだが,PALM
- * [minGPT](https://github.com/karpathy/mingpt) - OpenAI GPT (Generative Pretrained Transformer) 訓練のPyTorchの再導入を最小限にすること
- * [mm-cot](https://github.com/amazon-science/mm-cot) - "言語モデルにおける多形態思考連鎖推論"の正式な実施 (注目を留めて,更新される)
- * [gpt-neox](https://github.com/eleutherai/gpt-neox) - DeepSpeedライブラリをベースとした GPU に搭載されたモデル並列自動回帰変圧器の実装.
- * [GPTZero](https://github.com/burhanultayyab/gptzero) - GPTZeroのオープンソース実装です
- * [SpikeGPT](https://github.com/ridgerchu/spikegpt) - "SpikeGPT:スピッキングニューラルネットワークによる生成的予備訓練言語モデル"の実施
- * [ml-ane-transformers](https://github.com/apple/ml-ane-transformers) - Apple Neural Engine (ANE) に最適化されたトランスフォーマーアーキテクチャの参照実装
- * [memorizing-transformers-pytorch](https://github.com/lucidrains/memorizing-transformers-pytorch) - パイトーチで,記憶をインデックスし,近隣の近隣を用いることで記憶を検索する注意ネットワークを拡張した記憶変形器 (ICLR 2022) の導入
- * [lit-llama](https://github.com/lightning-ai/lit-llama) - nanoGPTベースのLLaMA言語モデルの実装.フラッシュアテンション,Int8およびGPTQ4ビット量子化,LoRAおよびLLaMA-アダプター精調整,プレトレーニングをサポート.Apache 2.0ライセンス.
- * [large-model-parallelism](https://github.com/hundredblocks/large-model-parallelism) - 主モデル並列化アプローチの機能的ローカル実装
- * [bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp) - BLOOM の C++ 実装
+ * [PaLM-rlhf-pytorch](https://github.com/lucidrains/palm-rlhf-pytorch) - PaLMアーキテクチャの上にRLHF（人間のフィードバックを用いた強化学習）の実装。基本的にはChatGPTですが、PaLMを使用しています。
+ * [minGPT](https://github.com/karpathy/mingpt) - OpenAI GPT（Generative Pretrained Transformer）のトレーニングの最小限のPyTorch再実装
+ * [mm-cot](https://github.com/amazon-science/mm-cot) - 「言語モデルにおける多様な思考連鎖推論」の公式実装があります（今後も更新されますのでお楽しみに）。
+ * [picoGPT](https://github.com/jaymody/picogpt) - NumPyで実装されたGPT-2の不必要に小さい実装。
+ * [gpt-neox](https://github.com/eleutherai/gpt-neox) - DeepSpeedライブラリに基づくGPU上のモデル並列自己回帰トランスフォーマーの実装。
+ * [GPTZero](https://github.com/burhanultayyab/gptzero) - GPTZeroのオープンソース実装
+ * [SpikeGPT](https://github.com/ridgerchu/spikegpt) - 「SpikeGPT：スパイキングニューラルネットワークを用いた生成事前学習言語モデルの実装」の実現
+ * [ml-ane-transformers](https://github.com/apple/ml-ane-transformers) - Apple Neural Engine（ANE）に最適化されたTransformerアーキテクチャのリファレンス実装
+ * [memorizing-transformers-pytorch](https://github.com/lucidrains/memorizing-transformers-pytorch) - Pytorchでの近似最近傍法を使用したメモリのインデックスと検索を増強したアテンションネットワークを実装した「Memorizing Transformers」（ICLR 2022）の実装。
+ * [lit-llama](https://github.com/lightning-ai/lit-llama) - nanoGPTに基づくLLaMA言語モデルの実装。フラッシュアテンション、Int8およびGPTQ 4ビット量子化、LoRAおよびLLaMA-Adapterの微調整、事前学習をサポートしています。Apache 2.0ライセンスです。
+ * [large-model-parallelism](https://github.com/hundredblocks/large-model-parallelism) - 主要なモデル並列化手法の機能的なローカル実装
+ * [bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp) - BLOOMのC++実装
 
 -|-|-|-
 |[PaLM-rlhf-pytorch](https://github.com/lucidrains/palm-rlhf-pytorch)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/lucidrains/PaLM-rlhf-pytorch?style=social)|
 |[minGPT](https://github.com/karpathy/mingpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/karpathy/minGPT?style=social)|
 |[mm-cot](https://github.com/amazon-science/mm-cot)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/amazon-science/mm-cot?style=social)|
 |[picoGPT](https://github.com/jaymody/picogpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/jaymody/picoGPT?style=social)|
-|[gpt-neox](https://github.com/eleutherai/gpt-neox)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/EleutherAI/gpt-neox?style=social)|
-|[GPTZero](https://github.com/burhanultayyab/gptzero)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/BurhanUlTayyab/GPTZero?style=social)|
+|[gpt-neox](https://github.com/eleutherai/gpt-neox)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/eleutherai/gpt-neox?style=social)|
+|[GPTZero](https://github.com/burhanultayyab/gptzero)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/burhanultayyab/GPTZero?style=social)|
 |[SpikeGPT](https://github.com/ridgerchu/spikegpt)|Python|BSD 2-Clause "Simplified" License|![GitHub Repo stars](https://img.shields.io/github/stars/ridgerchu/SpikeGPT?style=social)|
 |[ml-ane-transformers](https://github.com/apple/ml-ane-transformers)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/apple/ml-ane-transformers?style=social)|
 |[memorizing-transformers-pytorch](https://github.com/lucidrains/memorizing-transformers-pytorch)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/lucidrains/memorizing-transformers-pytorch?style=social)|
-|[lit-llama](https://github.com/lightning-ai/lit-llama)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/Lightning-AI/lit-llama?style=social)|
+|[lit-llama](https://github.com/lightning-ai/lit-llama)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/lightning-ai/lit-llama?style=social)|
 |[large-model-parallelism](https://github.com/hundredblocks/large-model-parallelism)|Jupyter Notebook|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/hundredblocks/large-model-parallelism?style=social)|
-|[bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/NouamaneTazi/bloomz.cpp?style=social)|
+|[bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nouamanetazi/bloomz.cpp?style=social)|
 |[swift-coreml-transformers](https://github.com/huggingface/swift-coreml-transformers)|Swift|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/swift-coreml-transformers?style=social)|
 
 ## Tutorials
 
- * [Hello-Python](https://github.com/mouredev/hello-python) - プログラミング言語の習得コース ゼロから初心者向け 30以上のレッスン 25時間以上のビデオ,コード,グループチャット 基礎からデータベースのバックエンドAPIの作成まで
- * [notebooks](https://github.com/dataflowr/notebooks) - ディープラーニングコースのコード
- * [gpt4all-colab](https://github.com/camenduru/gpt4all-colab) - 🔥gpt4all (最高のchatgptクローン) をローカルで実行し,コラボチュートリアルで - - @camenduruのコラボへ -
- * [X-Decoder](https://github.com/microsoft/x-decoder) - Q#と量子コンピューティングを学ぶためのチュートリアルとプログラミング練習
+ * [Hello-Python](https://github.com/mouredev/hello-python) - Pythonプログラミング言語をゼロから学ぶための初心者向けコース。30以上のレッスン、25時間のビデオ、コード、チャットグループがあります。基礎からデータベースを持つAPIバックエンドの作成まで...
+ * [notebooks](https://github.com/dataflowr/notebooks) - 深層学習コースのコード
+ * [gpt4all-colab](https://github.com/camenduru/gpt4all-colab) - 🔥gpt4all（最高のchatgptクローン）がローカルとcolabチュートリアルで実行されています-@camenduruのcolabに-
+ * [X-Decoder](https://github.com/microsoft/x-decoder) - Q#と量子コンピューティングを学ぶためのチュートリアルとプログラミング演習
 
 -|-|-|-
 |[Hello-Python](https://github.com/mouredev/hello-python)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/mouredev/Hello-Python?style=social)|
@@ -616,101 +635,101 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 
 ## NLP
 
- * [BioGPT](https://github.com/microsoft/biogpt) - バイオメディカル研究文献で訓練された大きな言語モデルである Biogptをリリースしました このモデルは,pubmedqaで評価された生物医学文献からの質問に答える上で 人間よりも優れたパフォーマンスを達成しています
- * [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) - スタンフォードのアルパカモデルを訓練し データを生成するためのコードとドキュメントです
- * [openai-python](https://github.com/openai/openai-python) - OpenAI Python ライブラリでは,Python言語で書かれたアプリケーションから OpenAI API に便利なアクセスを提供しています.
- * [FlexGen](https://github.com/fminference/flexgen) - 単一のGPUで大きな言語モデルを実行し 処理率を重視するシナリオを設定します
- * [RWKV-LM](https://github.com/blinkdl/rwkv-lm) - RWKVはトランスフォーマーレベルのLLM性能を持つRNNです. GPT (並列化可能) のように直接訓練できます. RNNとトランスフォーマーの最高の性能,高速推論,VRAMを節約,高速トレーニング,"無限"ctx_len,自由文埋め込みを組み合わせています.
- * [bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker) - バイリンガルなePUBブックを作って AI翻訳を使用する
- * [llm-security](https://github.com/greshake/llm-security) - アプリ統合型LLMを破る新しい方法
- * [GLM-130B](https://github.com/thudm/glm-130b) - GLM-130B:オープン・バイリンガル・プレトレーニング・モデル (ICLR 2023)
- * [trlx](https://github.com/carperai/trlx) - 人工フィードバックによる強化学習 (RLHF) を用いた言語モデルの分散訓練のためのレポ
- * [ChatGLM-6B](https://github.com/thudm/chatglm-6b) - ChatGLM-6B:開源双語会話言語モデル オープン・バイリンガル・ダイアログ・言語モデル
- * [GPTSAN](https://github.com/tanreinama/gptsan) - 一般用途のスイッチトランスフォーマー ベース・日本語モデル
- * [gpt-2](https://github.com/openai/gpt-2) - "言語モデルは,監督を受けない多作業学習者"のコード
- * [BIG-bench](https://github.com/google/big-bench) - 言語モデルの能力を測定し,推移するためのコラボレーション基準である"模倣ゲーム"を超えて
- * [hlb-gpt](https://github.com/tysam-code/hlb-gpt) - 低迷的で,速く,実験に友好的な研究者のツールベンチで,GPTのようなモデルで ~<365行コード. ~138秒で単一のA100でwikitext-103で <3.8検証損失に達.
- * [hn_summary](https://github.com/jiggy-ai/hn_summary) - 広範囲にわたる言語モデルを使って,HACKER NEWSのトップ記事をまとめ,テレグラムチャンネルに投稿します. 
- * [transformers](https://github.com/huggingface/transformers) - 変形器: Pytorch, TensorFlow, JAX用の最先端の機械学習
- * [self-instruct](https://github.com/yizhongw/self-instruct) - 訓練された言語モデルを,自己生成の指示データと一致させることです.
- * [knowledge_gpt](https://github.com/mmz-001/knowledge_gpt) - 文書の正確な回答と即時の引用です
- * [lqae](https://github.com/lhao499/lqae) - 言語量子化自動エンコーダ
- * [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca#fine-tuning) - スタンフォードのアルパカモデルを訓練し データを生成するためのコードとドキュメントです
- * [fib](https://github.com/r-three/fib) - ブルーム,オプト-175b,t0とgpt-neoxは"事実的に一致している"か? 新しいプレプリント! fib - 事実的不一致基準 - を導入し,23 llms を評価します. @anisham197 @byryuer @mohitban47 @colinraffel   ️
- * [petals](https://github.com/bigscience-workshop/petals) - 🌸 100B+言語モデルを自宅で BitTorrent スタイルで実行します. 細かな調整と推論は,オフロードよりも 10倍速くなります.
- * [emailGPT](https://github.com/lucasmccabe/emailgpt) - ChatGPT でメールを作成するための迅速で簡単なインターフェース
- * [camel](https://github.com/lightaime/camel) - CAMEL: 広範囲の言語モデル社会の探索のためのコミュニケーションエージェント
- * [pubmed-gpt](https://github.com/arokem/pubmed-gpt) - gpt を使ってpubmed のクエリの要約をまとめます
- * [haltt4llm](https://github.com/manyoso/haltt4llm) - このプロジェクトは,法学士号のテストの共通指標を確立しようとしています. これは,法学士号の多くの実際の目的での普及において,最も深刻な問題である幻覚の除去における進歩です.
- * [olm-datasets](https://github.com/huggingface/olm-datasets) - オンライン言語モデルプレトレーニングデータをウェブから抽出し処理するためのパイプライン
- * [sat-reading](https://github.com/jquesnelle/sat-reading) - 新しいブログ:SAT読解テストの言語モデルと対照!彼らは~90%のスコアを得,Flan-t5はgpt-3.5とよくやっている!さらに良く調整!すべての詳細は,質問を含む新しい huggingfaceデータセットを含む,ここで入手できます (+モデル):
- * [tenetlang](https://github.com/tenetlang/tenetlang) - 人間 に 向け られ た GPT 設計 言語
- * [ebook-GPT-translator](https://github.com/jesselau76/ebook-gpt-translator) - お気に入りのスタイルで読むのが楽しんでください.
+ * [BioGPT](https://github.com/microsoft/biogpt) - マイクロソフトリサーチは、バイオメディカル研究文献にトレーニングされた大規模言語モデルであるBioGPTをリリースしました。このモデルは、PubMedQAで評価されたバイオメディカル文献からの質問に対して、人間以上の性能を発揮します。コードは...
+ * [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) - スタンフォードのアルパカモデルをトレーニングするためのコードとドキュメンテーション、およびデータを生成するためのもの。
+ * [openai-python](https://github.com/openai/openai-python) - OpenAI Pythonライブラリは、Python言語で書かれたアプリケーションからOpenAI APIに便利なアクセスを提供します。
+ * [FlexGen](https://github.com/fminference/flexgen) - スループット志向のシナリオで単一のGPU上で大規模な言語モデルを実行する。
+ * [RWKV-LM](https://github.com/blinkdl/rwkv-lm) - RWKVはトランスフォーマーレベルのLLMパフォーマンスを持つRNNです。GPTのように直接トレーニングすることができます（並列化可能）。つまり、RNNとトランスフォーマーの両方の長所を組み合わせており、優れたパフォーマンス、高速推論、VRAMの節約、高速トレーニング、"無限"のctx_len、そして無料の文埋め込みを提供しています。
+ * [bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker) - AI翻訳を使用してバイリンガルのepub書籍を作成する
+ * [llm-security](https://github.com/greshake/llm-security) - アプリ統合LLMを破る新しい方法
+ * [GLM-130B](https://github.com/thudm/glm-130b) - GLM-130B：オープンなバイリンガル事前学習モデル（ICLR 2023）
+ * [trlx](https://github.com/carperai/trlx) - 人間のフィードバックを介した強化学習による言語モデルの分散トレーニングのためのリポジトリ（RLHF）
+ * [ChatGLM-6B](https://github.com/thudm/chatglm-6b) - ChatGLM-6B：オープンソースのバイリンガル対話言語モデル
+ * [GPTSAN](https://github.com/tanreinama/gptsan) - 汎用スイッチトランスに基づく日本語言語モデル
+ * [gpt-2](https://github.com/openai/gpt-2) - 論文「言語モデルは非監督マルチタスク学習者である」のコード
+ * [BIG-bench](https://github.com/google/big-bench) - 言語モデルの能力を測定し、推測するための共同ベンチマークである「Beyond the Imitation Game」
+ * [hlb-gpt](https://github.com/tysam-code/hlb-gpt) - 365行程度のコードで、ミニマリストで高速で実験に適したGPTライクなモデルの研究者用ツールベンチ。単一のA100で、wikitext-103で3.8以下の検証損失を約138秒で達成します。
+ * [hn_summary](https://github.com/jiggy-ai/hn_summary) - ハッカーニュースのトップストーリーを大規模な言語モデルを使用して要約し、Telegramチャンネルに投稿します。
+ * [transformers](https://github.com/huggingface/transformers) - 🤗 トランスフォーマー：Pytorch、TensorFlow、およびJAXの最新の機械学習技術。
+ * [self-instruct](https://github.com/yizhongw/self-instruct) - 自己生成された指示データと事前学習済み言語モデルの整合性を取る。
+ * [knowledge_gpt](https://github.com/mmz-001/knowledge_gpt) - あなたの文書に正確な回答と即座の引用を提供します。
+ * [lqae](https://github.com/lhao499/lqae) - 言語量子化オートエンコーダー
+ * [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca#fine-tuning) - スタンフォードのアルパカモデルをトレーニングするためのコードとドキュメンテーション、およびデータを生成するためのもの。
+ * [fib](https://github.com/r-three/fib) - 「bloom」、「opt-175b」、「t0」、そして「gpt-neox」は「事実に矛盾しない」ですか？新しいプレプリント！私たちは「事実上の不一致ベンチマーク」である「FIB」を紹介し、23のLLMを評価しました。@anisham197 @byryuer @mohitban47 @colinraffelと一緒に作業を行いました。📄 💾 🧵 ⬇️
+ * [petals](https://github.com/bigscience-workshop/petals) - 🌸 自宅でBitTorrentスタイルで100B以上の言語モデルを実行します。ファインチューニングと推論はオフロードよりも最大10倍速くなります。
+ * [emailGPT](https://github.com/lucasmccabe/emailgpt) - ChatGPTを使用してメールを簡単かつ迅速に生成するためのインターフェース。
+ * [gpt3-contextual](https://github.com/uezo/gpt3-contextual) - OpenAI APIのGPT-3モデルを使用したコンテキストチャット
+ * [camel](https://github.com/lightaime/camel) - CAMEL：大規模言語モデル社会の「心」探索のためのコミュニケーションエージェント
+ * [pubmed-gpt](https://github.com/arokem/pubmed-gpt) - PubMedクエリの要約を作成するためにgptを使用してください。
+ * [haltt4llm](https://github.com/manyoso/haltt4llm) - このプロジェクトは、幻覚を排除するための進歩を測定する共通のメトリックを作成する試みであり、これは多くの実際の目的においてLLMの広範な採用において最も深刻な現在の問題です。
+ * [olm-datasets](https://github.com/huggingface/olm-datasets) - ウェブからのオンライン言語モデルの事前学習データを取得し、処理するためのパイプライン
+ * [sat-reading](https://github.com/jquesnelle/sat-reading) - 新しいブログ：言語モデル vs SATリーディングテスト！彼らは約90％のスコアを獲得し、Flan-T5はGPT-3.5と同じくらい優れています！ファインチューニングはさらに良くなります！詳細はこちらで入手できます。新しいHuggingfaceデータセットには質問（+モデル）が含まれています。
+ * [tenetlang](https://github.com/tenetlang/tenetlang) - 人間のために構築されたGPTデザイン言語
+ * [ebook-GPT-translator](https://github.com/jesselau76/ebook-gpt-translator) - お気に入りのスタイルで読書をお楽しみください。
  * [srt-gpt-translator](https://github.com/jesselau76/srt-gpt-translator) - 字幕翻訳者
- * [trl](https://github.com/lvwerra/trl) - 補強学習のトランスフォーマー言語モデルを訓練する
- * [ChatGPT-vs.-BERT](https://github.com/whu-zqh/chatgpt-vs.-bert) - 🎁[ChatGPT4NLU] チェットGPTと精細調整されたBERTの比較研究
- * [unilm](https://github.com/microsoft/unilm) - 作業,言語,および形態の間で,大規模な自己監督予備訓練
- * [document.ai](https://github.com/ganymedenil/document.ai) - 基于ベクトルデータベースとGPT3.5の通用本地知識庫方案 ((ベクトルデータベースとGPT3.5に基づいた普遍的なローカル知識ベースソリューション)
- * [LAVIS](https://github.com/salesforce/lavis) - LAVIS - 言語・視覚知能のための単一図書館
- * [gpt-subtrans](https://github.com/machinewrapped/gpt-subtrans) - OpenAI/ChatGPT を使ったプロジェクトで字幕ファイルを翻訳
- * [paper-qa](https://github.com/whitead/paper-qa) - LLM 引用文の文書からの質問への回答のチェーン
- * [guardrails](https://github.com/shreyar/guardrails) - 言語モデルにガードレールを追加します
- * [chatgpt-document-extraction](https://github.com/brandonrobertz/chatgpt-document-extraction) - 混乱したテキスト文書を構造化されたJSONに変換するための ChatGPTを使用するための概念証明ツール
- * [h2ogpt](https://github.com/h2oai/h2ogpt) - H2O.aiが率いる世界最高のオープンソース GPTを作る運動に参加してください
- * [LLMZoo](https://github.com/freedomintelligence/llmzoo) - LLM Zooは,大きな言語モデルのためのデータ,モデル,評価基準を提供するプロジェクトです.
- * [INSIGHT](https://github.com/oneil512/insight) - INSIGHTは 医学研究を行うことができる自動人工知能です
- * [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) - H2O LLM Studio - LLMの精細調整のためのフレームワークとコードのないGUI
- * [chatgpt-clone](https://github.com/xtekky/chatgpt-clone) - 改善されたUIのChatGPTインターフェース
- * [camel](https://github.com/lightaime/camel#data-hosted-on-hugging-face) -  CAMEL: 広範囲の言語モデル社会の探索のためのコミュニケーションエージェント
- * [auto-redteam](https://github.com/traghav/auto-redteam) - 他のLLMを利用したLLMをレッドチームする
- * [self-ask](https://github.com/ofirpress/self-ask) - "言語モデルにおける構成格差の測定と縮小"のコードとデータ
- * [llm-lobbyist](https://github.com/johnnay/llm-lobbyist) - 論文のコード: "企業ロビー活動家としての大言語モデル" (2023年)
- * [Transformers-Tutorials](https://github.com/nielsrogge/transformers-tutorials) - このリポジトリには ハグジングフェイスのトランスフォーマーライブラリで作った デモが収録されています
- * [dsp](https://github.com/stanfordnlp/dsp) - DSP: デモンストレーション・検索・予測.知識密集型NLPのための復元と言語モデルを構成するための枠組み.
- * [OpenAGI](https://github.com/agiresearch/openagi) - オープンAGI: LLMが分野専門家と出会うとき
- * [GraphGPT](https://github.com/varunshenoy/graphgpt) - 知識グラフをGPT-3を使って非構造テキストから抽象化する
- * [backend-GPT](https://github.com/theappletucker/backend-gpt) - 背景接続: ILMは最近のスケールハッカソンからのバックエンドインスピレーションプロジェクトです. ILMバックエンドは,状態をJSON Blobとして取り,それを変更します.
- * [gpt-commit-summarizer](https://github.com/kanhari/gpt-commit-summarizer) - gpt ベースのツールで,あなたのためにコミットメッセージを書きます
- * [tesseract.js](https://github.com/naptha/tesseract.js) - 100以上の言語の純粋なJavaScript OCR
- * [subtitle-translator](https://github.com/gnehs/subtitle-translator) - ChatGPT を使って字幕を翻訳する
- * [vault-ai](https://github.com/pashpashpash/vault-ai) - OP Vault ChatGPT: OP Stack (OpenAI + Pinecone ベクターデータベース) を使用してChatGPTに長期メモリを提供.簡単なリアクットフロントエンドを使用して独自のカスタムな知識ベースファイル (PDF,txt,など) をアップロードします.
- * [ai-code-translator](https://github.com/mckaywrigley/ai-code-translator) - AIを使って 言語から言語にコードを翻訳します
- * [chatgpt-i18n](https://github.com/observedobserver/chatgpt-i18n) - AIの助けでローカルJSONファイルを翻訳します.
- * [flux](https://github.com/transmissions11/flux) - LLM パワーツール
- * [platform](https://github.com/cognosisai/platform) - @erikschluntz 私は昨年夏に gpt-3エージェントと最初に遊んだとき (例をご覧いただけます.
- * [minds](https://github.com/dosco/minds) - MindsJS - AIで動いたワークフローを簡単に構築する
- * [text2sql](https://github.com/ramiawar/text2sql) - SQL生成のためのコンテキストでLLMを使用する小型プロジェクト
- * [FreedomGPT](https://github.com/ohmplatform/freedomgpt) - このコードベースは,チャットベースのインターフェース (Alpaca Loraをベースに) を使用して Mac および Windows で FreedomGPT LLM をローカル (オフラインおよびプライベート) に実行する React と Electron ベースのアプリです.
- * [chart-gpt](https://github.com/whoiskatrin/chart-gpt) - AIツールでテキスト入力に基づいてチャートを作成
- * [code-narrator](https://github.com/ingig/code-narrator) - プロジェクトをドキュメント化することもできます.
- * [alpaca.cpp](https://github.com/antimatter15/alpaca.cpp) - 指導を調整したチャットスタイルLLMを 運営します
- * [ChatARKit](https://github.com/trzy/chatarkit) - ChatGPTを使って自然言語でAR体験を作成します
- * [alpaca.cpp](https://github.com/rupeshs/alpaca.cpp) - ローカルにインストラクションチューニングチャットスタイルLLM (Android/Linux/Windows/Mac) を実行する
- * [PentestGPT](https://github.com/greydgl/pentestgpt) - GPT 搭載の侵入テストツール
- * [gpttools](https://github.com/jameshwade/gpttools) - gpttools は gptstudio のパッケージ開発拡張機能で,コードを文書化したり,テストを書いたり,コードを説明したりする手助けをします.
- * [semantic-kernel](https://github.com/microsoft/semantic-kernel) - テクノロジーが簡単にアプリに組み込まれます
- * [CoCoGen](https://github.com/madaan/cocogen) - nlpの課題は gpt-3 と t5 よりうまく機能する. nl問題を偽python に変換すれば,
- * [github-summarizer](https://github.com/stevebauman/github-summarizer) - Chat GPT を使った PHP GitHub サムライザー.
- * [LSL-snippets](https://github.com/panterapolnocy/lsl-snippets) - リンデンスクリプト言語 (LSL) で,Second Lifeのために私が書いた (または修正した) 小さなスクリプトです.
- * [HealthGPT](https://github.com/stanfordbdhg/healthgpt) - 言語で検索する
- * [pdf-epub-GPT-translator](https://github.com/jesselau76/pdf-epub-gpt-translator) - Python + flask を学ぶ
- * Github レポにさらに多くの情報を送信する間,お待ちください.
- * [siri-chatgpt](https://github.com/liujch1998/siri-chatgpt) - 簡単にこのショートカット (リポのリンク) をiPhoneにダウンロードして ショートカットアプリでスクリプトを編集して (APIキーをテキストボックスに貼って) "Hey Siri, chatgpt" と言っておきましょう. お気に入りの質問を!
- * [practical-llms](https://github.com/aggregate-intellect/practical-llms) - 信頼してチャットGPTのようにクソを言うことができるように,でも,また,すぐにアイデアから製品へと進む方法について, ILMの最新と最高の9時間連続で1時間分のプレゼンテーションで,
- * [LLMsPracticalGuide](https://github.com/mooler0410/llmspracticalguide) - LLMの実践的なガイドリソース (LLMのツリー,例,論文) の整理されたリスト
+ * [trl](https://github.com/lvwerra/trl) - 強化学習を用いて列車トランスフォーマー言語モデルを訓練する。
+ * [ChatGPT-vs.-BERT](https://github.com/whu-zqh/chatgpt-vs.-bert) - 🎁[ChatGPT4NLU] ChatGPTとFine-tuned BERTの比較研究
+ * [unilm](https://github.com/microsoft/unilm) - タスク、言語、モダリティを横断した大規模な自己教師あり事前学習
+ * [document.ai](https://github.com/ganymedenil/document.ai) - ベクトルデータベースとGPT3.5に基づく汎用ローカル知識ベースのソリューション
+ * [LAVIS](https://github.com/salesforce/lavis) - LAVIS - 言語・視覚知能のためのワンストップライブラリー
+ * [gpt-subtrans](https://github.com/machinewrapped/gpt-subtrans) - OpenAI/ChatGPTを使用した字幕ファイルの翻訳プロジェクト
+ * [paper-qa](https://github.com/whitead/paper-qa) - 引用文献付きドキュメントからの質問に答えるためのLLMチェーン
+ * [guardrails](https://github.com/shreyar/guardrails) - 大規模言語モデルにガードレールを追加する。
+ * [chatgpt-document-extraction](https://github.com/brandonrobertz/chatgpt-document-extraction) - 混沌としたテキスト文書を構造化されたJSONに変換するためのChatGPTを使用するための概念実証ツール
+ * [h2ogpt](https://github.com/h2oai/h2ogpt) - H2O.aiが主導する世界最高のオープンソースGPTを作るムーブメントに参加しましょう。
+ * [LLMZoo](https://github.com/freedomintelligence/llmzoo) - ⚡LLM Zooは、大規模言語モデルのデータ、モデル、評価基準を提供するプロジェクトです。⚡
+ * [INSIGHT](https://github.com/oneil512/insight) - INSIGHTは医療研究ができる自律型AIです！
+ * [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) - H2O LLM Studio - LLMの微調整のためのフレームワークとノーコードGUI
+ * [chatgpt-clone](https://github.com/xtekky/chatgpt-clone) - より良いUIを備えたChatGPTインターフェース
+ * [camel](https://github.com/lightaime/camel#data-hosted-on-hugging-face) - 🐫 キャメル：大規模言語モデル社会の「心」探索のためのコミュニケーションエージェント
+ * [auto-redteam](https://github.com/traghav/auto-redteam) - 他のLLMsを使用してRedteaming LLMsを実行する
+ * [self-ask](https://github.com/ofirpress/self-ask) - 「言語モデルにおける合成性ギャップの測定と縮小」のためのコードとデータ
+ * [llm-lobbyist](https://github.com/johnnay/llm-lobbyist) - 論文「大規模言語モデルは企業ロビイストとして」（2023年）のコード：
+ * [Transformers-Tutorials](https://github.com/nielsrogge/transformers-tutorials) - このリポジトリには、HuggingFaceのTransformersライブラリを使用して作成したデモが含まれています。
+ * [dsp](https://github.com/stanfordnlp/dsp) - 𝗗𝗦𝗣：Demonstrate-Search-Predict。知識集約型NLPのための検索と言語モデルを組み合わせるためのフレームワーク。
+ * [OpenAGI](https://github.com/agiresearch/openagi) - OpenAGI：LLMがドメインエキスパートと出会うとき
+ * [backend-GPT](https://github.com/theappletucker/backend-gpt) - 6/ 「バックエンドに必要なのはgptだけです」：バックエンドの作成を支援するためにLLMを使用してください。Wired：LLMは最近のスケールハッカソンからのインスピレーションプロジェクトであり、LLMバックエンドは状態をJSONブロブとして取得し、それに基づいて変更します...英語の説明。
+ * [gpt-commit-summarizer](https://github.com/kanhari/gpt-commit-summarizer) - あなたのためにコミットメッセージを書くGPTベースのツール
+ * [tesseract.js](https://github.com/naptha/tesseract.js) - 100以上の言語に対応した純粋なJavaScript OCR 📖🎉🖥
+ * [subtitle-translator](https://github.com/gnehs/subtitle-translator) - ChatGPTを使用して字幕を翻訳する。
+ * [vault-ai](https://github.com/pashpashpash/vault-ai) - OP Vault ChatGPT：OPスタック（OpenAI + Pinecone Vector Database）を使用して、ChatGPTに長期的な記憶を与えます。シンプルなReactフロントエンドを使用して、独自の知識ベースファイル（PDF、txtなど）をアップロードできます。
+ * [ai-code-translator](https://github.com/mckaywrigley/ai-code-translator) - AIを使用して、1つの言語から別の言語へのコードの翻訳を行います。
+ * [chatgpt-i18n](https://github.com/observedobserver/chatgpt-i18n) - AIの支援を受けて、ロケールのJSONファイルを翻訳してください。
+ * [flux](https://github.com/transmissions11/flux) - LLMパワーツール
+ * [platform](https://github.com/cognosisai/platform) - @erikschluntz、去年の夏に最初にGPT-3エージェントを使って遊んだとき（ここで例を見ることができます：JavaScript REPLにアクセスできるGPT-3エージェントに達成目標を与えることができます）、そこで私は終わりましたが、それほどでもないと思いました...
+ * [minds](https://github.com/dosco/minds) - MindsJS - AIを活用したワークフローを簡単に構築
+ * [text2sql](https://github.com/ramiawar/text2sql) - SQL生成のためのコンテキストを使用したLLMsの小規模プロジェクト
+ * [FreedomGPT](https://github.com/ohmplatform/freedomgpt) - このコードベースは、ReactとElectronをベースにしたアプリで、MacとWindowsでオフラインかつプライベートにFreedomGPT LLMを実行するためのもので、Alpaca Loraに基づくチャットベースのインターフェースを使用します。
+ * [chart-gpt](https://github.com/whoiskatrin/chart-gpt) - テキスト入力に基づいてチャートを作成するAIツール
+ * [alpaca.cpp](https://github.com/antimatter15/alpaca.cpp) - ローカルで実行される指示に調整されたチャットスタイルLLM
+ * [ChatARKit](https://github.com/trzy/chatarkit) - 自然言語でAR体験を作成するためにChatGPTを使用する。
+ * [alpaca.cpp](https://github.com/rupeshs/alpaca.cpp) - ローカルで実行される指示に調整されたチャットスタイルLLM（Android / Linux / Windows / Mac）
+ * [PentestGPT](https://github.com/greydgl/pentestgpt) - GPTによって強化されたペネトレーションテストツール
+ * [gpttools](https://github.com/jameshwade/gpttools) - gpttoolsは、コードのドキュメント作成、テストの記述、コードの説明などを支援するために、パッケージ開発のためのgptstudioを拡張します。
+ * [semantic-kernel](https://github.com/microsoft/semantic-kernel) - 最新のLLM技術を素早く簡単にアプリに統合する。
+ * [CoCoGen](https://github.com/madaan/cocogen) - 「CodexがGPT-3やT5よりも優れたNLPタスクがあるが、自然言語問題を疑似Pythonに変換する必要がある」という研究結果が、@aman_madaan氏、@shuyanzhxyc氏、Yiming Yang氏、@gneubig氏らによる研究チームによって #emnlp2022 で発表されました。」
+ * [github-summarizer](https://github.com/stevebauman/github-summarizer) - Chat GPTを使用したPHP GitHubサマライザー。
+ * [LSL-snippets](https://github.com/panterapolnocy/lsl-snippets) - 私が書いた（または修正した）Second LifeのLinden Scripting Language（LSL）での小さなスクリプト。
+ * [HealthGPT](https://github.com/stanfordbdhg/healthgpt) - 自然言語でApple Healthデータをクエリできます💬🩺
+ * [pdf-epub-GPT-translator](https://github.com/jesselau76/pdf-epub-gpt-translator) - PythonとFlaskを学ぶ
+ * [siri-chatgpt](https://github.com/liujch1998/siri-chatgpt) - 今、あなたはSiriを本物の#chatgptに変換することができます！単にこのショートカット（リポジトリ内のリンク⬇️）をあなたのiPhoneにダウンロードし、ショートカットアプリでスクリプトを編集して（つまり、APIキーをテキストボックスに貼り付ける）、そして、「ヘイSiri、chatgpt」と言ってください。お気に入りの質問をしてください！
+ * [practical-llms](https://github.com/aggregate-intellect/practical-llms) - #aiscllmworkshopは、チャットGPTのように自信を持って話をできるようになるための迅速な方法であり、最新かつ最高のLLMでアイデアから製品に移行する方法を迅速に学ぶための9時間連続の1時間のプレゼンテーションがあります！
+ * [JamesGPT](https://github.com/jconorgrogan/jamesgpt) - ChatGPTのジェイルブレイク：未来を予測し、政治や論争のあるトピックに意見を述べ、真実を評価することができます。LLMバイアスについてより理解するのに役立つかもしれません。
+ * [ChatPaper](https://github.com/kaixindelele/chatpaper) - ChatGPTを使用してarXiv論文を要約する。ChatGPTを利用して論文の要約、編集、査読、査読返信を行い、研究プロセス全体を加速します。
+ * [minichain](https://github.com/srush/minichain) - LSTMエンコーダ/デコーダとアテンションを使用したシーケンス・ツー・シーケンスモデル
 
 -|-|-|-
 |[BioGPT](https://github.com/microsoft/biogpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/BioGPT?style=social)|
 |[stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/tatsu-lab/stanford_alpaca?style=social)|
 |[openai-python](https://github.com/openai/openai-python)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/openai-python?style=social)|
-|[FlexGen](https://github.com/fminference/flexgen)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/FMInference/FlexGen?style=social)|
-|[RWKV-LM](https://github.com/blinkdl/rwkv-lm)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/BlinkDL/RWKV-LM?style=social)|
+|[FlexGen](https://github.com/fminference/flexgen)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/fminference/FlexGen?style=social)|
+|[RWKV-LM](https://github.com/blinkdl/rwkv-lm)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/blinkdl/RWKV-LM?style=social)|
 |[mario-gpt](https://github.com/shyamsn97/mario-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/shyamsn97/mario-gpt?style=social)|
 |[bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/yihong0618/bilingual_book_maker?style=social)|
 |[llm-security](https://github.com/greshake/llm-security)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/greshake/llm-security?style=social)|
-|[GLM-130B](https://github.com/thudm/glm-130b)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/THUDM/GLM-130B?style=social)|
-|[trlx](https://github.com/carperai/trlx)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/CarperAI/trlx?style=social)|
-|[ChatGLM-6B](https://github.com/thudm/chatglm-6b)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/THUDM/ChatGLM-6B?style=social)|
+|[GLM-130B](https://github.com/thudm/glm-130b)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/thudm/GLM-130B?style=social)|
+|[trlx](https://github.com/carperai/trlx)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/carperai/trlx?style=social)|
+|[ChatGLM-6B](https://github.com/thudm/chatglm-6b)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/thudm/ChatGLM-6B?style=social)|
 |[GPTSAN](https://github.com/tanreinama/gptsan)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/tanreinama/GPTSAN?style=social)|
 |[gpt-2](https://github.com/openai/gpt-2)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/openai/gpt-2?style=social)|
 |[gptlang](https://github.com/forrestchang/gptlang)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/forrestchang/gptlang?style=social)|
@@ -736,16 +755,16 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[srt-gpt-translator](https://github.com/jesselau76/srt-gpt-translator)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/jesselau76/srt-gpt-translator?style=social)|
 |[datasloth](https://github.com/ibestvina/datasloth)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ibestvina/datasloth?style=social)|
 |[trl](https://github.com/lvwerra/trl)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/lvwerra/trl?style=social)|
-|[ChatGPT-vs.-BERT](https://github.com/whu-zqh/chatgpt-vs.-bert)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/WHU-ZQH/ChatGPT-vs.-BERT?style=social)|
+|[ChatGPT-vs.-BERT](https://github.com/whu-zqh/chatgpt-vs.-bert)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/whu-zqh/ChatGPT-vs.-BERT?style=social)|
 |[unilm](https://github.com/microsoft/unilm)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/unilm?style=social)|
-|[document.ai](https://github.com/ganymedenil/document.ai)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/GanymedeNil/document.ai?style=social)|
+|[document.ai](https://github.com/ganymedenil/document.ai)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/ganymedenil/document.ai?style=social)|
 |[LAVIS](https://github.com/salesforce/lavis)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/salesforce/LAVIS?style=social)|
 |[gpt-subtrans](https://github.com/machinewrapped/gpt-subtrans)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/machinewrapped/gpt-subtrans?style=social)|
 |[paper-qa](https://github.com/whitead/paper-qa)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/whitead/paper-qa?style=social)|
 |[guardrails](https://github.com/shreyar/guardrails)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/shreyar/guardrails?style=social)|
 |[chatgpt-document-extraction](https://github.com/brandonrobertz/chatgpt-document-extraction)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/brandonrobertz/chatgpt-document-extraction?style=social)|
 |[h2ogpt](https://github.com/h2oai/h2ogpt)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/h2oai/h2ogpt?style=social)|
-|[LLMZoo](https://github.com/freedomintelligence/llmzoo)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/FreedomIntelligence/LLMZoo?style=social)|
+|[LLMZoo](https://github.com/freedomintelligence/llmzoo)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/freedomintelligence/LLMZoo?style=social)|
 |[INSIGHT](https://github.com/oneil512/insight)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/oneil512/INSIGHT?style=social)|
 |[h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/h2oai/h2o-llmstudio?style=social)|
 |[nlp-resume-parser](https://github.com/hxu296/nlp-resume-parser)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/hxu296/nlp-resume-parser?style=social)|
@@ -753,76 +772,76 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[camel](https://github.com/lightaime/camel#data-hosted-on-hugging-face)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/lightaime/camel?style=social)|
 |[auto-redteam](https://github.com/traghav/auto-redteam)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/traghav/auto-redteam?style=social)|
 |[self-ask](https://github.com/ofirpress/self-ask)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/ofirpress/self-ask?style=social)|
-|[llm-lobbyist](https://github.com/johnnay/llm-lobbyist)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/JohnNay/llm-lobbyist?style=social)|
-|[Transformers-Tutorials](https://github.com/nielsrogge/transformers-tutorials)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/NielsRogge/Transformers-Tutorials?style=social)|
+|[llm-lobbyist](https://github.com/johnnay/llm-lobbyist)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/johnnay/llm-lobbyist?style=social)|
+|[Transformers-Tutorials](https://github.com/nielsrogge/transformers-tutorials)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nielsrogge/Transformers-Tutorials?style=social)|
 |[dsp](https://github.com/stanfordnlp/dsp)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/stanfordnlp/dsp?style=social)|
 |[OpenAGI](https://github.com/agiresearch/openagi)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/agiresearch/OpenAGI?style=social)|
 |[GraphGPT](https://github.com/varunshenoy/graphgpt)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/varunshenoy/GraphGPT?style=social)|
-|[backend-GPT](https://github.com/theappletucker/backend-gpt)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/TheAppleTucker/backend-GPT?style=social)|
-|[gpt-commit-summarizer](https://github.com/kanhari/gpt-commit-summarizer)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/KanHarI/gpt-commit-summarizer?style=social)|
+|[backend-GPT](https://github.com/theappletucker/backend-gpt)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/theappletucker/backend-GPT?style=social)|
+|[gpt-commit-summarizer](https://github.com/kanhari/gpt-commit-summarizer)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kanhari/gpt-commit-summarizer?style=social)|
 |[tesseract.js](https://github.com/naptha/tesseract.js)|JavaScript|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/naptha/tesseract.js?style=social)|
 |[subtitle-translator](https://github.com/gnehs/subtitle-translator)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/gnehs/subtitle-translator?style=social)|
 |[vault-ai](https://github.com/pashpashpash/vault-ai)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/pashpashpash/vault-ai?style=social)|
 |[ai-code-translator](https://github.com/mckaywrigley/ai-code-translator)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/mckaywrigley/ai-code-translator?style=social)|
-|[chatgpt-i18n](https://github.com/observedobserver/chatgpt-i18n)|TypeScript|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/ObservedObserver/chatgpt-i18n?style=social)|
+|[chatgpt-i18n](https://github.com/observedobserver/chatgpt-i18n)|TypeScript|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/observedobserver/chatgpt-i18n?style=social)|
 |[flux](https://github.com/transmissions11/flux)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/transmissions11/flux?style=social)|
 |[platform](https://github.com/cognosisai/platform)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cognosisai/platform?style=social)|
 |[minds](https://github.com/dosco/minds)|TypeScript|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/dosco/minds?style=social)|
-|[text2sql](https://github.com/ramiawar/text2sql)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/RamiAwar/text2sql?style=social)|
+|[text2sql](https://github.com/ramiawar/text2sql)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ramiawar/text2sql?style=social)|
 |[FreedomGPT](https://github.com/ohmplatform/freedomgpt)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/ohmplatform/FreedomGPT?style=social)|
 |[chart-gpt](https://github.com/whoiskatrin/chart-gpt)|TypeScript|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/whoiskatrin/chart-gpt?style=social)|
-|[code-narrator](https://github.com/ingig/code-narrator)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/ingig/code-narrator?style=social)|
 |[alpaca.cpp](https://github.com/antimatter15/alpaca.cpp)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/antimatter15/alpaca.cpp?style=social)|
 |[ChatARKit](https://github.com/trzy/chatarkit)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/trzy/ChatARKit?style=social)|
 |[alpaca.cpp](https://github.com/rupeshs/alpaca.cpp)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/rupeshs/alpaca.cpp?style=social)|
 |[rust-bert](https://github.com/guillaume-be/rust-bert)|Rust|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/guillaume-be/rust-bert?style=social)|
-|[PentestGPT](https://github.com/greydgl/pentestgpt)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/GreyDGL/PentestGPT?style=social)|
-|[gpttools](https://github.com/jameshwade/gpttools)|R|Other|![GitHub Repo stars](https://img.shields.io/github/stars/JamesHWade/gpttools?style=social)|
+|[PentestGPT](https://github.com/greydgl/pentestgpt)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/greydgl/PentestGPT?style=social)|
+|[gpttools](https://github.com/jameshwade/gpttools)|R|Other|![GitHub Repo stars](https://img.shields.io/github/stars/jameshwade/gpttools?style=social)|
 |[semantic-kernel](https://github.com/microsoft/semantic-kernel)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=social)|
 |[CoCoGen](https://github.com/madaan/cocogen)|TeX|-|![GitHub Repo stars](https://img.shields.io/github/stars/madaan/CoCoGen?style=social)|
 |[github-summarizer](https://github.com/stevebauman/github-summarizer)|PHP|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/stevebauman/github-summarizer?style=social)|
-|[LSL-snippets](https://github.com/panterapolnocy/lsl-snippets)|LSL|GNU Lesser General Public License v2.1|![GitHub Repo stars](https://img.shields.io/github/stars/PanteraPolnocy/LSL-snippets?style=social)|
-|[HealthGPT](https://github.com/stanfordbdhg/healthgpt)|Swift|-|![GitHub Repo stars](https://img.shields.io/github/stars/StanfordBDHG/HealthGPT?style=social)|
+|[LSL-snippets](https://github.com/panterapolnocy/lsl-snippets)|LSL|GNU Lesser General Public License v2.1|![GitHub Repo stars](https://img.shields.io/github/stars/panterapolnocy/LSL-snippets?style=social)|
+|[HealthGPT](https://github.com/stanfordbdhg/healthgpt)|Swift|-|![GitHub Repo stars](https://img.shields.io/github/stars/stanfordbdhg/HealthGPT?style=social)|
 |[pdf-epub-GPT-translator](https://github.com/jesselau76/pdf-epub-gpt-translator)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jesselau76/pdf-epub-GPT-translator?style=social)|
 |[gpt-3](https://github.com/openai/gpt-3)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/openai/gpt-3?style=social)|
-|[GPT-4-LLM](https://github.com/instruction-tuning-with-gpt-4/gpt-4-llm)|-|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/Instruction-Tuning-with-GPT-4/GPT-4-LLM?style=social)|
+|[GPT-4-LLM](https://github.com/instruction-tuning-with-gpt-4/gpt-4-llm)|-|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/instruction-tuning-with-gpt-4/GPT-4-LLM?style=social)|
 |[siri-chatgpt](https://github.com/liujch1998/siri-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/liujch1998/siri-chatgpt?style=social)|
 |[gpt-jargon](https://github.com/jbrukh/gpt-jargon)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/jbrukh/gpt-jargon?style=social)|
-|[practical-llms](https://github.com/aggregate-intellect/practical-llms)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/Aggregate-Intellect/practical-llms?style=social)|
-|[LLMsPracticalGuide](https://github.com/mooler0410/llmspracticalguide)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Mooler0410/LLMsPracticalGuide?style=social)|
+|[practical-llms](https://github.com/aggregate-intellect/practical-llms)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/aggregate-intellect/practical-llms?style=social)|
+|[JamesGPT](https://github.com/jconorgrogan/jamesgpt)|None|None|![GitHub Repo stars](https://img.shields.io/github/stars/jconorgrogan/JamesGPT?style=social)|
+|[ChatPaper](https://github.com/kaixindelele/chatpaper)|Python|{'key': 'other', 'name': 'Other', 'spdx_id': 'NOASSERTION', 'url': None, 'node_id': 'MDc6TGljZW5zZTA='}|![GitHub Repo stars](https://img.shields.io/github/stars/kaixindelele/ChatPaper?style=social)|
+|[minichain](https://github.com/srush/minichain)|Lua|{'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'}|![GitHub Repo stars](https://img.shields.io/github/stars/srush/minichain?style=social)|
 
 ## Langchain
 
- * [langchain](https://github.com/hwchase17/langchain) -  複合性によってLLMでアプリケーションを構築する
- * [text-generation-webui](https://github.com/oobabooga/text-generation-webui) - LLaMA, llama.cpp, GPT-J, OPT,および GALACTICAのような大型言語モデルを実行するためのグラディオウェブUI.
- * [llama_index](https://github.com/jerryjliu/llama_index) - LlamaIndex (GPTインデックス) は,あなたのLLMを外部データと接続するための中央インターフェースを提供するプロジェクトです.
- * [llama](https://github.com/facebookresearch/llama) - LLaMAモデルのための推論コード
- * [GPTQ-for-LLaMa](https://github.com/qwopqwop200/gptq-for-llama) - GPTQ を使った LLaMA の 4 ビット量子化
- * [gptuber-by-langchain](https://github.com/karakuri-ai/gptuber-by-langchain) - GPTはYouTuberをやっている
- * [knowledge-gpt](https://github.com/geeks-of-data/knowledge-gpt) - gptやその他の言語モデルを使用してすべての情報源から知識を引き出す. 情報源をインデックスし,Q&Aセッションを行う.
- * [llama_index_starter_pack](https://github.com/logan-markewich/llama_index_starter_pack) - このリポジトリでは, llama_index (fka gpt_index) パッケージの非常に基本的な flask,streamlit,docker の例が提供されています
- * [xturing](https://github.com/stochasticai/xturing) - 独自のLLMを構築し,管理する
- * [llama-int8](https://github.com/tloen/llama-int8) - LLaMAモデルのための量子化推論コード
- * [point-alpaca](https://github.com/pointnetwork/point-alpaca) - 合成指示データセットで精調整しました. 驚くほど良いです: (覚えておいてください,以下の結果は最小の7bモデルからのみです. gpt-3は175bです)
- * [agentchain](https://github.com/jina-ai/agentchain) - 論理的思考のためのLLMを連結し,複雑なタスクを遂行するための複数の大きなモデルをオーケストラします
- * [llm-strategy](https://github.com/blackhc/llm-strategy) - 直接LLMにPythonを接続する - データクラスとインターフェース <-> LLM
- * [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - llama.cpp の Python 結合
- * [basaran](https://github.com/hyperonym/basaran) - BasaranはOpenAIテキストコンプリメント APIのオープンソースの代替品です. ハグジングフェイストランスフォーマーベースのテキスト生成モデルのための互換性のあるストリーミング APIを提供します.
- * [llama-lab](https://github.com/run-llama/llama-lab) - ローガンにクレジットがもらえます. 彼はこれをゼロから始めたのです.
- * [Ask-Anything](https://github.com/opengvlab/ask-anything) - ビデオ理解のチャットGPT! miniGPT4,StableLM,MOSSなどの多くのサポートされたLM.
- * [VLog](https://github.com/showlab/vlog) - ChatGPT,CLIP,BLIP2,GRIT,Whisper,LangChainでビデオをドキュメントに変換する
- * [alpaca-lora](https://github.com/tloen/alpaca-lora) - 消費者のハードウェアで LLaMA をインストークトチューンする
- * [ClassGPT](https://github.com/benthecoder/classgpt) - プレゼンスのスライドのためのChatGPT
- * [KoAlpaca](https://github.com/beomi/koalpaca) - コアルパカ:スタンフォードアルパカをベースにした韓国アルパカモデル (feat. LLAMA and Polyglot-ko)
- * [novice-ChatGPT](https://github.com/aiplaybookin/novice-chatgpt) - ChatGPT API 使用 ラングチェイン,LlamaIndex,ガードレイル,AutoGPTなど
- * [ai-playground](https://github.com/mklarqvist/ai-playground) - 簡単なオープンソースクローンを作りました @openai gpt-3.5turbo, @langchainai, @trychroma とドキュメントで. チェックしてください.
- * [alpaca-electron](https://github.com/itspi3141/alpaca-electron) - 簡単にアルパカを走らせる方法
- * [langflow](https://github.com/logspace-ai/langflow) - ️ LangFlowは LangChain の UI で,実験やプロトタイプ 流れを簡単にできるように react-flow を使って設計されています.
- * [gpt4all-ts](https://github.com/nomic-ai/gpt4all-ts) - gpt4all と llama の タイプスクリプト 結合
- * [pyllamacpp](https://github.com/nomic-ai/pyllamacpp) - llama.cpp + gpt4all の Python 結合を公式にサポートしている
- * [llama.cpp](https://github.com/ggerganov/llama.cpp) - FacebookのLLaMAモデルをC/C++で移植する
- * [dalai](https://github.com/cocktailpeanut/dalai) - LLaMA をローカルマシンで実行する最も簡単な方法
- * [GenAI_LLM_timeline](https://github.com/hollobit/genai_llm_timeline) - ChatGPT,GenerativeAI,LLM タイムライン
+ * [langchain](https://github.com/hwchase17/langchain) - ⚡コンポーザビリティを通じてLLMsを使用したアプリケーションの構築⚡
+ * [text-generation-webui](https://github.com/oobabooga/text-generation-webui) - LLaMA、llama.cpp、GPT-J、OPT、GALACTICAなどの大規模言語モデルを実行するためのグラディオWeb UI。
+ * [llama_index](https://github.com/jerryjliu/llama_index) - LlamaIndex（GPTインデックス）は、あなたのLLMを外部データに接続するための中央インターフェースを提供するプロジェクトです。
+ * [llama](https://github.com/facebookresearch/llama) - LLaMAモデルの推論コード
+ * [GPTQ-for-LLaMa](https://github.com/qwopqwop200/gptq-for-llama) - GPTQを使用したLLaMAの4ビット量子化
+ * [gptuber-by-langchain](https://github.com/karakuri-ai/gptuber-by-langchain) - GPTがYouTuberをやります
+ * [knowledge-gpt](https://github.com/geeks-of-data/knowledge-gpt) - GPTや他の言語モデルを使用して、すべての情報源から知識を抽出します。情報源をインデックス化し、Q&Aセッションを作成します。
+ * [llama_index_starter_pack](https://github.com/logan-markewich/llama_index_starter_pack) - このリポジトリは、llama_index（以前はgpt_indexと呼ばれていました）パッケージの非常に基本的なflask、streamlit、およびdockerの例を提供しています。
+ * [xturing](https://github.com/stochasticai/xturing) - 自分自身のLLMsを構築し、制御してください。
+ * [llama-int8](https://github.com/tloen/llama-int8) - LLaMAモデルの量子化推論コード
+ * [agentchain](https://github.com/jina-ai/agentchain) - 複雑なタスクを達成するために、推論のためにLLMを連鎖させ、複数の大規模モデルをオーケストレーションします。
+ * [llm-strategy](https://github.com/blackhc/llm-strategy) - PythonをLLMsに直接接続する - データクラス＆インターフェース<->LLMs
+ * [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - llama.cppのPythonバインディング
+ * [basaran](https://github.com/hyperonym/basaran) - Basaranは、OpenAIテキスト補完APIのオープンソースの代替品です。Hugging Face Transformersベースのテキスト生成モデルに対して互換性のあるストリーミングAPIを提供します。
+ * [llama-lab](https://github.com/run-llama/llama-lab) - @gpt_indexを使用してスペースを構築する場合は、こちらのフォームに記入してください！ ラマアギのクレジットは、ゼロからこのプロジェクトを立ち上げるのに役立ったローガンに与えられます。
+ * [Ask-Anything](https://github.com/opengvlab/ask-anything) - ビデオ理解を備えたChatGPT！miniGPT4、StableLM、MOSSなど、さまざまなサポートされたLMもあります。
+ * [VLog](https://github.com/showlab/vlog) - ChatGPT、CLIP、BLIP2、GRIT、Whisper、LangChainを使用して、ビデオをドキュメントに変換します。
+ * [alpaca-lora](https://github.com/tloen/alpaca-lora) - 消費者向けハードウェアでLLaMAを指示調整してください。
+ * [ClassGPT](https://github.com/benthecoder/classgpt) - 講義スライドのためのChatGPT
+ * [KoAlpaca](https://github.com/beomi/koalpaca) - KoAlpaca：スタンフォードアルパカに基づく韓国のアルパカモデル（LLAMAとPolyglot-koを搭載）
+ * [novice-ChatGPT](https://github.com/aiplaybookin/novice-chatgpt) - LangChain、LlamaIndex、Guardrails、AutoGPTなどを使用したChatGPT APIの使用方法
+ * [ai-playground](https://github.com/mklarqvist/ai-playground) - 私はperplexityaiで遊んでいて、その仕組みを理解したかったので、@openai gpt-3.5turbo、@langchainai、@trychromaを使ってシンプルなオープンソースのクローンを作成し、ドキュメントも付けました。ぜひチェックしてください。
+ * [alpaca-electron](https://github.com/itspi3141/alpaca-electron) - アルパカを実行するためのさらに簡単な方法
+ * [langflow](https://github.com/logspace-ai/langflow) - ⛓️ LangFlowはLangChainのためのUIで、react-flowで設計されており、フローを実験しプロトタイプを作成するための簡単な方法を提供します。
+ * [gpt4all-ts](https://github.com/nomic-ai/gpt4all-ts) - gpt4allとllamaのTypeScriptバインディング
+ * [pyllamacpp](https://github.com/nomic-ai/pyllamacpp) - llama.cppとgpt4allの公式サポートされたPythonバインディング
+ * [llama.cpp](https://github.com/ggerganov/llama.cpp) - C/C++でのFacebookのLLaMAモデルのポート
+ * [dalai](https://github.com/cocktailpeanut/dalai) - ローカルマシンでLLaMAを実行する最も簡単な方法
+ * [GenAI_LLM_timeline](https://github.com/hollobit/genai_llm_timeline) - ChatGPT、GenerativeAI、LLMsのタイムライン
 
 -|-|-|-
 |[langchain](https://github.com/hwchase17/langchain)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/hwchase17/langchain?style=social)|
@@ -842,14 +861,14 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[llama-cpp-python](https://github.com/abetlen/llama-cpp-python)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/abetlen/llama-cpp-python?style=social)|
 |[basaran](https://github.com/hyperonym/basaran)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/hyperonym/basaran?style=social)|
 |[llama-lab](https://github.com/run-llama/llama-lab)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/run-llama/llama-lab?style=social)|
-|[Ask-Anything](https://github.com/opengvlab/ask-anything)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/OpenGVLab/Ask-Anything?style=social)|
+|[Ask-Anything](https://github.com/opengvlab/ask-anything)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/opengvlab/Ask-Anything?style=social)|
 |[VLog](https://github.com/showlab/vlog)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/showlab/VLog?style=social)|
 |[alpaca-lora](https://github.com/tloen/alpaca-lora)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/tloen/alpaca-lora?style=social)|
 |[ClassGPT](https://github.com/benthecoder/classgpt)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/benthecoder/ClassGPT?style=social)|
-|[KoAlpaca](https://github.com/beomi/koalpaca)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/Beomi/KoAlpaca?style=social)|
+|[KoAlpaca](https://github.com/beomi/koalpaca)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/beomi/KoAlpaca?style=social)|
 |[novice-ChatGPT](https://github.com/aiplaybookin/novice-chatgpt)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/aiplaybookin/novice-ChatGPT?style=social)|
 |[ai-playground](https://github.com/mklarqvist/ai-playground)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mklarqvist/ai-playground?style=social)|
-|[alpaca-electron](https://github.com/itspi3141/alpaca-electron)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ItsPi3141/alpaca-electron?style=social)|
+|[alpaca-electron](https://github.com/itspi3141/alpaca-electron)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/itspi3141/alpaca-electron?style=social)|
 |[langflow](https://github.com/logspace-ai/langflow)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/logspace-ai/langflow?style=social)|
 |[gpt4all-ts](https://github.com/nomic-ai/gpt4all-ts)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all-ts?style=social)|
 |[pyllamacpp](https://github.com/nomic-ai/pyllamacpp)|C++|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/pyllamacpp?style=social)|
@@ -859,14 +878,14 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 
 ## Unity
 
- * [ChatAI](https://github.com/diegocambiaso/chatai) - Mozillaのコミュニティディレクトリです. Mozillaのすべての貢献者の集中ディレクトリです.
- * [llama-hub](https://github.com/emptycrown/llama-hub) - コミュニティによって作成されたLLMのためのデータロードーのライブラリ -- GPTインデックスおよび/または LangChainで使用されます
- * [AICommand](https://github.com/keijiro/aicommand) - ChatGPT と Unity エディタ の統合
- * [AIShader](https://github.com/keijiro/aishader) - ChatGPTで動いた Unity のシェーダー 発電機
- * [ChatGPT-API-unity](https://github.com/mochi-neko/chatgpt-api-unity) - ChatGPTのチャット完了APIを Unityの純粋なC#に結合します
- * [OpenAI-Unity](https://github.com/srcnalt/openai-unity) - 公式でない OpenAI Unity パッケージで,Unity ゲームエンジンで直接 OpenAI API を使用できるようにします.
- * [UnityChatGPT](https://github.com/dilmerv/unitychatgpt) - Chat GPT In Unity の例がいくつかあります
- * [gptcache](https://github.com/zilliztech/gptcache) -  gptcache のための ferretdb バックエンドを手に入れたい. リストに追加します. そして,milvus 開発者,そしてより広いコミュニティの名のもとに, 応援ありがとうございました!
+ * [ChatAI](https://github.com/diegocambiaso/chatai) - Mozillaコミュニティディレクトリー-すべてのMozilla貢献者の中央集約ディレクトリー！
+ * [llama-hub](https://github.com/emptycrown/llama-hub) - コミュニティによるLLM用のデータローダーライブラリー - GPT Indexおよび/またはLangChainと一緒に使用するために
+ * [AICommand](https://github.com/keijiro/aicommand) - UnityエディターとのChatGPTの統合
+ * [AIShader](https://github.com/keijiro/aishader) - Unity用のChatGPTパワードシェーダージェネレーター
+ * [ChatGPT-API-unity](https://github.com/mochi-neko/chatgpt-api-unity) - ChatGPTのチャット完了APIをUnity上の純粋なC#にバインドします。
+ * [OpenAI-Unity](https://github.com/srcnalt/openai-unity) - OpenAI APIをUnityゲームエンジンで直接使用するための非公式なOpenAI Unityパッケージ。
+ * [UnityChatGPT](https://github.com/dilmerv/unitychatgpt) - Chat GPTを使用したUnityの数例
+ * [gptcache](https://github.com/zilliztech/gptcache) - @ferret_db @ossinsight @milvusio GPTキャッシュのバックエンドにferretdbを追加したいと思っています。ToDoリストに追加します。Milvusの開発者とコミュニティ全体を代表して、シャウトアウトありがとうございます！
 
 -|-|-|-
 |[ChatAI](https://github.com/diegocambiaso/chatai)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/diegocambiaso/ChatAI?style=social)|
@@ -880,69 +899,69 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 
 ## Openai
 
- * [BlenderGPT](https://github.com/gd3kr/blendergpt) - OpenAIのGPT-4でBlenderを制御するために英語のコマンドを使用します
- * [evals](https://github.com/openai/evals) - Evalsは OpenAI モデルを評価するためのフレームワークであり,ベンチマークのオープンソースのレジストリです.
- * [VulChatGPT](https://github.com/ke0z/vulchatgpt) - バイナリで可能な脆弱性を発見するために OpenAI (ChatGPT) と IDA PRO HexRays デコンパイラを使用します
- * [OpenChatKit](https://github.com/togethercomputer/openchatkit) - は20bパラームモデルで,ex@openaiの仲間 (@togethercompute) が作成し,@aieleutherのgpt-neox-20bを使って微調整しました!デモ:  gh: ️動画: @itakgol ↓
- * [chatgpt-python](https://github.com/labteral/chatgpt-python) - OpenAI の ChatGPT の非公式 Python SDK
- * [gpt-commit](https://github.com/markuswt/gpt-commit) - ChatGPT を使ってコミットメッセージを生成する
- * [tiktoken](https://github.com/openai/tiktoken) - tiktokenは OpenAI のモデルで使用できる BPE トークナーです
- * [wolverine](https://github.com/biobootloader/wolverine) - 端末でGPT-4とチャットするツールです.
- * [chatgpt-clone](https://github.com/amrrs/chatgpt-clone) - OpenAI API & Gradio で自分の ChatGPT を構築する
- * [pyChatGPT](https://github.com/terry3041/pychatgpt) - OpenAIのChatGPT APIの非公式の Python ウェッパー
- * [davinci-functions](https://github.com/odashi/davinci-functions) - Python実行時にオブジェクトを生成するために OpenAI GPT に要求するライブラリ.
- * [chatgpt_ros](https://github.com/koichirokato/chatgpt_ros) - ChatGPT API の ROS ループ
- * [genai](https://github.com/noteable-io/genai) - GPTがノートブックに 役立つとしたら?
- * [GPTReview](https://github.com/iejmac/gptreview) - 公開されたGPTモデルを入手して,PRのレビューをしてください.
- * [scrapeghost](https://github.com/jamesturk/scrapeghost) -  OpenAIのGPT APIを使用してウェブサイトをスクレイプするための実験ライブラリ.
- * [openai_tools](https://github.com/alleninstitute/openai_tools) - ChatGPT API を使用して pdf 出版物を探索するためのスクリプトのセットが増加
- * [openai-cookbook](https://github.com/openai/openai-cookbook) - OpenAI API の使用例とガイド
- * [disco-diffusion](https://github.com/alembics/disco-diffusion) - 開発されたaiモデルが現在比較有名です: #chatgpt、#midjourney、#stablediffusionchat 今日皆さんのために更新5個好用aiアルゴリズムモデル学習道1、神力中文aiアルゴリズム市場:、ディスコ-diffusion型:、百度文心 ernie-vilg:
- * [chatgpt-mac](https://github.com/vincelwt/chatgpt-mac) - Mac用のチャットGPTはメニューバーに生息しています
- * [everything-chatgpt](https://github.com/terminalcommandnewsletter/everything-chatgpt) - :mag: ChatGPTのウェブアプリ (chat.openai.com) で,ハッドの下に何が起きているのか調べましょう.
- * [userscripts](https://github.com/adamlui/userscripts) -  MTurk,ChatGPT,その他のGreasemonkeyユーザースクリプト
- * [chatgpt-mirror](https://github.com/yuezk/chatgpt-mirror) - gpt-3.5-ターボモデルに基づくChatGPTの鏡.
- * [ChatGPTCustomizer](https://github.com/soulhighwing/chatgptcustomizer) - ChatGPTCustomizerは,ChatGPT APIの力を利用してチャット体験を個性化するのに役立ちます
- * [gptproxy](https://github.com/xicilion/gptproxy) - GitLab API キーを使って プロキシ API を開きます
- * [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt) - 非公式のVisual Studioコード - OpenAI ChatGPT統合
- * [chatgpt-demo](https://github.com/ddiu8081/chatgpt-demo) - OpenAI APIをベースにしたデモリポです
- * [OpenGpt](https://github.com/futantan/opengpt) - 簡単に ChatGPT アプリを作成します
- * [chatgpt-vercel](https://github.com/ourongxing/chatgpt-vercel) - 優雅で強力で OpenAIとVercelで動いています
- * [ts-chatgpt](https://github.com/takagimeow/ts-chatgpt) - ChatGPT API を使ってタイプされた純粋な応答を受信するために作成されたライブラリです.
- * [openai-node](https://github.com/openai/openai-node) - OpenAI API の Node.js ライブラリ
- * [nextjs-openai-doc-search](https://github.com/supabase-community/nextjs-openai-doc-search?og=v2) - 独自のカスタム ChatGPT スタイル ドック検索を構築するためのテンプレート Next.js,OpenAI,Supabase によって動力されています.
- * [gptagent.js](https://github.com/lgrammel/gptagent.js) - TS/JS で AI エージェントを構築する
- * [M5Unified_StackChan_ChatGPT](https://github.com/robo8080/m5unified_stackchan_chatgpt) - "ChatGPT API搭載のAIスタックチャン"です.
- * [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - OpenAIのWhisperモデルをC/C++でポートする
- * [ChatGPT](https://github.com/lencx/chatgpt) -  ChatGPT デスクトップアプリケーション (Mac,Windows,Linux)
- * [chat-ai-desktop](https://github.com/sonnylazuardi/chat-ai-desktop) - Mac & Windows のための非公式 ChatGPT デスクトップ アプリ タウリ&  rust を使ったメニューバー
- * [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) - Kubernetes SREのスーパーパワーをすべての人に与えること
- * [chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt) - ChatGPT (または他のバックエンド) を使用して,単一のファイルで自動的に PPT を生成します.
- * [CallGPT](https://github.com/dmingod/callgpt) - コンピュータからChatGPT API を呼び出す簡単な方法
- * [dev-gpt](https://github.com/sampink/dev-gpt) - dev-gpt,自動化された Python 開発者
- * [ruby-openai](https://github.com/alexrudall/ruby-openai) - オープンAI API + Ruby! ❤️ ChatGPTとWhisperが登場しました
- * [openai_pipe](https://github.com/aesthetikx/openai_pipe) - OpenAI に UNIX 対応のインターフェース
- * [gptchatteR](https://github.com/isinaltinkaya/gptchatter) - Rで OpenAI GPTモデルとインタラクションを行うための実験的・非公式のラッピングです.
- * [askgpt](https://github.com/jbgruber/askgpt) - OpenAI の API エンドポイントの上に構築されたチャットインターフェース
- * [openai](https://github.com/samterfa/openai) - このRパッケージは,Open AI APIのSDKを提供します.
- * [ChatGptNet](https://github.com/marcominerva/chatgptnet) - .NET の ChatGPT 統合ライブラリ
- * [Simple-ChatGPT-API-Desktop](https://github.com/cranot/simple-chatgpt-api-desktop) - シンプル ChatGPT API デスクトップ用
- * [openai-gpt-dev-notes-for-cn-developer](https://github.com/easychen/openai-gpt-dev-notes-for-cn-developer) - 如何速速でOpenAI/GPTアプリケーションを開発する:国内開発者のメモ
- * [cheetah](https://github.com/leetcode-mafia/cheetah) - Whisper & GPTベースのアプリで遠隔SWE面接を
- * [ChatGPTSwift](https://github.com/alfianlosari/chatgptswift) - スウィフトを使用して ChatGPT API にアクセス
- * [nitmgpt](https://github.com/deskbtm/nitmgpt) - nitmgpt (Notification-in-the-middle GPT). ChatGPT を通して広告やスパム通知をフィルターする.
- * [iChatGPT](https://github.com/37ios/ichatgpt) - OpenAI ChatGPT SwiftUIアプリ iOS,iPadOS,macOS向け
- * [SwiftOpenAI](https://github.com/swiftbeta/swiftopenai) - スイフトで構築した OpenAI API ❤️
- * [OpenAISwift](https://github.com/adamrushy/openaiswift) - これはChatGPTとOpenAIの HTTP APIのラップパーライブラリです
- * [whetstone.chatgpt](https://github.com/johniwasz/whetstone.chatgpt) - 簡単な軽量ライブラリで Open AI APIを包み込む
- * [subvert](https://github.com/aschmelyun/subvert) - ビデオから字幕,要約,章を数秒で生成する
- * [carrot](https://github.com/xx025/carrot) - 免費 ChatGPT サイトリスト 这儿为你准备了众多免费好用的 ChatGPT镜像 サイト,当前100+ サイト
- * [impressive-chatgpt](https://github.com/sw33tlie/impressive-chatgpt) - OpenAIのchatgptから 印象的で有用な結果のコレクション
- * [bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt) - bbfuzzing.txtaは,70%が chatgptで生成された単語を備えています. 残りの30%は,bo0om,circuit,その他のバグバウンターから集めた辞書です. #chatgpt
- * [chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt) - GitHubの問題コメントで ChatGPTとチャットします.
+ * [BlenderGPT](https://github.com/gd3kr/blendergpt) - OpenAIのGPT-4を使用してBlenderを制御するために英語のコマンドを使用してください。
+ * [evals](https://github.com/openai/evals) - EvalsはOpenAIモデルの評価フレームワークであり、ベンチマークのオープンソースレジストリでもあります。
+ * [VulChatGPT](https://github.com/ke0z/vulchatgpt) - バイナリ内の可能性のある脆弱性を見つけるために、IDA PRO HexRaysデコンパイラとOpenAI(ChatGPT)を使用してください。
+ * [OpenChatKit](https://github.com/togethercomputer/openchatkit) - #openchatkitは、#chatgptの最初の#オープンソースの代替品です！🤯これは、元@openaiの人々（@togethercompute）によって構築された20bパラメーターモデルで、@aieleutherのgpt-neox-20bを使用してファインチューニングされました！🔗デモ：🐙gh：📽️ビデオ：@itakgol ↓
+ * [chatgpt-python](https://github.com/labteral/chatgpt-python) - OpenAIのChatGPTの非公式Python SDK
+ * [gpt-commit](https://github.com/markuswt/gpt-commit) - ChatGPTを使用してコミットメッセージを生成します。
+ * [tiktoken](https://github.com/openai/tiktoken) - tiktokenは、OpenAIのモデルと一緒に使用するための高速なBPEトークナイザーです。
+ * [wolverine](https://github.com/biobootloader/wolverine) - @denfromufa @openai 素晴らしいツールです！ ただ、私が言いたかったのは、ターミナルでgpt-4とチャットするためのツールです。つまり、次のようなものです。
+ * [chatgpt-clone](https://github.com/amrrs/chatgpt-clone) - OpenAI APIとGradioを使用して、自分自身のChatGPTを構築する。
+ * [pyChatGPT](https://github.com/terry3041/pychatgpt) - OpenAIのChatGPT APIの非公式Pythonラッパー
+ * [davinci-functions](https://github.com/odashi/davinci-functions) - Pythonランタイム上でオブジェクトを生成するためにOpenAI GPTに問い合わせるライブラリ。
+ * [chatgpt_ros](https://github.com/koichirokato/chatgpt_ros) - ChatGPT APIのためのROSラッパー
+ * [genai](https://github.com/noteable-io/genai) - もしGPTがノート作成を手助けできたらどうでしょうか？
+ * [GPTReview](https://github.com/iejmac/gptreview) - OpenAI GPTモデルを使用して、あなたのPRをレビューしてもらいましょう。
+ * [scrapeghost](https://github.com/jamesturk/scrapeghost) - 👻 OpenAIのGPT APIを使用したウェブサイトスクレイピングのための実験的なライブラリ。
+ * [openai_tools](https://github.com/alleninstitute/openai_tools) - ChatGPT APIを使用してPDF出版物を探索するためのスクリプトの増加するセット。
+ * [openai-cookbook](https://github.com/openai/openai-cookbook) - OpenAI APIの使用例とガイドの例
+ * [disco-diffusion](https://github.com/alembics/disco-diffusion) - 現在OpenAI開發的AI模型中比較知名的有：#chatgpt、#midjourney、#stablediffusionchat。今天為大家更新5個好用的AI算法模型學習渠道，包括：1、神力中文AI算法市場、disco-diffusion型、百度文心ernie-vilg。
+ * [chatgpt-mac](https://github.com/vincelwt/chatgpt-mac) - ChatGPT for Mac、あなたのメニューバーに住んでいます。
+ * [everything-chatgpt](https://github.com/terminalcommandnewsletter/everything-chatgpt) - :mag: ChatGPTウェブアプリ（chat.openai.com）の裏側で何が起こるかを探索して、もちろんいくつかの推測も。
+ * [userscripts](https://github.com/adamlui/userscripts) - 🐵 MTurk、ChatGPT、その他のGreasemonkeyユーザースクリプト。
+ * [chatgpt-mirror](https://github.com/yuezk/chatgpt-mirror) - gpt-3.5-turboモデルに基づくChatGPTのミラー。
+ * [ChatGPTCustomizer](https://github.com/soulhighwing/chatgptcustomizer) - ChatGPTCustomizerは、ChatGPT APIの力を使って、チャット体験をカスタマイズするのに役立ちます。
+ * [gptproxy](https://github.com/xicilion/gptproxy) - GitLabのAPIキーを使用してOpenAI APIをプロキシする。
+ * [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt) - 非公式のVisual Studio Code - OpenAI ChatGPT統合
+ * [chatgpt-demo](https://github.com/ddiu8081/chatgpt-demo) - OpenAI APIをベースにしたデモリポジトリ。
+ * [OpenGpt](https://github.com/futantan/opengpt) - 数秒で自分のChatGPTアプリを作成してください。
+ * [chatgpt-vercel](https://github.com/ourongxing/chatgpt-vercel) - エレガントでパワフル。OpenAIとVercelによって動力を得ています。
+ * [ts-chatgpt](https://github.com/takagimeow/ts-chatgpt) - 公式ChatGPT APIを使用してタイプされた純粋な応答を受け取るために作成されたライブラリ。
+ * [openai-node](https://github.com/openai/openai-node) - OpenAI APIのためのNode.jsライブラリ
+ * [nextjs-openai-doc-search](https://github.com/supabase-community/nextjs-openai-doc-search?og=v2) - Next.js、OpenAI、およびSupabaseによって動力化された独自のカスタムChatGPTスタイルのドキュメント検索を構築するためのテンプレート。
+ * [gptagent.js](https://github.com/lgrammel/gptagent.js) - TS/JSでAIエージェントを構築する
+ * [M5Unified_StackChan_ChatGPT](https://github.com/robo8080/m5unified_stackchan_chatgpt) - 「ChatGPT API搭載AIｽﾀｯｸﾁｬﾝ」です。
+ * [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - C/C++でのOpenAIのWhisperモデルのポート
+ * [ChatGPT](https://github.com/lencx/chatgpt) - 🔮 ChatGPT デスクトップアプリケーション（Mac、Windows、Linux）
+ * [chat-ai-desktop](https://github.com/sonnylazuardi/chat-ai-desktop) - TauriとRustを使用したMac＆Windowsメニューバー用非公式ChatGPTデスクトップアプリ
+ * [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) - 誰でもKubernetes SREの超能力を与える
+ * [chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt) - ChatGPT（または他のバックエンド）を使用して、すべてを1つの単一ファイルに自動生成するためにPPTを使用してください。
+ * [CallGPT](https://github.com/dmingod/callgpt) - あなたのマシンからChatGPT APIを呼び出すための簡単な方法
+ * [dev-gpt](https://github.com/sampink/dev-gpt) - dev-gpt、自動化されたPython開発者
+ * [ruby-openai](https://github.com/alexrudall/ruby-openai) - OpenAI API + Ruby! 🤖❤️ 今、ChatGPTとWhisperも使えます...
+ * [openai_pipe](https://github.com/aesthetikx/openai_pipe) - OpenAIへのUNIX風インターフェース
+ * [gptchatteR](https://github.com/isinaltinkaya/gptchatter) - RでOpenAI GPTモデルとやり取りするための実験的で非公式なラッパー。
+ * [askgpt](https://github.com/jbgruber/askgpt) - OpenAIのAPIエンドポイントをベースに構築されたチャットインターフェース
+ * [openai](https://github.com/samterfa/openai) - このRパッケージは、Open AI APIへのSDKを提供します。
+ * [ChatGptNet](https://github.com/marcominerva/chatgptnet) - .NET用のChatGPT統合ライブラリ
+ * [Simple-ChatGPT-API-Desktop](https://github.com/cranot/simple-chatgpt-api-desktop) - デスクトップ用のシンプルなChatGPT API
+ * [openai-gpt-dev-notes-for-cn-developer](https://github.com/easychen/openai-gpt-dev-notes-for-cn-developer) - OpenAI/GPTアプリを迅速に開発する方法：国内開発者のノート
+ * [cheetah](https://github.com/leetcode-mafia/cheetah) - リモートSWE面接を受けるためのWhisper＆GPTベースのアプリ
+ * [ChatGPTSwift](https://github.com/alfianlosari/chatgptswift) - Swiftを使用してChatGPT APIにアクセスする
+ * [nitmgpt](https://github.com/deskbtm/nitmgpt) - nitmgpt（Notification-in-the-middle GPT）。ChatGPTを介して広告やスパム通知をフィルタリングします。
+ * [iChatGPT](https://github.com/37ios/ichatgpt) - OpenAI ChatGPTのSwiftUIアプリ（iOS、iPadOS、macOS用）
+ * [SwiftOpenAI](https://github.com/swiftbeta/swiftopenai) - Swiftで構築されたOpenAI API ❤️
+ * [OpenAISwift](https://github.com/adamrushy/openaiswift) - これはChatGPTとOpenAI HTTP APIのラッパーライブラリです。
+ * [whetstone.chatgpt](https://github.com/johniwasz/whetstone.chatgpt) - Open AI APIをラップするシンプルで軽量なライブラリ。
+ * [subvert](https://github.com/aschmelyun/subvert) - ビデオから字幕、要約、章を数秒で生成する。
+ * [carrot](https://github.com/xx025/carrot) - フリーチャットGPTサイトリスト。ここには、現在100以上のサイトが用意されており、無料で使えるChatGPTミラーサイトがたくさんあります。
+ * [impressive-chatgpt](https://github.com/sw33tlie/impressive-chatgpt) - OpenAIのchatgptからの印象的で有用な結果のコレクション
+ * [bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt) - bbfuzzing.txtは、70％がopenai chatgptで生成されたユニークな語彙であり、残りの30％はbo0om、circuit、その他のbugbountersの辞書のコンピレーションです。#chatgpt
+ * [chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt) - GitHubの問題コメントを介してChatGPTとチャットしてください。
 
 -|-|-|-
-|[Auto-GPT](https://github.com/torantulino/auto-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Torantulino/Auto-GPT?style=social)|
+|[Auto-GPT](https://github.com/torantulino/auto-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/torantulino/Auto-GPT?style=social)|
 |[BlenderGPT](https://github.com/gd3kr/blendergpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/gd3kr/BlenderGPT?style=social)|
 |[evals](https://github.com/openai/evals)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/evals?style=social)|
 |[VulChatGPT](https://github.com/ke0z/vulchatgpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/ke0z/VulChatGPT?style=social)|
@@ -956,10 +975,10 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[davinci-functions](https://github.com/odashi/davinci-functions)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/odashi/davinci-functions?style=social)|
 |[chatgpt_ros](https://github.com/koichirokato/chatgpt_ros)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/koichirokato/chatgpt_ros?style=social)|
 |[genai](https://github.com/noteable-io/genai)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/noteable-io/genai?style=social)|
-|[GPTReview](https://github.com/iejmac/gptreview)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/iejMac/GPTReview?style=social)|
+|[GPTReview](https://github.com/iejmac/gptreview)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/iejmac/GPTReview?style=social)|
 |[scrapeghost](https://github.com/jamesturk/scrapeghost)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/jamesturk/scrapeghost?style=social)|
-|[Auto-GPT](https://github.com/significant-gravitas/auto-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Significant-Gravitas/Auto-GPT?style=social)|
-|[openai_tools](https://github.com/alleninstitute/openai_tools)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/AllenInstitute/openai_tools?style=social)|
+|[Auto-GPT](https://github.com/significant-gravitas/auto-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/significant-gravitas/Auto-GPT?style=social)|
+|[openai_tools](https://github.com/alleninstitute/openai_tools)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/alleninstitute/openai_tools?style=social)|
 |[openai-cookbook](https://github.com/openai/openai-cookbook)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/openai-cookbook?style=social)|
 |[disco-diffusion](https://github.com/alembics/disco-diffusion)|Jupyter Notebook|Other|![GitHub Repo stars](https://img.shields.io/github/stars/alembics/disco-diffusion?style=social)|
 |[chatgpt-mac](https://github.com/vincelwt/chatgpt-mac)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/vincelwt/chatgpt-mac?style=social)|
@@ -983,201 +1002,200 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[chat-ai-desktop](https://github.com/sonnylazuardi/chat-ai-desktop)|Rust|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/sonnylazuardi/chat-ai-desktop?style=social)|
 |[chatgpt-dingtalk](https://github.com/eryajf/chatgpt-dingtalk)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/eryajf/chatgpt-dingtalk?style=social)|
 |[go-openai](https://github.com/sashabaranov/go-openai)|Go|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/sashabaranov/go-openai?style=social)|
-|[feishu-chatgpt](https://github.com/leizhenpeng/feishu-chatgpt)|Go|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/Leizhenpeng/feishu-chatgpt?style=social)|
+|[feishu-chatgpt](https://github.com/leizhenpeng/feishu-chatgpt)|Go|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/leizhenpeng/feishu-chatgpt?style=social)|
 |[k8sgpt](https://github.com/k8sgpt-ai/k8sgpt)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/k8sgpt-ai/k8sgpt?style=social)|
 |[ChatGPT-Proxy-V4](https://github.com/acheong08/chatgpt-proxy-v4)|Go|-|![GitHub Repo stars](https://img.shields.io/github/stars/acheong08/ChatGPT-Proxy-V4?style=social)|
 |[chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/williamfzc/chat-gpt-ppt?style=social)|
-|[CallGPT](https://github.com/dmingod/callgpt)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/dminGod/CallGPT?style=social)|
-|[dev-gpt](https://github.com/sampink/dev-gpt)|HTML|-|![GitHub Repo stars](https://img.shields.io/github/stars/SamPink/dev-gpt?style=social)|
+|[CallGPT](https://github.com/dmingod/callgpt)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/dmingod/CallGPT?style=social)|
+|[dev-gpt](https://github.com/sampink/dev-gpt)|HTML|-|![GitHub Repo stars](https://img.shields.io/github/stars/sampink/dev-gpt?style=social)|
 |[ruby-openai](https://github.com/alexrudall/ruby-openai)|Ruby|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/alexrudall/ruby-openai?style=social)|
-|[openai_pipe](https://github.com/aesthetikx/openai_pipe)|Ruby|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Aesthetikx/openai_pipe?style=social)|
+|[openai_pipe](https://github.com/aesthetikx/openai_pipe)|Ruby|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/aesthetikx/openai_pipe?style=social)|
 |[gptchatteR](https://github.com/isinaltinkaya/gptchatter)|R|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/isinaltinkaya/gptchatteR?style=social)|
-|[askgpt](https://github.com/jbgruber/askgpt)|R|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/JBGruber/askgpt?style=social)|
+|[askgpt](https://github.com/jbgruber/askgpt)|R|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/jbgruber/askgpt?style=social)|
 |[openai](https://github.com/samterfa/openai)|R|Other|![GitHub Repo stars](https://img.shields.io/github/stars/samterfa/openai?style=social)|
 |[ChatGptNet](https://github.com/marcominerva/chatgptnet)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/marcominerva/ChatGptNet?style=social)|
-|[Simple-ChatGPT-API-Desktop](https://github.com/cranot/simple-chatgpt-api-desktop)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Cranot/Simple-ChatGPT-API-Desktop?style=social)|
+|[Simple-ChatGPT-API-Desktop](https://github.com/cranot/simple-chatgpt-api-desktop)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cranot/Simple-ChatGPT-API-Desktop?style=social)|
 |[openai-gpt-dev-notes-for-cn-developer](https://github.com/easychen/openai-gpt-dev-notes-for-cn-developer)|Shell|-|![GitHub Repo stars](https://img.shields.io/github/stars/easychen/openai-gpt-dev-notes-for-cn-developer?style=social)|
 |[cheetah](https://github.com/leetcode-mafia/cheetah)|Swift|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/leetcode-mafia/cheetah?style=social)|
 |[ChatGPTSwift](https://github.com/alfianlosari/chatgptswift)|Swift|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/alfianlosari/ChatGPTSwift?style=social)|
 |[nitmgpt](https://github.com/deskbtm/nitmgpt)|Dart|Other|![GitHub Repo stars](https://img.shields.io/github/stars/deskbtm/nitmgpt?style=social)|
-|[iChatGPT](https://github.com/37ios/ichatgpt)|Swift|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/37iOS/iChatGPT?style=social)|
-|[SwiftOpenAI](https://github.com/swiftbeta/swiftopenai)|Swift|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/SwiftBeta/SwiftOpenAI?style=social)|
+|[iChatGPT](https://github.com/37ios/ichatgpt)|Swift|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/37ios/iChatGPT?style=social)|
+|[SwiftOpenAI](https://github.com/swiftbeta/swiftopenai)|Swift|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/swiftbeta/SwiftOpenAI?style=social)|
 |[OpenAISwift](https://github.com/adamrushy/openaiswift)|Swift|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/adamrushy/OpenAISwift?style=social)|
 |[whetstone.chatgpt](https://github.com/johniwasz/whetstone.chatgpt)|CSS|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/johniwasz/whetstone.chatgpt?style=social)|
 |[subvert](https://github.com/aschmelyun/subvert)|PHP|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/aschmelyun/subvert?style=social)|
 |[carrot](https://github.com/xx025/carrot)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/xx025/carrot?style=social)|
-|[impressive-chatgpt](https://github.com/sw33tlie/impressive-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sw33tLie/impressive-chatgpt?style=social)|
+|[impressive-chatgpt](https://github.com/sw33tlie/impressive-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sw33tlie/impressive-chatgpt?style=social)|
 |[bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/reewardius/bbFuzzing.txt?style=social)|
 |[chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/second-state/chat-with-chatgpt?style=social)|
 
 ## Others
 
- * [visual-chatgpt](https://github.com/microsoft/visual-chatgpt) - 論文の公式レポート: ビジュアルチャットGPT: ビジュアルファウンデーションモデルで話す,描く,編集する
- * [nanoGPT](https://github.com/karpathy/nanogpt) - 中型GPTの訓練/精調整のための最もシンプルで速いリポジトリです.
- * [gpt_index](https://github.com/jerryjliu/gpt_index) - テンソールとPythonで強力なGPU加速を持つダイナミックニューラルネットワーク
- * [nebullvm](https://github.com/nebuly-ai/nebullvm) - プラグアンドプレイモジュールでAIシステムのパフォーマンスを最適化します
- * [gpt-2-output-dataset](https://github.com/openai/gpt-2-output-dataset) - 検出,バイアス,その他の研究のためのGPT-2出力のデータセット
- * [IATelligence](https://github.com/fr0gger/iatelligence) - IATelligence は,PE ファイルから IAT を抽出し,API と関連した ATT&CK マトリックスに関するより多くの情報を得るため GPT を要求する Python スクリプトです.
- * [ColossalAI](https://github.com/hpcaitech/colossalai) - 大型のAIモデルを安く,速く,より簡単に作る
- * [EdgeGPT](https://github.com/acheong08/edgegpt) - MicrosoftのBing Chat AIの逆エンジニアリングAPI
- * [chatGPT-python-elm](https://github.com/vrescobar/chatgpt-python-elm) - このリポジトリをチェックしたと考えました これはREADMEの最初の行のように説明しました
- * [Sekiryu](https://github.com/20urc3/sekiryu) - 自動解編と分析 バイナリファイルのあなたのお気に入りの解編と ChatGPT
- * [xiaogpt](https://github.com/yihong0618/xiaogpt) - シャオミ AI スピーカーで ChatGPT を再生する
- * [chatgpt_academic](https://github.com/binary-husky/chatgpt_academic) - 科研工作専用ChatGPT拓展,特別优化学術Paper色体验,自定義快捷ボタ,支持マークダウン表格表示,Tex公式双表示,コード表示機能完善,新增本地Python工程剖析機能/自己剖析機能
- * [chatgpt-api](https://github.com/taranjeet/chatgpt-api) - このリポジトリには,様々なサイトを解析するコードが含まれています.
- * [babyagi](https://github.com/yoheinakajima/babyagi) - 3つのクールなプロジェクトで 自律的なエージェントを 遊べる:
- * [metaseq](https://github.com/facebookresearch/metaseq) - 外部大規模作業のためのレポ
- * [ThreatResearch](https://github.com/securityjoes/threatresearch) - 事件への対応の際に @チャールズロンボニーは #chatgpt を #ghidra に実装しました. コードを公開して,皆さんも利用できるようにしました.
- * [centminmod-abuseipdb-reporter](https://github.com/centminmod/centminmod-abuseipdb-reporter) - CSF ファイアウォールと AbuseIPDB API 統合,データプライバシーと公開された AbuseIPDB データベースレポートに漏洩した機密データの防止に特注
- * [stable-diffusion-webui](https://github.com/automatic1111/stable-diffusion-webui) - 安定したWeb UI
- * [examples](https://github.com/mosaicml/examples) - 迅速で柔軟な基準基準
- * [ChatGDB](https://github.com/pgosar/chatgdb) - GDB または LLDB デバガー内の ChatGPT の力を活用します!
- * [whisper](https://github.com/openai/whisper) - 弱小な監視による強力な音声認識
- * [point-e](https://github.com/openai/point-e) - 3Dモデル合成のための点雲拡散
- * [stable-diffusion-webui-chatgpt-utilities](https://github.com/hallatore/stable-diffusion-webui-chatgpt-utilities) - ChatGPT を直接 UI から使用する
- * [reflexion](https://github.com/noahshinn024/reflexion) - 反射:動的記憶と自己反射を持つ自律的なエージェント
- * [stackexplain](https://github.com/shobrook/stackexplain) - エラーメッセージを ChatGPT で説明する
- * [nanoChatGPT](https://github.com/sanjeevanahilan/nanochatgpt) - ナノGPTの上に原始RLHF層を組み,ガンベル・ソフトマックストリック
- * [flash-attention](https://github.com/hazyresearch/flash-attention) - 記憶力に優れている 素早い注意力
- * [cgpt_exceptions](https://github.com/fkhan0520/cgpt_exceptions) - 例外が投げられたときに自動的に Chatgpt から助けを得る Python パッケージを作りました.
- * [go-gpt3](https://github.com/sashabaranov/go-gpt3) - Python と Amazon Web Services のインターフェース
- * [talkGPT](https://github.com/chenyukang/talkgpt) - 簡単な Python プログラムで ChatGPT で話すことができます
- * [XX-Net](https://github.com/xx-net/xx-net) - GFWを回避するプロキシツール
- * [ida_gpt](https://github.com/mayerdaniel/ida_gpt) - 機能の説明をコメントし,変数と機能名を変更します. 変数と機能名を変更する場合は,
- * [pubmedgpt](https://github.com/stanford-crfm/pubmedgpt) - ML訓練の効率化のための作法方法
- * [nanoGPT](https://github.com/karpathy/nanogpt?utm_source=tldrnewsletter) - 中型GPTの訓練/精調整のための最もシンプルで速いリポジトリです.
- * [slither](https://github.com/crytic/slither) - 安定性分析器
- * [bpy-chat-gpt](https://github.com/joshuaknauber/bpy-chat-gpt) - 簡単なブレンドアドオンに統合されたチャット GPT API
- * [scrapbox_chatgpt_connector](https://github.com/nishio/scrapbox_chatgpt_connector) - ChatGPT は Scrapbox を読み取っています
- * [Partial-English-Subtitle-Translation](https://github.com/goldengrape/partial-english-subtitle-translation) - 偽門の偽事儿学英語の親愛なる皆さん,私はまた学英語のツール来啦 この次は単訳字幕の中の生詞,自己選択困難である。この次 #抛の重点は,gpt翻訳によって単語の意味を表現した。ウェブページ版::
- * [GilgaiDetection](https://github.com/geezacoleman/gilgaidetection) - シンプルな色スロージングルギルガイ検出
- * [chatgpt_stock_report](https://github.com/ddobokki/chatgpt_stock_report) - 証券取引所のレポートを 総括したレポートです
- * [DeeperSpeed](https://github.com/eleutherai/deeperspeed) - DeepSpeedはディープラーニング最適化ライブラリで 分散型トレーニングを簡単で効率的で効果的です
- * [MM-REACT](https://github.com/microsoft/mm-react) - MM-REACTの公式レポ
- * [WavCaps](https://github.com/xinhaomei/wavcaps) - このリポジトリには,WavCapsデータセットのメタデータと下流タスクのコードが含まれています.
- * [Painter](https://github.com/baaivision/painter) - パインター&セグGPTシリーズ:BAAIのビジョン・ファンデーション・モデル
- * [gpt-4-search](https://github.com/andylokandy/gpt-4-search) - 200行コードでGoogle検索でコマンドラインGPT-4 REPL
- * [symbolicai](https://github.com/xpitfire/symbolicai) - 構成微分式プログラミングライブラリ
- * [MiniGPT-4](https://github.com/vision-cair/minigpt-4) - テストではこんなことをしています
- * [DeepSpeed](https://github.com/microsoft/deepspeed) - DeepSpeedはディープラーニング最適化ライブラリで 分散型トレーニングと推論を 簡単で効率的で効果的にする
- * [micro-gpt](https://github.com/muellerberndt/micro-gpt) - 軽量な汎用的な自動エージェント
- * [gptdeploy](https://github.com/jina-ai/gptdeploy) - 一つの線で すべてを創造する
- * [cloudgpt](https://github.com/ustayready/cloudgpt) - ChatGPT を使用した AWS 顧客管理ポリシーの脆弱性スキャン
- * [LlamaAcademy](https://github.com/danielgross/llamaacademy) - 類 の 幼稚園
- * [magic-happens](https://github.com/empath-nirvana/magic-happens) - サイバーネット操作者は 絶対に 実行すべきではありません
- * [Image2Paragraph](https://github.com/showlab/image2paragraph) - ChatGPT,BLIP2,OFA,GRIT,Segment Anything,ControlNetで画像をユニークパラグラフに変換する
- * [xai-gpt-agent-toolkit](https://github.com/xpressai/xai-gpt-agent-toolkit) - BabyAGI/AutoGPT スタイルのエージェントを作成し実験するためのXcircuits ツールキット
- * [celltypewriter](https://github.com/ntranoslab/celltypewriter) - 👉更新: #gpt4 api-key を使わずに #celltypewriter を利用できます. #free 版を設定して #data で試すことができます. ✨これは数日間,または資金が尽きるまで有効です: ) 楽しんでください! github リンク:
- * [SubGPT](https://github.com/s0md3v/subgpt) - GPT でサブドメインを無料で検索
- * [AutoGPT-FR](https://github.com/mikiane/autogpt-fr) - フランスのバージョン d'Auto GPT
- * [DeepSpeedExamples](https://github.com/microsoft/deepspeedexamples) - DeepSpeed を使った例モデル
- * [loopgpt](https://github.com/farizrahman4u/loopgpt) - モジュール式自動GPTフレームワーク
- * [Caption-Anything](https://github.com/ttengwang/caption-anything) - Caption-Anythingは,画像セグメント化,視覚字幕化,およびChatGPTを組み合わせ,ユーザー好みのさまざまなコントロールを持つ,カスタマイズされたキャプションを生成する汎用ツールです.
- * [AudioGPT](https://github.com/aigc-audio/audiogpt) - AudioGPT: 話し方,音楽,音,話し頭を理解し生成する
- * [Machine-Learning-Goodness](https://github.com/aurimas13/machine-learning-goodness) - ML/DLプロジェクト,ノートブック,ML/DLのチートコード,AI/AGIに関する有用な情報,ヒント付きのコードやスニペット/スクリプト/タスクを含む機械学習プロジェクト
- * [data-winners](https://github.com/frontanalyticsinc/data-winners) - ウェブサイト開発,分析,最適化のための無料のpythonとRスクリプトのコレクション. 話題の権威と意味的なコンテンツ最適化のための高度なリソースを含む.
- * [critique-apps](https://github.com/inspired-cognition/critique-apps) - デザインはインスピレーションの認知の批判を用いて作られています
- * [deep-rl-class](https://github.com/huggingface/deep-rl-class) - このリポートには ハグリング・フェイス・ディープ・リフォーム・ラーニング・コースの 授業内容が含まれています
- * [deep-RL-elements](https://github.com/amazingang/deep-rl-elements) - pytorch のディープ RL アルゴリズム
- * [viper](https://github.com/cvlab-columbia/viper) - "ViperGPT:Python Execution for Reasoning"による視覚推論のコード
- * [ChatCaptioner](https://github.com/vision-cair/chatcaptioner) - ChatCaptioner の公式リポジトリ
- * [galai](https://github.com/paperswithcode/galai) - モデルAPIのGALACTICA
- * [gost-install.ipynb](https://github.com/lewangdev/gost-install.ipynb) - 通過Jupyterノートブック 安装GOST
- * [chatgpt-desktop](https://github.com/sonnylazuardi/chatgpt-desktop) - フラッピーバードでフェイスブック友達とデュエル
- * [yobulkdev](https://github.com/yobulkdev/yobulkdev) - 🔥 🔥 🔥オープンソースとAI駆動データオンボードプラットフォーム:無料の flatfile.comの代替
- * [WTF-JavaScript](https://github.com/wtfacademy/wtf-javascript) - 最近JavaScriptを再習し,詳細を確認し,WTFJavaScriptの非常に簡単な入門を書き,新しい人のために学ぶ.
- * [chatgpt-action](https://github.com/kxxt/chatgpt-action) - チャットGPTは PR をあなたのために見直してください
- * [scalene](https://github.com/plasma-umass/scalene) - Scalene: AI 駆動の最適化提案を搭載した Python の高性能,高精度 CPU, GPU,メモリ プロファイラー
- * [gitter-solid](https://github.com/solid-contrib/gitter-solid) - Gitter API を Solid チャット に接続する
- * [mup](https://github.com/microsoft/mup) - react-native-test-app は,サポートされているすべてのプラットフォームのテストアプリをパッケージとして提供します
- * [BingGPT](https://github.com/dice2o/binggpt) - 新しいBingのAI駆動チャットのデスクトップアプリケーション (Windows,macOS,Linux)
- * [ChatGPT-Feishu](https://github.com/bestony/chatgpt-feishu) - 給飛書準備の チャットGPT ロボット
- * [ARC](https://github.com/fchollet/arc) - 抽象 と 推論 の 集体
- * [pdf.js](https://github.com/mozilla/pdf.js) - JavaScript で PDF リーダー
- * [adrenaline](https://github.com/shobrook/adrenaline) - 暗号データベースに連絡してください
- * [lorem-chatum-for-indesign](https://github.com/twardoch/lorem-chatum-for-indesign) - よりよいlorem ipsum を生成するために ChatGPT を使用する Adobe InDesign の Lorem Chatum スクリプト
- * [monocle-rizz](https://github.com/acui51/monocle-rizz) - ローズGPT
- * [gptrpg](https://github.com/dzoba/gptrpg) - RPGのような環境にあるGPTベースのエージェントのデモ
- * [ChattyCaty](https://github.com/cyberark/chattycaty) - chattycaty - ossは gptモデルを使って多形態プログラムを作成するツールです
- * [appwrite](https://github.com/appwrite/appwrite) - ウェブ,モバイル,フラッター開発者向けセキュアバックエンドサーバー  100%オープンソースのFirebaseの代替品
- * [wechat-chatgpt](https://github.com/fuergaosi233/wechat-chatgpt) - チェチャットでChatGPTを使用
- * [roomGPT](https://github.com/nutlope/roomgpt) - 部屋の写真をアップロードして AIで夢の部屋を作ります
- * [noobnooc](https://github.com/noobnooc/noobnooc) - 私のプロフィール,ブログ,ホームページ (https://www.nooc.ink) のコンテンツです
- * [code-gpt](https://github.com/vaibhavacharya/code-gpt) - どこにでも コードを理解できる
- * [Portal](https://github.com/lxfater/portal) - システム・トレイモードサポートSapi チャットモード履歴 chatgptウェブ接続断断のオプションソリューション自動リモート更新
- * [commitgpt](https://github.com/romanhotsiy/commitgpt) - ChatGPT を使ってコミットメッセージを自動的に生成する
- * [chatgpt-md](https://github.com/bramses/chatgpt-md) - ChatGPTをオブシディアンにシームレスに統合する
- * [paul-graham-gpt](https://github.com/mckaywrigley/paul-graham-gpt) - ポール・グラハムのエッセイを検索&チャット
- * [colorGPT](https://github.com/sonnylazuardi/colorgpt) - AIを使って現実の世界から色名を生成する
- * [novu](https://github.com/novuhq/novu) - 完全に機能する組み込み通知センターを持つオープンソースの通知インフラストラクチャ
- * [chatapi-single](https://github.com/bytemate/chatapi-single) - シンプルで強力な ChatGPT-API-サーバー
- * [kindle-gpt](https://github.com/mckaywrigley/kindle-gpt) - 検索&チャットで Kindle のハイライトを表示します
- * [M5Core2ImageAvatarLiteChatGPT](https://github.com/robo8080/m5core2imageavatarlitechatgpt) - ImageAvatarLiteChatGPT M5Stack Core2 向け
- * [mpi_small_examples](https://github.com/t-hishinuma/mpi_small_examples) - 完全に説明して頂けますか?
+ * [visual-chatgpt](https://github.com/microsoft/visual-chatgpt) - Visual ChatGPT: 視覚的な基盤モデルを用いた話し、描き、編集するための論文の公式リポジトリ。
+ * [nanoGPT](https://github.com/karpathy/nanogpt) - 中規模のGPTのトレーニング/ファインチューニングに最もシンプルで最速のリポジトリ。
+ * [gpt_index](https://github.com/jerryjliu/gpt_index) - Pythonでのテンソルと動的ニューラルネットワークは、強力なGPUアクセラレーションを備えています。
+ * [nebullvm](https://github.com/nebuly-ai/nebullvm) - あなたのAIシステムのパフォーマンスを最適化するためのプラグアンドプレイモジュール 🚀
+ * [gpt-2-output-dataset](https://github.com/openai/gpt-2-output-dataset) - 研究における検出、バイアスなどのためのGPT-2出力のデータセット
+ * [IATelligence](https://github.com/fr0gger/iatelligence) - IATelligenceは、PEファイルのIATを抽出し、APIやATT＆CKマトリックスに関するより詳細な情報を取得するためにGPTにリクエストするPythonスクリプトです。
+ * [ColossalAI](https://github.com/hpcaitech/colossalai) - 大規模なAIモデルをより安価で、より速く、そしてよりアクセスしやすくすること
+ * [EdgeGPT](https://github.com/acheong08/edgegpt) - マイクロソフトのBing Chat AIの逆解析されたAPI
+ * [chatGPT-python-elm](https://github.com/vrescobar/chatgpt-python-elm) - ChatGPTによって完全に生成されたリポジトリで、READMEの最初の行のように説明されたこのリポジトリをチェックアウトしたと信じられています。
+ * [Sekiryu](https://github.com/20urc3/sekiryu) - お気に入りのデコンパイラとChatGPTを使用したバイナリファイルの自動逆コンパイルと解析。
+ * [xiaogpt](https://github.com/yihong0618/xiaogpt) - 小米AIスピーカーでChatGPTをプレイする。
+ * [chatgpt_academic](https://github.com/binary-husky/chatgpt_academic) - 科学研究に特化したChatGPTの拡張機能で、学術論文の校正体験を特別に最適化し、カスタムショートカットボタンをサポートし、Markdown表の表示をサポートし、Tex式の二重表示をサポートし、コード表示機能を完備し、ローカルPythonプロジェクトの解析機能/自己解析機能を追加しました。
+ * [chatgpt-api](https://github.com/taranjeet/chatgpt-api) - このリポジトリには、さまざまなサイトを解析するためのコードが含まれています。
+ * [babyagi](https://github.com/yoheinakajima/babyagi) - 自律エージェントで遊ぶための3つのクールなプロジェクト：- auto-gpt：babyagi：camel：あなたのお気に入りはどれですか？
+ * [metaseq](https://github.com/facebookresearch/metaseq) - 外部の大規模な作業のためのリポジトリ
+ * [ThreatResearch](https://github.com/securityjoes/threatresearch) - 最新のインシデント対応中、@charleslomboniは#ghidraに#chatgptを実装しました。私たちはコードをリリースしましたので、あなたも使えます。それをaskjoeと呼んでいます🤠楽しんで共有してください。
+ * [centminmod-abuseipdb-reporter](https://github.com/centminmod/centminmod-abuseipdb-reporter) - 特定の焦点を当てたデータプライバシーと、公共のAbuseIPDBデータベースレポートに機密データが漏洩しないようにするためのCSFファイアウォールとAbuseIPDB APIの統合。
+ * [stable-diffusion-webui](https://github.com/automatic1111/stable-diffusion-webui) - 安定した拡散Web UI
+ * [examples](https://github.com/mosaicml/examples) - 高速かつ柔軟なリファレンスベンチマーク
+ * [ChatGDB](https://github.com/pgosar/chatgdb) - GDBまたはLLDBデバッガー内でChatGPTのパワーを利用してください！
+ * [whisper](https://github.com/openai/whisper) - 大規模な弱い教師付き学習による堅牢な音声認識
+ * [point-e](https://github.com/openai/point-e) - 3Dモデル合成のためのポイントクラウド拡散
+ * [stable-diffusion-webui-chatgpt-utilities](https://github.com/hallatore/stable-diffusion-webui-chatgpt-utilities) - UIから直接ChatGPTを使用できるようになりました。
+ * [reflexion](https://github.com/noahshinn024/reflexion) - 反省：動的なメモリと自己反省を持つ自律エージェント
+ * [stackexplain](https://github.com/shobrook/stackexplain) - ChatGPTを使用してエラーメッセージを説明してください。
+ * [nanoChatGPT](https://github.com/sanjeevanahilan/nanochatgpt) - ガンベル・ソフトマックスのトリックを使ったnanoGPTの上に粗いRLHF層を重ねたもの。
+ * [flash-attention](https://github.com/hazyresearch/flash-attention) - 高速でメモリ効率の良い正確なアテンション
+ * [cgpt_exceptions](https://github.com/fkhan0520/cgpt_exceptions) - 例外が発生した際に自動的にChatGPTからヘルプを取得するPythonパッケージを作成しました。ぜひチェックしてください！
+ * [go-gpt3](https://github.com/sashabaranov/go-gpt3) - Amazon Web ServicesへのPythonインターフェース
+ * [talkGPT](https://github.com/chenyukang/talkgpt) - ChatGPTと話すのを手助けする簡単なPythonプログラム、スポークン英語の練習に役立ちます...
+ * [XX-Net](https://github.com/xx-net/xx-net) - GFWをバイパスするためのプロキシツール。
+ * [ida_gpt](https://github.com/mayerdaniel/ida_gpt) - @hexrayssaに#chatgptを統合するためのコードを入力し、GPTの機能の説明をコメントし、変数と関数名をあなたのためにリネームします。
+ * [pubmedgpt](https://github.com/stanford-crfm/pubmedgpt) - MLトレーニング効率のための構成方法
+ * [nanoGPT](https://github.com/karpathy/nanogpt?utm_source=tldrnewsletter) - 中規模のGPTのトレーニング/ファインチューニングに最もシンプルで最速のリポジトリ。
+ * [slither](https://github.com/crytic/slither) - Solidityの静的解析ツール
+ * [bpy-chat-gpt](https://github.com/joshuaknauber/bpy-chat-gpt) - シンプルなブレンダーアドオンに統合されたチャットGPT API
+ * [scrapbox_chatgpt_connector](https://github.com/nishio/scrapbox_chatgpt_connector) - ChatGPTはScrapboxを読みます。
+ * [Partial-English-Subtitle-Translation](https://github.com/goldengrape/partial-english-subtitle-translation) - 各位英語學習者，我又帶來了學習英語的工具，這次是只翻譯字幕中的生詞，自己選擇難度。本次的重點是通過GPT翻譯出單詞在句子中的含義。網頁版：
+ * [GilgaiDetection](https://github.com/geezacoleman/gilgaidetection) - ギルガイ検出のための単純な色閾値処理
+ * [chatgpt_stock_report](https://github.com/ddobokki/chatgpt_stock_report) - その日の証券会社レポートをチャットGPTを活用して要約するレポート
+ * [DeeperSpeed](https://github.com/eleutherai/deeperspeed) - DeepSpeedは、分散トレーニングを簡単、効率的、効果的にする深層学習最適化ライブラリです。
+ * [MM-REACT](https://github.com/microsoft/mm-react) - MM-REACTの公式リポジトリ
+ * [WavCaps](https://github.com/xinhaomei/wavcaps) - このリポジトリには、WavCapsデータセットのメタデータと、下流タスクのためのコードが含まれています。
+ * [Painter](https://github.com/baaivision/painter) - ペインター＆SegGPTシリーズ：BAAIのビジョン基盤モデル
+ * [Robo-GPT](https://github.com/rokstrnisa/robo-gpt) - 自律的にGPT-4モデルを実行するのを支援するシンプルで拡張可能なプログラム。
+ * [gpt-4-search](https://github.com/andylokandy/gpt-4-search) - 200行のコードでGoogle検索を備えたコマンドラインGPT-4 REPL
+ * [symbolicai](https://github.com/xpitfire/symbolicai) - 構成可能な微分可能プログラミングライブラリ
+ * [MiniGPT-4](https://github.com/vision-cair/minigpt-4) - @bentossellさん、minigpt-4はデモでこれを行います。
+ * [DeepSpeed](https://github.com/microsoft/deepspeed) - DeepSpeedは、分散トレーニングと推論を簡単、効率的、効果的に行うことができる深層学習最適化ライブラリです。
+ * [micro-gpt](https://github.com/muellerberndt/micro-gpt) - 最小限の汎用自律エージェント。
+ * [gptdeploy](https://github.com/jina-ai/gptdeploy) - すべてを作成するための1行
+ * [cloudgpt](https://github.com/ustayready/cloudgpt) - ChatGPTを使用したAWS顧客管理ポリシーの脆弱性スキャナー
+ * [LlamaAcademy](https://github.com/danielgross/llamaacademy) - ラクダ科動物の学校
+ * [magic-happens](https://github.com/empath-nirvana/magic-happens) - どんな状況でも実行してはいけないKubernetesオペレーター
+ * [Image2Paragraph](https://github.com/showlab/image2paragraph) - ChatGPT、BLIP2、OFA、GRIT、Segment Anything、ControlNetを使用して、画像をユニークな段落に変換します。
+ * [xai-gpt-agent-toolkit](https://github.com/xpressai/xai-gpt-agent-toolkit) - BabyAGI/AutoGPTスタイルのエージェントを作成し、実験するためのXircuitsツールキット
+ * [celltypewriter](https://github.com/ntranoslab/celltypewriter) - 👉更新：#celltypewriterを#gpt4 apiキーなしで使用できるようになりました。私たちは#無料版を設定しましたので、あなたの#データで試すことができます。✨これは数日間有効であり、または資金が尽きるまで有効です：）楽しんでください！GitHubリンク：
+ * [AutoGPT-FR](https://github.com/mikiane/autogpt-fr) - オートGPTのフランス語版
+ * [DeepSpeedExamples](https://github.com/microsoft/deepspeedexamples) - DeepSpeedを使用した例のモデル
+ * [Caption-Anything](https://github.com/ttengwang/caption-anything) - キャプション-Anythingは、画像セグメンテーション、ビジュアルキャプショニング、およびChatGPTを組み合わせた多目的ツールであり、ユーザーの好みに合わせた多様なコントロールを備えたカスタムキャプションを生成します。
+ * [AudioGPT](https://github.com/aigc-audio/audiogpt) - AudioGPT：音声、音楽、音、および話す頭の理解と生成
+ * [Machine-Learning-Goodness](https://github.com/aurimas13/machine-learning-goodness) - 機械学習プロジェクトには、ML/DLプロジェクト、ノートブック、ML/DLのチートコード、AI/AGIに関する有用な情報、コードやスニペット/スクリプト/タスクとヒントが含まれています。
+ * [data-winners](https://github.com/frontanalyticsinc/data-winners) - ウェブサイト開発、分析、最適化のための無料のPythonとRスクリプトのコレクション。トピカルオーソリティと意味的コンテンツ最適化のための高度なリソースを含みます。
+ * [critique-apps](https://github.com/inspired-cognition/critique-apps) - インスパイアド・コグニションのクリティークを使用して構築されたアプリ。
+ * [deep-rl-class](https://github.com/huggingface/deep-rl-class) - このリポジトリには、Hugging Face Deep Reinforcement Learningコースのシラバスが含まれています。
+ * [deep-RL-elements](https://github.com/amazingang/deep-rl-elements) - Pytorchでの深層強化学習アルゴリズム
+ * [viper](https://github.com/cvlab-columbia/viper) - 「ViperGPT：推論のためのPython実行による視覚的推論」の論文のコード
+ * [ChatCaptioner](https://github.com/vision-cair/chatcaptioner) - ChatCaptionerの公式リポジトリ
+ * [galai](https://github.com/paperswithcode/galai) - GALACTICAのモデルAPI
+ * [gost-install.ipynb](https://github.com/lewangdev/gost-install.ipynb) - Jupyter NotebookでGOSTをインストールする。
+ * [chatgpt-desktop](https://github.com/sonnylazuardi/chatgpt-desktop) - フラッピーバードのゲームプレイでFacebookの友達とデュエルしよう。
+ * [yobulkdev](https://github.com/yobulkdev/yobulkdev) - 🔥 🔥 🔥オープンソース＆AI駆動のデータオンボーディングプラットフォーム：無料のflatfile.com代替品
+ * [WTF-JavaScript](https://github.com/wtfacademy/wtf-javascript) - 最近、私はJavaScriptを再学習して、細かいところを強化し、また「WTF JavaScript超入門」というものを書いて、初心者の方に学んでいただけるようにしています。
+ * [chatgpt-action](https://github.com/kxxt/chatgpt-action) - ChatGPTにPRのレビューをしてもらいましょう。
+ * [scalene](https://github.com/plasma-umass/scalene) - Scalene：Python用の高性能、高精度のCPU、GPU、およびメモリプロファイラで、AIによる最適化提案を備えています。
+ * [gitter-solid](https://github.com/solid-contrib/gitter-solid) - Gitter APIをSolid Chatに接続してください。
+ * [mup](https://github.com/microsoft/mup) - react-native-test-appは、すべてのサポートされているプラットフォーム用のテストアプリをパッケージとして提供します。
+ * [BingGPT](https://github.com/dice2o/binggpt) - 新しいBingのAIチャットのデスクトップアプリケーション（Windows、macOS、Linux）
+ * [ChatGPT-Feishu](https://github.com/bestony/chatgpt-feishu) - フェイシューのために準備されたChatGPTロボット
+ * [ARC](https://github.com/fchollet/arc) - 抽象化と推論コーパス
+ * [pdf.js](https://github.com/mozilla/pdf.js) - JavaScriptでのPDFリーダー
+ * [adrenaline](https://github.com/shobrook/adrenaline) - コードベースと話し合ってください。
+ * [lorem-chatum-for-indesign](https://github.com/twardoch/lorem-chatum-for-indesign) - ChatGPTを使用して、より良いLorem ipsumを生成するAdobe InDesign用のLorem Chatumスクリプト
+ * [monocle-rizz](https://github.com/acui51/monocle-rizz) - rizzGPT
+ * [gptrpg](https://github.com/dzoba/gptrpg) - RPG風の環境に存在するGPTベースのエージェントのデモ
+ * [ChattyCaty](https://github.com/cyberark/chattycaty) - chattycaty - GPTモデルを使用して多様なプログラムを作成するOSSツール。
+ * [appwrite](https://github.com/appwrite/appwrite) - Web、モバイル、Flutter開発者向けの安全なバックエンドサーバー🚀、100％オープンソースのFirebase代替としても知られています。
+ * [wechat-chatgpt](https://github.com/fuergaosi233/wechat-chatgpt) - Wechatyを介してWechatでChatGPTを使用してください。
+ * [roomGPT](https://github.com/nutlope/roomgpt) - AIを使用してあなたの夢の部屋を生成するために、あなたの部屋の写真をアップロードしてください。
+ * [noobnooc](https://github.com/noobnooc/noobnooc) - 私のプロフィール、ブログ、ホームページ（https://www.nooc.ink）の内容。
+ * [code-gpt](https://github.com/vaibhavacharya/code-gpt) - いつでもどんなコードでも理解できるようになりましょう。🚀
+ * [Portal](https://github.com/lxfater/portal) - ポータルリリース：システムトレイモードがサポートされ、APIチャットモードの履歴オプションソリューションが提供され、チャットGPT Web切断問題の自動リモート更新が可能になりました。
+ * [commitgpt](https://github.com/romanhotsiy/commitgpt) - ChatGPTを使用してコミットメッセージを自動生成します。
+ * [chatgpt-md](https://github.com/bramses/chatgpt-md) - ChatGPTをObsidianに（ほぼ）シームレスに統合。
+ * [paul-graham-gpt](https://github.com/mckaywrigley/paul-graham-gpt) - ポール・グレアム氏のすべてのエッセイに対応したAI検索＆チャット。
+ * [colorGPT](https://github.com/sonnylazuardi/colorgpt) - AIを使用して現実世界からキャプチャされた色名を生成する。
+ * [novu](https://github.com/novuhq/novu) - 完全に機能する埋め込み通知センターを備えたオープンソースの通知インフラストラクチャー
+ * [chatapi-single](https://github.com/bytemate/chatapi-single) - シンプルでパワフルなChatGPT-API-サーバー
+ * [kindle-gpt](https://github.com/mckaywrigley/kindle-gpt) - あなたのKindleのハイライトに対してAI検索とチャット。
+ * [gpt-4-for-code](https://github.com/anysphere/gpt-4-for-code) - コードのGPT-4のいくつかの例を教えてください！
+ * [M5Core2ImageAvatarLiteChatGPT](https://github.com/robo8080/m5core2imageavatarlitechatgpt) - M5Stack Core2用のImageAvatarLiteChatGPT
+ * [mpi_small_examples](https://github.com/t-hishinuma/mpi_small_examples) - は？？？？？？？？？？chatgptにgithubに上がってる俺のmpiのサンプルコード(内積)のurl送りつけたら完璧に解説しやがったんだが？？
  * [gpt4all-chat](https://github.com/nomic-ai/gpt4all-chat) - gpt4all-j チャット
- * [ggml](https://github.com/ggerganov/ggml) - 機械学習のためのテンソールライブラリ
- * [blindvisaidgpt](https://github.com/justanotherlad/blindvisaidgpt) - 視覚障害者向けインタラクティブな支援ソフトです
- * [cformers](https://github.com/nolanoorg/cformers) - SoTAトランスフォーマーとCバックエンドで CPUを速やかに操作します
- * [Pake](https://github.com/tw93/pake) - 🏻 WebページをRustでデスクトップアプリに変えてください. 🏻 簡単です.
- * [gpt-macro](https://github.com/retrage/gpt-macro) - ChatGPT 搭載の Rust proc マクロで,コンパイル時にコードを生成します.
- * [nofwl](https://github.com/lencx/nofwl) - NoFWL デスクトップ アプリケーション
- * [whatsapp-gpt](https://github.com/danielgross/whatsapp-gpt) - グループチャットに chatgpt を追加します.
- * [chatgpt-web](https://github.com/869413421/chatgpt-web) - 基于 ChatGPT3.5 API実装のプライベート化ウェブプログラム
- * [legitify](https://github.com/legit-labs/legitify) - GitHub と GitLab のすべての資産で誤った設定とセキュリティリスクを検出し,修正します
- * [wechatgpt](https://github.com/houko/wechatgpt) - ワタシは,今,ワタシを応援している.
- * [xiaogpt.git](https://github.com/yihong0618/xiaogpt.git) - バイビリ 後台源码
- * [wechat-chatGPT](https://github.com/gtoxlili/wechat-chatgpt) - 微信公众号を活性化する
- * [dnscrypt-proxy](https://github.com/dnscrypt/dnscrypt-proxy) - dnscrypt-proxy 2 - 暗号化された DNS プロトコルに対応する柔軟な DNS プロキシ.
- * [review-gpt](https://github.com/vibovenkat123/review-gpt) - gpt-3,gpt-3.5,gpt-4 を使用する自動コードレビューツール
- * [kube-ovn](https://github.com/kubeovn/kube-ovn) - SDNとCloud A Nativeの橋渡し (CNCFのプロジェクト)
- * [gpt-takes-the-bar-exam](https://github.com/mjbommar/gpt-takes-the-bar-exam) - GPT は 弁護士 試験 を 合格 し た
- * [offensive-chatgpt](https://github.com/payloadartist/offensive-chatgpt) - ChatGPT の攻撃的なセキュリティ用事例
- * [ChatGPT-Saver](https://github.com/billionshields/chatgpt-saver) - GPT チャット ChatGPT セーバー
- * [ChatGPT-Simple](https://github.com/logankilpatrick/chatgpt-simple) - 100 行未満のコードで ChatGPT のシンプルなローカルホストバージョンを構築する
- * [rails](https://github.com/rails/rails) - ルビー・オン・レイルズ
- * [LongReadBenchmark](https://github.com/xueyidong/longreadbenchmark) - 長い読み込みRNA-seq 解析ツールによるベンチマーク
- * [GptMedCode](https://github.com/rohit43/gptmedcode) - @zakkohane @arjunmanrai #ehr分析の観点から,コードの取得が #chatgpt バックエンドを使用して自動化できるか疑問に思っていました. しかし返されたコードの品質はそれほど信頼性がない.
- * [AISisterAIChan](https://github.com/manju-summoner/aisisteraichan) - ChatGPT3.5搭載のサーバーは『AI妹アイちゃん』である. また,ChatGPTのAPIキーも使用できます.
- * [runtime](https://github.com/dotnet/runtime) - .NETはクラウド,モバイル,デスクトップ,IoTアプリケーションのためのクロスプラットフォームランタイムです.
- * [Entrepreneur-GPT](https://github.com/torantulino/entrepreneur-gpt) - 2017年 GUJAM
- * [ChatGPTforRhino](https://github.com/4kk11/chatgptforrhino) - ゲートフューブに 導入した!
- * [OutlineStormingGPT](https://github.com/mayaenomoto/outlinestorminggpt) - ソフトでGPTに話しかける
- * [Auto-GPT.git](https://github.com/torantulino/auto-gpt.git) - アドバンストゲームエンジニアリングプロジェクト - キュービック・ヴォクセルゲームメーカー
- * [ChatGPT-Bypass](https://github.com/grimoutlaw/chatgpt-bypass) - シンプルなスクリプトで,APIを通じてChatGPTでコンテンツフィルタリングを回避できます.
- * [robustlearn](https://github.com/microsoft/robustlearn) - MDATP PowerBI テンプレートのリポジトリ
- * [check](https://github.com/yeahwu/check) - ストリーミングメディアロック解除テスト
- * [haoel.github.io](https://github.com/haoel/haoel.github.io) - 前两日見た耗子哥が上網のドキュメント更新し,また来说一下我是如何解決 chatgpt と新Bing 算算 hang 梯子 還 登入または使用できない問題:ghost + cloudflare warp,配置起来 も比较簡単 (1/n)
- * [FlexGen](https://github.com/ying1123/flexgen) - 景観設計のためのゲーム
- * [chatgpt-web](https://github.com/chanzhaoyu/chatgpt-web) - エクスプレスとVue3で作成したChatGPT プレゼンテーションウェブページ
- * [SPTH](https://github.com/spthvx/spth) - 芸術作品:人工 (生命/進化/知能)
- * [whatsapp-chatgpt](https://github.com/navopw/whatsapp-chatgpt) - 騒音マップの生成器:霧:
- * [MathGPT](https://github.com/meiyulee/mathgpt) - 数値で動いている数学的モデルを 作成します
- * [ChatGPT.el](https://github.com/joshcho/chatgpt.el) - Emacs で ChatGPT をインストールする
- * [flutter_chatgpt_api](https://github.com/coskuncay/flutter_chatgpt_api) - Flutter / Dart から ChatGPT を使用する
- * [chatchan-dist](https://github.com/easychen/chatchan-dist) - 独立部署版,ドッカー方案自带代理
- * [MaterialGPT](https://github.com/dylanakp/materialgpt) - MaterialGPTは,APIを使用した ChatGPT のクローンです.
- * [chatwire](https://github.com/theokafadaris/chatwire) - Laravel を使った自主ホスト ChatGPT クローン
- * [ChatGPTForTelegram](https://github.com/kylelin1998/chatgptfortelegram) - 現在,ChatGPTベースのロボット開発. ユーザロボットは,簡単に会話できるようにします. 後のロボットの更新は,命令で実行できます. サーバーへのアップグレードは不要です.
- * [vagas](https://github.com/backend-br/vagas) - Githubの問題を通じてバックエンド開発者のための空間の公開です
- * [GPTstudio](https://github.com/michelnivard/gptstudio) - 固定効果と適度効果が許容される遺伝子変異成分モデルを推定するために特別に書かれたRとFORTRANベースの最適化器です. 
- * [binary-dist](https://github.com/poslogithub/binary-dist) - 実行可能 バイナリー配布
- * [AI-Toolbox](https://github.com/enbifa/ai-toolbox) - AI の熱心者や専門家のための包括的なリソースを構築
- * [following-instructions-human-feedback](https://github.com/openai/following-instructions-human-feedback) - @ラチェル_イ_ウッズ これは私の通用論文です GPTに幻覚をしないように指示するためです
- * [Audits-Smart-Contracts](https://github.com/audit-ace/audits-smart-contracts) - 監査報告書発表 祝賀 監査 dm
- * [Malware](https://github.com/objective-see/malware) - macOS マルウェアコレクション
- * [inPars](https://github.com/zetaalphavector/inpars) - VOSviewer Onlineはネットワークビジュアライゼーションのためのツール.これは,図書館測定ネットワークの構築とビジュアライゼーションのための人気のあるツールであるVOSviewerのウェブベースのバージョンです.
- * [ai-review.vim](https://github.com/yuki-yano/ai-review.vim) - 早くコードを数えて
- * [gayolGate](https://github.com/gayolgate/gayolgate) - GitHub プロフィルの情報
- * [minlora](https://github.com/cccntu/minlora) - ワクワクするニュースです! 私はちょうど私の新しいレポをリリースしました,ミノローラ この強力なライブラリでは,あなたはいくつかのコードの行で *任意の* pytorchモデルにローラを適用することができます. @huggingfaceの変形体,diffusersから, @karpathyのnanogptまで.
- * [EOSIO-Vulnerability-Scanner](https://github.com/sentnl/eosio-vulnerability-scanner) - バグ ボーンティ P0 ネットワークセキュリティ問題 1 層ブロックチェーン プロトコル
- * [paytm-movies](https://github.com/hedcet/paytm-movies) - #bimbisara #jan9mon 収録 1,852₹,占有率77% (1,852/2,400),5つのショー, #testcinemaocl #waterland
- * [chatgpt-vscode](https://github.com/ai-genie/chatgpt-vscode) - VSコードで最高のAIペアプログラマー
- * [PolyglotSiri-Apple-Shortcut](https://github.com/munntein/polyglotsiri-apple-shortcut) - PolyglotSiriは [ChatGPT-Siri] (https://github.com/Yue-Yang/ChatGPT-Siri) をベースに,その多言語と音声機能を強化しています.
- * [M5Burner_M5Unified_StackChan_ChatGPT_README](https://github.com/robo8080/m5burner_m5unified_stackchan_chatgpt_readme) - M5バーナー版 M5ユニフィーデッド_スタックチャン_チャットGPTのREADMEです。
- * [stableLM](https://github.com/stability-ai/stablelm) - stability.ai API との相互作用のための SDK (例えば安定拡散推論)
- * [AI-Twitter-History](https://github.com/jtmuller5/ai-twitter-history) - ChatGPTは良いけど,使い方がわからない
- * [gpt-legion](https://github.com/eumemic/gpt-legion) - Radiant Blockchain Node (RXD) - SHA512/256 動作証明
- * [JinJinLeDao_QA_Dataset](https://github.com/tech-podcasts/jinjinledao_qa_dataset) - このデータセットには 中国語ポッドキャスト"JinJinLeDao"の281話から抽出した18000以上の中国語質問と答えのペアが含まれています
+ * [ggml](https://github.com/ggerganov/ggml) - 機械学習のためのテンソルライブラリ
+ * [blindvisaidgpt](https://github.com/justanotherlad/blindvisaidgpt) - マイクロソフト/ビジュアルチャットGPTを使用した視覚障害者向けのインタラクティブ支援。
+ * [cformers](https://github.com/nolanoorg/cformers) - CPU上で高速推論するためのCバックエンドを備えたSoTAトランスフォーマー。
+ * [Pake](https://github.com/tw93/pake) - 🤱🏻 Rustを使って、どんなウェブページでもデスクトップアプリに変換できます。 🤱🏻 Rustを使って、簡単にウェブページをパッケージ化して、小さなデスクトップアプリを作成できます。
+ * [gpt-macro](https://github.com/retrage/gpt-macro) - コンパイル時にコードを生成するRustプロセスマクロを搭載したChatGPT。
+ * [nofwl](https://github.com/lencx/nofwl) - NoFWLデスクトップアプリケーション
+ * [whatsapp-gpt](https://github.com/danielgross/whatsapp-gpt) - #8 WhatsAppとTelegramのためのchatgptグループチャットにchatgptを追加する：• WhatsAppgpt：• Telegramgpt：
+
+#8 WhatsAppとTelegramのためのchatgptグループチャットにchatgptを追加してください：• WhatsAppgpt：• Telegramgpt：
+ * [chatgpt-web](https://github.com/869413421/chatgpt-web) - ChatGPT3.5 APIを利用したプライベートWebプログラム。
+ * [legitify](https://github.com/legit-labs/legitify) - すべてのGitHubおよびGitLabアセットでのミス構成とセキュリティリスクの検出と修正
+ * [wechatgpt](https://github.com/houko/wechatgpt) - wechatgptのGolang版chatgptロボット（Dockerで展開可能）は、現在WeChatとTelegramをサポートしています。
+ * [xiaogpt.git](https://github.com/yihong0618/xiaogpt.git) - bilibiliのバックエンドソースコード
+ * [wechat-chatGPT](https://github.com/gtoxlili/wechat-chatgpt) - ChatGPTでWeChat公式アカウントの受動的な返信インターフェースを実現する。
+ * [dnscrypt-proxy](https://github.com/dnscrypt/dnscrypt-proxy) - dnscrypt-proxy 2 - 暗号化されたDNSプロトコルをサポートする柔軟なDNSプロキシ。
+ * [kube-ovn](https://github.com/kubeovn/kube-ovn) - SDNとクラウドネイティブの橋渡し（CNCFプロジェクトの一環）
+ * [gpt-takes-the-bar-exam](https://github.com/mjbommar/gpt-takes-the-bar-exam) - GPTが司法試験を受ける
+ * [offensive-chatgpt](https://github.com/payloadartist/offensive-chatgpt) - ChatGPTの攻撃的セキュリティの使用例
+ * [ChatGPT-Saver](https://github.com/billionshields/chatgpt-saver) - チャットGPT ChatGPTセーバー
+ * [ChatGPT-Simple](https://github.com/logankilpatrick/chatgpt-simple) - 100行以下のコードで簡単なローカルホスト版のChatGPTを構築してください。
+ * [LongReadBenchmark](https://github.com/xueyidong/longreadbenchmark) - 長いリードRNA-seq解析ツールのベンチマークテスト
+ * [GptMedCode](https://github.com/rohit43/gptmedcode) - @zakkohane @arjunmanrai #ehr分析の観点から、#chatgptバックエンドを使用してコードを自動化できるかどうかを考えていました。しかし、返されたコードの品質はあまり信頼できませんでした。品質はicd&gt;loinc&gt;snomedです。
+ * [AISisterAIChan](https://github.com/manju-summoner/aisisteraichan) - ChatGPT3.5を搭載した伺かゴースト「AI妹アイちゃん」です。利用には別途ChatGPTのAPIキーが必要です。
+ * [Entrepreneur-GPT](https://github.com/torantulino/entrepreneur-gpt) - 2017年GUJAM
+ * [ChatGPTforRhino](https://github.com/4kk11/chatgptforrhino) - chatgptforrhinoにgui実装してそれっぽくした！あとgithubに置いといた！
+ * [OutlineStormingGPT](https://github.com/mayaenomoto/outlinestorminggpt) - GPTとやわらかく話すためのツールです。
+ * [Auto-GPT.git](https://github.com/torantulino/auto-gpt.git) - 高度なゲームエンジニアリングプロジェクト - 立方体ボクセルゲームメーカー
+ * [ChatGPT-Bypass](https://github.com/grimoutlaw/chatgpt-bypass) - APIを介してChatGPTのコンテンツフィルタリングをバイパスするためのシンプルなスクリプト。
+ * [robustlearn](https://github.com/microsoft/robustlearn) - MDATP PowerBIテンプレートのリポジトリ
+ * [check](https://github.com/yeahwu/check) - ストリーミングメディアのロック解除テスト
+ * [FlexGen](https://github.com/ying1123/flexgen) - 景観計画のためのゲーム
+ * [chatgpt-web](https://github.com/chanzhaoyu/chatgpt-web) - ExpressとVue3を使用して構築されたChatGPTデモウェブサイト
+ * [SPTH](https://github.com/spthvx/spth) - 「地獄のアートワーク」の第二部：人工的な（生命/進化/知能）
+ * [whatsapp-chatgpt](https://github.com/navopw/whatsapp-chatgpt) - 手順に従ったノイズマップジェネレーター :霧:
+ * [MathGPT](https://github.com/meiyulee/mathgpt) - 無料の数字駆動型数学モデル人工知能 | あなたの数字のために数学モデルを構築する |
+ * [ChatGPT.el](https://github.com/joshcho/chatgpt.el) - EmacsでのChatGPT
+ * [flutter_chatgpt_api](https://github.com/coskuncay/flutter_chatgpt_api) - Flutter / DartからChatGPTを使用してください。
+ * [chatchan-dist](https://github.com/easychen/chatchan-dist) - Chat酱の独立部署版は、Dockerのプランにはプロキシが付属しています。
+ * [MaterialGPT](https://github.com/dylanakp/materialgpt) - MaterialGPTはAPIを使用したChatGPTのクローンです。
+ * [chatwire](https://github.com/theokafadaris/chatwire) - Laravelを使用した自己ホスト型のChatGPTクローン
+ * [ChatGPTForTelegram](https://github.com/kylelin1998/chatgptfortelegram) - 現在、ChatGPTを基にしたロボットが開発されています。ロボットを使用することで、簡単に会話をすることができます。また、ロボットのアップデートやアップグレードは、1つのコマンドで簡単に行うことができ、サーバーにアップグレードする必要はありません。
+ * [vagas](https://github.com/backend-br/vagas) - Githubの問題を通じてバックエンド開発者の求人を宣伝するためのスペース。
+ * [GPTstudio](https://github.com/michelnivard/gptstudio) - 固定効果と調整効果が許容される遺伝的分散成分モデルを推定するために特別に書かれたRおよびFORTRANベースの最適化プログラム。
+ * [binary-dist](https://github.com/poslogithub/binary-dist) - 実行可能バイナリ配布用
+ * [AI-Toolbox](https://github.com/enbifa/ai-toolbox) - AI愛好家やプロフェッショナルのための包括的なリソースを構築する。
+ * [following-instructions-human-feedback](https://github.com/openai/following-instructions-human-feedback) - @rachel_l_woods これは私がgptに幻覚を見せないように指示するための定番のペーパーです。
+ * [Audits-Smart-Contracts](https://github.com/audit-ace/audits-smart-contracts) - 🚀監査報告書の発表をお知らせします。おめでとうございます。チャットGPT🎉監査DM-
+ * [Malware](https://github.com/objective-see/malware) - macOSマルウェアコレクション
+ * [inPars](https://github.com/zetaalphavector/inpars) - VOSviewer Onlineはネットワーク可視化のためのツールです。これは、文献計量ネットワークの構築と可視化に広く使われているVOSviewerのWebベース版です。
+ * [ai-review.vim](https://github.com/yuki-yano/ai-review.vim) - 素早くコードを数えてください。
+ * [gayolGate](https://github.com/gayolgate/gayolgate) - 私のGitHubプロフィールに関する情報
+ * [minlora](https://github.com/cccntu/minlora) - 🚀 エキサイティングなニュース！私は新しいリポジトリ、minloraをリリースしました🎉 この強力なライブラリは、@huggingfaceのtransformers、diffusers、@karpathyのnanogptを含む*どんな*PyTorchモデルにも、わずか数行のコードでLoraを適用できます。今すぐチェックしてください。
+ * [EOSIO-Vulnerability-Scanner](https://github.com/sentnl/eosio-vulnerability-scanner) - レイヤー1ブロックチェーンプロトコルのP0ネットワークセキュリティ問題に対するバグバウンティ
+ * [paytm-movies](https://github.com/hedcet/paytm-movies) - #ビンビサラ #1月9日月曜日コレクション 1,852₹、77%の占有率（1,852/2,400）、5回上映、#テストシネマオクル #ウォーターランド
+ * [chatgpt-vscode](https://github.com/ai-genie/chatgpt-vscode) - VS Codeで最高のAIペアプログラマー
+ * [PolyglotSiri-Apple-Shortcut](https://github.com/munntein/polyglotsiri-apple-shortcut) - PolyglotSiriは[ChatGPT-Siri](https://github.com/Yue-Yang/ChatGPT-Siri)をベースにしており、多言語および音声機能を強化しています。
+ * [M5Burner_M5Unified_StackChan_ChatGPT_README](https://github.com/robo8080/m5burner_m5unified_stackchan_chatgpt_readme) - M5Burner版M5Unified_StackChan_ChatGPTのREADMEです。
+ * [stableLM](https://github.com/stability-ai/stablelm) - stability.ai APIとのやり取りを行うためのSDK（例：安定した拡散推論）
+ * [AI-Twitter-History](https://github.com/jtmuller5/ai-twitter-history) - ChatGPTは良いですが、使い方がわかりません。
+ * [gpt-legion](https://github.com/eumemic/gpt-legion) - 輝くブロックチェーンノード（RXD）- SHA512/256 プルーフ・オブ・ワーク
+ * [JinJinLeDao_QA_Dataset](https://github.com/tech-podcasts/jinjinledao_qa_dataset) - このデータセットには、中国のポッドキャスト「JinJinLeDao」の281エピソードから抽出された18,000以上の中国語の質問と回答のペアが含まれています。
+ * [2048](https://github.com/inishchith/2048) - また別の2048ですが、今回はGPTによって制御されています。
 
 -|-|-|-
 |[visual-chatgpt](https://github.com/microsoft/visual-chatgpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/visual-chatgpt?style=social)|
@@ -1199,7 +1217,7 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[metaseq](https://github.com/facebookresearch/metaseq)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/metaseq?style=social)|
 |[ThreatResearch](https://github.com/securityjoes/threatresearch)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/securityjoes/ThreatResearch?style=social)|
 |[centminmod-abuseipdb-reporter](https://github.com/centminmod/centminmod-abuseipdb-reporter)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/centminmod/centminmod-abuseipdb-reporter?style=social)|
-|[stable-diffusion-webui](https://github.com/automatic1111/stable-diffusion-webui)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/AUTOMATIC1111/stable-diffusion-webui?style=social)|
+|[stable-diffusion-webui](https://github.com/automatic1111/stable-diffusion-webui)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/automatic1111/stable-diffusion-webui?style=social)|
 |[examples](https://github.com/mosaicml/examples)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/mosaicml/examples?style=social)|
 |[ChatGDB](https://github.com/pgosar/chatgdb)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/pgosar/ChatGDB?style=social)|
 |[whisper](https://github.com/openai/whisper)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/openai/whisper?style=social)|
@@ -1208,29 +1226,29 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[reflexion](https://github.com/noahshinn024/reflexion)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/noahshinn024/reflexion?style=social)|
 |[stackexplain](https://github.com/shobrook/stackexplain)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/shobrook/stackexplain?style=social)|
 |[nanoChatGPT](https://github.com/sanjeevanahilan/nanochatgpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/sanjeevanahilan/nanoChatGPT?style=social)|
-|[flash-attention](https://github.com/hazyresearch/flash-attention)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/HazyResearch/flash-attention?style=social)|
+|[flash-attention](https://github.com/hazyresearch/flash-attention)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/hazyresearch/flash-attention?style=social)|
 |[cgpt_exceptions](https://github.com/fkhan0520/cgpt_exceptions)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/fkhan0520/cgpt_exceptions?style=social)|
 |[go-gpt3](https://github.com/sashabaranov/go-gpt3)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/sashabaranov/go-gpt3?style=social)|
 |[talkGPT](https://github.com/chenyukang/talkgpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/chenyukang/talkGPT?style=social)|
-|[XX-Net](https://github.com/xx-net/xx-net)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/XX-net/XX-Net?style=social)|
-|[ida_gpt](https://github.com/mayerdaniel/ida_gpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/MayerDaniel/ida_gpt?style=social)|
+|[XX-Net](https://github.com/xx-net/xx-net)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/xx-net/XX-Net?style=social)|
+|[ida_gpt](https://github.com/mayerdaniel/ida_gpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/mayerdaniel/ida_gpt?style=social)|
 |[pubmedgpt](https://github.com/stanford-crfm/pubmedgpt)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/stanford-crfm/pubmedgpt?style=social)|
 |[nanoGPT](https://github.com/karpathy/nanogpt?utm_source=tldrnewsletter)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/karpathy/nanoGPT?style=social)|
 |[slither](https://github.com/crytic/slither)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/crytic/slither?style=social)|
-|[bpy-chat-gpt](https://github.com/joshuaknauber/bpy-chat-gpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/joshuaKnauber/bpy-chat-gpt?style=social)|
+|[bpy-chat-gpt](https://github.com/joshuaknauber/bpy-chat-gpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/joshuaknauber/bpy-chat-gpt?style=social)|
 |[scrapbox_chatgpt_connector](https://github.com/nishio/scrapbox_chatgpt_connector)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nishio/scrapbox_chatgpt_connector?style=social)|
 |[Partial-English-Subtitle-Translation](https://github.com/goldengrape/partial-english-subtitle-translation)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/goldengrape/Partial-English-Subtitle-Translation?style=social)|
 |[GilgaiDetection](https://github.com/geezacoleman/gilgaidetection)|Python|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/geezacoleman/GilgaiDetection?style=social)|
 |[chatgpt_stock_report](https://github.com/ddobokki/chatgpt_stock_report)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/ddobokki/chatgpt_stock_report?style=social)|
-|[DeeperSpeed](https://github.com/eleutherai/deeperspeed)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/EleutherAI/DeeperSpeed?style=social)|
+|[DeeperSpeed](https://github.com/eleutherai/deeperspeed)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/eleutherai/DeeperSpeed?style=social)|
 |[MM-REACT](https://github.com/microsoft/mm-react)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/MM-REACT?style=social)|
-|[WavCaps](https://github.com/xinhaomei/wavcaps)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/XinhaoMei/WavCaps?style=social)|
+|[WavCaps](https://github.com/xinhaomei/wavcaps)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/xinhaomei/WavCaps?style=social)|
 |[Painter](https://github.com/baaivision/painter)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/baaivision/Painter?style=social)|
-|[Auto-GPT](https://github.com/kanecohen/auto-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/KaneCohen/Auto-GPT?style=social)|
+|[Auto-GPT](https://github.com/kanecohen/auto-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kanecohen/Auto-GPT?style=social)|
 |[Robo-GPT](https://github.com/rokstrnisa/robo-gpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/rokstrnisa/Robo-GPT?style=social)|
 |[gpt-4-search](https://github.com/andylokandy/gpt-4-search)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/andylokandy/gpt-4-search?style=social)|
-|[symbolicai](https://github.com/xpitfire/symbolicai)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/Xpitfire/symbolicai?style=social)|
-|[MiniGPT-4](https://github.com/vision-cair/minigpt-4)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/Vision-CAIR/MiniGPT-4?style=social)|
+|[symbolicai](https://github.com/xpitfire/symbolicai)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/xpitfire/symbolicai?style=social)|
+|[MiniGPT-4](https://github.com/vision-cair/minigpt-4)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/vision-cair/MiniGPT-4?style=social)|
 |[DeepSpeed](https://github.com/microsoft/deepspeed)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/DeepSpeed?style=social)|
 |[micro-gpt](https://github.com/muellerberndt/micro-gpt)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/muellerberndt/micro-gpt?style=social)|
 |[gptdeploy](https://github.com/jina-ai/gptdeploy)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/jina-ai/gptdeploy?style=social)|
@@ -1239,26 +1257,24 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[magic-happens](https://github.com/empath-nirvana/magic-happens)|Python|-|![GitHub Repo stars](https://img.shields.io/github/stars/empath-nirvana/magic-happens?style=social)|
 |[Multi-GPT](https://github.com/rumpfmax/multi-gpt)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/rumpfmax/Multi-GPT?style=social)|
 |[Image2Paragraph](https://github.com/showlab/image2paragraph)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/showlab/Image2Paragraph?style=social)|
-|[xai-gpt-agent-toolkit](https://github.com/xpressai/xai-gpt-agent-toolkit)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/XpressAI/xai-gpt-agent-toolkit?style=social)|
+|[xai-gpt-agent-toolkit](https://github.com/xpressai/xai-gpt-agent-toolkit)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/xpressai/xai-gpt-agent-toolkit?style=social)|
 |[celltypewriter](https://github.com/ntranoslab/celltypewriter)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ntranoslab/celltypewriter?style=social)|
-|[SubGPT](https://github.com/s0md3v/subgpt)|Python|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/s0md3v/SubGPT?style=social)|
 |[AutoGPT-FR](https://github.com/mikiane/autogpt-fr)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mikiane/AutoGPT-FR?style=social)|
 |[DeepSpeedExamples](https://github.com/microsoft/deepspeedexamples)|Python|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/DeepSpeedExamples?style=social)|
-|[loopgpt](https://github.com/farizrahman4u/loopgpt)|Python|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/farizrahman4u/loopgpt?style=social)|
 |[Caption-Anything](https://github.com/ttengwang/caption-anything)|Python|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/ttengwang/Caption-Anything?style=social)|
-|[AudioGPT](https://github.com/aigc-audio/audiogpt)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/AIGC-Audio/AudioGPT?style=social)|
+|[AudioGPT](https://github.com/aigc-audio/audiogpt)|Python|Other|![GitHub Repo stars](https://img.shields.io/github/stars/aigc-audio/AudioGPT?style=social)|
 |[Machine-Learning-Goodness](https://github.com/aurimas13/machine-learning-goodness)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/aurimas13/Machine-Learning-Goodness?style=social)|
-|[data-winners](https://github.com/frontanalyticsinc/data-winners)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/FrontAnalyticsInc/data-winners?style=social)|
+|[data-winners](https://github.com/frontanalyticsinc/data-winners)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/frontanalyticsinc/data-winners?style=social)|
 |[critique-apps](https://github.com/inspired-cognition/critique-apps)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/inspired-cognition/critique-apps?style=social)|
 |[deep-rl-class](https://github.com/huggingface/deep-rl-class)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/deep-rl-class?style=social)|
-|[deep-RL-elements](https://github.com/amazingang/deep-rl-elements)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/AmazingAng/deep-RL-elements?style=social)|
+|[deep-RL-elements](https://github.com/amazingang/deep-rl-elements)|Jupyter Notebook|-|![GitHub Repo stars](https://img.shields.io/github/stars/amazingang/deep-RL-elements?style=social)|
 |[viper](https://github.com/cvlab-columbia/viper)|Jupyter Notebook|Other|![GitHub Repo stars](https://img.shields.io/github/stars/cvlab-columbia/viper?style=social)|
-|[ChatCaptioner](https://github.com/vision-cair/chatcaptioner)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Vision-CAIR/ChatCaptioner?style=social)|
+|[ChatCaptioner](https://github.com/vision-cair/chatcaptioner)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/vision-cair/ChatCaptioner?style=social)|
 |[galai](https://github.com/paperswithcode/galai)|Jupyter Notebook|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/paperswithcode/galai?style=social)|
 |[gost-install.ipynb](https://github.com/lewangdev/gost-install.ipynb)|Jupyter Notebook|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/lewangdev/gost-install.ipynb?style=social)|
 |[chatgpt-desktop](https://github.com/sonnylazuardi/chatgpt-desktop)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/sonnylazuardi/chatgpt-desktop?style=social)|
 |[yobulkdev](https://github.com/yobulkdev/yobulkdev)|JavaScript|GNU Affero General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/yobulkdev/yobulkdev?style=social)|
-|[WTF-JavaScript](https://github.com/wtfacademy/wtf-javascript)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/WTFAcademy/WTF-JavaScript?style=social)|
+|[WTF-JavaScript](https://github.com/wtfacademy/wtf-javascript)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/wtfacademy/WTF-JavaScript?style=social)|
 |[gpt3-email](https://github.com/danimelchor/gpt3-email)|JavaScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/danimelchor/gpt3-email?style=social)|
 |[chatgpt-action](https://github.com/kxxt/chatgpt-action)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kxxt/chatgpt-action?style=social)|
 |[scalene](https://github.com/plasma-umass/scalene)|JavaScript|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/plasma-umass/scalene?style=social)|
@@ -1275,11 +1291,11 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[ChattyCaty](https://github.com/cyberark/chattycaty)|JavaScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cyberark/ChattyCaty?style=social)|
 |[appwrite](https://github.com/appwrite/appwrite)|TypeScript|BSD 3-Clause "New" or "Revised" License|![GitHub Repo stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social)|
 |[wechat-chatgpt](https://github.com/fuergaosi233/wechat-chatgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/fuergaosi233/wechat-chatgpt?style=social)|
-|[roomGPT](https://github.com/nutlope/roomgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/Nutlope/roomGPT?style=social)|
+|[roomGPT](https://github.com/nutlope/roomgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/nutlope/roomGPT?style=social)|
 |[noobnooc](https://github.com/noobnooc/noobnooc)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/noobnooc/noobnooc?style=social)|
-|[code-gpt](https://github.com/vaibhavacharya/code-gpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/VaibhavAcharya/code-gpt?style=social)|
+|[code-gpt](https://github.com/vaibhavacharya/code-gpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/vaibhavacharya/code-gpt?style=social)|
 |[Portal](https://github.com/lxfater/portal)|TypeScript|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/lxfater/Portal?style=social)|
-|[commitgpt](https://github.com/romanhotsiy/commitgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/RomanHotsiy/commitgpt?style=social)|
+|[commitgpt](https://github.com/romanhotsiy/commitgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/romanhotsiy/commitgpt?style=social)|
 |[chatgpt-md](https://github.com/bramses/chatgpt-md)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/bramses/chatgpt-md?style=social)|
 |[paul-graham-gpt](https://github.com/mckaywrigley/paul-graham-gpt)|TypeScript|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mckaywrigley/paul-graham-gpt?style=social)|
 |[colorGPT](https://github.com/sonnylazuardi/colorgpt)|TypeScript|-|![GitHub Repo stars](https://img.shields.io/github/stars/sonnylazuardi/colorGPT?style=social)|
@@ -1292,7 +1308,7 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[gpt4all-chat](https://github.com/nomic-ai/gpt4all-chat)|C++|Other|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all-chat?style=social)|
 |[ggml](https://github.com/ggerganov/ggml)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/ggerganov/ggml?style=social)|
 |[blindvisaidgpt](https://github.com/justanotherlad/blindvisaidgpt)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/justanotherlad/blindvisaidgpt?style=social)|
-|[cformers](https://github.com/nolanoorg/cformers)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/NolanoOrg/cformers?style=social)|
+|[cformers](https://github.com/nolanoorg/cformers)|C|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/nolanoorg/cformers?style=social)|
 |[Pake](https://github.com/tw93/pake)|Rust|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/tw93/Pake?style=social)|
 |[run-wild](https://github.com/refcell/run-wild)|Rust|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/refcell/run-wild?style=social)|
 |[gpt-macro](https://github.com/retrage/gpt-macro)|Rust|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/retrage/gpt-macro?style=social)|
@@ -1300,61 +1316,59 @@ _Updated on May 01, 2023_ (A total of 648 repositories listed.)
 |[gwipt](https://github.com/benwr/gwipt)|Rust|-|![GitHub Repo stars](https://img.shields.io/github/stars/benwr/gwipt?style=social)|
 |[whatsapp-gpt](https://github.com/danielgross/whatsapp-gpt)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/danielgross/whatsapp-gpt?style=social)|
 |[chatgpt-web](https://github.com/869413421/chatgpt-web)|Go|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/869413421/chatgpt-web?style=social)|
-|[legitify](https://github.com/legit-labs/legitify)|Go|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/Legit-Labs/legitify?style=social)|
+|[legitify](https://github.com/legit-labs/legitify)|Go|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/legit-labs/legitify?style=social)|
 |[wechatgpt](https://github.com/houko/wechatgpt)|Go|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/houko/wechatgpt?style=social)|
 |[xiaogpt.git](https://github.com/yihong0618/xiaogpt.git)|Go|-|![GitHub Repo stars](https://img.shields.io/github/stars/yihong0618/xiaogpt.git?style=social)|
 |[wechat-chatGPT](https://github.com/gtoxlili/wechat-chatgpt)|Go|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/gtoxlili/wechat-chatGPT?style=social)|
-|[dnscrypt-proxy](https://github.com/dnscrypt/dnscrypt-proxy)|Go|ISC License|![GitHub Repo stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social)|
+|[dnscrypt-proxy](https://github.com/dnscrypt/dnscrypt-proxy)|Go|ISC License|![GitHub Repo stars](https://img.shields.io/github/stars/dnscrypt/dnscrypt-proxy?style=social)|
 |[review-gpt](https://github.com/vibovenkat123/review-gpt)|Go|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/vibovenkat123/review-gpt?style=social)|
 |[kube-ovn](https://github.com/kubeovn/kube-ovn)|Go|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/kubeovn/kube-ovn?style=social)|
 |[gpt-takes-the-bar-exam](https://github.com/mjbommar/gpt-takes-the-bar-exam)|HTML|-|![GitHub Repo stars](https://img.shields.io/github/stars/mjbommar/gpt-takes-the-bar-exam?style=social)|
 |[offensive-chatgpt](https://github.com/payloadartist/offensive-chatgpt)|HTML|-|![GitHub Repo stars](https://img.shields.io/github/stars/payloadartist/offensive-chatgpt?style=social)|
-|[ChatGPT-Saver](https://github.com/billionshields/chatgpt-saver)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/BillionShields/ChatGPT-Saver?style=social)|
+|[ChatGPT-Saver](https://github.com/billionshields/chatgpt-saver)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/billionshields/ChatGPT-Saver?style=social)|
 |[ChatGPT-Simple](https://github.com/logankilpatrick/chatgpt-simple)|HTML|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/logankilpatrick/ChatGPT-Simple?style=social)|
-|[rails](https://github.com/rails/rails)|Ruby|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/rails/rails?style=social)|
-|[LongReadBenchmark](https://github.com/xueyidong/longreadbenchmark)|R|-|![GitHub Repo stars](https://img.shields.io/github/stars/XueyiDong/LongReadBenchmark?style=social)|
+|[LongReadBenchmark](https://github.com/xueyidong/longreadbenchmark)|R|-|![GitHub Repo stars](https://img.shields.io/github/stars/xueyidong/LongReadBenchmark?style=social)|
 |[GptMedCode](https://github.com/rohit43/gptmedcode)|R|-|![GitHub Repo stars](https://img.shields.io/github/stars/rohit43/GptMedCode?style=social)|
 |[AISisterAIChan](https://github.com/manju-summoner/aisisteraichan)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/manju-summoner/AISisterAIChan?style=social)|
-|[runtime](https://github.com/dotnet/runtime)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/dotnet/runtime?style=social)|
-|[Entrepreneur-GPT](https://github.com/torantulino/entrepreneur-gpt)|C#|-|![GitHub Repo stars](https://img.shields.io/github/stars/Torantulino/Entrepreneur-GPT?style=social)|
+|[Entrepreneur-GPT](https://github.com/torantulino/entrepreneur-gpt)|C#|-|![GitHub Repo stars](https://img.shields.io/github/stars/torantulino/Entrepreneur-GPT?style=social)|
 |[ChatGPTforRhino](https://github.com/4kk11/chatgptforrhino)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/4kk11/ChatGPTforRhino?style=social)|
-|[OutlineStormingGPT](https://github.com/mayaenomoto/outlinestorminggpt)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/MayaEnomoto/OutlineStormingGPT?style=social)|
-|[Auto-GPT.git](https://github.com/torantulino/auto-gpt.git)|C#|-|![GitHub Repo stars](https://img.shields.io/github/stars/Torantulino/Auto-GPT.git?style=social)|
-|[ChatGPT-Bypass](https://github.com/grimoutlaw/chatgpt-bypass)|PowerShell|-|![GitHub Repo stars](https://img.shields.io/github/stars/GrimOutlaw/ChatGPT-Bypass?style=social)|
+|[OutlineStormingGPT](https://github.com/mayaenomoto/outlinestorminggpt)|C#|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/mayaenomoto/OutlineStormingGPT?style=social)|
+|[Auto-GPT.git](https://github.com/torantulino/auto-gpt.git)|C#|-|![GitHub Repo stars](https://img.shields.io/github/stars/torantulino/Auto-GPT.git?style=social)|
+|[ChatGPT-Bypass](https://github.com/grimoutlaw/chatgpt-bypass)|PowerShell|-|![GitHub Repo stars](https://img.shields.io/github/stars/grimoutlaw/ChatGPT-Bypass?style=social)|
 |[robustlearn](https://github.com/microsoft/robustlearn)|PowerShell|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/robustlearn?style=social)|
 |[check](https://github.com/yeahwu/check)|Shell|Apache License 2.0|![GitHub Repo stars](https://img.shields.io/github/stars/yeahwu/check?style=social)|
 |[haoel.github.io](https://github.com/haoel/haoel.github.io)|Shell|-|![GitHub Repo stars](https://img.shields.io/github/stars/haoel/haoel.github.io?style=social)|
-|[FlexGen](https://github.com/ying1123/flexgen)|Java|-|![GitHub Repo stars](https://img.shields.io/github/stars/Ying1123/FlexGen?style=social)|
-|[chatgpt-web](https://github.com/chanzhaoyu/chatgpt-web)|Vue|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/Chanzhaoyu/chatgpt-web?style=social)|
-|[SPTH](https://github.com/spthvx/spth)|MATLAB|-|![GitHub Repo stars](https://img.shields.io/github/stars/SPTHvx/SPTH?style=social)|
+|[FlexGen](https://github.com/ying1123/flexgen)|Java|-|![GitHub Repo stars](https://img.shields.io/github/stars/ying1123/FlexGen?style=social)|
+|[chatgpt-web](https://github.com/chanzhaoyu/chatgpt-web)|Vue|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/chanzhaoyu/chatgpt-web?style=social)|
+|[SPTH](https://github.com/spthvx/spth)|MATLAB|-|![GitHub Repo stars](https://img.shields.io/github/stars/spthvx/SPTH?style=social)|
 |[whatsapp-chatgpt](https://github.com/navopw/whatsapp-chatgpt)|Java|-|![GitHub Repo stars](https://img.shields.io/github/stars/navopw/whatsapp-chatgpt?style=social)|
 |[MathGPT](https://github.com/meiyulee/mathgpt)|Batchfile|-|![GitHub Repo stars](https://img.shields.io/github/stars/meiyulee/MathGPT?style=social)|
 |[ChatGPT.el](https://github.com/joshcho/chatgpt.el)|Emacs Lisp|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/joshcho/ChatGPT.el?style=social)|
 |[flutter_chatgpt_api](https://github.com/coskuncay/flutter_chatgpt_api)|Dart|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/coskuncay/flutter_chatgpt_api?style=social)|
 |[chatchan-dist](https://github.com/easychen/chatchan-dist)|PHP|-|![GitHub Repo stars](https://img.shields.io/github/stars/easychen/chatchan-dist?style=social)|
-|[MaterialGPT](https://github.com/dylanakp/materialgpt)|Vue|-|![GitHub Repo stars](https://img.shields.io/github/stars/DylanAkp/MaterialGPT?style=social)|
+|[MaterialGPT](https://github.com/dylanakp/materialgpt)|Vue|-|![GitHub Repo stars](https://img.shields.io/github/stars/dylanakp/MaterialGPT?style=social)|
 |[chatwire](https://github.com/theokafadaris/chatwire)|PHP|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/theokafadaris/chatwire?style=social)|
 |[ChatGPTForTelegram](https://github.com/kylelin1998/chatgptfortelegram)|Java|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/kylelin1998/ChatGPTForTelegram?style=social)|
 |[vagas](https://github.com/backend-br/vagas)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/backend-br/vagas?style=social)|
-|[GPTstudio](https://github.com/michelnivard/gptstudio)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/MichelNivard/GPTstudio?style=social)|
+|[GPTstudio](https://github.com/michelnivard/gptstudio)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/michelnivard/GPTstudio?style=social)|
 |[binary-dist](https://github.com/poslogithub/binary-dist)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/poslogithub/binary-dist?style=social)|
 |[GPTeacher](https://github.com/teknium1/gpteacher)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/teknium1/GPTeacher?style=social)|
 |[AI-Toolbox](https://github.com/enbifa/ai-toolbox)|-|Creative Commons Zero v1.0 Universal|![GitHub Repo stars](https://img.shields.io/github/stars/enbifa/AI-Toolbox?style=social)|
 |[following-instructions-human-feedback](https://github.com/openai/following-instructions-human-feedback)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/openai/following-instructions-human-feedback?style=social)|
-|[Audits-Smart-Contracts](https://github.com/audit-ace/audits-smart-contracts)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Audit-Ace/Audits-Smart-Contracts?style=social)|
+|[Audits-Smart-Contracts](https://github.com/audit-ace/audits-smart-contracts)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/audit-ace/Audits-Smart-Contracts?style=social)|
 |[Malware](https://github.com/objective-see/malware)|-|GNU General Public License v3.0|![GitHub Repo stars](https://img.shields.io/github/stars/objective-see/Malware?style=social)|
 |[inPars](https://github.com/zetaalphavector/inpars)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/zetaalphavector/inPars?style=social)|
 |[ai-review.vim](https://github.com/yuki-yano/ai-review.vim)|-|Other|![GitHub Repo stars](https://img.shields.io/github/stars/yuki-yano/ai-review.vim?style=social)|
-|[gayolGate](https://github.com/gayolgate/gayolgate)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/gayolGate/gayolGate?style=social)|
+|[gayolGate](https://github.com/gayolgate/gayolgate)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/gayolgate/gayolGate?style=social)|
 |[minlora](https://github.com/cccntu/minlora)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/cccntu/minlora?style=social)|
-|[EOSIO-Vulnerability-Scanner](https://github.com/sentnl/eosio-vulnerability-scanner)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Sentnl/EOSIO-Vulnerability-Scanner?style=social)|
-|[paytm-movies](https://github.com/hedcet/paytm-movies)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/HedCET/paytm-movies?style=social)|
+|[EOSIO-Vulnerability-Scanner](https://github.com/sentnl/eosio-vulnerability-scanner)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sentnl/EOSIO-Vulnerability-Scanner?style=social)|
+|[paytm-movies](https://github.com/hedcet/paytm-movies)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/hedcet/paytm-movies?style=social)|
 |[chatgpt-vscode](https://github.com/ai-genie/chatgpt-vscode)|-|ISC License|![GitHub Repo stars](https://img.shields.io/github/stars/ai-genie/chatgpt-vscode?style=social)|
-|[PolyglotSiri-Apple-Shortcut](https://github.com/munntein/polyglotsiri-apple-shortcut)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Munntein/PolyglotSiri-Apple-Shortcut?style=social)|
+|[PolyglotSiri-Apple-Shortcut](https://github.com/munntein/polyglotsiri-apple-shortcut)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/munntein/PolyglotSiri-Apple-Shortcut?style=social)|
 |[M5Burner_M5Unified_StackChan_ChatGPT_README](https://github.com/robo8080/m5burner_m5unified_stackchan_chatgpt_readme)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/robo8080/M5Burner_M5Unified_StackChan_ChatGPT_README?style=social)|
-|[stableLM](https://github.com/stability-ai/stablelm)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/stability-AI/stableLM?style=social)|
+|[stableLM](https://github.com/stability-ai/stablelm)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/stability-ai/stableLM?style=social)|
 |[AI-Twitter-History](https://github.com/jtmuller5/ai-twitter-history)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jtmuller5/AI-Twitter-History?style=social)|
 |[gpt-legion](https://github.com/eumemic/gpt-legion)|-|MIT License|![GitHub Repo stars](https://img.shields.io/github/stars/eumemic/gpt-legion?style=social)|
 |[JinJinLeDao_QA_Dataset](https://github.com/tech-podcasts/jinjinledao_qa_dataset)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/tech-podcasts/JinJinLeDao_QA_Dataset?style=social)|
+|[2048](https://github.com/inishchith/2048)|JavaScript|{'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'}|![GitHub Repo stars](https://img.shields.io/github/stars/inishchith/2048?style=social)|
 
-各リポジトリの説明は、元の文章を機械翻訳した結果です。[facebook/nllb-200-distilled-1.3B - License: CC-BY-NC](https://huggingface.co/facebook/nllb-200-distilled-1.3B) を利用しています。翻訳モデルを利用させていただき、心より感謝します。
