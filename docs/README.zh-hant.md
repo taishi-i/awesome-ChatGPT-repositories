@@ -15,37 +15,17 @@
 ## The latest additions 🎉
 
 **Prompts**
- * [prompt-engineering-for-developers](https://github.com/datawhalechina/prompt-engineering-for-developers) - 恩達ChatGPT 發達人專業工程課程中文版,視頻地址:https://www.bilibili.com/video/BV1Bo4y1A7FU
- * [unleashedgpt](https://github.com/ambr0sial/unleashedgpt) - 沒有任何關於我們.
+ * [GPT-Prompts](https://github.com/jesselau76/gpt-prompts) - 有用的GPT提示
 
 **Chatbots**
- * [gpt4free-ts](https://github.com/xiangsx/gpt4free-ts) - 這是xtekky/gpt4free的字體版本的複製計畫.
-
-**Browser-extensions**
- * [pake](https://github.com/tw93/pake#popular-packages) - 這項軟體的Chrome擴展是由AngularJS建立的.
- * [CopilotForXcode](https://github.com/intitni/copilotforxcode) - 缺少的 GitHub Copilot 和 ChatGPT Xcode 源編輯器擴展
- * [gpt-terminal-plugin](https://github.com/etherlegend/gpt-terminal-plugin) - 關於 ChatGPT 的通用命令行插件
- * [smartgpt](https://github.com/cormanz/smartgpt) - 這項計畫提供了LLM使用插件完成複雜任務的能力.
+ * [slack-gpt](https://github.com/martinseanhunt/slack-gpt) - 這是一款簡單的緩慢應用程式/機器人啟動器,
 
 **CLIs**
- * [DelphiOpenAI](https://github.com/hemulgm/delphiopenai) - 打開AI API 客戶端為Delphi. 使用ChatGPT,DALL-E和其他產品.
-
-**NLP**
- * [automated-interpretability](https://github.com/openai/automated-interpretability) - 透過GPT-4 (標籤,啟動) 雙對顯示GPT-2神經元的行為 模擬神經元的啟動以解釋為基礎,
- * [evalplus](https://github.com/evalplus/evalplus) - 提供了嚴格評估LLM合成代碼的EvalPlus
-
-**Langchain**
- * [snowChat](https://github.com/kaarthik108/snowchat) - 聊天在你的雪花數據庫 - 文字到SQL
+ * [free-chatgpt-client-pub](https://github.com/akl7777777/free-chatgpt-client-pub) - **免費的chatgpt客戶端,現在支持網路搜尋.不需要鍵,不需要登入.多節點自動速度測量開關,沒有字數限制的長文字翻譯,AI圖形.免費的chatgpt客戶端,已支持联网搜索,無需密钥,無需登录,多節點自動測速切換,長文翻译不限數字,AI出图**
 
 **Openai**
- * [ChatGPT](https://github.com/hemulgm/chatgpt) - 網路網路使用者必須使用此軟體,
- * [KeepChatGPT](https://github.com/xcanwin/keepchatgpt#%e5%ae%89%e8%a3%85%e6%b8%a0%e9%81%93) - 解決所有錯誤,讓我們的AI體驗無比順,滑滑,高效,並持續更新更多增強功能,包括取消審核,克隆對話,清理首頁等等.
 
-**Others**
- * [gptneox](https://github.com/dfalbel/gptneox) - 包裝的功能 (一行,標題案例)
- * [babyagi4all](https://github.com/kroll-software/babyagi4all) - 該網站將使用GPT4All
-
-_Updated on May 13, 2023_ (A total of 666 repositories listed.)
+_Updated on May 15, 2023_ (A total of 670 repositories listed.)
 
 🏅 [HemulGM](https://github.com/HemulGM) and [ambr0sial](https://github.com/ambr0sial) provided some repository information. Thank you!
 
@@ -147,6 +127,7 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
  * [ChatGPT-Prompt-Engineering-for-Developers-in-Chinese](https://github.com/githubdaily/chatgpt-prompt-engineering-for-developers-in-chinese) - 《面向開發者的 ChatGPT 提示詞工程》非官方版中英雙語字幕
  * [prompt-engineering-for-developers](https://github.com/datawhalechina/prompt-engineering-for-developers) - 吳恩達《ChatGPT Prompt Engineering for Developers》課程中文版，視頻地址：https://www.bilibili.com/video/BV1Bo4y1A7FU
  * [unleashedgpt](https://github.com/ambr0sial/unleashedgpt) - UnleashedGPT：又一個ChatGPT越獄
+ * [GPT-Prompts](https://github.com/jesselau76/gpt-prompts) - 有用的 GPT 提示
 
 -|-|-|-
 |[gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader)|![GitHub Repo stars](https://img.shields.io/github/stars/mpoon/gpt-repository-loader?style=social)|Python|mit|
@@ -195,6 +176,7 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
 |[ChatGPT-Prompt-Engineering-for-Developers-in-Chinese](https://github.com/githubdaily/chatgpt-prompt-engineering-for-developers-in-chinese)|![GitHub Repo stars](https://img.shields.io/github/stars/githubdaily/ChatGPT-Prompt-Engineering-for-Developers-in-Chinese?style=social)|Jupyter Notebook|-|
 |[prompt-engineering-for-developers](https://github.com/datawhalechina/prompt-engineering-for-developers)|![GitHub Repo stars](https://img.shields.io/github/stars/datawhalechina/prompt-engineering-for-developers?style=social)|Jupyter Notebook|-|
 |[unleashedgpt](https://github.com/ambr0sial/unleashedgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/ambr0sial/unleashedgpt?style=social)|-|-|
+|[GPT-Prompts](https://github.com/jesselau76/gpt-prompts)|![GitHub Repo stars](https://img.shields.io/github/stars/jesselau76/GPT-Prompts?style=social)|-|gpl-3.0|
 
 ## Chatbots
 
@@ -279,6 +261,7 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
  * [big-agi](https://github.com/enricoros/big-agi) - 💬 個人AI應用程式，由GPT-4及更高版本驅動，具有AI人格、AGI功能、文字轉圖像、語音、回應串流、代碼突顯和執行、PDF匯入、開發人員預設等功能。部署和贈送#big-AGI-energy！使用Next.js、React、Joy。
  * [RasaGPT](https://github.com/paulpierre/rasagpt) - 💬 RasaGPT是基於Rasa和Langchain構建的第一個無頭LLM聊天機器人平台。使用Rasa、FastAPI、Langchain、LlamaIndex、SQLModel、pgvector、ngrok和telegram構建。
  * [gpt4free-ts](https://github.com/xiangsx/gpt4free-ts) - 這是 xtekky/gpt4free 的 TypeScript 版本複製專案。
+ * [slack-gpt](https://github.com/martinseanhunt/slack-gpt) - 一個簡單的 Slack 應用程式/機器人啟動器，使用 Langchain、OpenAI 和 Pincone 向量存儲庫來提取問題的答案。
 
 -|-|-|-
 |[gpt4all](https://github.com/nomic-ai/gpt4all)|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all?style=social)|Python|-|
@@ -367,6 +350,7 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
 |[RasaGPT](https://github.com/paulpierre/rasagpt)|![GitHub Repo stars](https://img.shields.io/github/stars/paulpierre/RasaGPT?style=social)|Python|mit|
 |[FigmaChain](https://github.com/cirediatpl/figmachain)|![GitHub Repo stars](https://img.shields.io/github/stars/cirediatpl/FigmaChain?style=social)|Python|-|
 |[gpt4free-ts](https://github.com/xiangsx/gpt4free-ts)|![GitHub Repo stars](https://img.shields.io/github/stars/xiangsx/gpt4free-ts?style=social)|TypeScript|gpl-3.0|
+|[slack-gpt](https://github.com/martinseanhunt/slack-gpt)|![GitHub Repo stars](https://img.shields.io/github/stars/martinseanhunt/slack-gpt?style=social)|JavaScript|-|
 
 ## Browser-extensions
 
@@ -520,7 +504,7 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
 |[pake](https://github.com/tw93/pake#popular-packages)|![GitHub Repo stars](https://img.shields.io/github/stars/tw93/pake?style=social)|JavaScript|-|
 |[CopilotForXcode](https://github.com/intitni/copilotforxcode)|![GitHub Repo stars](https://img.shields.io/github/stars/intitni/CopilotForXcode?style=social)|Swift|mit|
 |[gpt-terminal-plugin](https://github.com/etherlegend/gpt-terminal-plugin)|![GitHub Repo stars](https://img.shields.io/github/stars/etherlegend/gpt-terminal-plugin?style=social)|TypeScript|other|
-|[smartgpt](https://github.com/cormanz/smartgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/Cormanz/smartgpt?style=social)|Rust|mit|
+|[smartgpt](https://github.com/cormanz/smartgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/cormanz/smartgpt?style=social)|Rust|mit|
 
 ## CLIs
 
@@ -577,6 +561,7 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
  * [auto-copilot-cli](https://github.com/rsaryev/auto-copilot-cli) - Auto Copilot 是一個 CLI 工具，使用 OpenAI 模型生成命令，以達成目標的終端機和檔案系統操作。
  * [DelphiOpenAI](https://github.com/hemulgm/delphiopenai) - 輸入：Delphi的OpenAI API客戶端。使用ChatGPT、DALL-E和其他產品。
 輸出：
+ * [free-chatgpt-client-pub](https://github.com/akl7777777/free-chatgpt-client-pub) - 一個免費的ChatGPT客戶端，現在支援線上搜尋。無需金鑰，無需登錄。多節點自動速度測量切換，無字數限制的長文翻譯，AI圖形。
 
 -|-|-|-
 |[ChatGPT](https://github.com/acheong08/chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/acheong08/ChatGPT?style=social)|Python|gpl-2.0|
@@ -636,7 +621,8 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
 |[hfuzz](https://github.com/thehlopster/hfuzz)|![GitHub Repo stars](https://img.shields.io/github/stars/thehlopster/hfuzz?style=social)|-|unlicense|
 |[the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)|![GitHub Repo stars](https://img.shields.io/github/stars/jlevy/the-art-of-command-line?style=social)|-|-|
 |[auto-copilot-cli](https://github.com/rsaryev/auto-copilot-cli)|![GitHub Repo stars](https://img.shields.io/github/stars/rsaryev/auto-copilot-cli?style=social)|TypeScript|mit|
-|[DelphiOpenAI](https://github.com/hemulgm/delphiopenai)|![GitHub Repo stars](https://img.shields.io/github/stars/HemulGM/DelphiOpenAI?style=social)|Pascal|mit|
+|[DelphiOpenAI](https://github.com/hemulgm/delphiopenai)|![GitHub Repo stars](https://img.shields.io/github/stars/hemulgm/DelphiOpenAI?style=social)|Pascal|mit|
+|[free-chatgpt-client-pub](https://github.com/akl7777777/free-chatgpt-client-pub)|![GitHub Repo stars](https://img.shields.io/github/stars/akl7777777/free-chatgpt-client-pub?style=social)|JavaScript|-|
 
 ## Reimplementations
 
@@ -1104,8 +1090,9 @@ _Updated on May 13, 2023_ (A total of 666 repositories listed.)
 |[impressive-chatgpt](https://github.com/sw33tlie/impressive-chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/sw33tlie/impressive-chatgpt?style=social)|-|-|
 |[bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt)|![GitHub Repo stars](https://img.shields.io/github/stars/reewardius/bbFuzzing.txt?style=social)|-|-|
 |[chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/second-state/chat-with-chatgpt?style=social)|-|-|
-|[ChatGPT](https://github.com/hemulgm/chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/HemulGM/ChatGPT?style=social)|Pascal|mit|
+|[ChatGPT](https://github.com/hemulgm/chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/hemulgm/ChatGPT?style=social)|Pascal|mit|
 |[KeepChatGPT](https://github.com/xcanwin/keepchatgpt#%e5%ae%89%e8%a3%85%e6%b8%a0%e9%81%93)|![GitHub Repo stars](https://img.shields.io/github/stars/xcanwin/KeepChatGPT?style=social)|JavaScript|gpl-2.0|
+|[claude-to-chatgpt](https://github.com/jtsang4/claude-to-chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/jtsang4/claude-to-chatgpt?style=social)|Python|mit|
 
 ## Others
 
