@@ -181,6 +181,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## Chatbots
 
+ * [TraceTalk](https://github.com/Appointat/Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding) - TraceTalk: Engage in conversations with over 400 machine learning documents, capable of indicating the data source in its responses, better quality than New Bing in Machine Learning.
  * [gpt4all](https://github.com/nomic-ai/gpt4all) - gpt4all: a chatbot trained on a massive collection of clean assistant data including code, stories and dialogue
  * [Open-Assistant](https://github.com/laion-ai/open-assistant) - OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.
  * [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) - A ChatGPT bot for Kubernetes issues.
@@ -264,6 +265,7 @@ The code that builds this repository was written with AI tools. No model output 
  * [ask_chatgpt](https://github.com/railsjazz/ask_chatgpt) - AI-Powered Assistant Gem right in your Rails console. Full power of ChatGPT in Rails
 
 -|-|-|-
+|[TraceTalk](https://github.com/Appointat/Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding)|![GitHub Repo stars](https://img.shields.io/github/stars/Appointat/Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding?style=social)|Python|mit|
 |[gpt4all](https://github.com/nomic-ai/gpt4all)|![GitHub Repo stars](https://img.shields.io/github/stars/nomic-ai/gpt4all?style=social)|Python|-|
 |[Open-Assistant](https://github.com/laion-ai/open-assistant)|![GitHub Repo stars](https://img.shields.io/github/stars/laion-ai/Open-Assistant?style=social)|Python|apache-2.0|
 |[FastChat](https://github.com/lm-sys/fastchat)|![GitHub Repo stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social)|Python|apache-2.0|
