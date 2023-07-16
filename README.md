@@ -96,6 +96,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## Prompts
 
+ * [gpt-build script](https://github.com/nicepkg/gpt-build script) - Manage and run your prompt. It is a prompt storybook, and can also talk to selected files.
  * [gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader) - Convert code repos into an LLM prompt-friendly format.
  * [myGPTReader](https://github.com/madawei2699/mygptreader) - myGPTReader is a bot on Slack that can read and summarize any webpage, documents including ebooks, or even videos from YouTube. It can communicate with you through voice.
  * [PromptCraft-Robotics](https://github.com/microsoft/promptcraft-robotics) - Community for applying LLMs to robotics and a robot simulator with ChatGPT integration
@@ -156,6 +157,7 @@ The code that builds this repository was written with AI tools. No model output 
  * [prompt-engineering-for-javascript-developers](https://github.com/dabit3/prompt-engineering-for-javascript-developers) - Notes summarized from ChatGPT Prompt Engineering for Developers by DeepLearning.ai
 
 -|-|-|-
+|[gpt-runner](https://github.com/nicepkg/gpt-runner)|![GitHub Repo stars](https://img.shields.io/github/stars/nicepkg/gpt-runner?style=social)|Typescript|mit|
 |[gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader)|![GitHub Repo stars](https://img.shields.io/github/stars/mpoon/gpt-repository-loader?style=social)|Python|mit|
 |[myGPTReader](https://github.com/madawei2699/mygptreader)|![GitHub Repo stars](https://img.shields.io/github/stars/madawei2699/myGPTReader?style=social)|Python|mit|
 |[PromptCraft-Robotics](https://github.com/microsoft/promptcraft-robotics)|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PromptCraft-Robotics?style=social)|Python|mit|
