@@ -14,15 +14,17 @@
 
 ## The latest additions 🎉
 
-**Reimplementations**
- * [codeinterpreter-api](https://github.com/shroominic/codeinterpreter-api) - 公開源碼的 ChatGPT 代碼傳譯器實現
+**Browser-extensions**
+ * [openai-translator](https://github.com/openai-translator/openai-translator) - 基于ChatGPT API的划词翻译浏览器插件和跨平台桌面端应用 - 基于ChatGPT API的浏览器扩展和跨平台桌面应用程序.
 
 **Openai**
+ * [ai-beehive](https://github.com/hncboy/ai-beehive) - 基于Java的AI蜂巢使用Spring Boot 3和JDK 17,支持功能有ChatGPT、OpenAi Image、Midjourney、NewBing等等
 
 **Others**
- * [chatgpt-to-api](https://github.com/acheong08/chatgpt-to-api) - 進階 HTTP 圖書館
+ * [chatgpt-web-share](https://github.com/moeakwak/chatgpt-web-share) - 提供提供者為Plus帳戶或API.
+ * [leetcode](https://github.com/azl397985856/leetcode) - 推免費ChatGPT網站:www.lintcode.com/chat-gpt?utm_source=tf-github-lucifer 解密碼解決方案:我的問題解決之旅記錄.
 
-_Updated on July 21, 2023_ (A total of 904 repositories listed.)
+_Updated on July 23, 2023_ (A total of 909 repositories listed.)
 
 🏅 [2214962083](https://github.com/2214962083), [imabutahersiddik](https://github.com/imabutahersiddik) and [mefengl](https://github.com/mefengl) provided some repository information. Thank you!
 
@@ -544,6 +546,7 @@ _Updated on July 21, 2023_ (A total of 904 repositories listed.)
  * [bravegpt](https://github.com/kudoai/bravegpt) - 🦁 勇敢搜索插件將ChatGPT的魔力帶到搜索結果中（由GPT-4提供動力！）
  * [chatgpt-github-plugin](https://github.com/carlos-lugo/chatgpt-github-plugin) - 這個存儲庫包含一個與GitHub API交互的ChatGPT插件。它可以獲取有關GitHub存儲庫的信息，包括存儲庫列表、存儲庫中的分支和文件，以及特定文件的內容。
  * [vscode-i-dont-care-about-commit-message](https://github.com/mefengl/vscode-i-dont-care-about-commit-message) - 又一个AI git提交插件，但无需手动确认。
+ * [openai-translator](https://github.com/openai-translator/openai-translator) - 基於 ChatGPT API 的劃詞翻譯瀏覽器插件和跨平台桌面端應用 - 基於 ChatGPT API 的翻譯瀏覽器插件和跨平台桌面應用。
 
 -|-|-|-
 |[chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension)|![GitHub Repo stars](https://img.shields.io/github/stars/wong2/chat-gpt-google-extension?style=social)|Python|-|
@@ -647,6 +650,7 @@ _Updated on July 21, 2023_ (A total of 904 repositories listed.)
 |[chatgpt-github-plugin](https://github.com/carlos-lugo/chatgpt-github-plugin)|![GitHub Repo stars](https://img.shields.io/github/stars/carlos-lugo/chatgpt-github-plugin?style=social)|JavaScript|-|
 |[chatgpt-plugin-clerk-auth](https://github.com/eidam/chatgpt-plugin-clerk-auth)|![GitHub Repo stars](https://img.shields.io/github/stars/eidam/chatgpt-plugin-clerk-auth?style=social)|TypeScript|mit|
 |[vscode-i-dont-care-about-commit-message](https://github.com/mefengl/vscode-i-dont-care-about-commit-message)|![GitHub Repo stars](https://img.shields.io/github/stars/mefengl/vscode-i-dont-care-about-commit-message?style=social)|TypeScript|mit|
+|[openai-translator](https://github.com/openai-translator/openai-translator)|![GitHub Repo stars](https://img.shields.io/github/stars/openai-translator/openai-translator?style=social)|TypeScript|agpl-3.0|
 
 ## CLIs
 
@@ -1347,6 +1351,7 @@ _Updated on July 21, 2023_ (A total of 904 repositories listed.)
  * [jp-azureopenai-samples](https://github.com/azure-samples/jp-azureopenai-samples) - 輸入：日本微軟公開了GPT的參考架構。有許多以日語為基礎的樣本實現可供參考！如果掌握了這個存儲庫，將會事半功倍。有日誌和認證等功能，真是太棒了。～樣本列表～1. 面向呼叫中心的GPT助手...
  * [iChatGPT](https://github.com/37mobileteam/ichatgpt) - 輸入：OpenAI ChatGPT SwiftUI iOS、iPadOS、macOS 應用程式
 輸出：
+ * [ai-beehive](https://github.com/hncboy/ai-beehive) - 輸入：AI 蜂巢，基於 Java 使用 Spring Boot 3 和 JDK 17，支援的功能有 ChatGPT、OpenAi Image、Midjourney、NewBing 等等
 
 -|-|-|-
 |[Auto-GPT](https://github.com/torantulino/auto-gpt)|![GitHub Repo stars](https://img.shields.io/github/stars/torantulino/Auto-GPT?style=social)|Python|mit|
@@ -1438,6 +1443,7 @@ _Updated on July 21, 2023_ (A total of 904 repositories listed.)
 |[jp-azureopenai-samples](https://github.com/azure-samples/jp-azureopenai-samples)|![GitHub Repo stars](https://img.shields.io/github/stars/azure-samples/jp-azureopenai-samples?style=social)|Python|mit|
 |[iChatGPT](https://github.com/37mobileteam/ichatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/37mobileteam/iChatGPT?style=social)|Swift|gpl-3.0|
 |[zod-gpt](https://github.com/dzhng/zod-gpt)|![GitHub Repo stars](https://img.shields.io/github/stars/dzhng/zod-gpt?style=social)|TypeScript|mit|
+|[ai-beehive](https://github.com/hncboy/ai-beehive)|![GitHub Repo stars](https://img.shields.io/github/stars/hncboy/ai-beehive?style=social)|Java|apache-2.0|
 
 ## Others
 
@@ -1678,6 +1684,8 @@ add chatgpt to your groupchats:
  * [Callisto](https://github.com/jetp1ane/callisto) - Callisto - 一個智能的二進制漏洞分析工具
  * [OpenELM](https://github.com/carperai/openelm) - 透過大型模型的演化
  * [chatgpt-to-api](https://github.com/acheong08/chatgpt-to-api) - 高級HTTP庫
+ * [chatgpt-web-share](https://github.com/moeakwak/chatgpt-web-share) - 一個功能齊全的多用戶ChatGPT網絡系統，提供Plus帳戶或API作為服務提供者。
+ * [leetcode](https://github.com/azl397985856/leetcode) - 推薦免費ChatGPT網站：www.lintcode.com/chat-gpt?utm_source=tf-github-lucifer  LeetCode解題方案：一個我解題之旅的記錄。
 
 -|-|-|-
 |[visual-chatgpt](https://github.com/microsoft/visual-chatgpt)|![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/visual-chatgpt?style=social)|Python|mit|
@@ -1908,4 +1916,7 @@ add chatgpt to your groupchats:
 |[Callisto](https://github.com/jetp1ane/callisto)|![GitHub Repo stars](https://img.shields.io/github/stars/jetp1ane/Callisto?style=social)|Python|-|
 |[OpenELM](https://github.com/carperai/openelm)|![GitHub Repo stars](https://img.shields.io/github/stars/carperai/OpenELM?style=social)|Python|mit|
 |[chatgpt-to-api](https://github.com/acheong08/chatgpt-to-api)|![GitHub Repo stars](https://img.shields.io/github/stars/acheong08/chatgpt-to-api?style=social)|Python|mit|
+|[chatgpt-web-share](https://github.com/moeakwak/chatgpt-web-share)|![GitHub Repo stars](https://img.shields.io/github/stars/moeakwak/chatgpt-web-share?style=social)|Vue|gpl-3.0|
+|[poe-api](https://github.com/ading2210/poe-api)|![GitHub Repo stars](https://img.shields.io/github/stars/ading2210/poe-api?style=social)|Python|gpl-3.0|
+|[leetcode](https://github.com/azl397985856/leetcode)|![GitHub Repo stars](https://img.shields.io/github/stars/azl397985856/leetcode?style=social)|JavaScript|other|
 
