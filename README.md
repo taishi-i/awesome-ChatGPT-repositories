@@ -827,6 +827,7 @@ The code that builds this repository was written with AI tools. No model output 
 |[ml-ane-transformers](https://github.com/apple/ml-ane-transformers)|![GitHub Repo stars](https://img.shields.io/github/stars/apple/ml-ane-transformers?style=social)|Python|other|
 |[memorizing-transformers-pytorch](https://github.com/lucidrains/memorizing-transformers-pytorch)|![GitHub Repo stars](https://img.shields.io/github/stars/lucidrains/memorizing-transformers-pytorch?style=social)|Python|mit|
 |[lit-llama](https://github.com/lightning-ai/lit-llama)|![GitHub Repo stars](https://img.shields.io/github/stars/lightning-ai/lit-llama?style=social)|Python|apache-2.0|
+|[litellm](https://github.com/BerriAI/litellm/)|![GitHub Repo stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social)|Python|mit|
 |[large-model-parallelism](https://github.com/hundredblocks/large-model-parallelism)|![GitHub Repo stars](https://img.shields.io/github/stars/hundredblocks/large-model-parallelism?style=social)|Jupyter Notebook|gpl-3.0|
 |[bloomz.cpp](https://github.com/nouamanetazi/bloomz.cpp)|![GitHub Repo stars](https://img.shields.io/github/stars/nouamanetazi/bloomz.cpp?style=social)|C|mit|
 |[swift-coreml-transformers](https://github.com/huggingface/swift-coreml-transformers)|![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/swift-coreml-transformers?style=social)|Swift|apache-2.0|
