@@ -15,25 +15,22 @@
 ## The latest additions 🎉
 
 **Awesome-lists**
- * [Awesome-Prompt-Engineering](https://github.com/promptslab/awesome-prompt-engineering) - 这里包含了关于Prompt工程的精心策划资源,主要关注生成预训练式变压器 (GPT),ChatGPT,PaLM等.
- * [awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) - 精心编制的生成人工智能工具,作品,模型和参考
-
-**Chatbots**
- * [GPTDiscord](https://github.com/kav-k/gptdiscord) - 一个强大的,全在一个GPT界面,用于Discord. 聊天GPT式对话,图像生成,人工智能调节,自定义索引/知识库,YouTube总结器等等!
- * [BotSharp](https://github.com/scisharp/botsharp) - 在 .NET 中的AI代理应用框架
+ * [awesome-open-gpt](https://github.com/ewingyangs/awesome-open-gpt) - 开源项目与GPT相关的项目合集、精选🔥🔥
 
 **CLIs**
-
-**Reimplementations**
- * [vall-e](https://github.com/lifeiteng/vall-e) - 通过PyTorch实现VALL-E ((零射击文本到语音),复制演示 https://lifeiteng.github.io/valle/index.html
+ * [llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine) - 对于LLM的Power CLI和工作流程管理器 (核心包)
 
 **NLP**
- * [TavernAI](https://github.com/tavernai/tavernai) - 对于AI语言模型的大气冒险聊天 (KoboldAI,NovelAI,Pygmalion,OpenAI聊天gpt,gpt-4)
+ * [lmql](https://github.com/eth-sri/lmql) - 一种以约束为导向和高效的法学士课程编程语言.
 
 **Openai**
- * [novel](https://github.com/steven-tey/novel) - 概念式WYSIWYG编辑器,
+ * [chatgpt](https://github.com/dirk1983/chatgpt) - 全网最易部署,响应速度最快的ChatGPT环境.PHP版调用OpenAI接口进行问答和画图,采用Stream流模式通信,一边生成一边输出.前端采用EventSource,支持Markdown格式解析,支持公式显示,代码有色处理,支持画图.页面UI简洁,支持上下文连续会话.源码只有几个文件,没用任何框架,支持所有PHP版本,全部开源,极易进二开.
 
-_Updated on November 15, 2023_ (A total of 1202 repositories listed.)
+**Others**
+ * [alldata](https://github.com/alldatacenter/alldata) - 🔥 AllData大数据产品是可定义的数据中台,以数据平台为底座,以数据中台为桥梁,以机器学习平台,GPT平台为框架,提供全链路数字化解决方案.
+ * [SuperCLUE](https://github.com/cluebenchmark/superclue) - 超级指南:中文通用大模型综合性基准
+
+_Updated on November 17, 2023_ (A total of 1210 repositories listed.)
 
 ## Table of contents
 
@@ -79,6 +76,7 @@ _Updated on November 15, 2023_ (A total of 1202 repositories listed.)
  * [awesome-chatgpt](https://github.com/uhub/awesome-chatgpt) - 一个精选的令人惊叹的ChatGPT相关项目列表。
  * [Awesome-Prompt-Engineering](https://github.com/promptslab/awesome-prompt-engineering) - 这个仓库包含了一个手动策划的资源，重点关注生成式预训练转换器（GPT）、ChatGPT、PaLM等方面的Prompt工程。
  * [awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) - 一个精选的生成式人工智能工具、作品、模型和参考资料列表
+ * [awesome-open-gpt](https://github.com/ewingyangs/awesome-open-gpt) - GPT相关开源项目合集🚀、精选🔥🔥
 
 ## Prompts
 
@@ -544,6 +542,7 @@ _Updated on November 15, 2023_ (A total of 1202 repositories listed.)
  * [ollama-webui](https://github.com/ollama-webui/ollama-webui) - ChatGPT-Style响应式聊天Web UI客户端（GUI）用于Ollama 🦙
  * [BibiGPT-v1](https://github.com/jimmylv/bibigpt-v1) - BibiGPT v1 · 一键AI摘要音视频和聊天学习内容：哔哩哔哩 | YouTube | 推特 | 抖音 | 快手 | 百度网盘 | 谷歌云盘 | 本地文件 | 网站 | 播客 | 会议 | 讲座等。音视频内容AI一键总结和对话：哔哩哔哩 | YouTube | 推特 | 小红书 | 抖音 | 快手 | 百度网盘 | 阿里云盘 | 网页 | 播客 | 会议 | 讲座等（原BiliGPT省流神器和AI课代表）。
  * [open-interpreter](https://github.com/killianlucas/open-interpreter) - 在您的终端中运行的OpenAI代码解释器
+ * [llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine) - LLMs的Power CLI和工作流管理器（核心包）
 
 ## Reimplementations
 
@@ -752,6 +751,7 @@ _Updated on November 15, 2023_ (A total of 1202 repositories listed.)
  * [Easydict](https://github.com/tisfeng/easydict) - 一个简洁优雅的词典翻译 macOS 应用程序，可用于查找单词和翻译文本。支持离线 OCR 识别，同时支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，ChatGPT，DeepL，Google，Bing，百度和火山翻译。
  * [NExT-GPT](https://github.com/next-gpt/next-gpt) - NExT-GPT的代码和模型：任意到任意的多模态大型语言模型
  * [TavernAI](https://github.com/tavernai/tavernai) - 针对AI语言模型的大气冒险聊天（KoboldAI、NovelAI、Pygmalion、OpenAI chatgpt、gpt-4）
+ * [lmql](https://github.com/eth-sri/lmql) - 一种用于约束引导和高效LLM编程的语言。
 
 ## Langchain
 
@@ -940,6 +940,7 @@ _Updated on November 15, 2023_ (A total of 1202 repositories listed.)
  * [Free-ChatGPT-API](https://github.com/mufeng510/free-chatgpt-api) - 基于Pandora的ChatGPT API，实现了池令牌的自动更新。
  * [QChatGPT](https://github.com/rockchinq/qchatgpt) - 😎高稳定性、🧩支持插件、🌏实时联网的 ChatGPT QQ 机器人🤖 | 支持 ChatGPT、New Bing、Claude、Google Bard、gpt4free、One API 的 QQ 机器人平台
  * [novel](https://github.com/steven-tey/novel) - 具有AI驱动的自动完成功能的Notion风格所见即所得编辑器。
+ * [chatgpt](https://github.com/dirk1983/chatgpt) - 全网最易部署，响应速度最快的ChatGPT环境。PHP版调用OpenAI接口进行问答和画图，采用Stream流模式通信，一边生成一边输出。前端采用EventSource，支持Markdown格式解析，支持公式显示，代码有着色处理，支持画图。页面UI简洁，支持上下文连续会话。源码只有几个文件，没用任何框架，支持所有PHP版本，全部开源，极易二开。保姆级教程，全部周边资源，欢迎进群交流，一切全免费。
 
 ## Others
 
@@ -1246,4 +1247,6 @@ _Updated on November 15, 2023_ (A total of 1202 repositories listed.)
  * [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) - 基于vite+vue3+gin搭建的开发基础平台（支持TS,JS混用），集成jwt鉴权，权限管理，动态路由，显隐可控组件，分页封装，多点登录拦截，资源权限，上传下载，代码生成器，表单生成器,chatGPT自动查表等开发必备功能。
  * [LMFlow](https://github.com/optimalscale/lmflow) - 一个可扩展的工具包，用于对大型基础模型进行微调和推理。适用于所有大型模型。
  * [reloadium](https://github.com/reloadware/reloadium) - 热重载、性能分析和人工智能调试的Python
+ * [alldata](https://github.com/alldatacenter/alldata) - 🔥🔥 AllData大数据产品是可定义数据中台，以数据平台为底座，以数据中台为桥梁，以机器学习平台，GPT平台为框架，提供全链路数字化解决方案。微信群：https://docs.qq.com/doc/DVHlkSEtvVXVCdEFo
+ * [SuperCLUE](https://github.com/cluebenchmark/superclue) - SuperCLUE: 中文通用大模型综合性基准 | 一个用于中文基础模型的基准测试
 
