@@ -14,16 +14,16 @@
 
 ## The latest additions 🎉
 
-**Prompts**
- * [Learn_Prompting](https://github.com/trigaten/learn_prompting) - 通过学习快速的快速工程,生成性人工智能和LLM指南.
- * [DecryptPrompt](https://github.com/dsxiangli/decryptprompt) - 总结 问答&LLM论文,开源数据&模型,AIGC应用
+**Awesome-lists**
+ * [awesome-segment-anything](https://github.com/hedlen/awesome-segment-anything) - 追踪和收集与任何部分相关的论文/项目/其他.
 
-**Chatbots**
- * [anything-llm](https://github.com/mintplex-labs/anything-llm) - 开源 ChatGPT 类似的经验,适用于开源和近源 LLM,嵌入器和向量数据库.支持无限的文档,线程,并发用户和管理,所有这些都在一个非常干净的UI中.
+**CLIs**
+ * [openai-kotlin](https://github.com/aallam/openai-kotlin) - 开放AI API客户端为 Kotlin 提供多平台和 coroutines 功能.
 
-**Openai**
+**NLP**
+ * [chatarena](https://github.com/farama-foundation/chatarena) - 聊天场 (或聊天场) 是一个为LLM提供多代理语言游戏环境.其目标是开发AI的通信和协作能力.
 
-_Updated on November 22, 2023_ (A total of 1218 repositories listed.)
+_Updated on November 24, 2023_ (A total of 1221 repositories listed.)
 
 ## Table of contents
 
@@ -72,6 +72,8 @@ _Updated on November 22, 2023_ (A total of 1218 repositories listed.)
  * [awesome-open-gpt](https://github.com/ewingyangs/awesome-open-gpt) - GPT相关开源项目合集🚀、精选🔥🔥
  * [Awesome-AITools](https://github.com/ikaijua/awesome-aitools) - 收集了一系列与人工智能相关的实用工具。欢迎提交问题和拉取请求。
  * [Awesome-GPTs](https://github.com/ai-boost/awesome-gpts) - 精选的超棒GPT清单👍。
+ * [awesome-segment-anything](https://github.com/hedlen/awesome-segment-anything) - 跟踪和收集与分割任何相关的论文/项目/其他内容。
+跟踪和收集与分割任何相关的论文/项目/其他内容。
 
 ## Prompts
 
@@ -542,6 +544,7 @@ _Updated on November 22, 2023_ (A total of 1218 repositories listed.)
  * [BibiGPT-v1](https://github.com/jimmylv/bibigpt-v1) - BibiGPT v1 · 一键AI摘要音视频和聊天学习内容：哔哩哔哩 | YouTube | 推特 | 抖音 | 快手 | 百度网盘 | 谷歌云盘 | 本地文件 | 网站 | 播客 | 会议 | 讲座等。音视频内容AI一键总结和对话：哔哩哔哩 | YouTube | 推特 | 小红书 | 抖音 | 快手 | 百度网盘 | 阿里云盘 | 网页 | 播客 | 会议 | 讲座等（原BiliGPT省流神器和AI课代表）。
  * [open-interpreter](https://github.com/killianlucas/open-interpreter) - 在您的终端中运行的OpenAI代码解释器
  * [llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine) - LLMs的Power CLI和工作流管理器（核心包）
+ * [openai-kotlin](https://github.com/aallam/openai-kotlin) - 具有多平台和协程功能的Kotlin的OpenAI API客户端。
 
 ## Reimplementations
 
@@ -751,6 +754,7 @@ _Updated on November 22, 2023_ (A total of 1218 repositories listed.)
  * [NExT-GPT](https://github.com/next-gpt/next-gpt) - NExT-GPT的代码和模型：任意到任意的多模态大型语言模型
  * [TavernAI](https://github.com/tavernai/tavernai) - 针对AI语言模型的大气冒险聊天（KoboldAI、NovelAI、Pygmalion、OpenAI chatgpt、gpt-4）
  * [lmql](https://github.com/eth-sri/lmql) - 一种用于约束引导和高效LLM编程的语言。
+ * [chatarena](https://github.com/farama-foundation/chatarena) - ChatArena（或Chat Arena）是一个为LLMs设计的多智能体语言游戏环境。其目标是开发AI的沟通和协作能力。
 
 ## Langchain
 
