@@ -13,35 +13,30 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [Awesome-One-Click-Deployment](https://github.com/connectai-e/awesome-one-click-deployment) - 🪄 一鍵部署許多 GitHub 開源項目，以促進快速體驗
- * [LLM-Reasoning-Papers](https://github.com/atfortes/llm-reasoning-papers) - 輸入：關於大型語言模型（LLMs）中推理的論文和資源的收集，包括思維鏈（CoT）、指令調整等。
-輸出：關於大型語言模型（LLMs）中推理的論文和資源的收集，包括思維鏈（CoT）、指令調整等。
-
 **Prompts**
+ * [llm-guard](https://github.com/laiyer-ai/llm-guard) - LLM互動的安全工具包
+ * [Prompt4ReasoningPapers](https://github.com/zjunlp/prompt4reasoningpapers) - 輸入：ACL2023論文「使用語言模型提示進行推理：一項調查」的存儲庫。
+輸出：ACL2023論文「使用語言模型提示進行推理：一項調查」的存儲庫。
 
 **Chatbots**
- * [ChatGPT-weBot](https://github.com/snapdragonlee/chatgpt-webot) - 使用ChatGPT（gpt-3.5或更新版本）進行聊天，基於微信鉤子接口。
+ * [vbot](https://github.com/hanson/vbot) - 輸入：微信，企微，機器人，企業微信，企微機器人，微信機器人，聚合聊天，RPA，協議，hook，逆向，worktool，ntwork，群發，自動回復，chatgpt，API對接，穩定防封全語言通用，企業定制/SCRM/SAAS專用
+ * [org-ai](https://github.com/rksm/org-ai) - 輸入：Emacs作為您的個人AI助手。使用像ChatGPT或LLaMA這樣的LLM進行文本生成，或使用DALL-E和Stable Diffusion進行圖像生成。還支持語音輸入/輸出。
+ * [Linly](https://github.com/cvi-szu/linly) - 輸入：Chinese-LLaMA 1&2、Chinese-Falcon 基礎模型；ChatFlow中文對話模型；中文OpenLLaMA模型；NLP預訓練/指令微調資料集
+
+**Reimplementations**
 
 **NLP**
- * [NeumAI](https://github.com/neumtry/neumai) - Neum AI 是一個一流的框架，用於大規模管理向量嵌入的創建和同步。
- * [LLMs-from-scratch](https://github.com/rasbt/llms-from-scratch) - 從頭開始逐步實現類似ChatGPT的LLM
- * [TransformerLens](https://github.com/neelnanda-io/transformerlens) - 一個用於解釋GPT風格語言模型的機械解釋性圖書館
+ * [KwaiAgents](https://github.com/kwaikeg/kwaiagents) - 一個具有大型語言模型（LLMs）的廣義信息尋求代理系統。
+ * [MotionGPT](https://github.com/openmotionlab/motiongpt) - 【NeurIPS 2023】MotionGPT：以語言模型為基礎的統一運動-語言生成模型，將人類運動視為一種外語
 
-**Unity**
- * [betterscan-ce](https://github.com/marcinguy/betterscan-ce) - 輸入：使用多種工具/掃描器進行代碼掃描/SAST/靜態分析/程式碼檢查 + OpenAI GPT 生成一份報告（代碼、IaC）- Betterscan 社區版（CE）
-
-**Openai**
- * [openai](https://github.com/anasfik/openai) - 輸入：ChatGPT和所有OpenAI API（GPT、Dall-e..）的Dart/Flutter SDK
- * [chat](https://github.com/swuecho/chat) - 輸入：團隊聊天網絡應用程式，具有用戶管理和速率限制，支持ChatGPT（OpenAI和Azure），Claude或自定義模型
-輸出：團隊聊天網絡應用程式，具有用戶管理和速率限制，支持ChatGPT（OpenAI和Azure），Claude或自定義模型
- * [VirtualWife](https://github.com/yakami129/virtualwife) - VirtualWife是一個虛擬數字人項目，項目還處於孵化階段，有很多需要優化的地方，作者想打造一個擁有自己“靈魂”的虛擬數字人，你可以像朋友一樣和她相識，作者希望虛擬數字人融入人類生活，作為戀愛導師，心理咨詢師，解決人類的情感需求。
+**Langchain**
+ * [dr-doc-search](https://github.com/namuan/dr-doc-search) - 與書對話 - 搭載GPT-3
 
 **Others**
- * [jan](https://github.com/janhq/jan) - Jan是一個開源的替代方案，可以在您的電腦上完全離線運行，用於替代ChatGPT。
- * [gerev](https://github.com/gerevai/gerev) - 🧠 AI 強化的企業搜尋引擎 🔎
+ * [Replit-Xray](https://github.com/yonggekkk/replit-xray) - 輸入：Replit容器部署xray代理，支持自定義偽裝網頁，一鍵五協議共存，支持搭建vless、vmess、trojan、shadowsocks、socks，支持本地上傳與replit平台fork兩種模式部署
+ * [GPTSecurity](https://github.com/mo-xiaoxi/gptsecurity) - 塑造未來的安全領域智能革命
 
-_Updated on January 01, 2024_ (A total of 1316 repositories listed.)
+_Updated on January 04, 2024_ (A total of 1327 repositories listed.)
 
 ## Table of contents
 
@@ -101,8 +96,7 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [Awesome-LLM-KG](https://github.com/rmanluo/awesome-llm-kg) - 關於統一LLMs和KGs的精彩論文
  * [Awesome-GPT-Agents](https://github.com/fr0gger/awesome-gpt-agents) - 一個經過精心挑選的用於網絡安全的GPT代理人清單
  * [Awesome-One-Click-Deployment](https://github.com/connectai-e/awesome-one-click-deployment) - 🪄 一鍵部署許多 GitHub 開源項目，以促進快速體驗
- * [LLM-Reasoning-Papers](https://github.com/atfortes/llm-reasoning-papers) - 輸入：關於大型語言模型（LLMs）中推理的論文和資源的收集，包括思維鏈（CoT）、指令調整等。
-輸出：關於大型語言模型（LLMs）中推理的論文和資源的收集，包括思維鏈（CoT）、指令調整等。
+ * [LLM-Reasoning-Papers](https://github.com/atfortes/llm-reasoning-papers) - 關於大型語言模型（LLMs）中推理的論文和資源的收集，包括思維鏈（CoT）、指令調整等。關於大型語言模型（LLMs）中推理的論文和資源的收集，包括思維鏈（CoT）、指令調整等。
 
 ## Prompts
 
@@ -200,6 +194,9 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [GPTs](https://github.com/linexjlin/gpts) - 洩漏的GPT提示
  * [multimodal-maestro](https://github.com/roboflow/multimodal-maestro) - 針對大型多模態模型（如GPT-4 Vision、LLaVA或CogVLM）的有效提示。🔥
  * [promptbench](https://github.com/microsoft/promptbench) - 大型語言模型的統一評估框架
+ * [llm-guard](https://github.com/laiyer-ai/llm-guard) - LLM互動的安全工具包
+ * [Prompt4ReasoningPapers](https://github.com/zjunlp/prompt4reasoningpapers) - 輸入：ACL2023論文「使用語言模型提示進行推理：一項調查」的存儲庫。
+輸出：ACL2023論文「使用語言模型提示進行推理：一項調查」的存儲庫。
 
 ## Chatbots
 
@@ -364,6 +361,9 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [ai-research-assistant](https://github.com/lifan0127/ai-research-assistant) - Aria 是由 GPT 大型語言模型提供支援的 AI 研究助手
  * [aidea](https://github.com/mylxsw/aidea) - AIdea 是一款支持 GPT 以及國產大語言模型通義千問、文心一言等，支持 Stable Diffusion 文生圖、圖生圖、 SDXL1.0、超分辨率、圖片上色的全能型 APP。
  * [ChatGPT-weBot](https://github.com/snapdragonlee/chatgpt-webot) - 使用ChatGPT（gpt-3.5或更新版本）進行聊天，基於微信鉤子接口。
+ * [vbot](https://github.com/hanson/vbot) - 輸入：微信，企微，機器人，企業微信，企微機器人，微信機器人，聚合聊天，RPA，協議，hook，逆向，worktool，ntwork，群發，自動回復，chatgpt，API對接，穩定防封全語言通用，企業定制/SCRM/SAAS專用
+ * [org-ai](https://github.com/rksm/org-ai) - 輸入：Emacs作為您的個人AI助手。使用像ChatGPT或LLaMA這樣的LLM進行文本生成，或使用DALL-E和Stable Diffusion進行圖像生成。還支持語音輸入/輸出。
+ * [Linly](https://github.com/cvi-szu/linly) - 輸入：Chinese-LLaMA 1&2、Chinese-Falcon 基礎模型；ChatFlow中文對話模型；中文OpenLLaMA模型；NLP預訓練/指令微調資料集
 
 ## Browser-extensions
 
@@ -821,6 +821,8 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [NeumAI](https://github.com/neumtry/neumai) - Neum AI 是一個一流的框架，用於大規模管理向量嵌入的創建和同步。
  * [LLMs-from-scratch](https://github.com/rasbt/llms-from-scratch) - 從頭開始逐步實現類似ChatGPT的LLM
  * [TransformerLens](https://github.com/neelnanda-io/transformerlens) - 一個用於解釋GPT風格語言模型的機械解釋性圖書館
+ * [KwaiAgents](https://github.com/kwaikeg/kwaiagents) - 一個具有大型語言模型（LLMs）的廣義信息尋求代理系統。
+ * [MotionGPT](https://github.com/openmotionlab/motiongpt) - 【NeurIPS 2023】MotionGPT：以語言模型為基礎的統一運動-語言生成模型，將人類運動視為一種外語
 
 ## Langchain
 
@@ -889,6 +891,7 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [EasyEdit](https://github.com/zjunlp/easyedit) - 一個易於使用的知識編輯框架，適用於LLMs。
  * [llama_index](https://github.com/run-llama/llama_index) - LlamaIndex（前身為GPT Index）是一個針對您的LLM應用程序的數據框架。
  * [Alpaca-CoT](https://github.com/phoebussi/alpaca-cot) - 我們統一了指令調整數據（例如CoT數據）、多個LLM和參數高效方法（例如lora、p-tuning）的接口，以便易於使用。我們歡迎開源愛好者在這個存儲庫上發起任何有意義的PR，並集成盡可能多的LLM相關技術。
+ * [dr-doc-search](https://github.com/namuan/dr-doc-search) - 與書對話 - 搭載GPT-3
 
 ## Unity
 
@@ -901,7 +904,7 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [UnityChatGPT](https://github.com/dilmerv/unitychatgpt) - 在Unity中使用Chat GPT的幾個例子
  * [gptcache](https://github.com/zilliztech/gptcache) - @ferret_db @ossinsight @milvusio 我們很想為gptcache加入ferretdb後端。我們會將其加入待辦清單。代表milvus開發者和更廣泛的社區，感謝你們的提及！
  * [unity-AI-Chat-Toolkit](https://github.com/zhangliwei7758/unity-ai-chat-toolkit) - 使用unity實現AI聊天相關功能。目前這個庫包含了對chatgpt、chatglm等大語言模型的api調用的程式實現以及實現了微軟Azure以及百度AI的語音服務功能，語音服務均採用web api實現，支援Windows/WebGL/Android等平台。
- * [betterscan-ce](https://github.com/marcinguy/betterscan-ce) - 輸入：使用多種工具/掃描器進行代碼掃描/SAST/靜態分析/程式碼檢查 + OpenAI GPT 生成一份報告（代碼、IaC）- Betterscan 社區版（CE）
+ * [betterscan-ce](https://github.com/marcinguy/betterscan-ce) - 使用多種工具/掃描器進行代碼掃描/SAST/靜態分析/程式碼檢查 + OpenAI GPT 生成一份報告（代碼、IaC）- Betterscan 社區版（CE）
 
 ## Openai
 
@@ -1018,9 +1021,8 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [chatgpt-web](https://github.com/niek/chatgpt-web) - ChatGPT 網頁介面使用 OpenAI API
  * [ChatGPT_JCM](https://github.com/202252197/chatgpt_jcm) - OpenAI管理界面，聚合了OpenAI的所有接口進行界面操作(所有模型、圖片、音頻、微調、文件)等，支持Markdown格式(公式、圖表，表格)等，後期會一點一點的將OpenAI接口進行接入大家支持一下，右上角點個Star，我會一直更新下去，大家一起學習，一起加油，一起努力，一起成長。
  * [aiac](https://github.com/gofireflyio/aiac) - 人工智慧基礎設施即代碼生成器。
- * [openai](https://github.com/anasfik/openai) - 輸入：ChatGPT和所有OpenAI API（GPT、Dall-e..）的Dart/Flutter SDK
- * [chat](https://github.com/swuecho/chat) - 輸入：團隊聊天網絡應用程式，具有用戶管理和速率限制，支持ChatGPT（OpenAI和Azure），Claude或自定義模型
-輸出：團隊聊天網絡應用程式，具有用戶管理和速率限制，支持ChatGPT（OpenAI和Azure），Claude或自定義模型
+ * [openai](https://github.com/anasfik/openai) - ChatGPT和所有OpenAI API（GPT、Dall-e..）的Dart/Flutter SDK
+ * [chat](https://github.com/swuecho/chat) - 團隊聊天網絡應用程式，具有用戶管理和速率限制，支持ChatGPT（OpenAI和Azure），Claude或自定義模型團隊聊天網絡應用程式，具有用戶管理和速率限制，支持ChatGPT（OpenAI和Azure），Claude或自定義模型
  * [VirtualWife](https://github.com/yakami129/virtualwife) - VirtualWife是一個虛擬數字人項目，項目還處於孵化階段，有很多需要優化的地方，作者想打造一個擁有自己“靈魂”的虛擬數字人，你可以像朋友一樣和她相識，作者希望虛擬數字人融入人類生活，作為戀愛導師，心理咨詢師，解決人類的情感需求。
 
 ## Others
@@ -1342,4 +1344,6 @@ _Updated on January 01, 2024_ (A total of 1316 repositories listed.)
  * [chatgpt-wechat](https://github.com/whyiyhw/chatgpt-wechat) - 企業微信/微信 安全使用的 ChatGPT 個人助手應用
  * [jan](https://github.com/janhq/jan) - Jan是一個開源的替代方案，可以在您的電腦上完全離線運行，用於替代ChatGPT。
  * [gerev](https://github.com/gerevai/gerev) - 🧠 AI 強化的企業搜尋引擎 🔎
+ * [Replit-Xray](https://github.com/yonggekkk/replit-xray) - 輸入：Replit容器部署xray代理，支持自定義偽裝網頁，一鍵五協議共存，支持搭建vless、vmess、trojan、shadowsocks、socks，支持本地上傳與replit平台fork兩種模式部署
+ * [GPTSecurity](https://github.com/mo-xiaoxi/gptsecurity) - 塑造未來的安全領域智能革命
 
