@@ -13,19 +13,22 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [langup-ai](https://github.com/jiran214/langup-ai) - AGI 社交网络 Bot. BiliBili |  直播聊天数字人 | 视频@自动回复 | 私信bot | 终端聊天  |  语音交互
- * [customizable-gpt-chatbot](https://github.com/shamspias/customizable-gpt-chatbot) - A dynamic, scalable AI chatbot built with Django REST framework, supporting custom training from PDFs, documents, websites, and YouTube videos.
+**Awesome-lists**
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
+**Prompts**
+ * [ChatGPT-Academic-Prompt](https://github.com/xuhangc/chatgpt-academic-prompt) - Use ChatGPT for academic writing
+
+**Chatbots**
+
 **NLP**
- * [bonito](https://github.com/batsresearch/bonito) - A lightweight library for generating synthetic instruction tuning datasets for your data without GPT.
+ * [azure-open-ai-embeddings-qna](https://github.com/ruoccofabrizio/azure-open-ai-embeddings-qna) - A simple web application for a OpenAI-enabled document search. This repo uses Azure OpenAI Service for creating embeddings vectors from documents.
 
-**Openai**
- * [tiktokenizer](https://github.com/dqbd/tiktokenizer) - Online playground for OpenAPI tokenizers
+**Langchain**
+ * [llm-books](https://github.com/morsoli/llm-books) - 利用LLM构建应用实践笔记
 
-_Updated on March 16, 2024_ (A total of 1467 repositories listed.)
+_Updated on March 21, 2024_ (A total of 1472 repositories listed.)
 
 ## Table of contents
 
@@ -202,6 +205,7 @@ _Updated on March 16, 2024_ (A total of 1467 repositories listed.)
  * [llm-guard](https://github.com/protectai/llm-guard) - The Security Toolkit for LLM Interactions
  * [ChatGPT-Prompts](https://github.com/yokoffing/chatgpt-prompts) - ChatGPT and Bing AI prompt curation
  * [Safety-Prompts](https://github.com/thu-coai/safety-prompts) - Chinese safety prompts for evaluating and improving the safety of LLMs. 中文安全prompts，用于评估和提升大模型的安全性。
+ * [ChatGPT-Academic-Prompt](https://github.com/xuhangc/chatgpt-academic-prompt) - Use ChatGPT for academic writing
 
 ## Chatbots
 
@@ -381,6 +385,8 @@ _Updated on March 16, 2024_ (A total of 1467 repositories listed.)
  * [ChatGPT-Telegram-Bot](https://github.com/v-know/chatgpt-telegram-bot) - A Telegram bot with a smooth AI experience.
  * [nlux](https://github.com/nluxai/nlux) - The Open-Source React / Javascript Library To Build Conversational AI Interfaces
  * [ChatGPT-Line-Bot](https://github.com/theexplainthis/chatgpt-line-bot) - This is a repository that allows you to integrate ChatGPT into Line.
+ * [langup-ai](https://github.com/jiran214/langup-ai) - AGI 社交网络 Bot. BiliBili |  直播聊天数字人 | 视频@自动回复 | 私信bot | 终端聊天  |  语音交互
+ * [customizable-gpt-chatbot](https://github.com/shamspias/customizable-gpt-chatbot) - A dynamic, scalable AI chatbot built with Django REST framework, supporting custom training from PDFs, documents, websites, and YouTube videos.
 
 ## Browser-extensions
 
@@ -931,6 +937,7 @@ _Updated on March 16, 2024_ (A total of 1467 repositories listed.)
  * [CareGPT](https://github.com/wangrongsheng/caregpt) - 🌞 CareGPT (关怀GPT)是一个医疗大语言模型，同时它集合了数十个公开可用的医疗微调数据集和开放可用的医疗大语言模型，包含LLM的训练、测评、部署等以促进医疗LLM快速发展。Medical LLM, Open Source Driven for a Healthy Future.
  * [PIXIU](https://github.com/the-finai/pixiu) - This repository introduces PIXIU, an open-source resource featuring the first financial large language models (LLMs), instruction tuning data, and evaluation benchmarks to holistically assess financial LLMs. Our goal is to continually push forward the open-source development of financial artificial intelligence (AI).
  * [generative_ai_with_langchain](https://github.com/benman1/generative_ai_with_langchain) - Build large language model (LLM) apps with Python, ChatGPT and other models. This is the companion repository for the book on generative AI with LangChain.
+ * [llm-books](https://github.com/morsoli/llm-books) - 利用LLM构建应用实践笔记
 
 ## Unity
 
