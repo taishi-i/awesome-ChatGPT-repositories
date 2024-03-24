@@ -13,20 +13,14 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Awesome-lists**
-
 **Prompts**
- * [ChatGPT-Academic-Prompt](https://github.com/xuhangc/chatgpt-academic-prompt) - Use ChatGPT for academic writing
-
-**Chatbots**
 
 **NLP**
- * [azure-open-ai-embeddings-qna](https://github.com/ruoccofabrizio/azure-open-ai-embeddings-qna) - A simple web application for a OpenAI-enabled document search. This repo uses Azure OpenAI Service for creating embeddings vectors from documents.
+ * [open-interpreter](https://github.com/openinterpreter/open-interpreter) - A natural language interface for computers
+ * [EvaluationPapers4ChatGPT](https://github.com/thu-keg/evaluationpapers4chatgpt) - Resource, Evaluation and Detection Papers for ChatGPT
+ * [private-gpt](https://github.com/zylon-ai/private-gpt) - Interact with your documents using the power of GPT, 100% privately, no data leaks
 
-**Langchain**
- * [llm-books](https://github.com/morsoli/llm-books) - Using LLM to build application practice notes
-
-_Updated on March 21, 2024_ (A total of 1472 repositories listed.)
+_Updated on March 25, 2024_ (A total of 1476 repositories listed.)
 
 ## Table of contents
 
@@ -850,6 +844,10 @@ _Updated on March 21, 2024_ (A total of 1472 repositories listed.)
  * [ai00_server](https://github.com/ai00-x/ai00_server) - A localized open-source AI server that is better than ChatGPT.
  * [CipherChat](https://github.com/robustnlp/cipherchat) - A framework to evaluate the generalization capability of safety alignment for LLMs
  * [bonito](https://github.com/batsresearch/bonito) - A lightweight library for generating synthetic instruction tuning datasets for your data without GPT.
+ * [azure-open-ai-embeddings-qna](https://github.com/ruoccofabrizio/azure-open-ai-embeddings-qna) - A simple web application for a OpenAI-enabled document search. This repo uses Azure OpenAI Service for creating embeddings vectors from documents.
+ * [open-interpreter](https://github.com/openinterpreter/open-interpreter) - A natural language interface for computers
+ * [EvaluationPapers4ChatGPT](https://github.com/thu-keg/evaluationpapers4chatgpt) - Resource, Evaluation and Detection Papers for ChatGPT
+ * [private-gpt](https://github.com/zylon-ai/private-gpt) - Interact with your documents using the power of GPT, 100% privately, no data leaks
 
 ## Langchain
 
