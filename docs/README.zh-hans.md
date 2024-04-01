@@ -13,25 +13,21 @@
 
 ## The latest additions 🎉
 
-**Prompts**
- * [EdgeChains](https://github.com/arakoodev/edgechains) - EdgeChains.js 是一种基于 Typescript/Javascript 的生产友好的生成式人工智能。基于 Jsonnet 开发。可以在支持 Webassembly 的任何地方运行。支持声明式实时提示和“配置中的外部代码”。兼容 Kubernetes 和边缘环境。与 OpenAI GPT、Gemini、Llama2 等兼容。
-
 **Chatbots**
- * [Kuebiko](https://github.com/adi-panda/kuebiko) - 一个使用GPT-3和Google Cloud TTS的AI Twitch TTS聊天机器人
- * [AI-Catalog](https://github.com/mehmetkahya0/ai-catalog) - 庞大的人工智能模型目录。一个精心筛选的人工智能工具、平台和资源列表，涵盖各个领域。
+ * [Multi-Modality-Arena](https://github.com/opengvlab/multi-modality-arena) - 聊天机器人竞技场迎来多模态！多模态竞技场允许您将视觉语言模型并排进行基准测试，同时提供图像作为输入。支持MiniGPT-4、LLaMA-Adapter V2、LLaVA、BLIP-2等多种模型！
+ * [chatbot](https://github.com/zhaoyingjun/chatbot) - ChatGPT带火了聊天机器人，主流的趋势都调整到了GPT类模式，本项目也与时俱进，会在近期更新GPT类版本。基于本项目和自己的语料可以训练出自己想要的聊天机器人，用于智能客服、在线问答、闲聊等场景。
+
+**CLIs**
+ * [MoneyPrinterTurbo](https://github.com/harry0703/moneyprinterturbo) - 利用AI大模型，一键生成高清短视频。
 
 **NLP**
- * [VLMEvalKit](https://github.com/open-compass/vlmevalkit) - 开源评估工具包，支持大型视觉语言模型（LVLMs），支持GPT-4v，Gemini，QwenVLPlus，30多个HF模型，15个基准测试。
-
-**Openai**
- * [cognee](https://github.com/topoteretes/cognee) - AI应用程序和AI代理的内存管理
- * [finance](https://github.com/saleem-hadad/finance) - 💰 由ChatGPT提供支持的免费开源个人财务跟踪网络应用程序。
+ * [AIGenPipeline](https://github.com/stoerr/aigenpipeline) - 基于人工智能的代码生成流水线：命令行工具和框架，用于在构建过程中使用人工智能进行系统化代码生成。
+ * [agency](https://github.com/neurocult/agency) - 🕵️‍♂️ 专为开发人员设计的图书馆，旨在通过清晰、有效和符合Go语言习惯的方法，探索大型语言模型（LLMs）和其他生成式人工智能的潜力。
 
 **Others**
- * [devchat](https://github.com/devchat-ai/devchat) - 使用AI动力脚本自动化您的开发任务，从您的IDE聊天面板开始。
- * [ChatGPTSwiftUI](https://github.com/alfianlosari/chatgptswiftui) - 一个ChatGPT原生的iOS、macOS、watchOS、tvOS SwiftUI应用程序
+ * [qcg-installer](https://github.com/rockchinq/qcg-installer) - ChatGPT QQ 机器人的自动安装器，自动化部署，适用于QChatGPT项目: https://github.com/RockChinQ/QChatGPT
 
-_Updated on March 29, 2024_ (A total of 1485 repositories listed.)
+_Updated on April 02, 2024_ (A total of 1491 repositories listed.)
 
 ## Table of contents
 
@@ -408,6 +404,8 @@ _Updated on March 29, 2024_ (A total of 1485 repositories listed.)
  * [DarkGPT](https://github.com/luijait/darkgpt) - DarkGPT是一个基于GPT-4-200K（推荐使用）的OSINT助手，旨在对泄露的数据库进行查询，从而提供一个人工智能助手，可以在您传统的OSINT流程中发挥作用。
  * [Kuebiko](https://github.com/adi-panda/kuebiko) - 一个使用GPT-3和Google Cloud TTS的AI Twitch TTS聊天机器人
  * [AI-Catalog](https://github.com/mehmetkahya0/ai-catalog) - 庞大的人工智能模型目录。一个精心筛选的人工智能工具、平台和资源列表，涵盖各个领域。
+ * [Multi-Modality-Arena](https://github.com/opengvlab/multi-modality-arena) - 聊天机器人竞技场迎来多模态！多模态竞技场允许您将视觉语言模型并排进行基准测试，同时提供图像作为输入。支持MiniGPT-4、LLaMA-Adapter V2、LLaVA、BLIP-2等多种模型！
+ * [chatbot](https://github.com/zhaoyingjun/chatbot) - ChatGPT带火了聊天机器人，主流的趋势都调整到了GPT类模式，本项目也与时俱进，会在近期更新GPT类版本。基于本项目和自己的语料可以训练出自己想要的聊天机器人，用于智能客服、在线问答、闲聊等场景。
 
 ## Browser-extensions
 
@@ -662,6 +660,7 @@ _Updated on March 29, 2024_ (A total of 1485 repositories listed.)
  * [yai](https://github.com/ekkinox/yai) - 您的AI 动力终端助手。
  * [gpt-cli](https://github.com/kharvd/gpt-cli) - ChatGPT的命令行界面，Claude和Bard
  * [Gemini](https://github.com/kyegomez/gemini) - 谷歌将“超越ChatGPT”的Gemini模型的开源实现
+ * [MoneyPrinterTurbo](https://github.com/harry0703/moneyprinterturbo) - 利用AI大模型，一键生成高清短视频。
 
 ## Reimplementations
 
@@ -918,6 +917,8 @@ _Updated on March 29, 2024_ (A total of 1485 repositories listed.)
  * [EvaluationPapers4ChatGPT](https://github.com/thu-keg/evaluationpapers4chatgpt) - ChatGPT的资源、评估和检测论文
  * [private-gpt](https://github.com/zylon-ai/private-gpt) - 使用GPT的强大功能与您的文档互动，100%私密，无数据泄露。
  * [VLMEvalKit](https://github.com/open-compass/vlmevalkit) - 开源评估工具包，支持大型视觉语言模型（LVLMs），支持GPT-4v，Gemini，QwenVLPlus，30多个HF模型，15个基准测试。
+ * [AIGenPipeline](https://github.com/stoerr/aigenpipeline) - 基于人工智能的代码生成流水线：命令行工具和框架，用于在构建过程中使用人工智能进行系统化代码生成。
+ * [agency](https://github.com/neurocult/agency) - 🕵️‍♂️ 专为开发人员设计的图书馆，旨在通过清晰、有效和符合Go语言习惯的方法，探索大型语言模型（LLMs）和其他生成式人工智能的潜力。
 
 ## Langchain
 
@@ -1503,4 +1504,5 @@ _Updated on March 29, 2024_ (A total of 1485 repositories listed.)
  * [WELearnHelper](https://github.com/ssmjae/welearnhelper) - 显示WE Learn随行课堂题目答案；支持班级测试；自动答题；刷时长；基于生成式AI(ChatGPT)的答案生成
  * [devchat](https://github.com/devchat-ai/devchat) - 使用AI动力脚本自动化您的开发任务，从您的IDE聊天面板开始。
  * [ChatGPTSwiftUI](https://github.com/alfianlosari/chatgptswiftui) - 一个ChatGPT原生的iOS、macOS、watchOS、tvOS SwiftUI应用程序
+ * [qcg-installer](https://github.com/rockchinq/qcg-installer) - ChatGPT QQ 机器人的自动安装器，自动化部署，适用于QChatGPT项目: https://github.com/RockChinQ/QChatGPT
 
