@@ -1084,7 +1084,7 @@ _Updated on April 24, 2024_ (A total of 1518 repositories listed.)
  * [cosmosdb-chatgpt](https://github.com/azure-samples/cosmosdb-chatgpt) - 結合Azure Cosmos DB和Azure OpenAI ChatGPT服務的樣本應用程式
  * [ix](https://github.com/kreneskyp/ix) - 自主GPT-4代理平台
  * [KeepChatGPT](https://github.com/xcanwin/keepchatgpt#%e5%85%b3%e4%ba%8e-%e5%8f%96%e6%b6%88%e5%ae%a1%e8%ae%a1-%e5%8a%9f%e8%83%bd) - 這是一個ChatGPT的暢聊與增強插件。開源免費。不僅能解決所有報錯不再刷新，還有保持活躍、取消審計、克隆對話、淨化首頁、展示大屏、展示全屏、言無不盡、攔截跟蹤、日新月異等多個高級功能。讓我們的AI體驗無比順暢、絲滑、高效、簡潔。
- * [UnlimitedGPT](https://github.com/sxvxgee/unlimitedgpt) - 一個非官方的Python封裝器，用於OpenAI的ChatGPT API。
+ * [UnlimitedGPT](https://github.com/theAbdoSabbagh/unlimitedgpt) - 一個非官方的Python封裝器，用於OpenAI的ChatGPT API。
  * [polyglot](https://github.com/liou666/polyglot) - 🤖️ 桌面端人工智慧語言練習應用程式
  * [k8sgpt-operator](https://github.com/k8sgpt-ai/k8sgpt-operator) - 在您的 Kubernetes 集群中自動啟用 SRE 超能力
  * [nextjs-openai-doc-search](https://github.com/supabase-community/nextjs-openai-doc-search) - 建立自己的定制化 ChatGPT 風格文件搜索模板，由 Next.js、OpenAI 和 Supabase 提供動力。
