@@ -13,20 +13,16 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Prompts**
- * [AISuperDomain](https://github.com/win4r/aisuperdomain) - Aila(AI超元域): The premier AI integration tool for Windows, macOS, and Android. Ask once, get answers from 10+ AIs like ChatGPT, Gemini, Claude3, Copilot, Poe, perplexity and more. Features customizable AI and prompts.
-
 **Chatbots**
- * [MOSS](https://github.com/openmoss/moss) - An open-source tool-augmented conversational language model from Fudan University
-
-**NLP**
- * [viz-gpt](https://github.com/observedobserver/viz-gpt) - Make contextual data visualization with Chat Interface from tabular datasets. AI data visualization.
-
-**Langchain**
+ * [Wa-OpenAI](https://github.com/sansekai/wa-openai) - WhatsApp Bot OpenAI ChatGPT NodeJS Using Library Baileys
 
 **Openai**
+ * [ninja](https://github.com/0x676e67/ninja) - Reverse engineered ChatGPT proxy
 
-_Updated on May 21, 2024_ (A total of 1552 repositories listed.)
+**Others**
+ * Integrated with large language models from multiple platforms such as ChatGPT, Azure, ChatGLM, Xunfei Xinghuo, Wenxin Yiyuan, etc. Supports MJ AI drawing, Stable Diffusion AI drawing, Weibo hot search and other plugin tools. Implemented using Go + Vue3 + element-plus.
+
+_Updated on May 24, 2024_ (A total of 1555 repositories listed.)
 
 ## Table of contents
 
@@ -402,6 +398,7 @@ _Updated on May 21, 2024_ (A total of 1552 repositories listed.)
  * [chatbot-app](https://github.com/chatbot-all/chatbot-app) - Own mobile ChatGPT/Gemini application.
  * [ChatGPT-On-CS](https://github.com/cs-lazy-tools/chatgpt-on-cs) - Intelligent chatbot tool based on large models, supports integration with platforms such as WeChat, Taobao, Bilibili, Douyin Enterprise Account, Douyin, Douyin Store, Weibo Chat, Xiaohongshu Professional Account Operation, Xiaohongshu, Zhihu, etc. Accesses operating systems and external resources through plugins, supports customization of enterprise AI applications based on proprietary knowledge base.
  * [MOSS](https://github.com/openmoss/moss) - An open-source tool-augmented conversational language model from Fudan University
+ * [Wa-OpenAI](https://github.com/sansekai/wa-openai) - WhatsApp Bot OpenAI ChatGPT NodeJS Using Library Baileys
 
 ## Browser-extensions
 
@@ -1131,6 +1128,7 @@ _Updated on May 21, 2024_ (A total of 1552 repositories listed.)
  * [chat2api](https://github.com/lanqian528/chat2api) - A service that can convert ChatGPT on the web to OpenAI API format.
  * [ai-codereviewer](https://github.com/freeedcom/ai-codereviewer) - AI Code Reviewer: Enhance your GitHub workflow with AI-powered code review!
  * [yomo](https://github.com/yomorun/yomo) - 🦖 Stateful Serverless Framework for building Geo-distributed Edge AI Infra
+ * [ninja](https://github.com/0x676e67/ninja) - Reverse engineered ChatGPT proxy
 
 ## Others
 
