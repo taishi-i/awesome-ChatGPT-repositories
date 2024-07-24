@@ -14,16 +14,15 @@
 ## The latest additions 🎉
 
 **Chatbots**
- * [pokitoki](https://github.com/nalgeon/pokitoki) - 謙虚なGPTテレグラムボット
+ * [AIUI](https://github.com/lspahija/aiui) - AIUIはAIとのシームレスな双方向の音声コミュニケーションを可能にするプラットフォームです。
 
-**Browser-extensions**
- * [Auto-GPT-Plugin-Template](https://github.com/significant-gravitas/auto-gpt-plugin-template) - Auto-GPTのための独自のプラグインを開発するための出発点
+**CLIs**
+ * [ChatGPTCLIBot](https://github.com/lagpixellol/chatgptclibot) - 埋め込みを使用した長期メモリサポート付きのCLIでのChatGPTボット。
 
 **Others**
- * [gptstore-data-backup](https://github.com/ainativelab/gptstore-data-backup) - GPTストアのトレンドデータの日次アーカイブ
- * [gpts](https://github.com/ruvnet/gpts) - rUvによって作成されたGPTのコレクション
+ * [zerox](https://github.com/getomni-ai/zerox) - ゼロショットpdf OCR with gpt-4o-mini
 
-_Updated on July 22, 2024_ (A total of 1677 repositories listed.)
+_Updated on July 25, 2024_ (A total of 1680 repositories listed.)
 
 ## Table of contents
 
@@ -444,6 +443,7 @@ _Updated on July 22, 2024_ (A total of 1677 repositories listed.)
  * [Whatsapp-Ai-BOT](https://github.com/yesbhautik/whatsapp-ai-bot) - WhatsApp用のAIチャットボットをご紹介します - OpenAIのChatGPT、Playground＆DALL·Eによってパワードされた最先端のソリューションです。この革新的なチャットボットは、NodeJS技術を使用して開発され、AIの最新の進歩を活用して、類を見ないユーザーエクスペリエンスを提供しています。
  * [fastui-chat](https://github.com/shroominic/fastui-chat) - 💬 純粋なPythonで作られたミニマリストなChatBotインターフェース
  * [pokitoki](https://github.com/nalgeon/pokitoki) - 謙虚なGPTテレグラムボット
+ * [AIUI](https://github.com/lspahija/aiui) - AIUIはAIとのシームレスな双方向の音声コミュニケーションを可能にするプラットフォームです。
 
 ## Browser-extensions
 
@@ -714,6 +714,7 @@ _Updated on July 22, 2024_ (A total of 1677 repositories listed.)
  * [matrix-chatgpt-bot](https://github.com/matrixgpt/matrix-chatgpt-bot) - どのMatrixクライアントを使用してもChatGPTと話すことができます！
  * [lobe-cli-toolbox](https://github.com/lobehub/lobe-cli-toolbox) - 🪀 ローブCLIツールボックス - AI CLIツールボックス、gitコミットとi18nワークフローの効率を向上
  * [openai-scala-client](https://github.com/cequence-io/openai-scala-client) - OpenAI APIのためのScalaクライアント
+ * [ChatGPTCLIBot](https://github.com/lagpixellol/chatgptclibot) - 埋め込みを使用した長期メモリサポート付きのCLIでのChatGPTボット。
 
 ## Reimplementations
 
@@ -1621,4 +1622,5 @@ _Updated on July 22, 2024_ (A total of 1677 repositories listed.)
  * [sol-mate-eink](https://github.com/blixt/sol-mate-eink) - Sol Mate GPTをあなたの電子ペーパーディスプレイで使用できます！
  * [gptstore-data-backup](https://github.com/ainativelab/gptstore-data-backup) - GPTストアのトレンドデータの日次アーカイブ
  * [gpts](https://github.com/ruvnet/gpts) - rUvによって作成されたGPTのコレクション
+ * [zerox](https://github.com/getomni-ai/zerox) - ゼロショットpdf OCR with gpt-4o-mini
 
