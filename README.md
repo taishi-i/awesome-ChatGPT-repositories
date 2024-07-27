@@ -1594,4 +1594,5 @@ The code that builds this repository was written with AI tools. No model output 
  * [gptstore-data-backup](https://github.com/ainativelab/gptstore-data-backup) - The daily archive of GPT Store's trending data
  * [gpts](https://github.com/ruvnet/gpts) - A collection of the GPTs created by rUv
  * [zerox](https://github.com/getomni-ai/zerox) - Zero shot pdf OCR with gpt-4o-mini
+ * [Prompt Chains](https://github.com/MIATECHPARTNERS/PromptChains)- Queue up prompts for ChatGPT and Claude for better performance
 
