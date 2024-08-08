@@ -13,25 +13,21 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [Awesome_GPT_Super_Prompting](https://github.com/cyberalbsecop/awesome_gpt_super_prompting) - ChatGPT越狱，GPT助手提示泄漏，GPT提示注入，LLM提示安全，超级提示，提示黑客，提示安全，Ai提示工程，对抗性机器学习。
-
-**Prompts**
- * [aide](https://github.com/nicepkg/aide) - 在 VSCode 中征服任何代码：一键注释、转换、UI 图生成代码、AI 批量处理文件！💪
+**Chatbots**
+ * [gpt-computer-assistant](https://github.com/upsonic/gpt-computer-assistant) - gpt-4o适用于Windows、macOS和Linux
+ * [OpenAssistantGPT](https://github.com/openassistantgpt/openassistantgpt) - 一个社区开源的SaaS平台，可以利用OpenAI的助手API来制作/构建/创建聊天机器人，并将其添加到您的网站上。
+ * [ChatGPT](https://github.com/nisabmohd/chatgpt) - 我使用Next.js 14、Shadcn-UI、Prisma ORM开发了一个ChatGPT克隆版本，并将其与OpenAI API集成。它提供了一个用户友好的对话人工智能体验。
 
 **Browser-extensions**
- * [raycast-g4f](https://github.com/xinthedark/raycast-g4f) - 射线投射扩展程序，可免费使用GPT-4、Llama-3等等...无需API密钥！
+ * [bob-plugin-openai-polisher](https://github.com/openai-translator/bob-plugin-openai-polisher) - 使用 OpenAI API 给文本进行润色和语法纠错的 Bob 插件！完美代替 Grammarly！根据 CC BY-NC-SA 4.0 许可证授权。
 
 **CLIs**
- * [json-translator](https://github.com/mololab/json-translator) - jsontt 💡 - AI JSON翻译器，配备GPT +其他免费翻译模块，可将您的json/yaml文件翻译成其他语言 ✅ 查看自述文件 ✌ 支持GPT / DeepL / Google / Bing / Libre / Argos
+ * [gptme](https://github.com/erikbjare/gptme) - 与配备本地工具的LLMs聊天：执行Python和Bash，编辑本地文件，浏览网页。
 
-**Langchain**
- * [obsidian-local-gpt](https://github.com/pfrankov/obsidian-local-gpt) - 本地 Ollama 和类似 OpenAI 的 GPT 的协助，以实现最大隐私和离线访问。
+**NLP**
+ * [gtt](https://github.com/eeexun/gtt) - Google翻译TUI（原始）。现在支持Apertium，Argos，Bing，ChatGPT，DeepL，DeepLX，Google，Reverso。
 
-**Others**
- * [DecodingTrust](https://github.com/ai-secure/decodingtrust) - GPT模型信誉度的综合评估
-
-_Updated on August 05, 2024_ (A total of 1697 repositories listed.)
+_Updated on August 09, 2024_ (A total of 1703 repositories listed.)
 
 ## Table of contents
 
@@ -471,6 +467,9 @@ _Updated on August 05, 2024_ (A total of 1697 repositories listed.)
  * [OPERA](https://github.com/shikiw/opera) - [CVPR 2024 亮点] OPERA：通过过度信任惩罚和回顾分配减轻多模态大型语言模型中的幻觉
  * [bot-on-anything](https://github.com/zhayujie/bot-on-anything) - 将AI模型（如ChatGPT-3.5/4.0、百度一言、新必应、Bard）连接到应用程序（如微信、公众号、钉钉、Telegram、QQ）。
  * [psychic](https://github.com/psychic-api/psychic) - 为LLMs设计的数据集成平台。使用一键式授权连接SaaS工具，并从N个数据源同步文档，只需一次集成。
+ * [gpt-computer-assistant](https://github.com/upsonic/gpt-computer-assistant) - gpt-4o适用于Windows、macOS和Linux
+ * [OpenAssistantGPT](https://github.com/openassistantgpt/openassistantgpt) - 一个社区开源的SaaS平台，可以利用OpenAI的助手API来制作/构建/创建聊天机器人，并将其添加到您的网站上。
+ * [ChatGPT](https://github.com/nisabmohd/chatgpt) - 我使用Next.js 14、Shadcn-UI、Prisma ORM开发了一个ChatGPT克隆版本，并将其与OpenAI API集成。它提供了一个用户友好的对话人工智能体验。
 
 ## Browser-extensions
 
@@ -642,6 +641,7 @@ _Updated on August 05, 2024_ (A total of 1697 repositories listed.)
  * [joplin-plugin-jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) - Joplin（笔记）助手运行一个非常智能的系统（OpenAI/GPT、Hugging Face、Gemini、Llama、Universal Sentence Encoder等）。
  * [ChatLLM-Web](https://github.com/ryan-yang125/chatllm-web) - 使用WebGPU在浏览器中与像维库纳一样的LLM进行安全、私密且无服务器的聊天。由web llm 提供支持。
  * [raycast-g4f](https://github.com/xinthedark/raycast-g4f) - 射线投射扩展程序，可免费使用GPT-4、Llama-3等等...无需API密钥！
+ * [bob-plugin-openai-polisher](https://github.com/openai-translator/bob-plugin-openai-polisher) - 使用 OpenAI API 给文本进行润色和语法纠错的 Bob 插件！完美代替 Grammarly！根据 CC BY-NC-SA 4.0 许可证授权。
 
 ## CLIs
 
@@ -754,6 +754,7 @@ _Updated on August 05, 2024_ (A total of 1697 repositories listed.)
  * [ChatGPTCLIBot](https://github.com/lagpixellol/chatgptclibot) - 使用嵌入技术支持的长期记忆功能，在CLI中与ChatGPT Bot交流。
  * [openai4j](https://github.com/lambdua/openai4j) - Java客户端库用于OpenAI API。完全支持所有OpenAI API模型，包括Completions，Chat，Edits，Embeddings，Audio，Files，Assistants-v2，Images，Moderations，Batch和Fine-tuning。
  * [json-translator](https://github.com/mololab/json-translator) - jsontt 💡 - AI JSON翻译器，配备GPT +其他免费翻译模块，可将您的json/yaml文件翻译成其他语言 ✅ 查看自述文件 ✌ 支持GPT / DeepL / Google / Bing / Libre / Argos
+ * [gptme](https://github.com/erikbjare/gptme) - 与配备本地工具的LLMs聊天：执行Python和Bash，编辑本地文件，浏览网页。
 
 ## Reimplementations
 
@@ -1048,6 +1049,7 @@ _Updated on August 05, 2024_ (A total of 1697 repositories listed.)
  * [embedJs](https://github.com/llm-tools/embedjs) - 一个NodeJS RAG框架，可以轻松地处理LLMs和嵌入。
  * [AmadeusGPT](https://github.com/adaptivemotorcontrollab/amadeusgpt) - [NeurIPS 2023] 我们将行为的自然语言描述转化为可执行代码。
  * [fastapi](https://github.com/iimeta/fastapi) - 智元 Fast API 是一站式API管理系统，将各类LLM API进行统一格式、统一规范、统一管理，使其在功能、性能和用户体验上达到极致。
+ * [gtt](https://github.com/eeexun/gtt) - Google翻译TUI（原始）。现在支持Apertium，Argos，Bing，ChatGPT，DeepL，DeepLX，Google，Reverso。
 
 ## Langchain
 
