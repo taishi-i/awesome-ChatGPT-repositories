@@ -14,21 +14,15 @@
 
 ## The latest additions 🎉
 
-**Browser-extensions**
- * [AutoGPT-Next-Web](https://github.com/connectai-e/autogpt-next-web) - 🤖 在浏览器中组装、配置和部署自主AI代理。一键免费部署您的私人AutoGPT网页应用。
-
-**CLIs**
- * [Queryable](https://github.com/mazzzystar/queryable) - 在iOS上运行OpenAI的CLIP和Apple的MobileCLIP模型来搜索照片。
- * [ChatGPTs](https://github.com/licoy/chatgpts) - 🍭 一键拥有你自己的ChatGPT+众多AI网页服务 | 一键访问您自己的ChatGPT+多种AI网页服务
-
-**Reimplementations**
- * [stable-baselines3](https://github.com/dlr-rm/stable-baselines3) - PyTorch版本的Stable Baselines，强化学习算法的可靠实现。
+**Prompts**
 
 **NLP**
- * [agentic](https://github.com/transitive-bullshit/agentic) - 与任何LLM和TypeScript AI SDK配合使用的AI代理stdlib。输出：与任何LLM和TypeScript AI SDK配合使用的AI代理库。
- * [faster-whisper](https://github.com/systran/faster-whisper) - 使用CTranslate2进行更快速的Whisper转录
+ * [tokencost](https://github.com/agentops-ai/tokencost) - 400多个LLM的Easy token价格估算。TokenOps。
 
-_Updated on October 25, 2024_ (A total of 1838 repositories listed.)
+**Langchain**
+ * [autolabel](https://github.com/refuel-ai/autolabel) - 使用LLMs对文本数据集进行标记、清洗和丰富。
+
+_Updated on October 28, 2024_ (A total of 1841 repositories listed.)
 
 ## Table of contents
 
@@ -1143,6 +1137,7 @@ _Updated on October 25, 2024_ (A total of 1838 repositories listed.)
  * [griptape](https://github.com/griptape-ai/griptape) - 用于AI代理和工作流的模块化Python框架，具有思维链推理、工具和记忆。
  * [agentic](https://github.com/transitive-bullshit/agentic) - 与任何LLM和TypeScript AI SDK配合使用的AI代理stdlib。输出：与任何LLM和TypeScript AI SDK配合使用的AI代理库。
  * [faster-whisper](https://github.com/systran/faster-whisper) - 使用CTranslate2进行更快速的Whisper转录
+ * [tokencost](https://github.com/agentops-ai/tokencost) - 400多个LLM的Easy token价格估算。TokenOps。
 
 ## Langchain
 
@@ -1244,6 +1239,7 @@ _Updated on October 25, 2024_ (A total of 1838 repositories listed.)
  * [LLaMA-Omni](https://github.com/ictnlp/llama-omni) - LLaMA-Omni是一个基于Llama-3.1-8B-Instruct构建的低延迟和高质量的端到端语音交互模型，旨在实现类似于GPT-4o水平的语音能力。
  * [text2text](https://github.com/artitw/text2text) - 文本2文本：跨语言自然语言处理/生成工具包
  * [llama.go](https://github.com/gotzmann/llama.go) - llama.go就像纯Go语言中的llama.cpp一样！
+ * [autolabel](https://github.com/refuel-ai/autolabel) - 使用LLMs对文本数据集进行标记、清洗和丰富。
 
 ## Unity
 
