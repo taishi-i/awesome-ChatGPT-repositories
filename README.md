@@ -14,18 +14,18 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) - Home Assistant custom component of conversation agent. It uses OpenAI to control your devices.
- * [AI-Data-Analysis-MultiAgent](https://github.com/starpig1129/ai-data-analysis-multiagent) - AI-Driven Research Assistant: An advanced multi-agent system for automating complex research processes. Leveraging LangChain, OpenAI GPT, and LangGraph, this tool streamlines hypothesis generation, data analysis, visualization, and report writing. Perfect for researchers and data scientists seeking to enhance their workflow and productivity.
+**NLP**
+ * Get fine-grained access control and monitoring per user, application, or environment.
 
-**Browser-extensions**
+**Langchain**
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 **Openai**
- * [auto-subs](https://github.com/tmoroney/auto-subs) - Generate Subtitles & Diarize Speakers in Davinci Resolve using AI.
- * [BaseAI](https://github.com/langbaseinc/baseai) - BaseAI — The Web AI Framework. Start building local-first, agentic pipes, tools, and memory. Deploy serverless with one command.
- * [vector-vein](https://github.com/andersonby/vector-vein) - No-code AI workflow.
+ * [faster-whisper-GUI](https://github.com/cheshirecc/faster-whisper-gui) - faster_whisper GUI with PySide6
+ * [APIPark](https://github.com/apiparklab/apipark) - 🦄APIPark is the #1 open-source AI Gateway and Developer Portal, enabling you to easily manage, integrate, and deploy AI and API services. APIPark seamlessly connects with various large AI models and packages these AI capabilities into APIs for easy invocation.
 
-_Updated on December 05, 2024_ (A total of 1901 repositories listed.)
+_Updated on December 09, 2024_ (A total of 1905 repositories listed.)
 
 ## Table of contents
 
@@ -111,8 +111,6 @@ _Updated on December 05, 2024_ (A total of 1901 repositories listed.)
  * [Awesome-LLM-Strawberry](https://github.com/hijkzzz/awesome-llm-strawberry) - A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 and reasoning techniques.
  * [awesome-LLM-resourses](https://github.com/wangrongsheng/awesome-llm-resourses) - 🧑‍🚀 全世界最好的LLM资料总结 | Summary of the world's best LLM resources.
  * [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) - A list of AI autonomous agents
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 
@@ -1417,6 +1415,10 @@ The code that builds this repository was written with AI tools. No model output 
  * [blinko](https://github.com/blinko-space/blinko) - An open-source, self-hosted personal note tool prioritizing privacy, built using TypeScript .
  * [vibe](https://github.com/thewh1teagle/vibe) - Transcribe on your own!
  * [auto-subs](https://github.com/tmoroney/auto-subs) - Generate Subtitles & Diarize Speakers in Davinci Resolve using AI.
+ * [BaseAI](https://github.com/langbaseinc/baseai) - BaseAI — The Web AI Framework. Start building local-first, agentic pipes, tools, and memory. Deploy serverless with one command.
+ * [vector-vein](https://github.com/andersonby/vector-vein) - No-code AI workflow.
+ * [faster-whisper-GUI](https://github.com/cheshirecc/faster-whisper-gui) - faster_whisper GUI with PySide6
+ * [APIPark](https://github.com/apiparklab/apipark) - 🦄APIPark is the #1 open-source AI Gateway and Developer Portal, enabling you to easily manage, integrate, and deploy AI and API services. APIPark seamlessly connects with various large AI models and packages these AI capabilities into APIs for easy invocation.
 
 ## Others
 
