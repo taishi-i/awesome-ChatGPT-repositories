@@ -14,16 +14,21 @@
 
 ## The latest additions 🎉
 
+**Chatbots**
+
 **NLP**
+ * [nerve](https://github.com/evilsocket/nerve) - 無需編寫代碼即可創建LLM代理。
+ * [OpenAdapt](https://github.com/openadaptai/openadapt) - 開源生成式流程自動化（即生成式RPA）。具有大型（語言（LLMs）/操作（LAMs）/多模式（LMMs）/視覺語言（VLMs））模型的AI優先流程自動化。
+ * [opik](https://github.com/comet-ml/opik/) - 開源端到端LLM開發平台
 
 **Langchain**
- * [langchain-rust](https://github.com/abraxas-365/langchain-rust) - 🦜️🔗LangChain for Rust，在Rust中撰寫基於LLM的程式的最簡單方式
+ * [llama3.java](https://github.com/mukel/llama3.java) - 實用的Java中的Llama 3推論
+ * [vectordb-recipes](https://github.com/lancedb/vectordb-recipes) - 高品質的資源和應用於LLMs，多模型和VectorDBs
 
-**Openai**
- * [faster-whisper-GUI](https://github.com/cheshirecc/faster-whisper-gui) - 使用PySide6的faster_whisper GUI
- * [APIPark](https://github.com/apiparklab/apipark) - 🦄APIPark 是第一個開源人工智慧閘道和開發者門戶，讓您可以輕鬆管理、整合和部署人工智慧和 API 服務。APIPark 與各種大型人工智慧模型無縫連接，並將這些人工智慧能力打包成 API，方便調用。
+**Others**
+ * [onyx](https://github.com/onyx-dot-app/onyx) - Gen-AI團隊聊天-如果它可以訪問您團隊的獨特知識，就像ChatGPT一樣。
 
-_Updated on December 09, 2024_ (A total of 1905 repositories listed.)
+_Updated on December 12, 2024_ (A total of 1913 repositories listed.)
 
 ## Table of contents
 
@@ -1161,6 +1166,9 @@ _Updated on December 09, 2024_ (A total of 1905 repositories listed.)
  * [ax](https://github.com/ax-llm/ax) - 非官方DSPy框架。基於斯坦福DSP論文構建由LLM驅動的代理和“代理工作流”。
  * [code-interpreter](https://github.com/e2b-dev/code-interpreter) - Python和JS/TS SDK，用於在您的AI應用程序中運行AI生成的代碼/代碼解釋。
  * [atomic-agents](https://github.com/brainblend-ai/atomic-agents) - 建立AI代理人，原子化
+ * [nerve](https://github.com/evilsocket/nerve) - 無需編寫代碼即可創建LLM代理。
+ * [OpenAdapt](https://github.com/openadaptai/openadapt) - 開源生成式流程自動化（即生成式RPA）。具有大型（語言（LLMs）/操作（LAMs）/多模式（LMMs）/視覺語言（VLMs））模型的AI優先流程自動化。
+ * [opik](https://github.com/comet-ml/opik/) - 開源端到端LLM開發平台
 
 ## Langchain
 
@@ -1269,6 +1277,8 @@ _Updated on December 09, 2024_ (A total of 1905 repositories listed.)
  * [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) - 一個可以通過API訪問的免費LLM推理資源列表。
  * [tensorzero](https://github.com/tensorzero/tensorzero) - TensorZero為LLM應用程式創建了一個反饋循環，將生產數據轉化為更智能、更快速、更便宜的模型。
  * [langchain-rust](https://github.com/abraxas-365/langchain-rust) - 🦜️🔗LangChain for Rust，在Rust中撰寫基於LLM的程式的最簡單方式
+ * [llama3.java](https://github.com/mukel/llama3.java) - 實用的Java中的Llama 3推論
+ * [vectordb-recipes](https://github.com/lancedb/vectordb-recipes) - 高品質的資源和應用於LLMs，多模型和VectorDBs
 
 ## Unity
 
@@ -1870,4 +1880,5 @@ _Updated on December 09, 2024_ (A total of 1905 repositories listed.)
  * [ChatALL](https://github.com/ai-shifu/chatall) - 同時與ChatGPT、Bing Chat、Bard、Alpaca、Vicuna、Claude、ChatGLM、MOSS、訊飛星火、文心一言等進行聊天，發現最佳答案。
  * [shadcn-nextjs-boilerplate](https://github.com/horizon-ui/shadcn-nextjs-boilerplate) - Shadcn UI NextJS 樣板 ⚡️ 免費開源 ChatGPT UI 管理員儀表板模板 - Horizon AI 樣板
  * [TaskWeaver](https://github.com/microsoft/taskweaver) - 在Visual Studio Code中集成CMake
+ * [onyx](https://github.com/onyx-dot-app/onyx) - Gen-AI團隊聊天-如果它可以訪問您團隊的獨特知識，就像ChatGPT一樣。
 
