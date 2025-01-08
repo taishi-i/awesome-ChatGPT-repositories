@@ -14,22 +14,15 @@
 
 ## The latest additions 🎉
 
-**Prompts**
- * [prompt-layer-library](https://github.com/magnivorg/prompt-layer-library) - 🍰 PromptLayer - 记录您的提示和OpenAI API请求。跟踪、调试和重播旧的完成。
- * [langwatch](https://github.com/langwatch/langwatch) - 终极LLM Ops平台 - 监控，分析，评估，数据集和即时优化 ✨
-
 **Chatbots**
- * [Hexabot](https://github.com/hexastack/hexabot) - Hexabot是一个开源的AI聊天机器人/代理构建工具。它可以让您轻松创建和管理多渠道和多语言的聊天机器人/代理。
-
-**NLP**
- * [cdxgen](https://github.com/cyclonedx/cdxgen) - 从源代码和容器镜像为您的项目创建CycloneDX物料清单（BOM）。支持多种语言和包管理器。与CI/CD管道集成，自动提交到Dependency Track服务器。GPT：https://chatgpt.com/g/g-
- * [AnkiAIUtils](https://github.com/thiswillbeyourgithub/ankiaiutils) - AI 动力工具，用于增强 Anki 卡片，提供解释、记忆技巧、插图和医学院及更高级别的自适应学习。
+ * [nextjs-ollama-llm-ui](https://github.com/jakobhoeg/nextjs-ollama-llm-ui) - Ollama LLMs的全功能网络界面
 
 **Langchain**
- * [langchat](https://github.com/tycoding/langchat) - LangChat: Java LLMs/AI 项目，支持多个 AI 供应商（码云 AI / 智谱清言 / 阿里通义 / 百度千帆 / DeepSeek / 抖音豆包 / 零一万物 / 讯飞星火 / OpenAI / Gemini / Ollama / Azure / Claude 等大模型），Java 生态下 AI 大模型产品解决方案，快速构建企业级 AI 知识库、AI 机器人应用
- * [ExtractThinker](https://github.com/enoch3712/extractthinker) - ExtractThinker是一种面向LLMs的文档智能库，为灵活和强大的文档工作流提供ORM风格的交互。
+ * [Controllable-RAG-Agent](https://github.com/nirdiamant/controllable-rag-agent) - 该存储库提供了一个用于复杂问题回答的先进的检索增强生成（RAG）解决方案。它使用复杂的基于图形的算法来处理任务。
+ * [LLPhant](https://github.com/llphant/llphant) - LLPhant - 一个全面的PHP生成AI框架，使用OpenAI GPT 4。受Langchain启发。
+ * [lsp-ai](https://github.com/silasmarvin/lsp-ai) - LSP-AI是一个开源的语言服务器，作为AI功能的后端，旨在帮助和赋予软件工程师能力，而不是取代他们。
 
-_Updated on January 06, 2025_ (A total of 1944 repositories listed.)
+_Updated on January 09, 2025_ (A total of 1948 repositories listed.)
 
 ## Table of contents
 
@@ -534,6 +527,7 @@ _Updated on January 06, 2025_ (A total of 1944 repositories listed.)
  * [OmAgent](https://github.com/om-ai-lab/omagent) - 一个多模语言代理框架，适用于智能设备和更多功能
  * [whisper-standalone-win](https://github.com/purfview/whisper-standalone-win) - Whisper＆Faster-Whisper独立可执行文件，适用于不想麻烦使用Python的人。输出：Whisper＆Faster-Whisper独立可执行文件，适用于不想麻烦使用Python的人。
  * [Hexabot](https://github.com/hexastack/hexabot) - Hexabot是一个开源的AI聊天机器人/代理构建工具。它可以让您轻松创建和管理多渠道和多语言的聊天机器人/代理。
+ * [nextjs-ollama-llm-ui](https://github.com/jakobhoeg/nextjs-ollama-llm-ui) - Ollama LLMs的全功能网络界面
 
 ## Browser-extensions
 
@@ -1321,6 +1315,9 @@ _Updated on January 06, 2025_ (A total of 1944 repositories listed.)
  * [Jlama](https://github.com/tjake/jlama) - Jlama是一个现代的Java LLM推理引擎。
  * [langchat](https://github.com/tycoding/langchat) - LangChat: Java LLMs/AI 项目，支持多个 AI 供应商（码云 AI / 智谱清言 / 阿里通义 / 百度千帆 / DeepSeek / 抖音豆包 / 零一万物 / 讯飞星火 / OpenAI / Gemini / Ollama / Azure / Claude 等大模型），Java 生态下 AI 大模型产品解决方案，快速构建企业级 AI 知识库、AI 机器人应用
  * [ExtractThinker](https://github.com/enoch3712/extractthinker) - ExtractThinker是一种面向LLMs的文档智能库，为灵活和强大的文档工作流提供ORM风格的交互。
+ * [Controllable-RAG-Agent](https://github.com/nirdiamant/controllable-rag-agent) - 该存储库提供了一个用于复杂问题回答的先进的检索增强生成（RAG）解决方案。它使用复杂的基于图形的算法来处理任务。
+ * [LLPhant](https://github.com/llphant/llphant) - LLPhant - 一个全面的PHP生成AI框架，使用OpenAI GPT 4。受Langchain启发。
+ * [lsp-ai](https://github.com/silasmarvin/lsp-ai) - LSP-AI是一个开源的语言服务器，作为AI功能的后端，旨在帮助和赋予软件工程师能力，而不是取代他们。
 
 ## Unity
 
