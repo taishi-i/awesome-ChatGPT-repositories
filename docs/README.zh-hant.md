@@ -14,14 +14,13 @@
 
 ## The latest additions 🎉
 
-**Tutorials**
- * [openai-quickstart-node](https://github.com/openai/openai-quickstart-node) - 從OpenAI API快速入門教程中的Node.js示例應用程式
+**NLP**
 
 **Openai**
- * [pr-agent](https://github.com/qodo-ai/pr-agent) - 🚀 PR代理（Qodo Merge開源）：一個AI驅動的🤖工具，用於自動化拉取請求分析、反饋、建議等！💻🔍
- * [ChatChat](https://github.com/okisdev/chatchat) - 聊天聊天，您自己的統一聊天和搜索AI平台，具有簡單易用的界面。
+ * [mindforger](https://github.com/dvorka/mindforger) - 思考筆記本和Markdown編輯器。
+ * [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) - 這是建立在即時API之上的更高級、主動性模式的簡單演示。
 
-_Updated on January 27, 2025_ (A total of 1971 repositories listed.)
+_Updated on January 30, 2025_ (A total of 1974 repositories listed.)
 
 ## Table of contents
 
@@ -1532,6 +1531,8 @@ _Updated on January 27, 2025_ (A total of 1971 repositories listed.)
  * [ShortGPT](https://github.com/rayventura/shortgpt) - 🚀🎬 ShortGPT - 實驗性AI框架，用於YouTube短片/ TikTok頻道自動化
  * [pr-agent](https://github.com/qodo-ai/pr-agent) - 🚀 PR代理（Qodo Merge開源）：一個AI驅動的🤖工具，用於自動化拉取請求分析、反饋、建議等！💻🔍
  * [ChatChat](https://github.com/okisdev/chatchat) - 聊天聊天，您自己的統一聊天和搜索AI平台，具有簡單易用的界面。
+ * [mindforger](https://github.com/dvorka/mindforger) - 思考筆記本和Markdown編輯器。
+ * [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) - 這是建立在即時API之上的更高級、主動性模式的簡單演示。
 
 ## Others
 
