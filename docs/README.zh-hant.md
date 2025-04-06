@@ -15,19 +15,16 @@
 ## The latest additions 🎉
 
 **Chatbots**
- * [gurubase](https://github.com/gurubase/gurubase) - Gurubase 讓您可以在技術文件中添加一個“請教 AI”按鈕，將您的內容轉換為可搜索的問答助手。它使用網頁、PDF、YouTube 視頻和 GitHub 存儲庫作為來源，生成帶有參考資料的即時準確答案。通過部署它。
- * [Auto-Deep-Research](https://github.com/hkuds/auto-deep-research) - 您的全自動個人AI助手，是對OpenAI深度研究的開源和成本效益替代方案。
- * [llmcord](https://github.com/jakobdylanc/llmcord) - 將Discord設置為您的LLM前端 ● 支持任何兼容OpenAI的API（Ollama、LM Studio、vLLM、OpenRouter、xAI、Mistral、Groq等）
+ * [flock](https://github.com/onelevenvy/flock) - Flock 是一個基於workflow工作流的低代碼平台，用於快速構建聊天機器人、RAG、Agent和Muti-Agent應用，採用 LangGraph、Langchain、FastAPI 和 NextJS。
 
 **NLP**
- * [pearai-master](https://github.com/trypear/pearai-master) - PearAI的主要存儲庫
- * [scikit-llm](https://github.com/beastbyteai/scikit-llm) - 無縫整合LLMs到scikit-learn。
+ * [hcaptcha-challenger](https://github.com/qin2dim/hcaptcha-challenger) - 🥂 優雅地面對hCaptcha挑戰，使用多模式大型語言模型。
 
 **Openai**
- * [design2code](https://github.com/mostafasadeghi97/design2code) - 將任何網頁設計截圖轉換為乾淨的HTML/CSS代碼
- * [giselle](https://github.com/giselles-ai/giselle) - 吉賽爾：用於主動工作流程的人工智慧。人工智慧協作。開源。
+ * [ai-data-science-team](https://github.com/business-science/ai-data-science-team) - 一支由人工智慧驅動的數據科學團隊，可幫助您以10倍的速度執行常見的數據科學任務。
+ * [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - OpenAI的Whisper模型在C/C++中的端口
 
-_Updated on April 03, 2025_ (A total of 2048 repositories listed.)
+_Updated on April 07, 2025_ (A total of 2052 repositories listed.)
 
 ## Table of contents
 
@@ -558,6 +555,7 @@ _Updated on April 03, 2025_ (A total of 2048 repositories listed.)
  * [gurubase](https://github.com/gurubase/gurubase) - Gurubase 讓您可以在技術文件中添加一個“請教 AI”按鈕，將您的內容轉換為可搜索的問答助手。它使用網頁、PDF、YouTube 視頻和 GitHub 存儲庫作為來源，生成帶有參考資料的即時準確答案。通過部署它。
  * [Auto-Deep-Research](https://github.com/hkuds/auto-deep-research) - 您的全自動個人AI助手，是對OpenAI深度研究的開源和成本效益替代方案。
  * [llmcord](https://github.com/jakobdylanc/llmcord) - 將Discord設置為您的LLM前端 ● 支持任何兼容OpenAI的API（Ollama、LM Studio、vLLM、OpenRouter、xAI、Mistral、Groq等）
+ * [flock](https://github.com/onelevenvy/flock) - Flock 是一個基於workflow工作流的低代碼平台，用於快速構建聊天機器人、RAG、Agent和Muti-Agent應用，採用 LangGraph、Langchain、FastAPI 和 NextJS。
 
 ## Browser-extensions
 
@@ -1254,6 +1252,7 @@ _Updated on April 03, 2025_ (A total of 2048 repositories listed.)
  * [agent](https://github.com/xataio/agent) - 擅長於PostgreSQL的人工智慧代理專家
  * [pearai-master](https://github.com/trypear/pearai-master) - PearAI的主要存儲庫
  * [scikit-llm](https://github.com/beastbyteai/scikit-llm) - 無縫整合LLMs到scikit-learn。
+ * [hcaptcha-challenger](https://github.com/qin2dim/hcaptcha-challenger) - 🥂 優雅地面對hCaptcha挑戰，使用多模式大型語言模型。
 
 ## Langchain
 
@@ -1609,7 +1608,8 @@ _Updated on April 03, 2025_ (A total of 2048 repositories listed.)
  * [learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) - 學習使用OpenAI Agents SDK、Autogen、CrewAI、LangGraph和知識圖形的主動式AI。
  * [an-codeAI](https://github.com/sparrow-js/an-codeai) - 人工智慧生成代碼
  * [design2code](https://github.com/mostafasadeghi97/design2code) - 將任何網頁設計截圖轉換為乾淨的HTML/CSS代碼
- * [giselle](https://github.com/giselles-ai/giselle) - 吉賽爾：用於主動工作流程的人工智慧。人工智慧協作。開源。
+ * [ai-data-science-team](https://github.com/business-science/ai-data-science-team) - 一支由人工智慧驅動的數據科學團隊，可幫助您以10倍的速度執行常見的數據科學任務。
+ * [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - OpenAI的Whisper模型在C/C++中的端口
 
 ## Others
 
