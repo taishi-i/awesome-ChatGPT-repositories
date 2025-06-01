@@ -14,20 +14,11 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Browser-extensions**
- * [SwitchAI](https://github.com/wstxda/switchai) - Easily select, start, and manage your preferred AI digital assistant
-
-**CLIs**
- * [forge](https://github.com/antinomyhq/forge) - AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
-
-**Langchain**
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
-
 **Openai**
- * [bedrock-access-gateway](https://github.com/aws-samples/bedrock-access-gateway) - OpenAI-Compatible RESTful APIs for Amazon Bedrock
+ * [preparedness](https://github.com/openai/preparedness) - Releases from OpenAI Preparedness
+ * [SMRY](https://github.com/mrmps/smry) - A tool to get summaries and get past paywalls
 
-_Updated on May 29, 2025_ (A total of 2119 repositories listed.)
+_Updated on June 02, 2025_ (A total of 2121 repositories listed.)
 
 ## Table of contents
 
@@ -118,6 +109,8 @@ _Updated on May 29, 2025_ (A total of 2119 repositories listed.)
  * Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI.
  * [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) - 🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system developed by OpenAI
  * [awesome-LLM-resources](https://github.com/wangrongsheng/awesome-llm-resources) - 🧑‍🚀 全世界最好的LLM资料总结（Agent框架、辅助编程、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 
@@ -1611,6 +1604,8 @@ _Updated on May 29, 2025_ (A total of 2119 repositories listed.)
  * [scira](https://github.com/zaidmukaddam/scira) - Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet and cites it too. Powered by Vercel AI SDK! Search with models like xAI's Grok 3.
  * [AI-Media2Doc](https://github.com/hanshuaikang/ai-media2doc) - 一键将视频和音频转化为小红书/公众号/知识笔记/思维导图等各种风格的文档。
  * [bedrock-access-gateway](https://github.com/aws-samples/bedrock-access-gateway) - OpenAI-Compatible RESTful APIs for Amazon Bedrock
+ * [preparedness](https://github.com/openai/preparedness) - Releases from OpenAI Preparedness
+ * [SMRY](https://github.com/mrmps/smry) - A tool to get summaries and get past paywalls
 
 ## Others
 
