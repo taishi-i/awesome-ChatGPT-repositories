@@ -15,20 +15,13 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [awesome-azure-openai-llm](https://github.com/kimtth/awesome-azure-openai-llm) - 一個精心挑選的🌌 Azure OpenAI、🦙 大型語言模型（包括RAG、Agent）以及帶有備忘錄的參考資料清單。
+**Chatbots**
+ * [LangBot](https://github.com/langbot-app/langbot) - 🤩 專為LLM時代設計的易於使用的全球即時通信機器人平台 / 簡單易用的大模型即時通信機器人開發平台 ⚡️ QQ機器人 / QQ頻道 / Discord / 微信（企業微信、個人微信）/ Telegram / 飛書 / 釘釘 / Slack 🧩 集成了ChatGPT、DeepSeek、Dify、n8n、Claude、Google Gemini、xAI、PPIO、Ollama、阿里雲百煉、Silic
 
-**Reimplementations**
- * [TokenDagger](https://github.com/m4thyou/tokendagger) - OpenAI的TikToken高性能實現。
+**Langchain**
+ * [sglang](https://github.com/sgl-project/sglang) - SGLang是一個快速服務框架，適用於大型語言模型和視覺語言模型。
 
-**NLP**
- * [llm.nvim](https://github.com/kurama622/llm.nvim) - 免費的大型語言模型（LLM）支持Neovim，提供與LLM互動的命令（如ChatGPT、ChatGLM、kimi、deepseek、openrouter和本地llms）。支持Github模型。
-
-**Openai**
- * [memorizz](https://github.com/richmondalake/memorizz) - MemoRizz：一個用作人工智慧應用程序記憶層的Python庫。利用流行的數據庫和存儲解決方案來優化內存使用。提供效率高的數據管理的實用類和方法，包括MongoDB集成和Open。
- * [xsai](https://github.com/moeru-ai/xsai) - 🤖💬 超小型人工智慧軟體開發工具包。
-
-_Updated on July 07, 2025_ (A total of 2180 repositories listed.)
+_Updated on July 10, 2025_ (A total of 2183 repositories listed.)
 
 ## Table of contents
 
@@ -590,6 +583,7 @@ _Updated on July 07, 2025_ (A total of 2180 repositories listed.)
  * [ttsfm](https://github.com/dbccccccc/ttsfm) - TTSFM鏡像OpenAI的TTS服務，提供兼容的界面，可免費轉換文本到語音並提供多種聲音選擇。
  * [macai](https://github.com/renset/macai) - 一體化的原生 macOS AI 聊天應用程式：Deepseek、ChatGPT、Claude、xAI Grok、Google Gemini、Perplexity、OpenRouter，以及所有兼容 Open AI 的 API 服務。
  * [Orpheus-FastAPI](https://github.com/lex-au/orpheus-fastapi) - 高性能的文本到语音服务器，具有兼容OpenAI API、8种语音、情感标签和现代Web用户界面。 优化适用于RTX GPU。
+ * [LangBot](https://github.com/langbot-app/langbot) - 🤩 專為LLM時代設計的易於使用的全球即時通信機器人平台 / 簡單易用的大模型即時通信機器人開發平台 ⚡️ QQ機器人 / QQ頻道 / Discord / 微信（企業微信、個人微信）/ Telegram / 飛書 / 釘釘 / Slack 🧩 集成了ChatGPT、DeepSeek、Dify、n8n、Claude、Google Gemini、xAI、PPIO、Ollama、阿里雲百煉、Silic
 
 ## Browser-extensions
 
@@ -1470,6 +1464,7 @@ _Updated on July 07, 2025_ (A total of 2180 repositories listed.)
  * [zen-mcp-server](https://github.com/beehiveinnovations/zen-mcp-server) - 克勞德代碼 + [雙子座 / OpenAI / Grok / OpenRouter / Ollama / 自定義模型 / 以上所有] 聯合運作的力量。
  * [llm-ui](https://github.com/richardgill/llm-ui) - 用於LLMs的React庫
  * [boxcars](https://github.com/boxcarsai/boxcars) - 使用LLM的Boxcars構建具有可組合性的應用程序。受LangChain啟發。
+ * [sglang](https://github.com/sgl-project/sglang) - SGLang是一個快速服務框架，適用於大型語言模型和視覺語言模型。
 
 ## Unity
 
