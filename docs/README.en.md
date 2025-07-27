@@ -15,13 +15,13 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
+**Langchain**
+
 **Openai**
- * [NagaAgent](https://github.com/xxiii8322766509/nagaagent) - Naga local intelligent body, a general AI assistant based on multi-agent and multi-MCP compatible architecture.
+ * [draw-a-ui](https://github.com/sawyerhood/draw-a-ui) - Draw a mockup and generate html for it
+ * [claude-relay-service](https://github.com/wei-shaw/claude-relay-service) - Build your own Claude code image service, support multiple account switching, custom API keys, Claude API, OPENAI compatible format, effectively avoid being banned, OAuth integration can quickly add account pools.
 
-**Others**
- * [comfyui-mixlab-nodes](https://github.com/mixlabpro/comfyui-mixlab-nodes) - Workflow-to-APP、ScreenShare&FloatingVideo、GPT & 3D、SpeechRecognition&TTS
-
-_Updated on July 24, 2025_ (A total of 2195 repositories listed.)
+_Updated on July 28, 2025_ (A total of 2198 repositories listed.)
 
 ## Table of contents
 
@@ -1664,6 +1664,8 @@ _Updated on July 24, 2025_ (A total of 2195 repositories listed.)
  * [xsai](https://github.com/moeru-ai/xsai) - 🤖💬 extra-small AI SDK.
  * [myosuite](https://github.com/myohub/myosuite) - MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API.
  * [NagaAgent](https://github.com/xxiii8322766509/nagaagent) - Naga local intelligent body, a general AI assistant based on multi-agent and multi-MCP compatible architecture.
+ * [draw-a-ui](https://github.com/sawyerhood/draw-a-ui) - Draw a mockup and generate html for it
+ * [claude-relay-service](https://github.com/wei-shaw/claude-relay-service) - Build your own Claude code image service, support multiple account switching, custom API keys, Claude API, OPENAI compatible format, effectively avoid being banned, OAuth integration can quickly add account pools.
 
 ## Others
 
