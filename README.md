@@ -15,16 +15,14 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**CLIs**
- * [code-context](https://github.com/zilliztech/code-context) - MCP for code search, build for Claude Code, Gemini CLI or any code agents.
-
 **Langchain**
- * [tools](https://github.com/strands-agents/tools) - A set of tools that gives agents powerful capabilities.
+ * [langchain](https://github.com/langchain-ai/langchain) - 🦜🔗 Build context-aware reasoning applications
 
-**Others**
- * [ChatGPT-Micro-Cap-Experiment](https://github.com/luckyone7777/chatgpt-micro-cap-experiment) - This repo powers my blog experiment where ChatGPT manages a real-money micro-cap stock portfolio.
+**Openai**
 
-_Updated on July 31, 2025_ (A total of 2201 repositories listed.)
+The code that builds this repository was written with AI tools. No model output is used as legal text.
+
+_Updated on August 04, 2025_ (A total of 2203 repositories listed.)
 
 ## Table of contents
 
@@ -118,8 +116,6 @@ _Updated on July 31, 2025_ (A total of 2201 repositories listed.)
  * [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) - 📖  A curated list of Awesome Userscripts.
  * [awesome-azure-openai-llm](https://github.com/kimtth/awesome-azure-openai-llm) - A curated list of 🌌 Azure OpenAI, 🦙 Large Language Models (incl. RAG, Agent), and references with memos.
  * [best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) - 🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 
@@ -1420,6 +1416,7 @@ The code that builds this repository was written with AI tools. No model output 
  * [sglang](https://github.com/sgl-project/sglang) - SGLang is a fast serving framework for large language models and vision language models.
  * [ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 知识库，汇总热门的 AI 大模型和工具，比如 Deepseek 使用指南、提示词技巧、知识干货、应用场景、AI 变现、行业资讯、教程资源等一系列内容，帮助你快速掌握 AI 技术，走在时代前沿。涉及大模型 ChatGPT、Claude、Gemini、Deepseek、Deepseek-r1、QWEN、GROK 等；涉及技术 Spring AI、LangChain、RAG、MCP、A2A 等；涉及 Cursor 等工具。本项目为开源文档版本，网站已升级为编程导航 AI 板块
  * [tools](https://github.com/strands-agents/tools) - A set of tools that gives agents powerful capabilities.
+ * [langchain](https://github.com/langchain-ai/langchain) - 🦜🔗 Build context-aware reasoning applications
 
 ## Unity
 
