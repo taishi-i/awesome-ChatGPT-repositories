@@ -15,12 +15,11 @@
 
 ## The latest additions 🎉
 
-**Langchain**
- * [langchain](https://github.com/langchain-ai/langchain) - 🦜🔗 构建具有上下文感知推理功能的应用程序
+**NLP**
+ * [gpt-oss](https://github.com/openai/gpt-oss) - gpt-oss-120b和gpt-oss-20b是OpenAI推出的两个开放权重语言模型。
+ * [dyad](https://github.com/dyad-sh/dyad) - 免费、本地、开源的AI应用程序构建工具✨ v0 / 可爱 / Bolt替代品 🌟 如果你喜欢，请点赞！
 
-**Openai**
-
-_Updated on August 04, 2025_ (A total of 2203 repositories listed.)
+_Updated on August 07, 2025_ (A total of 2205 repositories listed.)
 
 ## Table of contents
 
@@ -1344,6 +1343,8 @@ _Updated on August 04, 2025_ (A total of 2203 repositories listed.)
  * [FastDeploy](https://github.com/paddlepaddle/fastdeploy) - 基于PaddlePaddle的LLMs和VLMs的高性能推理和部署工具包
  * [llm.nvim](https://github.com/kurama622/llm.nvim) - 免费的大型语言模型（LLM）支持Neovim，提供与LLM交互的命令（如ChatGPT、ChatGLM、kimi、deepseek、openrouter和本地LLM）。支持Github模型。
  * [2txt](https://github.com/ai-ng/2txt) - 图像转文字，快速。
+ * [gpt-oss](https://github.com/openai/gpt-oss) - gpt-oss-120b和gpt-oss-20b是OpenAI推出的两个开放权重语言模型。
+ * [dyad](https://github.com/dyad-sh/dyad) - 免费、本地、开源的AI应用程序构建工具✨ v0 / 可爱 / Bolt替代品 🌟 如果你喜欢，请点赞！
 
 ## Langchain
 
