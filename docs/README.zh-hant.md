@@ -16,11 +16,12 @@
 ## The latest additions 🎉
 
 **CLIs**
+ * [gonzo](https://github.com/control-theory/gonzo) - Gonzo！基於Go的TUI日誌分析工具
 
-**NLP**
- * [UltraRAG](https://github.com/openbmb/ultrarag) - #更少的代碼，#更低的門檻，#更快的部署！基於MCP的低代碼RAG框架，使研究人員能夠構建複雜的流程，實現創新。
+**Langchain**
+ * [restai](https://github.com/apocas/restai) - RESTai 是一個 AIaaS（AI 作為服務）開源平台。建立在 LlamaIndex 和 Langchain 之上。支持由 LlamaIndex 支持的任何公共 LLM 和由 Ollama/vLLM 等支持的任何本地 LLM。精確的嵌入使用和調整。內置圖像生成。
 
-_Updated on September 01, 2025_ (A total of 2233 repositories listed.)
+_Updated on September 04, 2025_ (A total of 2235 repositories listed.)
 
 ## Table of contents
 
@@ -963,6 +964,7 @@ _Updated on September 01, 2025_ (A total of 2233 repositories listed.)
  * [codai](https://github.com/meysamhadeli/codai) - AI 編碼代理人適用於您的終端機。
  * [argo](https://github.com/xark-argo/argo) - ARGO是一個開源的AI代理平台，將本地手稿帶到您的桌面上。通過一鍵模型下載，無縫封閉的LLM集成，以及離線優先的RAG知識庫，ARGO成為自主思考、任務的DeepResearch強大工具。
  * [AIClient-2-API](https://github.com/justlovemaki/aiclient-2-api) - AIClient2API：模擬Gemini CLI和Kiro 客戶端請求，兼容OpenAI API。可每日千次Gemini模型請求，免費使用Kiro內置Claude模型。通過API輕鬆接入任何客戶端，讓AI開發更高效！
+ * [gonzo](https://github.com/control-theory/gonzo) - Gonzo！基於Go的TUI日誌分析工具
 
 ## Reimplementations
 
@@ -1497,6 +1499,7 @@ _Updated on September 01, 2025_ (A total of 2233 repositories listed.)
  * [ollama](https://github.com/ollama/ollama) - 使用OpenAI gpt-oss、DeepSeek-R1、Gemma 3和其他模型快速上手。
  * [aikit](https://github.com/kaito-project/aikit) - 🏗️ 輕鬆微調、構建和部署開源LLMs！
  * [kubewall](https://github.com/kubewall/kubewall) - kubewall - 開源、單一二進制 Kubernetes 儀表板，具有多集群管理和人工智能集成。 （OpenAI / Claude 4 / Gemini / DeepSeek / OpenRouter / Ollama / Qwen / LMStudio）
+ * [restai](https://github.com/apocas/restai) - RESTai 是一個 AIaaS（AI 作為服務）開源平台。建立在 LlamaIndex 和 Langchain 之上。支持由 LlamaIndex 支持的任何公共 LLM 和由 Ollama/vLLM 等支持的任何本地 LLM。精確的嵌入使用和調整。內置圖像生成。
 
 ## Unity
 
