@@ -16,16 +16,17 @@
 ## The latest additions 🎉
 
 **Chatbots**
- * [pluely](https://github.com/iamsrikanthnani/pluely) - Cluely的开源替代品 - 一款闪电般快速、以隐私为首要考虑的人工智能助手，在会议、面试和对话中无缝运行，而无人知晓。使用Tauri构建，具有本地性能，仅10MB。完全无法被检测到。
+ * [angular-node-java-ai](https://github.com/ganatan/angular-node-java-ai) - Angular 20全栈启动器与Node.js（JavaScript和TypeScript），Spring Boot和AI（LLM，语音，播客）。 包括SSR，PWA，REST API，Docker和CI/CD管道。
+ * [WeKnora](https://github.com/tencent/weknora) - LLM 强化的框架，用于深度文档理解、语义检索和上下文感知答案，采用 RAG 范式。
+
+**CLIs**
+ * [gcli2api](https://github.com/su-kaka/gcli2api) - 将GeminiCLI转换为OpenAI和GEMINI API接口
 
 **NLP**
- * [memori](https://github.com/gibsonai/memori) - 开源内存引擎，用于LLMs，AI代理和多代理系统
+ * [dingo](https://github.com/migoxlab/dingo) - 丁果：一款全面的人工智能数据质量评估工具
+ * [coderunner](https://github.com/instavm/coderunner) - 一个安全的本地沙盒，用于在苹果容器中运行由LLM生成的代码
 
-**Langchain**
- * [sre](https://github.com/smythos/sre) - 代理商操作系统
- * [osaurus](https://github.com/dinoki-ai/osaurus) - 本地，仅适用于苹果硅的LLM服务器。类似于Ollama，但基于苹果的MLX构建，以在M系列芯片上实现最佳性能。SwiftUI应用程序+SwiftNIO服务器，具有与OpenAI兼容的端点。
-
-_Updated on September 08, 2025_ (A total of 2240 repositories listed.)
+_Updated on September 11, 2025_ (A total of 2245 repositories listed.)
 
 ## Table of contents
 
@@ -598,6 +599,8 @@ _Updated on September 08, 2025_ (A total of 2240 repositories listed.)
  * [nekro-agent](https://github.com/kromiose/nekro-agent) - 一个由LLM代码生成驱动的可扩展多人互动代理框架：支持QQ、Discord、Minecraft、哔哩哔哩直播、SSE(SDK)等跨平台聊天机器人。具有沙盒驱动、可视化、高扩展、多模态功能。
  * [OpenAI-sublime-text](https://github.com/yaroslavyaroslav/openai-sublime-text) - 首屈一指的Sublime Text AI助手，支持gpt-5、o3和ollama！
  * [pluely](https://github.com/iamsrikanthnani/pluely) - Cluely的开源替代品 - 一款闪电般快速、以隐私为首要考虑的人工智能助手，在会议、面试和对话中无缝运行，而无人知晓。使用Tauri构建，具有本地性能，仅10MB。完全无法被检测到。
+ * [angular-node-java-ai](https://github.com/ganatan/angular-node-java-ai) - Angular 20全栈启动器与Node.js（JavaScript和TypeScript），Spring Boot和AI（LLM，语音，播客）。 包括SSR，PWA，REST API，Docker和CI/CD管道。
+ * [WeKnora](https://github.com/tencent/weknora) - LLM 强化的框架，用于深度文档理解、语义检索和上下文感知答案，采用 RAG 范式。
 
 ## Browser-extensions
 
@@ -975,6 +978,7 @@ _Updated on September 08, 2025_ (A total of 2240 repositories listed.)
  * [argo](https://github.com/xark-argo/argo) - ARGO是一个开源的AI代理平台，将本地手稿带到您的桌面上。通过一键模型下载、无缝闭合的LLM集成和离线优先的RAG知识库，ARGO成为自主思考、任务的DeepResearch强大工具。
  * [AIClient-2-API](https://github.com/justlovemaki/aiclient-2-api) - AIClient2API：模拟Gemini CLI和Kiro客户端请求，兼容OpenAI API。可每日千次Gemini模型请求，免费使用Kiro内置Claude模型。通过API轻松接入任何客户端，让AI开发更高效！
  * [gonzo](https://github.com/control-theory/gonzo) - Gonzo！基于Go的TUI日志分析工具
+ * [gcli2api](https://github.com/su-kaka/gcli2api) - 将GeminiCLI转换为OpenAI和GEMINI API接口
 
 ## Reimplementations
 
@@ -1370,6 +1374,8 @@ _Updated on September 08, 2025_ (A total of 2240 repositories listed.)
  * [superagent](https://github.com/superagent-ai/superagent) - AI的运行时防火墙可以实时阻止LLM漏洞。
  * [UltraRAG](https://github.com/openbmb/ultrarag) - #更少的代码，#更低的门槛，#更快的部署！基于MCP的低代码RAG框架，使研究人员能够构建复杂的流水线，实现创新。
  * [memori](https://github.com/gibsonai/memori) - 开源内存引擎，用于LLMs，AI代理和多代理系统
+ * [dingo](https://github.com/migoxlab/dingo) - 丁果：一款全面的人工智能数据质量评估工具
+ * [coderunner](https://github.com/instavm/coderunner) - 一个安全的本地沙盒，用于在苹果容器中运行由LLM生成的代码
 
 ## Langchain
 
