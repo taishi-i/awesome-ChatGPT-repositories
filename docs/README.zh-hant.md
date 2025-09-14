@@ -16,17 +16,26 @@
 ## The latest additions 🎉
 
 **Chatbots**
- * [angular-node-java-ai](https://github.com/ganatan/angular-node-java-ai) - 使用Node.js（JavaScript和TypeScript）、Spring Boot和AI（LLM、语音、播客）的Angular 20全栈启动器。包括SSR、PWA、REST API、Docker和CI/CD流水线。
- * [WeKnora](https://github.com/tencent/weknora) - 以LLM為動力的框架，用於深度文件理解、語義檢索和上下文感知答案，採用RAG範式。
+ * [aiavatarkit](https://github.com/uezo/aiavatarkit) - 🥰 建立基於人工智慧的對話化頭像，速度快如閃電 ⚡️💬
+ * [sparka](https://github.com/franciscomoretti/sparka) - AI 聊天 - Claude、ChatGPT、Gemini 和 Grok。高級功能，開源，可投入生產。
 
 **CLIs**
- * [gcli2api](https://github.com/su-kaka/gcli2api) - 將 GeminiCLI 轉換為 OpenAI 和 GEMINI API 介面
+ * [nanocoder](https://github.com/mote-software/nanocoder) - 一個美麗的本地優先編碼代理在您的終端機上運行-由社區為社區建造 ⚒
+ * [snapai](https://github.com/betomoedano/snapai) - 使用AI技術的圖標生成CLI，適用於React Native和Expo開發人員。使用OpenAI最新模型，在幾秒鐘內生成令人驚嘆的應用程序圖標。
 
 **NLP**
- * [dingo](https://github.com/migoxlab/dingo) - Dingo：一個全面的人工智慧數據質量評估工具
- * [coderunner](https://github.com/instavm/coderunner) - 一個安全的本地沙箱，可以在蘋果容器中運行由LLM生成的代碼
+ * [whisper-playground](https://github.com/saharmor/whisper-playground) - 使用OpenAI的Whisper构建实时语音转文本网络应用程序。https://openai.com/blog/whisper/
 
-_Updated on September 11, 2025_ (A total of 2245 repositories listed.)
+**Langchain**
+ * [shimmy](https://github.com/michael-a-kuykendall/shimmy) - ⚡ 無Python的Rust推理伺服器 — 兼容OpenAI-API。GGUF + SafeTensors、熱模型交換、自動發現、單一二進制。現在免費，永久免費。
+
+**Openai**
+ * [harvester](https://github.com/wzdnzd/harvester) - 智能數據收集框架，適用於GitHub和網絡來源
+
+**Others**
+ * [airport-access](https://github.com/chatgpt-helper-tech/airport-access) - 機場推薦，2025最新科學上網教程，機場實測，提供免費試用機場，與VPN對比，支持 Clash / V2Ray / Trojan，解鎖 ChatGPT / YouTube / Netflix，含使用教程。
+
+_Updated on September 15, 2025_ (A total of 2253 repositories listed.)
 
 ## Table of contents
 
@@ -598,6 +607,8 @@ _Updated on September 11, 2025_ (A total of 2245 repositories listed.)
  * [pluely](https://github.com/iamsrikanthnani/pluely) - Cluely的開源替代方案 - 一個快速、注重隱私的AI助手，在會議、面試和對話中無縫運作，而無人知曉。使用Tauri進行本地性能建立，僅10MB。完全無法被檢測到。
  * [angular-node-java-ai](https://github.com/ganatan/angular-node-java-ai) - 使用Node.js（JavaScript和TypeScript）、Spring Boot和AI（LLM、语音、播客）的Angular 20全栈启动器。包括SSR、PWA、REST API、Docker和CI/CD流水线。
  * [WeKnora](https://github.com/tencent/weknora) - 以LLM為動力的框架，用於深度文件理解、語義檢索和上下文感知答案，採用RAG範式。
+ * [aiavatarkit](https://github.com/uezo/aiavatarkit) - 🥰 建立基於人工智慧的對話化頭像，速度快如閃電 ⚡️💬
+ * [sparka](https://github.com/franciscomoretti/sparka) - AI 聊天 - Claude、ChatGPT、Gemini 和 Grok。高級功能，開源，可投入生產。
 
 ## Browser-extensions
 
@@ -974,6 +985,8 @@ _Updated on September 11, 2025_ (A total of 2245 repositories listed.)
  * [AIClient-2-API](https://github.com/justlovemaki/aiclient-2-api) - AIClient2API：模擬Gemini CLI和Kiro 客戶端請求，兼容OpenAI API。可每日千次Gemini模型請求，免費使用Kiro內置Claude模型。通過API輕鬆接入任何客戶端，讓AI開發更高效！
  * [gonzo](https://github.com/control-theory/gonzo) - Gonzo！基於Go的TUI日誌分析工具
  * [gcli2api](https://github.com/su-kaka/gcli2api) - 將 GeminiCLI 轉換為 OpenAI 和 GEMINI API 介面
+ * [nanocoder](https://github.com/mote-software/nanocoder) - 一個美麗的本地優先編碼代理在您的終端機上運行-由社區為社區建造 ⚒
+ * [snapai](https://github.com/betomoedano/snapai) - 使用AI技術的圖標生成CLI，適用於React Native和Expo開發人員。使用OpenAI最新模型，在幾秒鐘內生成令人驚嘆的應用程序圖標。
 
 ## Reimplementations
 
@@ -1362,6 +1375,7 @@ _Updated on September 11, 2025_ (A total of 2245 repositories listed.)
  * [memori](https://github.com/gibsonai/memori) - 開源記憶引擎，適用於LLMs、AI代理和多代理系統
  * [dingo](https://github.com/migoxlab/dingo) - Dingo：一個全面的人工智慧數據質量評估工具
  * [coderunner](https://github.com/instavm/coderunner) - 一個安全的本地沙箱，可以在蘋果容器中運行由LLM生成的代碼
+ * [whisper-playground](https://github.com/saharmor/whisper-playground) - 使用OpenAI的Whisper构建实时语音转文本网络应用程序。https://openai.com/blog/whisper/
 
 ## Langchain
 
@@ -1514,6 +1528,7 @@ _Updated on September 11, 2025_ (A total of 2245 repositories listed.)
  * [restai](https://github.com/apocas/restai) - RESTai 是一個 AIaaS（AI 作為服務）開源平台。建立在 LlamaIndex 和 Langchain 之上。支持由 LlamaIndex 支持的任何公共 LLM 和由 Ollama/vLLM 等支持的任何本地 LLM。精確的嵌入使用和調整。內置圖像生成。
  * [sre](https://github.com/smythos/sre) - 代理商的操作系统
  * [osaurus](https://github.com/dinoki-ai/osaurus) - 本地、僅支援蘋果矽片的LLM伺服器。類似Ollama，但建立在蘋果的MLX上，以在M系列芯片上獲得最佳性能。SwiftUI應用程式+ SwiftNIO伺服器，具有與OpenAI兼容的端點。
+ * [shimmy](https://github.com/michael-a-kuykendall/shimmy) - ⚡ 無Python的Rust推理伺服器 — 兼容OpenAI-API。GGUF + SafeTensors、熱模型交換、自動發現、單一二進制。現在免費，永久免費。
 
 ## Unity
 
@@ -1786,6 +1801,7 @@ _Updated on September 11, 2025_ (A total of 2245 repositories listed.)
  * [openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) - 使用OpenAI Responses API构建的入门应用程序
  * [LMArenaBridge](https://github.com/lianues/lmarenabridge) - LMArenaBridge 是一個強大的開源工具，它充當一座橋樑，讓你能通過任何兼容 OpenAI API 的應用程序（例如各類AI聊天客戶端、編程插件等）來使用 [LMArena.ai](https://lmarena.ai/) 網站上提供的海量先進測試大語言模型。
  * [claude-code-proxy](https://github.com/fuergaosi233/claude-code-proxy) - 使用克勞德代碼打開OpenAI API代理
+ * [harvester](https://github.com/wzdnzd/harvester) - 智能數據收集框架，適用於GitHub和網絡來源
 
 ## Others
 
@@ -2200,4 +2216,5 @@ _Updated on September 11, 2025_ (A total of 2245 repositories listed.)
  * [comfyui-mixlab-nodes](https://github.com/mixlabpro/comfyui-mixlab-nodes) - 工作流程至應用程式、螢幕分享和浮動視訊、GPT和3D、語音辨識和語音合成
  * [ChatGPT-Micro-Cap-Experiment](https://github.com/luckyone7777/chatgpt-micro-cap-experiment) - 這個存儲庫支持我的博客實驗，其中ChatGPT管理一個真實貨幣的微型市值股票組合。
  * [KeyboardGPT](https://github.com/mino260806/keyboardgpt) - LSPosed模塊，用於在鍵盤中集成像ChatGPT這樣的生成式AI。LSPosed模塊，用於在鍵盤中集成像ChatGPT這樣的生成式AI。
+ * [airport-access](https://github.com/chatgpt-helper-tech/airport-access) - 機場推薦，2025最新科學上網教程，機場實測，提供免費試用機場，與VPN對比，支持 Clash / V2Ray / Trojan，解鎖 ChatGPT / YouTube / Netflix，含使用教程。
 
