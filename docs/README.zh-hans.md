@@ -15,20 +15,17 @@
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [bagel](https://github.com/extelligence-ai/bagel) - 使用MCP和LLMs了解机器人技术和无人机数据。ChatGPT用于物理人工智能。
- * [open-research-ANA](https://github.com/copilotkit/open-research-ana) - 🤖 一个开源的，AI代理原生的研究画布应用程序，具有HITL（人在环中）功能，由CopilotKit，Tavily和LangGraph提供支持。
-
 **CLIs**
- * [nanocoder](https://github.com/nano-collective/nanocoder) - 一个美丽的本地优先编码代理在您的终端上运行 - 由社区为社区构建 ⚒
+ * [redis-vl-python](https://github.com/redis/redis-vl-python) - Redis矢量库（RedisVL）- Redis的AI原生Python客户端。
 
 **NLP**
- * [echo](https://github.com/merit-systems/echo) - Echo是一种适用于所有AI API的一站式计费解决方案。
+ * [aigne-doc-smith](https://github.com/aigne-io/aigne-doc-smith) - AIGNE DocSmith是一个强大的、基于AIGNE框架构建的AI驱动文档生成工具。它可以自动从您的源代码中生成详细、结构化和多语言文档。
+ * [mcp-hub](https://github.com/ravitemer/mcp-hub) - 一个集中管理器，用于Model Context Protocol（MCP）服务器，具有动态服务器管理和监控。
 
 **Langchain**
- * [samples](https://github.com/strands-agents/samples) - 使用Strands Agents SDK 构建的代理样本。
+ * [nexa-sdk](https://github.com/nexaai/nexa-sdk) - 在GPU、NPU和CPU上运行最新的LLMs和VLMs，并使用Python、Android Java和iOS Swift的绑定，快速启动OpenAI gpt-oss、Gemma 3、Qwen3等。
 
-_Updated on September 25, 2025_ (A total of 2271 repositories listed.)
+_Updated on September 29, 2025_ (A total of 2275 repositories listed.)
 
 ## Table of contents
 
@@ -995,6 +992,7 @@ _Updated on September 25, 2025_ (A total of 2271 repositories listed.)
  * [Conversation-Knowledge-Mining-Solution-Accelerator](https://github.com/microsoft/conversation-knowledge-mining-solution-accelerator) - ⚡ 微软 Fabric CLI
  * [AIProxySwift](https://github.com/lzell/aiproxyswift) - AI供应商的Swift客户端。可以直接向供应商发出请求，也可以通过我们的API密钥保护后端代理。
  * [nanocoder](https://github.com/nano-collective/nanocoder) - 一个美丽的本地优先编码代理在您的终端上运行 - 由社区为社区构建 ⚒
+ * [redis-vl-python](https://github.com/redis/redis-vl-python) - Redis矢量库（RedisVL）- Redis的AI原生Python客户端。
 
 ## Reimplementations
 
@@ -1396,6 +1394,8 @@ _Updated on September 25, 2025_ (A total of 2271 repositories listed.)
  * [ghostwriter](https://github.com/awwaiid/ghostwriter) - 使用reMarkable2作为与视觉LLMs（ChatGPT、Claude、Gemini）的接口。机器中的幽灵！
  * [llm-apps-java-spring-ai](https://github.com/thomasvitale/llm-apps-java-spring-ai) - 展示如何使用Spring AI和Spring Boot构建由生成式AI和LLMs驱动的Java应用程序的示例。
  * [echo](https://github.com/merit-systems/echo) - Echo是一种适用于所有AI API的一站式计费解决方案。
+ * [aigne-doc-smith](https://github.com/aigne-io/aigne-doc-smith) - AIGNE DocSmith是一个强大的、基于AIGNE框架构建的AI驱动文档生成工具。它可以自动从您的源代码中生成详细、结构化和多语言文档。
+ * [mcp-hub](https://github.com/ravitemer/mcp-hub) - 一个集中管理器，用于Model Context Protocol（MCP）服务器，具有动态服务器管理和监控。
 
 ## Langchain
 
@@ -1552,6 +1552,7 @@ _Updated on September 25, 2025_ (A total of 2271 repositories listed.)
  * [osaurus](https://github.com/dinoki-ai/osaurus) - 本地，仅适用于苹果硅的LLM服务器。类似于Ollama，但基于苹果的MLX构建，以在M系列芯片上实现最佳性能。SwiftUI应用程序+SwiftNIO服务器，具有与OpenAI兼容的端点。
  * [shimmy](https://github.com/michael-a-kuykendall/shimmy) - ⚡ 无Python的Rust推理服务器 — 兼容OpenAI-API。GGUF + SafeTensors，热模型交换，自动发现，单一二进制文件。现在免费，永久免费。
  * [samples](https://github.com/strands-agents/samples) - 使用Strands Agents SDK 构建的代理样本。
+ * [nexa-sdk](https://github.com/nexaai/nexa-sdk) - 在GPU、NPU和CPU上运行最新的LLMs和VLMs，并使用Python、Android Java和iOS Swift的绑定，快速启动OpenAI gpt-oss、Gemma 3、Qwen3等。
 
 ## Unity
 
