@@ -15,19 +15,17 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Chatbots**
- * Ready to respond intelligently, seamlessly integrating multiple LLMs and MCP tools.
-
-**Browser-extensions**
-
 **NLP**
- * [Webscout](https://github.com/pyscout/webscout) - Webscout is the all-in-one search and AI toolkit you need. Discover insights with Yep.com, DuckDuckGo, and Phind; access cutting-edge AI models; transcribe YouTube videos; generate temporary emails and phone numbers; perform text-to-speech conversions; and
+ * [unify](https://github.com/unifyai/unify) - Notion for AI Observability 📊
 
 **Openai**
- * [Rodel.Agent](https://github.com/richasy/rodel.agent) - Applications that support mainstream online AI services.
- * [openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app) - Starter app to build with OpenAI ChatKit + Agent Builder
+ * [ChatGPT-API-Scanner](https://github.com/junyi-99/chatgpt-api-scanner) - Scan GitHub for available OpenAI API Keys
 
-_Updated on October 13, 2025_ (A total of 2301 repositories listed.)
+**Others**
+ * [nanochat](https://github.com/karpathy/nanochat) - The best ChatGPT that $100 can buy.
+ * [cogni-comfyui-openrouter-chatgpt](https://github.com/dulaiduwang003/cogni-comfyui-openrouter-chatgpt) - Applications developed based on the spring-cloud-alibaba microservice architecture (SpringBoot3)
+
+_Updated on October 16, 2025_ (A total of 2305 repositories listed.)
 
 ## Table of contents
 
@@ -587,6 +585,7 @@ _Updated on October 13, 2025_ (A total of 2301 repositories listed.)
  * [TuyaOpen](https://github.com/tuya/tuyaopen) - Next-gen AI+IoT framework for T2/T3/T5AI/ESP32/and more – Fast IoT and AI Agent hardware integration
  * [bagel](https://github.com/extelligence-ai/bagel) - Understand robotics and drone data with MCP and LLMs. ChatGPT for Physical AI.
  * [Hacx-GPT](https://github.com/blacktechx011/hacx-gpt) - Hacx GPT a powerful, evil brother of WormGPT.
+ * Ready to respond intelligently, seamlessly integrating multiple LLMs and MCP tools.
 
 ## Browser-extensions
 
@@ -1330,6 +1329,7 @@ _Updated on October 13, 2025_ (A total of 2301 repositories listed.)
  * [MineContext](https://github.com/volcengine/minecontext) - MineContext is your proactive context-aware AI partner（Context-Engineering+ChatGPT Pulse）
  * [quick-start-guide-to-llms](https://github.com/sinanuozdemir/quick-start-guide-to-llms) - The Official Repo for "Quick Start Guide to Large Language Models"
  * [Webscout](https://github.com/pyscout/webscout) - Webscout is the all-in-one search and AI toolkit you need. Discover insights with Yep.com, DuckDuckGo, and Phind; access cutting-edge AI models; transcribe YouTube videos; generate temporary emails and phone numbers; perform text-to-speech conversions; and
+ * [unify](https://github.com/unifyai/unify) - Notion for AI Observability 📊
 
 ## Langchain
 
@@ -1753,6 +1753,7 @@ _Updated on October 13, 2025_ (A total of 2301 repositories listed.)
  * [archestra](https://github.com/archestra-ai/archestra) - Secure platform for enterprise agents with MCP, guardrails, local agent, and more!
  * [Rodel.Agent](https://github.com/richasy/rodel.agent) - Applications that support mainstream online AI services.
  * [openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app) - Starter app to build with OpenAI ChatKit + Agent Builder
+ * [ChatGPT-API-Scanner](https://github.com/junyi-99/chatgpt-api-scanner) - Scan GitHub for available OpenAI API Keys
 
 ## Others
 
@@ -2142,4 +2143,6 @@ _Updated on October 13, 2025_ (A total of 2301 repositories listed.)
  * [ChatGPT-Micro-Cap-Experiment](https://github.com/luckyone7777/chatgpt-micro-cap-experiment) - This repo powers my blog experiment where ChatGPT manages a real-money micro-cap stock portfolio.
  * [KeyboardGPT](https://github.com/mino260806/keyboardgpt) - LSPosed Module to integrate Generative AI like ChatGPT in keyboard.
  * [airport-access](https://github.com/chatgpt-helper-tech/airport-access) - Airport recommendation, 2025 latest scientific Internet access tutorial, airport actual test, providing free trial airport, compared with VPN, supporting Clash / V2Ray / Trojan, unlocking ChatGPT / YouTube / Netflix, including usage tutorial.
+ * [nanochat](https://github.com/karpathy/nanochat) - The best ChatGPT that $100 can buy.
+ * [cogni-comfyui-openrouter-chatgpt](https://github.com/dulaiduwang003/cogni-comfyui-openrouter-chatgpt) - Applications developed based on the spring-cloud-alibaba microservice architecture (SpringBoot3)
 
