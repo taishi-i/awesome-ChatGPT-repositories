@@ -15,13 +15,15 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Openai**
- * [aiproxy](https://github.com/labring/aiproxy) - AI Proxy is a high-performance AI gateway using OpenAI's and Claude protocol as the entry point. It features intelligent error handling, multi-channel management, and comprehensive monitoring. With support for multiple models, rate limiting, and multi-tenant isolation.
+**Chatbots**
+ * Built with React, TypeScript, and Capacitor, it delivers a seamless conversational experience. Key features include customizable model configurations, multi-topic chat management, AI reasoning vi
 
-**Others**
- * [rustgpt](https://github.com/bitswired/rustgpt) - RustGPT is a ChatGPT UI built with Rust + HTMX: the power of Rust coupled with the simplicity of HTMX 💚
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-_Updated on November 20, 2025_ (A total of 2349 repositories listed.)
+**NLP**
+ * [oracle](https://github.com/steipete/oracle) - Ask the oracle when you're stuck.
+
+_Updated on November 24, 2025_ (A total of 2351 repositories listed.)
 
 ## Table of contents
 
@@ -116,8 +118,6 @@ _Updated on November 20, 2025_ (A total of 2349 repositories listed.)
  * [awesome-azure-openai-llm](https://github.com/kimtth/awesome-azure-openai-llm) - A curated list of 🌌 Azure OpenAI, 🦙 Large Language Models (incl. RAG, Agent), and references with memos.
  * [best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) - 🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.
  * [simple-openai](https://github.com/sashirestela/simple-openai) - A Java library to use the OpenAI Api in the simplest possible way.
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 

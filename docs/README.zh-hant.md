@@ -15,13 +15,12 @@
 
 ## The latest additions 🎉
 
-**Openai**
- * [aiproxy](https://github.com/labring/aiproxy) - AI代理是一個高性能的AI網關，使用OpenAI和Claude協議作為入口。它具有智能錯誤處理、多通道管理和全面監控功能。支持多個模型、速率限制和多租戶。
+**Chatbots**
 
-**Others**
- * [rustgpt](https://github.com/bitswired/rustgpt) - RustGPT 是一個使用 Rust + HTMX 構建的 ChatGPT UI：Rust 的強大功能與 HTMX 的簡單性相結合 💚
+**NLP**
+ * [oracle](https://github.com/steipete/oracle) - 當你遇到困難時，請諮詢神諭。使用自定義上下文和文件來啟動GPT-5 Pro。
 
-_Updated on November 20, 2025_ (A total of 2349 repositories listed.)
+_Updated on November 24, 2025_ (A total of 2351 repositories listed.)
 
 ## Table of contents
 
@@ -1428,6 +1427,7 @@ _Updated on November 20, 2025_ (A total of 2349 repositories listed.)
  * [rowboat](https://github.com/rowboatlabs/rowboat) - AI 強化的多代理建造者
  * [RAGLight](https://github.com/bessouat40/raglight) - RAGLight 是一個用於檢索增強生成（RAG）的模塊化框架。它可以輕鬆地插入不同的LLMs、嵌入和向量存儲，現在還包括無縫的MCP集成，以連接外部工具和數據源。
  * [deepwiki-rs](https://github.com/sopaco/deepwiki-rs) - AI 驅動的開源 deepwiki 生成器，使用 Rust 構建 - 在幾分鐘內將您的代碼庫轉換為專業的架構文檔
+ * [oracle](https://github.com/steipete/oracle) - 當你遇到困難時，請諮詢神諭。使用自定義上下文和文件來啟動GPT-5 Pro。
 
 ## Langchain
 
