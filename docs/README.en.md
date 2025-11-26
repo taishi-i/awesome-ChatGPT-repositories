@@ -15,13 +15,13 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Chatbots**
- * Built with React, TypeScript, and Capacitor, it delivers a seamless conversational experience. Key fe
+**CLIs**
+ * [daan](https://github.com/pluveto/daan) - ✨Lightweight LLM Client with MCP 🔌 & Characters 👤
 
 **NLP**
- * [oracle](https://github.com/steipete/oracle) - Ask the oracle when you're stuck.
+ * [edsl](https://github.com/expectedparrot/edsl) - Design, conduct and analyze results of AI-powered surveys and experiments.
 
-_Updated on November 24, 2025_ (A total of 2351 repositories listed.)
+_Updated on November 27, 2025_ (A total of 2353 repositories listed.)
 
 ## Table of contents
 
@@ -592,6 +592,7 @@ _Updated on November 24, 2025_ (A total of 2351 repositories listed.)
  * [chatgpt-conversation-timeline](https://github.com/reborn14/chatgpt-conversation-timeline) - This plugin adds a timeline navigation feature to the conversation pages of ChatGPT, DeepSeek, and Google Gemini, allowing you to easily jump to any message and improve browsing efficiency.
  * [PDR_AI_v2](https://github.com/deodat-lawson/pdr_ai_v2) - AI-powered document analysis platform built with Next.js, LangChain, PostgreSQL + pgvector. Upload, organize, and chat with documents. Includes predictive missing-document detection, role-based workflows, and page-level insight extraction.
  * [open-whispr](https://github.com/herotools/open-whispr) - Voice-to-text dictation app with local Whisper models and OpenAI API. Privacy-first, cross-platform, global hotkey activated.
+ * Built with React, TypeScript, and Capacitor, it delivers a seamless conversational experience. Key fe
 
 ## Browser-extensions
 
@@ -969,6 +970,7 @@ _Updated on November 24, 2025_ (A total of 2351 repositories listed.)
  * [higlabo](https://github.com/higty/higlabo) - HigLabo library provide 1.AI client library(OpenAI, Anthoripic, Groq) 2.Object Mapper(fastest in the world) 3.DbSharp(DAL generator) 4.Other.(Mail, Ftp, Utility...etc)
  * [deepseek-ocr.rs](https://github.com/timmyovo/deepseek-ocr.rs) - Rust implementation of DeepSeek-OCR with OpenAI-compatible server. & CLI No Python environment needed - just download and run.
  * [ShellOracle](https://github.com/djcopley/shelloracle) - A terminal utility for intelligent shell command generation
+ * [daan](https://github.com/pluveto/daan) - ✨Lightweight LLM Client with MCP 🔌 & Characters 👤
 
 ## Reimplementations
 
@@ -1352,6 +1354,7 @@ _Updated on November 24, 2025_ (A total of 2351 repositories listed.)
  * [rowboat](https://github.com/rowboatlabs/rowboat) - AI-powered multi-agent builder
  * [RAGLight](https://github.com/bessouat40/raglight) - RAGLight is a modular framework for Retrieval-Augmented Generation (RAG). It makes it easy to plug in different LLMs, embeddings, and vector stores, and now includes seamless MCP integration to connect external tools and data sources.
  * [deepwiki-rs](https://github.com/sopaco/deepwiki-rs) - ​AI-Powered open-source deepwiki generator​ built with Rust – Transform your codebase into professional architecture documentation in minutes
+ * [oracle](https://github.com/steipete/oracle) - Ask the oracle when you're stuck.
 
 ## Langchain
 
