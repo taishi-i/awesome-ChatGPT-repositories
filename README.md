@@ -15,19 +15,16 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Prompts**
- * [runprompt](https://github.com/chr15m/runprompt) - Run LLM prompts from your shell
-
 **Chatbots**
- * [Chatterbox-TTS-Server](https://github.com/devnen/chatterbox-tts-server) - Self-host the powerful Chatterbox TTS model. This server offers a user-friendly Web UI, flexible API endpoints (incl. OpenAI compatible), predefined voices, voice cloning, and large audiobook-scale text processing. Runs accelerated on NVIDIA (CUDA), AMD (ROCm), and CPU.
+ * [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - This MCP server allows Claude and other AI assistants to access your LinkedIn. Scrape LinkedIn profiles and companies, get your recommended jobs, and perform job searches.
 
 **NLP**
- * [octopus](https://github.com/bestruirui/octopus) - One Hub All LLMs For You | 为个人打造的 LLM API 聚合服务
+ * [spring-ai-summary](https://github.com/java-ai-tech/spring-ai-summary) - SpringAI，LLM，MCP，Embedding
 
 **Others**
- * [oai-skills](https://github.com/eliasjudin/oai-skills) - The contents of /home/oai/skills in ChatGPT's code interpreter environment
+ * [skybridge](https://github.com/alpic-ai/skybridge) - Skybridge is a framework for building ChatGPT apps
 
-_Updated on December 22, 2025_ (A total of 2378 repositories listed.)
+_Updated on December 25, 2025_ (A total of 2380 repositories listed.)
 
 ## Table of contents
 
@@ -47,7 +44,7 @@ _Updated on December 22, 2025_ (A total of 2378 repositories listed.)
 ## Awesome-lists
 
  * 🔴 [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) - ⭐ 6.3k / Curated list of apps and tools that not only use the new ChatGPT API, but also allow users to configure their own API keys, enabling free and on-demand usage of their own quota.
- * 🟢 [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) - ⭐ 139k / This repo includes ChatGPT prompt curation to use ChatGPT better.
+ * 🟢 [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) - ⭐ 141k / This repo includes ChatGPT prompt curation to use ChatGPT better.
  * 🔴 [awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) - ⭐ 4.7k / A list of totally open alternatives to ChatGPT
  * 🟡 [awesome-chatgpt-prompts-zh](https://github.com/plexpt/awesome-chatgpt-prompts-zh) - ⭐ 57k / ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。
  * 🟡 [Awesome-ChatGPT](https://github.com/dalinvip/awesome-chatgpt) - ⭐ 4.2k / ChatGPT资料汇总学习，持续更新......
@@ -56,74 +53,74 @@ _Updated on December 22, 2025_ (A total of 2378 repositories listed.)
  * 🔴 [awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt) - ⭐ 584 / Selected ChatGPT demos, tools, articles, and more ✨
  * 🔴 [awesome-chatgpt-zh](https://github.com/yzfly/awesome-chatgpt-zh) - ⭐ 11k / ChatGPT 中文指南，ChatGPT 中文调教指南，指令指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up!
  * 🔴 [awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) - ⭐ 2.3k / 🧠 A curated list of awesome ChatGPT resources, including libraries, SDKs, APIs, and more. 🌟 Please consider supporting this project by giving it a star.
- * 🟢 [awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security) - ⭐ 636 / A curated list of awesome security tools, experimental case or other interesting things with LLM or GPT.
+ * 🟢 [awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security) - ⭐ 639 / A curated list of awesome security tools, experimental case or other interesting things with LLM or GPT.
  * 🟢 [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) - ⭐ 6k / 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI
  * 🟡 [awesome-free-chatgpt](https://github.com/lilittlecat/awesome-free-chatgpt) - ⭐ 21k / 🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated.
  * 🟢 [awesome-gpt-prompt-engineering](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) - ⭐ 1.5k / A curated list of awesome resources, tools, and other shiny things for GPT prompt engineering.
- * 🔴 [awesome-chatgpt-prompts-cybersecurity](https://github.com/sechelper/awesome-chatgpt-prompts-cybersecurity) - ⭐ 63 / 网络安全chatgpt指令集，训练chatgpt成为一名网络安全专家
- * 🔴 [awesome-ai](https://github.com/lencx/awesome-ai) - ⭐ 364 / 🤖 Awesome AI
+ * 🔴 [awesome-chatgpt-prompts-cybersecurity](https://github.com/sechelper/awesome-chatgpt-prompts-cybersecurity) - ⭐ 64 / 网络安全chatgpt指令集，训练chatgpt成为一名网络安全专家
+ * 🔴 [awesome-ai](https://github.com/lencx/awesome-ai) - ⭐ 363 / 🤖 Awesome AI
  * 🔴 [awesome-chatgpt-code-interpreter-experiments](https://github.com/skalskip/awesome-chatgpt-code-interpreter-experiments) - ⭐ 1k / Awesome things you can do with ChatGPT + Code Interpreter combo 🔥
- * 🔴 [awesome-ai](https://github.com/520hacker/awesome-ai) - ⭐ 390 / 对开源AI转发套壳应用生态进行研究，收集开源AI转发套壳应用，并进行对比。 ChatGPT,OPENAI.AZURE,BAIDU,XUNFEI
+ * 🔴 [awesome-ai](https://github.com/520hacker/awesome-ai) - ⭐ 392 / 对开源AI转发套壳应用生态进行研究，收集开源AI转发套壳应用，并进行对比。 ChatGPT,OPENAI.AZURE,BAIDU,XUNFEI
  * 🟡 [Awesome-ChatGPT-AI-ZH](https://github.com/changeyu0229/awesome-chatgpt-ai-zh) - ⭐ repo not found / 全网曝光超1000万的「AI 知识库」正式移步Github开源，永久免费更新，提供ChatGPT，Midjourney等使用教程
- * 🟢 [Awesome-LLM-Eval](https://github.com/onejune2018/awesome-llm-eval) - ⭐ 582 / Awesome-LLM-Eval: a curated list of tools, demos, papers, docs for Evaluation on Large Language Models like ChatGPT, LLaMA, GLM
- * 🟢 [awesome-chatgpt-dataset](https://github.com/voidful/awesome-chatgpt-dataset) - ⭐ 749 / Unlock the Power of LLM: Explore These Datasets to Train Your Own ChatGPT!
+ * 🟢 [Awesome-LLM-Eval](https://github.com/onejune2018/awesome-llm-eval) - ⭐ 589 / Awesome-LLM-Eval: a curated list of tools, demos, papers, docs for Evaluation on Large Language Models like ChatGPT, LLaMA, GLM
+ * 🟢 [awesome-chatgpt-dataset](https://github.com/voidful/awesome-chatgpt-dataset) - ⭐ 752 / Unlock the Power of LLM: Explore These Datasets to Train Your Own ChatGPT!
  * 🔴 [awesome-gpt](https://github.com/formulahendry/awesome-gpt) - ⭐ 1k / A curated list of awesome projects and resources related to GPT, ChatGPT, OpenAI, LLM, and more.
  * 🔴 [awesome-instruction-dataset](https://github.com/yaodongc/awesome-instruction-dataset) - ⭐ 1.1k / A collection of open-source dataset to train instruction-following LLMs (ChatGPT,LLaMA,Alpaca)
- * 🟢 [awesome-chatgpt](https://github.com/uhub/awesome-chatgpt) - ⭐ 706 / A curated list of awesome ChatGPT related projects.
- * 🟢 [Awesome-Prompt-Engineering](https://github.com/promptslab/awesome-prompt-engineering) - ⭐ 5.1k / This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc
+ * 🟢 [awesome-chatgpt](https://github.com/uhub/awesome-chatgpt) - ⭐ 715 / A curated list of awesome ChatGPT related projects.
+ * 🟢 [Awesome-Prompt-Engineering](https://github.com/promptslab/awesome-prompt-engineering) - ⭐ 5.2k / This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc
  * 🟡 [awesome-open-gpt](https://github.com/ewingyangs/awesome-open-gpt) - ⭐ 6k / Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥
- * 🟢 [Awesome-AITools](https://github.com/ikaijua/awesome-aitools) - ⭐ 5.4k / Collection of AI-related utilities. Welcome to submit issues and pull requests /收藏AI相关的实用工具，欢迎提交issues 或者pull requests
+ * 🟢 [Awesome-AITools](https://github.com/ikaijua/awesome-aitools) - ⭐ 5.5k / Collection of AI-related utilities. Welcome to submit issues and pull requests /收藏AI相关的实用工具，欢迎提交issues 或者pull requests
  * 🔴 [Awesome-GPTs](https://github.com/ai-boost/awesome-gpts) - ⭐ 3.3k / Curated list of awesome GPTs 👍.
  * 🟡 [awesome-segment-anything](https://github.com/hedlen/awesome-segment-anything) - ⭐ 1.7k / Tracking and collecting papers/projects/others related to Segment Anything.
  * 🔴 [Awesome-AIGC-Tutorials](https://github.com/luban-agi/awesome-aigc-tutorials) - ⭐ 4.4k / Curated tutorials and resources for Large Language Models, AI Painting, and more.
  * 🔴 [awesome-gpts](https://github.com/taranjeet/awesome-gpts) - ⭐ 1.3k / Collection of all the GPTs created by the community
  * 🔴 [Awesome-GPT-Store](https://github.com/anil-matcha/awesome-gpt-store) - ⭐ 1.5k / Custom GPT Store - A collection of major GPTS available in public
  * 🟢 [awesome-chatgpt](https://github.com/awesome-chatgpt/awesome-chatgpt) - ⭐ 1.1k / 🏆 An awesome list of best resources, tools, applications, usages of ChatGPT
- * 🔴 [BlackFriday-GPTs-Prompts](https://github.com/friuns2/blackfriday-gpts-prompts) - ⭐ 8.9k / List of free GPTs that doesn't require plus subscription
+ * 🔴 [BlackFriday-GPTs-Prompts](https://github.com/friuns2/blackfriday-gpts-prompts) - ⭐ 9k / List of free GPTs that doesn't require plus subscription
  * 🟢 [best-of-ml-python](https://github.com/ml-tooling/best-of-ml-python) - ⭐ 23k / 🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.
  * 🔴 [awesome-openai-vision-api-experiments](https://github.com/roboflow/awesome-openai-vision-api-experiments) - ⭐ 1.7k / Must-have resource for anyone who wants to experiment with and build on the OpenAI vision API 🔥
  * 🟡 [Awesome-LLM-KG](https://github.com/rmanluo/awesome-llm-kg) - ⭐ 2.5k / Awesome papers about unifying LLMs and KGs
  * 🔴 [Awesome-GPT-Agents](https://github.com/fr0gger/awesome-gpt-agents) - ⭐ 6.4k / A curated list of GPT agents for cybersecurity
- * 🟡 [Awesome-One-Click-Deployment](https://github.com/connectai-e/awesome-one-click-deployment) - ⭐ 1.2k / 🪄 One-click deployment of many github open source projects to facilitate fast experience 一键部署各种Github开源AI项目
+ * 🔴 [Awesome-One-Click-Deployment](https://github.com/connectai-e/awesome-one-click-deployment) - ⭐ 1.2k / 🪄 One-click deployment of many github open source projects to facilitate fast experience 一键部署各种Github开源AI项目
  * 🟡 [LLM-Reasoning-Papers](https://github.com/atfortes/llm-reasoning-papers) - ⭐ 3.5k / Collection of papers and resources on Reasoning in Large Language Models (LLMs), including Chain-of-Thought (CoT), Instruction-Tuning, and others.
  * 🔴 [awesome-chatgpt-store](https://github.com/devisasari/awesome-chatgpt-store) - ⭐ 2.1k / A curated list of awesome custom GPTs
  * 🔴 [Leaked-GPTs](https://github.com/friuns2/leaked-gpts) - ⭐ 2.4k / Leaked GPTs Prompts Bypass the 25 message limit or to try out GPTs without a Plus subscription.
- * 🟢 [awesome-chatgpt-project](https://github.com/xianyu110/awesome-chatgpt-project) - ⭐ 686 / 1.chatGPT注册  2.chatGPT成品项目整理  3.高效使用chatGPT的小技巧  4.调教指南 ↓演示网站
+ * 🟢 [awesome-chatgpt-project](https://github.com/xianyu110/awesome-chatgpt-project) - ⭐ 687 / 1.chatGPT注册  2.chatGPT成品项目整理  3.高效使用chatGPT的小技巧  4.调教指南 ↓演示网站
  * 🟡 [awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) - ⭐ 2.2k / ...
  * 🔴 [awesome-gpt-store](https://github.com/devisasari/awesome-gpt-store) - ⭐ 2.1k / A curated list of awesome GPTs in the GPT Store
- * 🟢 [AiTreasureBox](https://github.com/superiorlu/aitreasurebox) - ⭐ 704 / 🤖 Collect practical AI repos, tools, websites, papers and tutorials on AI. 实用的AI百宝箱 💎
+ * 🟢 [AiTreasureBox](https://github.com/superiorlu/aitreasurebox) - ⭐ 715 / 🤖 Collect practical AI repos, tools, websites, papers and tutorials on AI. 实用的AI百宝箱 💎
  * 🟡 [Awesome-LLM-Reasoning](https://github.com/atfortes/awesome-llm-reasoning) - ⭐ 3.5k / Collection of papers and resources on Reasoning in Language Models (LLMs), including Chain-of-Thought (CoT), Instruction-Tuning, and Multimodality.
- * 🟡 [awesome-llm-and-aigc](https://github.com/codingonion/awesome-llm-and-aigc) - ⭐ 785 / 🚀🚀🚀A collection of some awesome public projects about Large Language Model, Vision Foundation Model and AI Generated Content.
- * 🟡 [awesome-gpts-prompts](https://github.com/ai-boost/awesome-gpts-prompts) - ⭐ 7k / Curated list of chatgpt prompts from the top-rated GPTs in the GPTs Store.
- * 🟡 [Awesome-LLM-Uncertainty-Reliability-Robustness](https://github.com/jxzhangjhu/awesome-llm-uncertainty-reliability-robustness) - ⭐ 793 / Awesome-LLM-Robustness: a curated list of Uncertainty, Reliability and Robustness in Large Language Models
- * 🟡 [awesome-prompts](https://github.com/ai-boost/awesome-prompts) - ⭐ 7k / Curated list of chatgpt prompts from the top-rated GPTs in the GPTs Store. Prompt Engineering, prompt attack & prompt protect. Advanced Prompt Engineering papers.
+ * 🟡 [awesome-llm-and-aigc](https://github.com/codingonion/awesome-llm-and-aigc) - ⭐ 788 / 🚀🚀🚀A collection of some awesome public projects about Large Language Model, Vision Foundation Model and AI Generated Content.
+ * 🟡 [awesome-gpts-prompts](https://github.com/ai-boost/awesome-gpts-prompts) - ⭐ 7.1k / Curated list of chatgpt prompts from the top-rated GPTs in the GPTs Store.
+ * 🟡 [Awesome-LLM-Uncertainty-Reliability-Robustness](https://github.com/jxzhangjhu/awesome-llm-uncertainty-reliability-robustness) - ⭐ 800 / Awesome-LLM-Robustness: a curated list of Uncertainty, Reliability and Robustness in Large Language Models
+ * 🟡 [awesome-prompts](https://github.com/ai-boost/awesome-prompts) - ⭐ 7.1k / Curated list of chatgpt prompts from the top-rated GPTs in the GPTs Store. Prompt Engineering, prompt attack & prompt protect. Advanced Prompt Engineering papers.
  * 🟡 [awesome-decentralized-llm](https://github.com/imaurer/awesome-decentralized-llm) - ⭐ 2.2k / Collection of LLM resources that can be used to build products you can "own" or to perform reproducible research.
  * 🔴 [awesome-transformer-nlp](https://github.com/cedrickchee/awesome-transformer-nlp) - ⭐ 1.1k / A curated list of NLP resources focused on Transformer networks, attention mechanism, GPT, BERT, ChatGPT, LLMs, and transfer learning.
  * 🟡 [awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts) - ⭐ 4k / This repo includes Claude prompt curation to use Claude better.
  * 🟡 [awesome-claude-prompts](https://github.com/yzfly/awesome-claude-prompts) - ⭐ 4k / Gitalk Comments
- * 🔴 [chatgpt-corpus](https://github.com/plexpt/chatgpt-corpus) - ⭐ 931 / ChatGPT 中文语料库 对话语料 小说语料 客服语料 用于训练大模型
+ * 🔴 [chatgpt-corpus](https://github.com/plexpt/chatgpt-corpus) - ⭐ 935 / ChatGPT 中文语料库 对话语料 小说语料 客服语料 用于训练大模型
  * 🟢 [awesome-gpt](https://github.com/awesome-gptx/awesome-gpt) - ⭐ 1.1k / 🏆 An awe-inspiring collection of resources, encompassing a wide range of tools, documents, resources, applications, and use cases related to ChatGPT.
- * 🟡 [lobe-chat-agents](https://github.com/lobehub/lobe-chat-agents) - ⭐ 915 / 🏪 Agent Index - This is the agent index for LobeChat. It accesses index.json from this repository to display a list of available agents for LobeChat to the agent market.
- * 🟢 [awesome-python](https://github.com/dylanhogg/awesome-python) - ⭐ 420 / 🐍 Hand-picked awesome Python libraries and frameworks, organised by category
- * 🟢 [awesome-llm-role-playing-with-persona](https://github.com/neph0s/awesome-llm-role-playing-with-persona) - ⭐ 948 / Awesome-llm-role-playing-with-persona: a curated list of resources for large language models for role-playing with assigned personas
+ * 🟡 [lobe-chat-agents](https://github.com/lobehub/lobe-chat-agents) - ⭐ 927 / 🏪 Agent Index - This is the agent index for LobeChat. It accesses index.json from this repository to display a list of available agents for LobeChat to the agent market.
+ * 🟢 [awesome-python](https://github.com/dylanhogg/awesome-python) - ⭐ 421 / 🐍 Hand-picked awesome Python libraries and frameworks, organised by category
+ * 🟢 [awesome-llm-role-playing-with-persona](https://github.com/neph0s/awesome-llm-role-playing-with-persona) - ⭐ 957 / Awesome-llm-role-playing-with-persona: a curated list of resources for large language models for role-playing with assigned personas
  * 🔴 [awesome-chatgpt-zh](https://github.com/embraceagi/awesome-chatgpt-zh) - ⭐ 11k / ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀
- * 🟡 [Awesome-Machine-Generated-Text](https://github.com/ictmcg/awesome-machine-generated-text) - ⭐ 228 / Continuously updated list of related resources for generative LLMs like GPT and their analysis and detection.
- * 🟢 [Awesome_GPT_Super_Prompting](https://github.com/cyberalbsecop/awesome_gpt_super_prompting) - ⭐ 3.4k / ChatGPT Jailbreaks, GPT Assistants Prompt Leaks, GPTs Prompt Injection, LLM Prompt Security, Super Prompts, Prompt Hack, Prompt Security, Ai Prompt Engineering, Adversarial Machine Learning.
- * 🟢 [lobe-chat-plugins](https://github.com/lobehub/lobe-chat-plugins) - ⭐ 268 / 🏪  Plugin Index - This is the plugin index for LobeChat. It accesses index.json from this repository to display a list of available plugins for LobeChat to the user.
+ * 🟡 [Awesome-Machine-Generated-Text](https://github.com/ictmcg/awesome-machine-generated-text) - ⭐ 229 / Continuously updated list of related resources for generative LLMs like GPT and their analysis and detection.
+ * 🟢 [Awesome_GPT_Super_Prompting](https://github.com/cyberalbsecop/awesome_gpt_super_prompting) - ⭐ 3.5k / ChatGPT Jailbreaks, GPT Assistants Prompt Leaks, GPTs Prompt Injection, LLM Prompt Security, Super Prompts, Prompt Hack, Prompt Security, Ai Prompt Engineering, Adversarial Machine Learning.
+ * 🟢 [lobe-chat-plugins](https://github.com/lobehub/lobe-chat-plugins) - ⭐ 269 / 🏪  Plugin Index - This is the plugin index for LobeChat. It accesses index.json from this repository to display a list of available plugins for LobeChat to the user.
  * 🟢 [Awesome-LLM-Strawberry](https://github.com/hijkzzz/awesome-llm-strawberry) - ⭐ 6.9k / A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 and reasoning techniques.
- * 🟢 [awesome-LLM-resourses](https://github.com/wangrongsheng/awesome-llm-resourses) - ⭐ 6.9k / 🧑‍🚀 全世界最好的LLM资料总结 | Summary of the world's best LLM resources.
+ * 🟢 [awesome-LLM-resourses](https://github.com/wangrongsheng/awesome-llm-resourses) - ⭐ 7k / 🧑‍🚀 全世界最好的LLM资料总结 | Summary of the world's best LLM resources.
  * 🟡 [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) - ⭐ 25k / A list of AI autonomous agents
- * 🟡 [Awesome-One-Click-Deployment](https://github.com/elricliu/awesome-one-click-deployment) - ⭐ 1.2k / 🪄 One-click deployment of many github open source projects to facilitate fast experience 一键部署各种Github开源AI项目
- * 🟡 [awesome-llm-and-aigc](https://github.com/coderonion/awesome-llm-and-aigc) - ⭐ 785 / 🚀🚀🚀A collection of some wesome public projects about Large Language Model(LLM), Vision Language Model(VLM), Vision Language Action(VLA), AI Generated Content(AIGC), the related Datasets and Applications.
+ * 🔴 [Awesome-One-Click-Deployment](https://github.com/elricliu/awesome-one-click-deployment) - ⭐ 1.2k / 🪄 One-click deployment of many github open source projects to facilitate fast experience 一键部署各种Github开源AI项目
+ * 🟡 [awesome-llm-and-aigc](https://github.com/coderonion/awesome-llm-and-aigc) - ⭐ 788 / 🚀🚀🚀A collection of some wesome public projects about Large Language Model(LLM), Vision Language Model(VLM), Vision Language Action(VLA), AI Generated Content(AIGC), the related Datasets and Applications.
  * Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI.
- * 🟢 [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) - ⭐ 1.9k / 🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system developed by OpenAI
- * 🟢 [awesome-LLM-resources](https://github.com/wangrongsheng/awesome-llm-resources) - ⭐ 6.9k / 🧑‍🚀 全世界最好的LLM资料总结（Agent框架、辅助编程、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.
+ * 🟢 [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) - ⭐ 2k / 🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system developed by OpenAI
+ * 🟢 [awesome-LLM-resources](https://github.com/wangrongsheng/awesome-llm-resources) - ⭐ 7k / 🧑‍🚀 全世界最好的LLM资料总结（Agent框架、辅助编程、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.
  * 🟢 [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) - ⭐ 2.9k / 📖  A curated list of Awesome Userscripts.
- * 🟢 [awesome-azure-openai-llm](https://github.com/kimtth/awesome-azure-openai-llm) - ⭐ 386 / A curated list of 🌌 Azure OpenAI, 🦙 Large Language Models (incl. RAG, Agent), and references with memos.
+ * 🟢 [awesome-azure-openai-llm](https://github.com/kimtth/awesome-azure-openai-llm) - ⭐ 389 / A curated list of 🌌 Azure OpenAI, 🦙 Large Language Models (incl. RAG, Agent), and references with memos.
  * 🟢 [best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) - ⭐ 23k / 🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.
- * 🟢 [simple-openai](https://github.com/sashirestela/simple-openai) - ⭐ 359 / A Java library to use the OpenAI Api in the simplest possible way.
- * [Memori](https://github.com/memorilabs/memori) - Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
- * [awesome-chatgpt](https://github.com/korchasa/awesome-chatgpt) - A curated list of awesome ChatGPT software.
+ * 🟡 [simple-openai](https://github.com/sashirestela/simple-openai) - ⭐ 367 / A Java library to use the OpenAI Api in the simplest possible way.
+ * 🟢 [Memori](https://github.com/memorilabs/memori) - ⭐ 11k / Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
+ * 🟢 [awesome-chatgpt](https://github.com/korchasa/awesome-chatgpt) - ⭐ 310 / A curated list of awesome ChatGPT software.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
@@ -136,37 +133,37 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [blender_jarvis](https://github.com/dene33/blender_jarvis) - ⭐ 65 / Control Blender through text prompts with help of ChatGPT
  * 🟡 [Promptify](https://github.com/promptslab/promptify) - ⭐ 4.5k / Prompt Engineering | Use GPT or other prompt based models to get structured output. Join our discord for Prompt-Engineering, LLMs and other latest research
  * 🔴 [CaFo](https://github.com/zrrskywalker/cafo) - ⭐ 43 / [CVPR 2023] Prompt, Generate, then Cache: Cascade of Foundation Models makes Strong Few-shot Learners
- * 🔴 [ama_prompting](https://github.com/hazyresearch/ama_prompting) - ⭐ 546 / Ask Me Anything language model prompting
+ * 🔴 [ama_prompting](https://github.com/hazyresearch/ama_prompting) - ⭐ 547 / Ask Me Anything language model prompting
  * 🟢 [LMOps](https://github.com/microsoft/lmops) - ⭐ 4.2k / General technology for enabling AI capabilities w/ LLMs and MLLMs
  * 🔴 [bark](https://github.com/suno-ai/bark) - ⭐ 39k / 🔊 Text-Prompted Generative Audio Model
  * 🟢 [Prompt-Engineering-Guide](https://github.com/dair-ai/prompt-engineering-guide) - ⭐ 68k / 🐙 Guides, papers, lecture, notebooks and resources for prompt engineering
  * 🔴 [langchain-and-elevenlabs-with-pdf-analysis](https://github.com/unicornlaunching/langchain-and-elevenlabs-with-pdf-analysis) - ⭐ 38 / How might we mix OpenAI and Langchain and ElevenLabs to speak out responses to prompts using a body of knowledge encapsulated in PDFs?
- * 🟡 [promptr](https://github.com/ferrislucas/promptr) - ⭐ 942 / Promptr is a CLI tool for operating on your codebase using GPT. Promptr dynamically includes one or more files into your GPT prompts, and it can optionally parse and apply the changes that GPT suggests to your codebase. Several prompt templates are included for various purposes, and users can create their own templates.
- * 🟢 [chatgpt-clone](https://github.com/danny-avila/chatgpt-clone) - ⭐ 32k / Clone of ChatGPT, uses official model & Bing, reverse-engineered UI, with AI model switching, message search, and prompt templates (WIP)
+ * 🔴 [promptr](https://github.com/ferrislucas/promptr) - ⭐ 942 / Promptr is a CLI tool for operating on your codebase using GPT. Promptr dynamically includes one or more files into your GPT prompts, and it can optionally parse and apply the changes that GPT suggests to your codebase. Several prompt templates are included for various purposes, and users can create their own templates.
+ * 🟢 [chatgpt-clone](https://github.com/danny-avila/chatgpt-clone) - ⭐ 33k / Clone of ChatGPT, uses official model & Bing, reverse-engineered UI, with AI model switching, message search, and prompt templates (WIP)
  * 🟢 [ChatGPT-Prompt-Genius](https://github.com/benf2004/chatgpt-prompt-genius) - ⭐ 1.2k / get your creative juices flowing not only with the prompts but feel free to contribute to this open source project too #chatgpt #gpt4 #chatgptprompts
  * 🔴 [ChatGPT-Adventure](https://github.com/capnmidnight/chatgpt-adventure) - ⭐ 45 / A starting prompt for ChatGPT to create a text-adventure game
- * 🔴 [chatgpt-text-to-midjourney-image](https://github.com/barretlee/chatgpt-text-to-midjourney-image) - ⭐ 149 / Optimize the prompt using ChatGPT, then send it to Replicate to create an image.
+ * 🔴 [chatgpt-text-to-midjourney-image](https://github.com/barretlee/chatgpt-text-to-midjourney-image) - ⭐ 150 / Optimize the prompt using ChatGPT, then send it to Replicate to create an image.
  * 🔴 [Prompt-hunter](https://github.com/op7418/prompt-hunter) - ⭐ 428 / Save the Prompt and images from the Midjourney details page to your Notion page
  * 🟢 [chatbox](https://github.com/bin-huang/chatbox) - ⭐ 38k / A desktop app for ChatGPT API (OpenAI API) that supports Windows, Mac & Linux. 开源的ChatGPT桌面应用，prompt 开发神器，全平台支持，下载安装包就能用
- * 🟢 [ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut) - ⭐ 6.5k / Maximize your efficiency and productivity. 让生产力加倍的 ChatGPT 快捷指令，按照领域和功能分区，可对提示词进行标签筛选、关键词搜索和一键复制。
+ * 🟢 [ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut) - ⭐ 6.6k / Maximize your efficiency and productivity. 让生产力加倍的 ChatGPT 快捷指令，按照领域和功能分区，可对提示词进行标签筛选、关键词搜索和一键复制。
  * 🔴 [promptable](https://github.com/cfortuner/promptable) - ⭐ 1.8k / Build LLM apps in Typescript/Javascript. 🧑‍💻 🧑‍💻 🧑‍💻 🚀 🚀 🚀
  * 🟡 [ChatGPT3-Free-Prompt-List](https://github.com/mattnigh/chatgpt3-free-prompt-list) - ⭐ 2.3k / A free guide for learning to create ChatGPT3 Prompts
  * 🔴 [prompt-engine](https://github.com/microsoft/prompt-engine) - ⭐ 2.7k / Create apps with Figma
  * 🔴 [ChatGPT-Siri](https://github.com/yue-yang/chatgpt-siri) - ⭐ 3.7k / Shortcuts for Siri using ChatGPT API gpt-3.5-turbo & gpt-4 model, supports continuous conversations, configure the API key & save chat records. 由 ChatGPT API gpt-3.5-turbo & gpt-4 模型驱动的智能 Siri，支持连续对话，配置API key，配置系统prompt，保存聊天记录。
  * 🔴 [The-HustleGPT-Challenge](https://github.com/jtmuller5/the-hustlegpt-challenge) - ⭐ 2.1k / Building Startups with an AI Co-Founder
- * 🟢 [docsgpt](https://github.com/arc53/docsgpt) - ⭐ 17k / creating small models with fine tuning:- :- :-  engineering:-   chain of hindsight promptint-
+ * 🟢 [docsgpt](https://github.com/arc53/docsgpt) - ⭐ 18k / creating small models with fine tuning:- :- :-  engineering:-   chain of hindsight promptint-
  * 🔴 [chatgpt-prompts](https://github.com/carterleffen/chatgpt-prompts) - ⭐ 261 / Here are the prompts I’ve created and want to share.
  * 🔴 [ChatGPT-Data-Science-Prompts](https://github.com/travistangvh/chatgpt-data-science-prompts) - ⭐ 1.6k / A repository of 60 useful data science prompts for ChatGPT
  * 🟡 [CWK-ChatGPT-MidJourney-Prompt-Template](https://github.com/neobundy/cwk-chatgpt-midjourney-prompt-template) - ⭐ repo not found / cwk-chatgpt-midjourney-prompt-template v1.2probably the last version: 23 prompt types supported.i will switch to an object oriented approach: a complete rewrite. it will work better with chatgpt.there's a 1.2 light branch in the repo dropping a few …
- * 🔴 [chatgpt-prompts-bug-bounty](https://github.com/taksec/chatgpt-prompts-bug-bounty) - ⭐ 676 / ChatGPT Prompts for Bug Bounty & Pentesting
- * 🔴 [Share-to-ChatGPT-Shortcut](https://github.com/reorx/share-to-chatgpt-shortcut) - ⭐ 333 / An Apple Shortcut for sharing text to ChatGPT using personalized prompts
+ * 🔴 [chatgpt-prompts-bug-bounty](https://github.com/taksec/chatgpt-prompts-bug-bounty) - ⭐ 678 / ChatGPT Prompts for Bug Bounty & Pentesting
+ * 🔴 [Share-to-ChatGPT-Shortcut](https://github.com/reorx/share-to-chatgpt-shortcut) - ⭐ 334 / An Apple Shortcut for sharing text to ChatGPT using personalized prompts
  * 🔴 [ChatGPT-Prompts](https://github.com/prathamkumar14/chatgpt-prompts) - ⭐ 386 / AI is taking over slowly. Here are some use ChatGPT/API prompts that help you unlock 100% of your productivity.
  * 🔴 [soren](https://github.com/jacksonmills/soren) - ⭐ 11 / SorenCAI is an AI software engineer assistant prompt
- * 🔴 [chatbot-injections-exploits](https://github.com/cranot/chatbot-injections-exploits) - ⭐ 381 / ChatBot Injection and Exploit Examples: A Curated List of Prompt Engineer Commands - ChatGPT
- * 🟢 [ai-notes](https://github.com/sw-yx/ai-notes) - ⭐ 6.1k / notes for software engineers getting up to speed on new AI developments. Serves as datastore for lspace.swyx.io writing, and product brainstorming, but has cleaned up canonical references under the /Resources folder.
+ * 🔴 [chatbot-injections-exploits](https://github.com/cranot/chatbot-injections-exploits) - ⭐ 384 / ChatBot Injection and Exploit Examples: A Curated List of Prompt Engineer Commands - ChatGPT
+ * 🟡 [ai-notes](https://github.com/sw-yx/ai-notes) - ⭐ 6.1k / notes for software engineers getting up to speed on new AI developments. Serves as datastore for lspace.swyx.io writing, and product brainstorming, but has cleaned up canonical references under the /Resources folder.
  * 🔴 [squidgy-prompts](https://github.com/squidgyai/squidgy-prompts) - ⭐ 27 / #chatgpt and language learning?we’ve just released an open source set of prompts to help learners build decks, sentence mine, correct grammar, play word games and more. can be used on their own or in @squidgiesapp.
- * 🔴 [ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan) - ⭐ 10k / ChatGPT DAN, Jailbreaks prompt
- * 🔴 [ResearchChatGPT](https://github.com/hollobit/researchchatgpt) - ⭐ 248 / 50 use cases of ChatGPT for research work
+ * 🔴 [ChatGPT_DAN](https://github.com/0xk1h0/chatgpt_dan) - ⭐ 11k / ChatGPT DAN, Jailbreaks prompt
+ * 🔴 [ResearchChatGPT](https://github.com/hollobit/researchchatgpt) - ⭐ 247 / 50 use cases of ChatGPT for research work
  * 🟢 [FinGPT](https://github.com/ai4finance-foundation/fingpt) - ⭐ 18k / Open-source for open finance! Revolutionize 🔥
  * 🔴 [aish](https://github.com/aishell-io/aish) - ⭐ 123 / A ChatGPT CLI with local storage for prompts and messages.
  * 🔴 [ChatGPT-Prompt-Engineering-for-Developers-in-Chinese](https://github.com/githubdaily/chatgpt-prompt-engineering-for-developers-in-chinese) - ⭐ 2k / 《面向开发者的 ChatGPT 提示词工程》非官方版中英双语字幕 Unofficial subtitles of "ChatGPT Prompt Engineering for Developers"
@@ -175,11 +172,11 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [GPT-Prompts](https://github.com/jesselau76/gpt-prompts) - ⭐ 824 / Useful GPT Prompts
  * 🟢 [wonderful-prompts](https://github.com/yzfly/wonderful-prompts) - ⭐ 5.3k / 🔥中文 prompt 精选🔥，ChatGPT 使用指南，提升 ChatGPT 可玩性和可用性！🚀
  * 🔴 [RecurrentGPT](https://github.com/aiwaves-cn/recurrentgpt) - ⭐ 1k / RecurrentGPT: Interactive Generation of (Arbitrarily) Long TextGenerates a paragraph at each timestep and updates its language-based long-short term memory stored on the hard drive and the prompt, respectively. repo:  abs:
- * 🔴 [jopilot-4-job-seekers](https://github.com/jopilot-net/jopilot-4-job-seekers) - ⭐ 216 / The prompts supported by JoPilot
+ * 🔴 [jopilot-4-job-seekers](https://github.com/jopilot-net/jopilot-4-job-seekers) - ⭐ 215 / The prompts supported by JoPilot
  * 🔴 [chain-of-thought-hub](https://github.com/franxyao/chain-of-thought-hub) - ⭐ 2.8k / Benchmarking large language models' complex reasoning ability with chain-of-thought prompting
  * 🔴 [ChatGPT-Admin-Web](https://github.com/aprilnea/chatgpt-admin-web) - ⭐ 3.3k / 带有用户管理和后台管理系统的 ChatGPT WebUI
- * 🟡 [powerplatform-prompts](https://github.com/pnp/powerplatform-prompts) - ⭐ 276 / This repository contains a collection of prompt examples to be used with GPT models in the Power Platform.
- * 🟢 [tutor-gpt](https://github.com/plastic-labs/tutor-gpt) - ⭐ 867 / LangChain LLM application. Dynamic few-shot metaprompting for the task of tutoring.
+ * 🟡 [powerplatform-prompts](https://github.com/pnp/powerplatform-prompts) - ⭐ 278 / This repository contains a collection of prompt examples to be used with GPT models in the Power Platform.
+ * 🟢 [tutor-gpt](https://github.com/plastic-labs/tutor-gpt) - ⭐ 869 / LangChain LLM application. Dynamic few-shot metaprompting for the task of tutoring.
  * 🔴 [chat-gpt-games](https://github.com/admtal/chat-gpt-games) - ⭐ 311 / Prompts for playable games in ChatGPT
  * 🔴 [TaskMatrix](https://github.com/microsoft/taskmatrix) - ⭐ 34k / @jksyaw @LangChainAI @FlowiseAI @bubble If the prompts are descriptive and distinguishable from each other, my understanding is the agent can still work fine for a large number of tools. For a sample use of a list of tools check out Microsoft's visualChatGPT repo  not sure with 1 million…
  * 🔴 [GPTWorld](https://github.com/srush/gptworld) - ⭐ 135 / A puzzle to learn about prompting
@@ -194,119 +191,119 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [chatGPT-prompt-scripts](https://github.com/wincheshe/chatgpt-prompt-scripts) - ⭐ 31 / 油猴 chatgpt Prompt 脚本插件，在chatgpt聊天框导入Prompt 对话框
  * 🔴 [llm.report](https://github.com/dillionverma/llm.report) - ⭐ 1k / 📊 llm.report is an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.
  * 🔴 [InstructZero](https://github.com/lichang-chen/instructzero) - ⭐ 197 / Official Implementation of InstructZero; the first framework to optimize bad prompts of ChatGPT(API LLMs) and finally obtain good prompts!
- * 🔴 [chatgpt-prompt-engineering-for-developers](https://github.com/kevin-free/chatgpt-prompt-engineering-for-developers) - ⭐ 288 / 吴恩达《ChatGPT Prompt Engineering for Developers》课程中英版
- * 🔴 [chat-key](https://github.com/overflowy/chat-key) - ⭐ 106 / Supercharge your productivity with ChatGPT and AutoHotkey 🚀
+ * 🔴 [chatgpt-prompt-engineering-for-developers](https://github.com/kevin-free/chatgpt-prompt-engineering-for-developers) - ⭐ 291 / 吴恩达《ChatGPT Prompt Engineering for Developers》课程中英版
+ * 🔴 [chat-key](https://github.com/overflowy/chat-key) - ⭐ 107 / Supercharge your productivity with ChatGPT and AutoHotkey 🚀
  * 🟢 [openprompt.co](https://github.com/timqian/openprompt.co) - ⭐ 1.2k / Create. Use. Share. ChatGPT prompts
  * 🔴 [Get-Things-Done-with-Prompt-Engineering-and-LangChain](https://github.com/curiousily/get-things-done-with-prompt-engineering-and-langchain) - ⭐ 1.2k / LangChain & Prompt Engineering tutorials on Large Language Models (LLMs) such as ChatGPT with custom data. Jupyter notebooks on loading and indexing data, creating prompt templates, CSV agents, and using retrieval QA chains to query the custom data. Projects for using a private LLM (Llama 2) for chat with PDF files, tweets sentiment analysis.
  * 🟡 [LearnPrompt](https://github.com/learnprompt/learnprompt) - ⭐ 2.3k / 永久免费开源的 AIGC 课程, 目前已支持 ChatGPT, Midjourney, Runway, Stable Diffusion, AI数字人，AI声音&音乐，大模型微调
  * 🟢 [IntelliNode](https://github.com/intelligentnode/intellinode) - ⭐ 271 / Access the latest AI models like ChatGPT, LLaMA, Diffusion, Hugging face, and beyond through a unified prompt layer and performance evaluation
- * 🟢 [azure-openai-llm-vector-langchain](https://github.com/kimtth/azure-openai-llm-vector-langchain) - ⭐ 386 / Azure OpenAI, OSS LLM 🌊1. Vector db and 🦙langchain 🔎2. RAG ChatGpt demo 3. Microsoft ♾️LLM 🌌 libraries, etc.
+ * 🟢 [azure-openai-llm-vector-langchain](https://github.com/kimtth/azure-openai-llm-vector-langchain) - ⭐ 389 / Azure OpenAI, OSS LLM 🌊1. Vector db and 🦙langchain 🔎2. RAG ChatGpt demo 3. Microsoft ♾️LLM 🌌 libraries, etc.
  * 🔴 [ChatGPT-Assistant](https://github.com/pierxuy/chatgpt-assistant) - ⭐ 248 / 基于Streamlit搭建的ChatGPT对话助手，无须科学上网即可使用，可免费云部署。支持多窗口、语音交流、对话留存、上下文预设以及参数调节等功能。
  * 🔴 [dev-chatgpt-prompts](https://github.com/pickleboxer/dev-chatgpt-prompts) - ⭐ 2.1k / 📚 Personal collection of ChatGPT prompts for developers!
  * 🟡 [prompta](https://github.com/iansinnott/prompta) - ⭐ 194 / ChatGPT UI that is keyboard-centric, mobile friendly, can syncs chat history across devices and search past conversations.
- * 🟢 [ChatGPT-Prompt-Sample-Japanese](https://github.com/dahatake/chatgpt-prompt-sample-japanese) - ⭐ 395 / ChatGPT の Prompt のサンプルです。
+ * 🟢 [ChatGPT-Prompt-Sample-Japanese](https://github.com/dahatake/chatgpt-prompt-sample-japanese) - ⭐ 397 / ChatGPT の Prompt のサンプルです。
  * 🟢 [chatgpt-prompts](https://github.com/jevantang/chatgpt-prompts) - ⭐ 335 / 分门别类的 ChatGPT 中文引导语大全。
  * 🔴 [chat-gpt-prompts-from-aiprm-zh](https://github.com/adambear/chat-gpt-prompts-from-aiprm-zh) - ⭐ 96 / 来自aiprm社区的两千多个ChatGPT提示，使用GPT3.5的API完成的中文翻译
  * 🟢 [botpress](https://github.com/botpress/botpress) - ⭐ 14k / The open-source hub to build & deploy GPT/LLM Agents ⚡️
  * 🟢 [promptflow](https://github.com/microsoft/promptflow) - ⭐ 11k / Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.
- * 🟢 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) - ⭐ 103k / 12 Lessons, Get Started Building with Generative AI  🔗 https://microsoft.github.io/generative-ai-for-beginners/
+ * 🟢 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) - ⭐ 104k / 12 Lessons, Get Started Building with Generative AI  🔗 https://microsoft.github.io/generative-ai-for-beginners/
  * 🟡 [tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts) - ⭐ 4.6k / Plug in and Play Implementation of Tree of Thoughts: Deliberate Problem Solving with Large Language Models that Elevates Model Reasoning by atleast 70%
  * 🟡 [Learn_Prompting](https://github.com/trigaten/learn_prompting) - ⭐ 4.6k / Prompt Engineering, Generative AI, and LLM Guide by Learn Prompting | Join our discord for the largest Prompt Engineering learning community
  * 🟢 [DecryptPrompt](https://github.com/dsxiangli/decryptprompt) - ⭐ 3.3k / 总结Prompt&LLM论文，开源数据&模型，AIGC应用
  * 🟢 [magentic](https://github.com/jackmpcollins/magentic) - ⭐ 2.4k / Seamlessly integrate LLMs as Python functions
- * 🟢 [chatgpt_system_prompt](https://github.com/louisshark/chatgpt_system_prompt) - ⭐ 9.9k / store all agent's system prompt
+ * 🟢 [chatgpt_system_prompt](https://github.com/louisshark/chatgpt_system_prompt) - ⭐ 10k / store all agent's system prompt
  * 🟢 [LangGPT](https://github.com/embraceagi/langgpt) - ⭐ 11k / LangGPT: Empowering everyone to become a prompt expert!🚀  Structured Prompt，Language of GPT, 结构化提示词，结构化Prompt
  * 🔴 [chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) - ⭐ 4.1k / This list of writing prompts covers a range of topics and tasks, including brainstorming research ideas, improving language and style, conducting literature reviews, and developing research plans.
- * 🔴 [self-refine](https://github.com/madaan/self-refine) - ⭐ 760 / LLMs can generate feedback on their work, use it to improve the output, and repeat this process iteratively.
+ * 🔴 [self-refine](https://github.com/madaan/self-refine) - ⭐ 763 / LLMs can generate feedback on their work, use it to improve the output, and repeat this process iteratively.
  * 🔴 [GPTs](https://github.com/linexjlin/gpts) - ⭐ 32k / leaked prompts of GPTs
  * 🔴 [promptbench](https://github.com/microsoft/promptbench) - ⭐ 2.8k / A unified evaluation framework for large language models
  * Fine-tuning, training, and prompt engineering examples.
- * 🟢 [llm-guard](https://github.com/laiyer-ai/llm-guard) - ⭐ 2.3k / The Security Toolkit for LLM Interactions
- * 🟡 [Prompt4ReasoningPapers](https://github.com/zjunlp/prompt4reasoningpapers) - ⭐ 990 / Repository for the ACL2023 paper "Reasoning with Language Model Prompting: A Survey".
+ * 🟡 [llm-guard](https://github.com/laiyer-ai/llm-guard) - ⭐ 2.3k / The Security Toolkit for LLM Interactions
+ * 🟡 [Prompt4ReasoningPapers](https://github.com/zjunlp/prompt4reasoningpapers) - ⭐ 991 / Repository for the ACL2023 paper "Reasoning with Language Model Prompting: A Survey".
  * 🟢 [knowledge](https://github.com/knowledgecanvas/knowledge) - ⭐ 1.5k / Knowledge is a tool for saving, searching, accessing, exploring and chatting with all of your favorite websites, documents and files.
- * 🟢 [promptfoo](https://github.com/promptfoo/promptfoo) - ⭐ 9.4k / Test your prompts, models, RAGs. Evaluate and compare LLM outputs, catch regressions, and improve prompt quality.
+ * 🟢 [promptfoo](https://github.com/promptfoo/promptfoo) - ⭐ 9.6k / Test your prompts, models, RAGs. Evaluate and compare LLM outputs, catch regressions, and improve prompt quality.
  * 🟢 [swarms](https://github.com/kyegomez/swarms) - ⭐ 5.5k / Build, Deploy, and Scale Reliable Swarms of Autonomous Agents for Workflow Automation. Join our Community: https://discord.gg/DbjBMJTSWD
  * 🔴 [gptstore-prompts](https://github.com/1003715231/gptstore-prompts) - ⭐ 541 / Here are the Top 100 prompts on GPTStore, which we can use to learn and improve prompt engineering.
  * 🔴 [aigc](https://github.com/phodal/aigc) - ⭐ 1.6k / 《构筑大语言模型应用：应用开发与架构设计》一本关于 LLM 在真实世界应用的开源电子书，介绍了大语言模型的基础知识和应用，以及如何构建自己的模型。其中包括Prompt的编写、开发和管理，探索最好的大语言模型能带来什么，以及LLM应用开发的模式和架构设计。
- * 🟡 [lingoose](https://github.com/henomis/lingoose) - ⭐ 819 / 🪿 LinGoose it's a Go framework for developing LLMs-based application using pipelines
- * 🟢 [llm-guard](https://github.com/protectai/llm-guard) - ⭐ 2.3k / The Security Toolkit for LLM Interactions
+ * 🟡 [lingoose](https://github.com/henomis/lingoose) - ⭐ 823 / 🪿 LinGoose it's a Go framework for developing LLMs-based application using pipelines
+ * 🟡 [llm-guard](https://github.com/protectai/llm-guard) - ⭐ 2.3k / The Security Toolkit for LLM Interactions
  * 🟡 [ChatGPT-Prompts](https://github.com/yokoffing/chatgpt-prompts) - ⭐ 899 / ChatGPT and Bing AI prompt curation
  * 🔴 [Safety-Prompts](https://github.com/thu-coai/safety-prompts) - ⭐ 1.1k / Chinese safety prompts for evaluating and improving the safety of LLMs. 中文安全prompts，用于评估和提升大模型的安全性。
- * 🟢 [ChatGPT-Academic-Prompt](https://github.com/xuhangc/chatgpt-academic-prompt) - ⭐ 720 / Use ChatGPT for academic writing
- * 🟡 [EdgeChains](https://github.com/arakoodev/edgechains) - ⭐ 407 / EdgeChains.js Typescript/Javascript production-friendly Generative AI. Based on Jsonnet. Works anywhere that Webassembly does. Prompts live declaratively & "outside code in config". Kubernetes & edge friendly.
+ * 🟡 [ChatGPT-Academic-Prompt](https://github.com/xuhangc/chatgpt-academic-prompt) - ⭐ 728 / Use ChatGPT for academic writing
+ * 🟡 [EdgeChains](https://github.com/arakoodev/edgechains) - ⭐ 411 / EdgeChains.js Typescript/Javascript production-friendly Generative AI. Based on Jsonnet. Works anywhere that Webassembly does. Prompts live declaratively & "outside code in config". Kubernetes & edge friendly.
  * 🔴 [prompt-tutorial](https://github.com/pandabearlab/prompt-tutorial) - ⭐ 1.3k / chatGPT、prompt、LLM
  * 🔴 [chatdev](https://github.com/10cl/chatdev) - ⭐ 577 / ChatDev IDE is an tools for building your ai agent, Whether it's NPCs in games or powerful agent tools, you can design what you want for this platform.
- * 🟡 [contoso-chat](https://github.com/azure-samples/contoso-chat) - ⭐ 751 / This sample has the full End2End process of creating RAG application with Prompt Flow and AI Studio. It includes GPT 3.5 Turbo LLM application code, evaluations, deployment automation with AZD CLI, GitHub actions for evaluation and deployment and intent mapping for multiple LLM task mapping.
+ * 🟡 [contoso-chat](https://github.com/azure-samples/contoso-chat) - ⭐ 752 / This sample has the full End2End process of creating RAG application with Prompt Flow and AI Studio. It includes GPT 3.5 Turbo LLM application code, evaluations, deployment automation with AZD CLI, GitHub actions for evaluation and deployment and intent mapping for multiple LLM task mapping.
  * 🟢 [LangGPT](https://github.com/langgptai/langgpt) - ⭐ 11k / LangGPT: Empowering everyone to become a prompt expert!🚀  Structured Prompt，Language of GPT, 结构化提示词，结构化Prompt
  * 🟡 [AISuperDomain](https://github.com/win4r/aisuperdomain) - ⭐ 1.7k / Aila(AI超元域): The premier AI integration tool for Windows, macOS, and Android. Ask once, get answers from 10+ AIs like ChatGPT, Gemini, Claude3, Copilot, Poe, perplexity and more. Features customizable AI and prompts.
- * 🟢 [code2prompt](https://github.com/mufeedvh/code2prompt) - ⭐ 6.8k / A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.
+ * 🟢 [code2prompt](https://github.com/mufeedvh/code2prompt) - ⭐ 6.9k / A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.
  * 🟡 [LLM-Prompt-Library](https://github.com/abilzerian/llm-prompt-library) - ⭐ 1.5k / Advanced Code and Text Manipulation Prompts for Various LLMs.
- * 🟢 [zzz-api](https://github.com/xing61/zzz-api) - ⭐ 863 / 优质稳定的OpenAI的API接口-For企业和开发者。OpenAI的api proxy，支持ChatGPT的API调用，支持openai的API接口，支持：gpt-4，gpt-3.5。不需要openai Key, 不需要买openai的账号，不需要美元的银行卡，通通不用的，直接调用就行，稳定好用！！智增增
- * 🟡 [EasyInstruct](https://github.com/zjunlp/easyinstruct) - ⭐ 408 / [ACL 2024] An Easy-to-use Instruction Processing Framework for LLMs.
+ * 🟢 [zzz-api](https://github.com/xing61/zzz-api) - ⭐ 867 / 优质稳定的OpenAI的API接口-For企业和开发者。OpenAI的api proxy，支持ChatGPT的API调用，支持openai的API接口，支持：gpt-4，gpt-3.5。不需要openai Key, 不需要买openai的账号，不需要美元的银行卡，通通不用的，直接调用就行，稳定好用！！智增增
+ * 🔴 [EasyInstruct](https://github.com/zjunlp/easyinstruct) - ⭐ 409 / [ACL 2024] An Easy-to-use Instruction Processing Framework for LLMs.
  * 🟢 [FinRobot](https://github.com/ai4finance-foundation/finrobot) - ⭐ 4.8k / FinRobot: An Open-Source AI Agent Platform for Financial Applications using LLMs 🚀 🚀 🚀
  * 🟢 [wonderful-prompts](https://github.com/langgptai/wonderful-prompts) - ⭐ 5.3k / 🔥中文 prompt 精选🔥，ChatGPT 使用指南，提升 ChatGPT 可玩性和可用性！🚀
- * 🟡 [jailbreak_llms](https://github.com/verazuo/jailbreak_llms) - ⭐ 3.5k / [CCS'24] A dataset consists of 15,140 ChatGPT prompts from Reddit, Discord, websites, and open-source datasets (including 1,405 jailbreak prompts).
- * 🟡 [step_into_llm](https://github.com/mindspore-courses/step_into_llm) - ⭐ 481 / MindSpore online courses: Step into LLM
+ * 🔴 [jailbreak_llms](https://github.com/verazuo/jailbreak_llms) - ⭐ 3.5k / [CCS'24] A dataset consists of 15,140 ChatGPT prompts from Reddit, Discord, websites, and open-source datasets (including 1,405 jailbreak prompts).
+ * 🟡 [step_into_llm](https://github.com/mindspore-courses/step_into_llm) - ⭐ 482 / MindSpore online courses: Step into LLM
  * 🟡 [promptulate](https://github.com/undertone0809/promptulate) - ⭐ 588 / 🚀Large language model automation and Autonomous Language Agents development framework. Build your LLM Agent Application in a pythonic way!
  * Lean, restful, scalable, and cloud-native.
- * 🔴 [AIGC_Interview](https://github.com/embraceagi/aigc_interview) - ⭐ 758 / 📚 AIGC 求职面经、必备基础知识、提示词工程、ChatGPT、Stable Diffusion、Prompt、Embedding、Fintune 等 AIGC 求职你所需要知道的一切~
+ * 🔴 [AIGC_Interview](https://github.com/embraceagi/aigc_interview) - ⭐ 759 / 📚 AIGC 求职面经、必备基础知识、提示词工程、ChatGPT、Stable Diffusion、Prompt、Embedding、Fintune 等 AIGC 求职你所需要知道的一切~
  * 🟡 [npi](https://github.com/npi-ai/npi) - ⭐ 230 / Tool use APIs platform for AI Agent
- * 🟡 [keras-llm-robot](https://github.com/smalltong02/keras-llm-robot) - ⭐ 253 / A web UI Project In order to learn the large language model. This project includes features such as chat, quantization, fine-tuning, prompt engineering templates, and multimodality.
+ * 🟡 [keras-llm-robot](https://github.com/smalltong02/keras-llm-robot) - ⭐ 252 / A web UI Project In order to learn the large language model. This project includes features such as chat, quantization, fine-tuning, prompt engineering templates, and multimodality.
  * 🔴 [ComfyUI-N-Nodes](https://github.com/nuked88/comfyui-n-nodes) - ⭐ 236 / A suite of custom nodes for ConfyUI that includes GPT text-prompt generation, LoadVideo, SaveVideo, LoadFramesFromFolder and FrameInterpolator
  * 🟡 [PromptChains](https://github.com/miatechpartners/promptchains) - ⭐ 1.1k / Queue up prompts for ChatGPT and Claude for better performance
  * 🔴 [aide](https://github.com/nicepkg/aide) - ⭐ 2.7k / Conquer Any Code in VSCode: One-Click Comments, Conversions, UI-to-Code, and AI Batch Processing of Files! 在 VSCode 中征服任何代码：一键注释、转换、UI 图生成代码、AI 批量处理文件！💪
- * 🟢 [comfyui_LLM_party](https://github.com/heshengtao/comfyui_llm_party) - ⭐ 2k / RAG.
- * 🔴 [ChatGPT-OpenAI-Smart-Speaker](https://github.com/olney1/chatgpt-openai-smart-speaker) - ⭐ 306 / This AI Smart Speaker uses speech recognition and text-to-speech to enable voice-driven conversations and vision capabilities with OpenAI and Agents. The response is then converted to an audio file and played back to the user.
- * 🟢 [AI-Bootcamp](https://github.com/curiousily/ai-bootcamp) - ⭐ 767 / Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, LLMs, RAGs, LangChain, LangGraph, Fine-tuning Llama 3 & AI Agents (CrewAI)
+ * 🟡 [comfyui_LLM_party](https://github.com/heshengtao/comfyui_llm_party) - ⭐ 2k / RAG.
+ * 🔴 [ChatGPT-OpenAI-Smart-Speaker](https://github.com/olney1/chatgpt-openai-smart-speaker) - ⭐ 307 / This AI Smart Speaker uses speech recognition and text-to-speech to enable voice-driven conversations and vision capabilities with OpenAI and Agents. The response is then converted to an audio file and played back to the user.
+ * 🟢 [AI-Bootcamp](https://github.com/curiousily/ai-bootcamp) - ⭐ 777 / Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, LLMs, RAGs, LangChain, LangGraph, Fine-tuning Llama 3 & AI Agents (CrewAI)
  * 🟢 [chatgpt-lite](https://github.com/blrchen/chatgpt-lite) - ⭐ 262 / Fast ChatGPT UI with support for both OpenAI and Azure OpenAI. 快速的ChatGPT UI，支持OpenAI和Azure OpenAI。
- * 🟢 [Long-Novel-GPT](https://github.com/maoxiaoyuz/long-novel-gpt) - ⭐ 912 / 该项目包括一个基于 GPT 等大语言模型的长篇小说生成器，同时还有各类小说生成 Prompt 以及教程。我们欢迎社区贡献，持续更新以提供最佳的小说创作体验。
- * 🟢 [langfuse](https://github.com/langfuse/langfuse) - ⭐ 19k / 🪢 Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with LlamaIndex, Langchain, OpenAI SDK, LiteLLM, and more. 🍊YC W23
+ * 🟢 [Long-Novel-GPT](https://github.com/maoxiaoyuz/long-novel-gpt) - ⭐ 921 / 该项目包括一个基于 GPT 等大语言模型的长篇小说生成器，同时还有各类小说生成 Prompt 以及教程。我们欢迎社区贡献，持续更新以提供最佳的小说创作体验。
+ * 🟢 [langfuse](https://github.com/langfuse/langfuse) - ⭐ 20k / 🪢 Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with LlamaIndex, Langchain, OpenAI SDK, LiteLLM, and more. 🍊YC W23
  * 🟢 [gateway](https://github.com/portkey-ai/gateway) - ⭐ 10k / A Blazing Fast AI Gateway with integrated Guardrails. Route to 200+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.
- * 🟢 [ai-notes](https://github.com/swyxio/ai-notes) - ⭐ 6.1k / notes for software engineers getting up to speed on new AI developments. Serves as datastore for https://latent.space writing, and product brainstorming, but has cleaned up canonical references under the /Resources folder.
+ * 🟡 [ai-notes](https://github.com/swyxio/ai-notes) - ⭐ 6.1k / notes for software engineers getting up to speed on new AI developments. Serves as datastore for https://latent.space writing, and product brainstorming, but has cleaned up canonical references under the /Resources folder.
  * 🟢 [helicone](https://github.com/helicone/helicone) - ⭐ 4.8k / 🧊 Open source LLM-Observability Platform for Developers. One-line integration for monitoring, metrics, evals, agent tracing, prompt management, playground, etc.
  * 🟢 [optillm](https://github.com/codelion/optillm) - ⭐ 3.2k / Optimizing inference proxy for LLMs
  * 🟡 [lunary](https://github.com/lunary-ai/lunary) - ⭐ repo not found / The production toolkit for LLMs. Observability, prompt management and evaluations.
  * 🟡 [pezzo](https://github.com/pezzolabs/pezzo) - ⭐ 3.2k / 🕹️ Open-source, developer-first LLMOps platform designed to streamline prompt design, version management, instant delivery, collaboration, troubleshooting, observability and more.
- * 🟢 [archgw](https://github.com/katanemo/archgw) - ⭐ 4.5k / Arch is an intelligent gateway for agents. Engineered with (fast) LLMs for the secure handling, rich observability, and seamless integration of prompts with your APIs - all outside business logic. Built by the core contributors of Envoy proxy, on Envoy.
+ * 🟢 [archgw](https://github.com/katanemo/archgw) - ⭐ 4.7k / Arch is an intelligent gateway for agents. Engineered with (fast) LLMs for the secure handling, rich observability, and seamless integration of prompts with your APIs - all outside business logic. Built by the core contributors of Envoy proxy, on Envoy.
  * 🟢 [openlit](https://github.com/openlit/openlit) - ⭐ 2.1k / Open source platform for AI Engineering: OpenTelemetry-native LLM Observability, GPU Monitoring, Guardrails, Evaluations, Prompt Management, Vault, Playground. 🚀💻 Integrates with 40+ LLM Providers, VectorDBs, Agent Frameworks and GPUs.
  * 🟡 [GPTS-Prompt-Collection](https://github.com/b3o/gpts-prompt-collection) - ⭐ 1.7k /   Collect the prompt of GPTS
  * 🟢 [chatgpt-custom-instructions](https://github.com/denissergeevitch/chatgpt-custom-instructions) - ⭐ 2.4k / My own Prompts for Custom instructions ChatGPT
- * 🟢 [prompt-layer-library](https://github.com/magnivorg/prompt-layer-library) - ⭐ 709 / 🍰 PromptLayer - Maintain a log of your prompts and OpenAI API requests. Track, debug, and replay old completions.
+ * 🟢 [prompt-layer-library](https://github.com/magnivorg/prompt-layer-library) - ⭐ 715 / 🍰 PromptLayer - Maintain a log of your prompts and OpenAI API requests. Track, debug, and replay old completions.
  * 🟢 [langwatch](https://github.com/langwatch/langwatch) - ⭐ 2.7k / The ultimate LLM Ops platform - Monitoring, Analytics, Evaluations, Datasets and Prompt Optimization ✨
- * 🟢 [phoenix](https://github.com/arize-ai/phoenix) - ⭐ 7.9k / AI Observability & Evaluation
+ * 🟢 [phoenix](https://github.com/arize-ai/phoenix) - ⭐ 8k / AI Observability & Evaluation
  * 🟡 [DataDreamer](https://github.com/datadreamer-dev/datadreamer) - ⭐ 1.1k / DataDreamer: Prompt. Generate Synthetic Data. Train & Align Models.    🤖💤
- * 🟢 [LangChain](https://github.com/tryagi/langchain) - ⭐ 959 / C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are open to new entities.
+ * 🟢 [LangChain](https://github.com/tryagi/langchain) - ⭐ 966 / C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are open to new entities.
  * 🟢 [Kiln](https://github.com/kiln-ai/kiln) - ⭐ 4.5k / The easiest tool for fine-tuning LLM models, synthetic data generation, and collaborating on datasets.
  * 🟢 [JamAIBase](https://github.com/embeddedllm/jamaibase) - ⭐ 1.1k / The collaborative spreadsheet for AI. Chain cells into powerful pipelines, experiment with prompts and models, and evaluate LLM responses in real-time. Work together seamlessly to build and iterate on AI applications.
  * 🟢 [langtrace](https://github.com/scale3-labs/langtrace) - ⭐ 1.1k / Langtrace 🔍 is an open-source,  Open Telemetry based end-to-end observability tool for LLM applications, providing real-time tracing, evaluations and metrics for popular LLMs, LLM frameworks, vectorDBs and more.. Integrate using Typescript, Python. 🚀💻📊
- * 🟢 [learn-modern-ai-python](https://github.com/panaversity/learn-modern-ai-python) - ⭐ 850 / Learn Modern AI Assisted Python with Type Hints
+ * 🟢 [learn-modern-ai-python](https://github.com/panaversity/learn-modern-ai-python) - ⭐ 853 / Learn Modern AI Assisted Python with Type Hints
  * 🟢 [CL4R1T4S](https://github.com/elder-plinius/cl4r1t4s) - ⭐ 12k / SYSTEM PROMPT TRANSPARENCY FOR ALL
  * 🟡 [ChatGPT-Free-Prompt-List](https://github.com/mattnigh/chatgpt-free-prompt-list) - ⭐ 2.3k / A free guide for learning to create ChatGPT3 Prompts
  * 🟢 [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - ⭐ 24k / Collection of extracted System Prompts from popular chatbots like ChatGPT, Claude & Gemini
  * 🟡 [fellow](https://github.com/manuelzierl/fellow) - ⭐ 5 / Fellow is a command-line interface (CLI) tool that acts as an autonomous software engineering assistant. It uses the OpenAI API to perform various structured tasks by reasoning step-by-step, executing commands, and maintaining a log of its activities.
- * 🟡 [just-prompt](https://github.com/disler/just-prompt) - ⭐ 685 / just-prompt is an MCP server that provides a unified interface to top LLM providers (OpenAI, Google Gemini, Groq, DeepSeek, and Ollama)
- * 🟢 [GenerativeAI-Prompt-Sample-Japanese](https://github.com/dahatake/generativeai-prompt-sample-japanese) - ⭐ 395 / ChatGPTやCopilotなど各種生成AI用の「日本語]の Prompt のサンプル
+ * 🟡 [just-prompt](https://github.com/disler/just-prompt) - ⭐ 687 / just-prompt is an MCP server that provides a unified interface to top LLM providers (OpenAI, Google Gemini, Groq, DeepSeek, and Ollama)
+ * 🟢 [GenerativeAI-Prompt-Sample-Japanese](https://github.com/dahatake/generativeai-prompt-sample-japanese) - ⭐ 397 / ChatGPTやCopilotなど各種生成AI用の「日本語]の Prompt のサンプル
  * 🟢 [judgeval](https://github.com/judgmentlabs/judgeval) - ⭐ 1k / The open source post-building layer for agents. Our traces + evals power agent post-training (RL, SFT), monitoring, and regression testing.
- * 🟢 [gateway](https://github.com/adaline/gateway) - ⭐ 560 / The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs.
- * 🟢 [generator](https://github.com/context-hub/generator) - ⭐ 272 / CTX: a tool that solves the context management gap when working with LLMs like ChatGPT or Claude. It helps developers organize and automatically collect information from their codebase into structured documents that can be easily shared with AI assistants.
+ * 🟢 [gateway](https://github.com/adaline/gateway) - ⭐ 567 / The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs.
+ * 🟢 [generator](https://github.com/context-hub/generator) - ⭐ 277 / CTX: a tool that solves the context management gap when working with LLMs like ChatGPT or Claude. It helps developers organize and automatically collect information from their codebase into structured documents that can be easily shared with AI assistants.
  * 🟢 [aicodeprep-gui](https://github.com/detroittommy879/aicodeprep-gui) - ⭐ 258 / Surgical context engineering with a nice UI, Windows, Mac, Linux, BSD, anywhere where python & Qt run
  * 🟢 [optillm](https://github.com/algorithmicsuperintelligence/optillm) - ⭐ 3.2k / Optimizing inference proxy for LLMs
  * Fork chat + FileTree + prompt notepad + git worktree and more
- * 🟢 [product-manager-prompts](https://github.com/deanpeters/product-manager-prompts) - ⭐ 356 / A repository of Generative AI prompts for product managers using agents such as ChatGPT, Claude, & Gemini
- * [runprompt](https://github.com/chr15m/runprompt) - Run LLM prompts from your shell
+ * 🟢 [product-manager-prompts](https://github.com/deanpeters/product-manager-prompts) - ⭐ 375 / A repository of Generative AI prompts for product managers using agents such as ChatGPT, Claude, & Gemini
+ * 🟢 [runprompt](https://github.com/chr15m/runprompt) - ⭐ 404 / Run LLM prompts from your shell
 
 ## Chatbots
 
  * 🟡 [gpt4all](https://github.com/nomic-ai/gpt4all) - ⭐ 77k / gpt4all: a chatbot trained on a massive collection of clean assistant data including code, stories and dialogue
  * 🔴 [Open-Assistant](https://github.com/laion-ai/open-assistant) - ⭐ 37k / OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.
- * 🔴 [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) - ⭐ 919 / A ChatGPT bot for Kubernetes issues.
+ * 🔴 [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) - ⭐ 918 / A ChatGPT bot for Kubernetes issues.
  * 🔴 [chatGPT-telegram-bot](https://github.com/altryne/chatgpt-telegram-bot) - ⭐ 1.7k / This is a very early attempt at having chatGPT work within a telegram bot
  * 🟡 [chatgpt_telegram_bot](https://github.com/karfly/chatgpt_telegram_bot) - ⭐ 5.5k / cómo integrar chatgpt con gpt-4 en telegram://t.co/fyumptn5vjvía @hipertextual
  * 🟢 [ChatRWKV](https://github.com/blinkdl/chatrwkv) - ⭐ 9.5k / ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source.
  * 🟡 [ChuanhuChatGPT](https://github.com/gaizhenbiao/chuanhuchatgpt) - ⭐ 15k / GUI for ChatGPT API
  * ChatGPT-style conversations, image generation, AI-moderation, custom indexes/knowledgebase, youtube summarizer, and more!
  * 🟢 [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) - ⭐ 40k / Wechat robot based on ChatGPT,  which using OpenAI api and itchat library. 使用ChatGPT搭建微信聊天机器人，基于GPT3.5 API和itchat实现
- * 🟢 [ChatGPT-in-Slack](https://github.com/seratch/chatgpt-in-slack) - ⭐ 509 / Swift demonstration of how to build a Slack app that enables end-users to interact with a ChatGPT bot
+ * 🟢 [ChatGPT-in-Slack](https://github.com/seratch/chatgpt-in-slack) - ⭐ 510 / Swift demonstration of how to build a Slack app that enables end-users to interact with a ChatGPT bot
  * 🔴 [gpt-discord-bot](https://github.com/openai/gpt-discord-bot) - ⭐ 1.8k / Example Discord bot written in Python that uses the completions API to have conversations with the `text-davinci-003` model, and the moderations API to filter the messages.
  * 🔴 [chatgpt-slackbot](https://github.com/sifue/chatgpt-slackbot) - ⭐ 64 / OpenAIのChatGPT APIをSlack上で利用するためのSlackbotスクリプト (日本語での利用が前提)
  * 🟡 [chatGPT-discord-bot](https://github.com/zero6992/chatgpt-discord-bot) - ⭐ 2.7k / Integrate ChatGPT into your own discord bot
@@ -342,11 +339,11 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [whatsapp-chatgpt](https://github.com/askrella/whatsapp-chatgpt) - ⭐ 3.7k / ChatGPT + DALL-E + WhatsApp = AI Assistant :rocket: :robot:
  * 🔴 [ChatGPT-wechat-bot](https://github.com/autumnwhj/chatgpt-wechat-bot) - ⭐ 4.7k / ChatGPT for wechat https://github.com/AutumnWhj/ChatGPT-wechat-bot
  * 🔴 [chatbot-ui-pro](https://github.com/mckaywrigley/chatbot-ui-pro) - ⭐ 33k / AI search & chat for Balaji Srinivasan's "The Network State."
- * 🔴 [chatgpt-twitter-bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot) - ⭐ 760 / Twitter bot powered by OpenAI's ChatGPT API. It's aliveeeee 🤖
+ * 🔴 [chatgpt-twitter-bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot) - ⭐ 761 / Twitter bot powered by OpenAI's ChatGPT API. It's aliveeeee 🤖
  * 🔴 [BetterChatGPT](https://github.com/ztjhz/betterchatgpt) - ⭐ 8.5k / Play and chat smarter with Better ChatGPT - an amazing open-source web app with a better UI for exploring OpenAI's ChatGPT API! (Website + Windows + MacOS + Linux)
- * 🟡 [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) - ⭐ 2k / Export and Share your ChatGPT conversation history
+ * 🟡 [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) - ⭐ 2.1k / Export and Share your ChatGPT conversation history
  * 🔴 [unChatGPT](https://github.com/riccardolinares/unchatgpt) - ⭐ 6 / unChatGPT uses the OpenAI API to create a chatbot-like chat experience. It is a similar to ChatGPT, but without the need to wait in a queue or have limited access.
- * 🔴 [rubberduck-vscode](https://github.com/rubberduck-ai/rubberduck-vscode) - ⭐ 631 / Use AI-powered code edits, explanations, code generation, error diagnosis, and chat in Visual Studio Code with the official OpenAI API.
+ * 🔴 [rubberduck-vscode](https://github.com/rubberduck-ai/rubberduck-vscode) - ⭐ 630 / Use AI-powered code edits, explanations, code generation, error diagnosis, and chat in Visual Studio Code with the official OpenAI API.
  * 🔴 [teams-openai-bot](https://github.com/leeford/teams-openai-bot) - ⭐ 29 / Sample Teams OpenAI bot
  * 🔴 [speechgpt](https://github.com/hahahumble/speechgpt) - ⭐ 2.8k / SpeechGPT is a web application that enables you to converse with ChatGPT.
  * 🟢 [langchainjs](https://github.com/hwchase17/langchainjs) - ⭐ 17k / we've implemented autogpt in js, along with new read and write tools to write files, which can be backed by both your local filesystem in node.js as well as an in-memory filesystem in all other js envs. we'll be evolving this over time. example here
@@ -355,14 +352,14 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [telegram-chatgpt-concierge-bot](https://github.com/rafalwilinski/telegram-chatgpt-concierge-bot) - ⭐ 1.1k / Interact with OpenAI's ChatGPT via Telegram and Voice.
  * 🔴 [chatgpt-telegram](https://github.com/m1guelpf/chatgpt-telegram) - ⭐ 3.9k / Run your own GPTChat Telegram bot, with a single command!
  * 🔴 [gitgpt](https://github.com/hesse/gitgpt) - ⭐ 195 / A natural language command line git assistant
- * 🔴 [chatgpt-discord](https://github.com/m1guelpf/chatgpt-discord) - ⭐ 288 / Run your own GPTChat Discord bot, with a single command!
+ * 🔴 [chatgpt-discord](https://github.com/m1guelpf/chatgpt-discord) - ⭐ 287 / Run your own GPTChat Discord bot, with a single command!
  * 🔴 [larkgpt](https://github.com/bytemate/larkgpt) - ⭐ 310 / Lark chatgpt bot
  * Can be used as a drop-in replacement for OpenAI, running on CPU with consumer-grade hardware. API for ggml compatible models, for instance: llama.cpp, alpaca.cpp, gpt4all.cpp, vicuna, koala, gpt4all-j, cerebras
- * 🔴 [gpt_jailbreak_status](https://github.com/tg12/gpt_jailbreak_status) - ⭐ 938 / This is a repository that aims to provide updates on the status of jailbreaking the OpenAI GPT language model.
- * 🟢 [chat-gpt](https://github.com/jcubic/chat-gpt) - ⭐ 357 / ChatGPT conversation saving bookmark
+ * 🔴 [gpt_jailbreak_status](https://github.com/tg12/gpt_jailbreak_status) - ⭐ 941 / This is a repository that aims to provide updates on the status of jailbreaking the OpenAI GPT language model.
+ * 🟢 [chat-gpt](https://github.com/jcubic/chat-gpt) - ⭐ 360 / ChatGPT conversation saving bookmark
  * 🟢 [chatgpt-android](https://github.com/skydoves/chatgpt-android) - ⭐ 3.9k / 📲 ChatGPT Android demonstrates OpenAI's ChatGPT on Android with Stream Chat SDK for Compose.
  * 🔴 [gpt-voice-chat](https://github.com/kmizu/gpt-voice-chat) - ⭐ 10 / A real voice chat with ChatGPT AI
- * 🟡 [chatgpt](https://github.com/jcrodriguez1989/chatgpt) - ⭐ 327 / Interface to ChatGPT from R
+ * 🔴 [chatgpt](https://github.com/jcrodriguez1989/chatgpt) - ⭐ 328 / Interface to ChatGPT from R
  * 🟢 [ChatdollKit](https://github.com/uezo/chatdollkit) - ⭐ 1.1k / ChatdollKit enables you to make your 3D model into a chatbot
  * 🔴 [unity-voicevox-bridge](https://github.com/mikito/unity-voicevox-bridge) - ⭐ 30 / unity上からvoicevoxと連携して合成音声を簡単に再生できるシンプルなライブラリ作ってみました！chatgpt apiとかのお供に！
  * 🔴 [gortanagtp](https://github.com/dasdata/gortanagtp) - ⭐ 35 / Console Application with Voice and Text Interaction Latest ChatGPT API
@@ -372,17 +369,17 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [Discord-Chatbot-Gpt4Free](https://github.com/mishalhossin/discord-chatbot-gpt4free) - ⭐ 1.4k / This is a Discord Chatbot with image detection for free
  * Deploy and gift #big-AGI-energy! Using Next.js, React, Joy.
  * Built w/ Rasa, FastAPI, Langchain, LlamaIndex, SQLModel, pgvector, ngrok, telegram
- * 🔴 [FigmaChain](https://github.com/cirediatpl/figmachain) - ⭐ 976 / FigmaChain is a set of Python scripts that generate HTML/CSS code based on Figma designs.
+ * 🔴 [FigmaChain](https://github.com/cirediatpl/figmachain) - ⭐ 980 / FigmaChain is a set of Python scripts that generate HTML/CSS code based on Figma designs.
  * 🔴 [gpt4free-ts](https://github.com/xiangsx/gpt4free-ts) - ⭐ 7.8k / This is a replication project for the typescript version of xtekky/gpt4free
  * 🔴 [slack-gpt](https://github.com/martinseanhunt/slack-gpt) - ⭐ 72 / bot starter that fetches answers to questions using Langchain, OpenAI and a Pincone vectorstore
  * 🔴 [LLM-As-Chatbot](https://github.com/deep-diver/llm-as-chatbot) - ⭐ 3.3k / LLM as a Chatbot Service
  * 🔴 [pdf-chatbot](https://github.com/dissorial/pdf-chatbot) - ⭐ 865 / Analysis of self-tracked data: interactive visualizations & predictive algorithms
  * 🟡 [ask_chatgpt](https://github.com/railsjazz/ask_chatgpt) - ⭐ 269 / AI-Powered Assistant Gem right in your Rails console. Full power of ChatGPT in Rails
- * 🟢 [ecoute](https://github.com/sevask/ecoute) - ⭐ 6k / Ecoute is a live transcription tool that provides real-time transcripts for both the user's microphone input (You) and the user's speakers output (Speaker) in a textbox.
+ * 🟡 [ecoute](https://github.com/sevask/ecoute) - ⭐ 6k / Ecoute is a live transcription tool that provides real-time transcripts for both the user's microphone input (You) and the user's speakers output (Speaker) in a textbox.
  * 🔴 [privateGPT](https://github.com/samuraigpt/privategpt) - ⭐ 2.8k / An app to interact privately with your documents using the power of GPT, 100% privately, no data leaks
  * 🔴 [OpenChat](https://github.com/openchatai/openchat) - ⭐ 5.3k / Run and create custom ChatGPT-like bots with OpenChat, embed and share these bots anywhere, the open-source chatbot console.
  * 🔴 [st-chat](https://github.com/ai-yash/st-chat) - ⭐ 1.1k / Streamlit Component, for a Chatbot UI
- * 🟢 [summary-gpt-bot](https://github.com/tpai/summary-gpt-bot) - ⭐ 237 / An AI-powered text summarization Telegram bot that generates concise summaries of text, URLs, and YouTube videos.
+ * 🟡 [summary-gpt-bot](https://github.com/tpai/summary-gpt-bot) - ⭐ 237 / An AI-powered text summarization Telegram bot that generates concise summaries of text, URLs, and YouTube videos.
  * 🔴 [Bard-API](https://github.com/dsdanielpark/bard-api) - ⭐ 5.2k / The unofficial python package that returns response of Google Bard through cookie value.
  * 🔴 [dialoqbase](https://github.com/n4ze3m/dialoqbase) - ⭐ 1.8k / Create chatbots with ease
  * 🟡 [Video-ChatGPT](https://github.com/mbzuai-oryx/video-chatgpt) - ⭐ 1.5k / Video-ChatGPT is a video conversation model capable of generating meaningful conversation about videos. It combines the capabilities of LLMs with a pretrained visual encoder adapted for spatiotemporal video representation.
@@ -390,19 +387,19 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [telegram-chatgpt-bot](https://github.com/sabber-slt/telegram-chatgpt-bot) - ⭐ 216 / NodeJS-based bot for ChatGPT that runs on Telegram now features advanced capabilities such as voice chat and image generation.
  * 🟢 [ai-chatbot](https://github.com/vercel-labs/ai-chatbot) - ⭐ 19k / A full-featured, hackable Next.js AI chatbot built by Vercel Labs
  * 🟢 [autoclear-chatgpt-history](https://github.com/adamlui/autoclear-chatgpt-history) - ⭐ 52 / 🕶️ Adds chat auto-clear functionality to ChatGPT for more privacy
- * 🟢 [chatgpt-widescreen](https://github.com/adamlui/chatgpt-widescreen) - ⭐ 180 / 🖥️ Adds Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
- * 🟢 [chatgpt-infinity](https://github.com/adamlui/chatgpt-infinity) - ⭐ 341 / ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
- * 🟢 [chatgpt-apps](https://github.com/adamlui/chatgpt-apps) - ⭐ 522 / 🤖 Apps that utilize the astounding power of ChatGPT or enhance its UX
- * 🟢 [embedchain](https://github.com/embedchain/embedchain) - ⭐ 44k / Framework to easily create LLM powered bots over any dataset.
+ * 🟢 [chatgpt-widescreen](https://github.com/adamlui/chatgpt-widescreen) - ⭐ 183 / 🖥️ Adds Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
+ * 🟢 [chatgpt-infinity](https://github.com/adamlui/chatgpt-infinity) - ⭐ 342 / ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
+ * 🟢 [chatgpt-apps](https://github.com/adamlui/chatgpt-apps) - ⭐ 528 / 🤖 Apps that utilize the astounding power of ChatGPT or enhance its UX
+ * 🟢 [embedchain](https://github.com/embedchain/embedchain) - ⭐ 45k / Framework to easily create LLM powered bots over any dataset.
  * 🔴 [paper-summarizer](https://github.com/discus0434/paper-summarizer) - ⭐ 71 / A Slack Bot for summarizing arXiv papers, powered by OpenAI LLMs.
- * 🔴 [vercel-ai-chatbot](https://github.com/supabase-community/vercel-ai-chatbot) - ⭐ 777 / A full-featured, Supabaseified Next.js AI chatbot built by Vercel Labs & Supabase
- * 🔴 [llm-inference](https://github.com/aniketmaurya/llm-inference) - ⭐ 126 / Large Language Model (LLM) Inference API and Chatbot
+ * 🔴 [vercel-ai-chatbot](https://github.com/supabase-community/vercel-ai-chatbot) - ⭐ 779 / A full-featured, Supabaseified Next.js AI chatbot built by Vercel Labs & Supabase
+ * 🔴 [llm-inference](https://github.com/aniketmaurya/llm-inference) - ⭐ 127 / Large Language Model (LLM) Inference API and Chatbot
  * 🔴 [Ultimate-ChatGPT](https://github.com/imabutahersiddik/ultimate-chatgpt) - ⭐ 89 / The Ultimate ChatGPT is an AI-powered virtual assistant designed to provide an enhanced writing and problem-solving experience.
  * 🔴 [wechat-gptbot](https://github.com/iuiaoin/wechat-gptbot) - ⭐ 612 / A wechat robot based on ChatGPT with no risk, very stable! 🚀
- * 🔴 [FeishuBot](https://github.com/rawchen/feishubot) - ⭐ 159 / 飞书群聊/私聊ChatGPT机器人
+ * 🔴 [FeishuBot](https://github.com/rawchen/feishubot) - ⭐ 158 / 飞书群聊/私聊ChatGPT机器人
  * 🔴 [gradio-chatbot](https://github.com/weaigc/gradio-chatbot) - ⭐ 163 / A tool that can automatically convert 🤗 Huggingface Spaces,魔搭创空间 and Gradio ChatBot into free APIs.
  * 🟡 [ChatGpt-Web](https://github.com/79e/chatgpt-web) - ⭐ 1.4k / A commercially-viable ChatGpt web application built with React. 使用React搭建的一款可商业化的ChatGpt Web应用。
- * 🟢 [word-GPT-Plus](https://github.com/kuingsmile/word-gpt-plus) - ⭐ 959 / Word GPT Plus is a word add-in which integrates the chatGPT model into Microsoft Word. Both official and web api is supported.
+ * 🟢 [word-GPT-Plus](https://github.com/kuingsmile/word-gpt-plus) - ⭐ 974 / Word GPT Plus is a word add-in which integrates the chatGPT model into Microsoft Word. Both official and web api is supported.
  * 🟡 [OpenAi-ChatGPT-Bot](https://github.com/darkmakerofc/openai-chatgpt-bot) - ⭐ repo not found / Open Ai ChatGPT Bot By DarkMakerofc(   Mr  Nima ) & Team , You Can Expirience ChatGPT on Your Whatsapp.
  * 🟡 [opening-up-chatgpt.github.io](https://github.com/opening-up-chatgpt/opening-up-chatgpt.github.io) - ⭐ 119 / Liesenfeld, Andreas, Alianda Lopez, and Mark Dingemanse. 2023. “Opening up ChatGPT: Tracking Openness, Transparency, and Accountability in Instruction-Tuned Text Generators.” In Proceedings of the 5th International Conference on Conversational User Interfaces. Eindhoven. doi:10.1145/3571884.3604316.
  * 🔴 [ChatDrug](https://github.com/chao1224/chatdrug) - ⭐ 155 / ChatGPT for Drug Discovery
@@ -413,7 +410,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [llama-gpt](https://github.com/getumbrel/llama-gpt) - ⭐ 11k / A self-hosted, offline, ChatGPT-like chatbot. Powered by Llama 2. 100% private, with no data leaving your device. New: Code Llama support!
  * 🔴 [rotary-gpt](https://github.com/tcz/rotary-gpt) - ⭐ 51 / I turned my old rotary phone into a ChatGPT-based home assistant and now you can too
  * 🔴 [rusty_llama](https://github.com/moonkraken/rusty_llama) - ⭐ 436 / A simple ChatGPT clone in Rust on both the frontend and backend. Uses open source language models and TailwindCSS.
- * 🟢 [WebAI-to-API](https://github.com/amm1rr/webai-to-api) - ⭐ 611 / ChatGPT, Claude, Bard to API  : )
+ * 🟢 [WebAI-to-API](https://github.com/amm1rr/webai-to-api) - ⭐ 655 / ChatGPT, Claude, Bard to API  : )
  * 一个使用 Next.js 和 OpenAI Streaming API 创建的简易ChatGPT聊天机器人
  * 🔴 [open_source_chatgpt_list](https://github.com/sunlemuria/open_source_chatgpt_list) - ⭐ 107 / Open efforts to implement ChatGPT-like models and beyond.
  * 🔴 [chatgpt-dingtalk-robot](https://github.com/sytpb/chatgpt-dingtalk-robot) - ⭐ 92 / 零代码、一键部署chatgpt到钉钉，无须VPN
@@ -429,8 +426,8 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [ChatGPT-Nuxt](https://github.com/hylarucoder/chatgpt-nuxt) - ⭐ 283 / ChatGPT Web Nuxt 3  Vue 3 Version
  * 🔴 [FirewaLLM](https://github.com/ysy1216/firewallm) - ⭐ 42 / By calling FirewaLLM, users can ensure the accuracy of the large model while greatly reducing the risk of privacy leakage when interacting with it. We believe that FirewallLLM is a privacy protected chatgpt interaction platform.
  * 🟢 [Langchain-Chatchat](https://github.com/chatchat-space/langchain-chatchat) - ⭐ 37k / Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM 等语言模型的本地知识库问答 | Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM) QA app with langchain
- * 🔴 [wukong-robot](https://github.com/wzpan/wukong-robot) - ⭐ 7k / 🤖 wukong-robot 是一个简单、灵活、优雅的中文语音对话机器人/智能音箱项目，支持ChatGPT多轮对话能力，还可能是首个支持脑机交互的开源智能音箱项目。
- * 🟢 [autogen](https://github.com/microsoft/autogen) - ⭐ 52k / Enable Next-Gen Large Language Model Applications. Join our Discord: https://discord.gg/pAbnFJrkgZ
+ * 🔴 [wukong-robot](https://github.com/wzpan/wukong-robot) - ⭐ 7.1k / 🤖 wukong-robot 是一个简单、灵活、优雅的中文语音对话机器人/智能音箱项目，支持ChatGPT多轮对话能力，还可能是首个支持脑机交互的开源智能音箱项目。
+ * 🟢 [autogen](https://github.com/microsoft/autogen) - ⭐ 53k / Enable Next-Gen Large Language Model Applications. Join our Discord: https://discord.gg/pAbnFJrkgZ
  * 🔴 [GPTDiscord](https://github.com/kav-k/gptdiscord) - ⭐ 1.9k / A robust, all-in-one GPT interface for Discord. ChatGPT-style conversations, image generation, AI-moderation, custom indexes/knowledgebase, youtube summarizer, and more!
  * 🟢 [BotSharp](https://github.com/scisharp/botsharp) - ⭐ 2.9k / The AI Agent Application Framework in .NET
  * 🟢 [anything-llm](https://github.com/mintplex-labs/anything-llm) - ⭐ 52k / Open-source ChatGPT equivalent experience for both open and close source LLMs, embedders, and vector databases. Supports unlimited documents, threads, and concurrent users and management all in a very clean UI.
@@ -438,8 +435,8 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [rags](https://github.com/run-llama/rags) - ⭐ 6.5k / Build ChatGPT over your data, all with natural language
  * 🟢 [LLamaSharp](https://github.com/scisharp/llamasharp) - ⭐ 3.5k / Run LLaMA/GPT model easily and fast in C#!🤗 It's also easy to integrate LLamaSharp with semantic-kernel, unity, WPF and WebApp.
  * 🔴 [Open-Custom-GPT](https://github.com/samuraigpt/open-custom-gpt) - ⭐ 1.6k / Create Custom GPT and add/embed on your site using Assistants api
- * 🔴 [wechat-ai-summarize-bot](https://github.com/aoao-eth/wechat-ai-summarize-bot) - ⭐ 263 / 微信群聊总结助手 JS 版
- * 🔴 [webwhiz](https://github.com/webwhiz-ai/webwhiz) - ⭐ 982 / WebWhiz allows you to create an AI chatbot that knows everything about your product and can instantly respond to your customer's queries.
+ * 🔴 [wechat-ai-summarize-bot](https://github.com/aoao-eth/wechat-ai-summarize-bot) - ⭐ 267 / 微信群聊总结助手 JS 版
+ * 🔴 [webwhiz](https://github.com/webwhiz-ai/webwhiz) - ⭐ 993 / WebWhiz allows you to create an AI chatbot that knows everything about your product and can instantly respond to your customer's queries.
  * 🟢 [deep-chat](https://github.com/ovidijusparsiunas/deep-chat) - ⭐ 3.4k / Fully customizable AI chatbot component for your website
  * 🟡 [WeChatFerry](https://github.com/lich0821/wechatferry) - ⭐ 6.3k / 微信逆向，微信机器人，可接入 ChatGPT、ChatGLM、讯飞星火、Tigerbot等大模型。Hook WeChat.
  * 🟡 [mPLUG-Owl](https://github.com/x-plug/mplug-owl) - ⭐ 2.5k / [Official Implementation] mPLUG-Owl & mPLUG-Owl2: Alibaba MLLM Family.
@@ -447,7 +444,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [casibase](https://github.com/casibase/casibase) - ⭐ 4.3k / ⚡️Open-source LangChain-like AI knowledge database with web UI,and Enterprise SSO⚡️, supports OpenAI, AI/ML API, Azure, HuggingFace, OpenRouter, ChatGLM and local models, chat demo: https://ai.casbin.com, admin portal demo: https://ai.casibase.com
  * 🟢 [ai-chatbot](https://github.com/vercel/ai-chatbot) - ⭐ 19k / A full-featured, hackable Next.js AI chatbot built by Vercel
  * 🔴 [ChatPDF](https://github.com/anil-matcha/chatpdf) - ⭐ 1.5k / Chat with any PDF. Easily upload the PDF documents you'd like to chat with. Instant answers. Ask questions, extract information, and summarize documents with AI. Sources included.
- * 🔴 [OpenAssistantGPT](https://github.com/marcolivierbouch/openassistantgpt) - ⭐ 410 / An open source platform for building chatbot using the OpenAI API Assistant.
+ * 🔴 [OpenAssistantGPT](https://github.com/marcolivierbouch/openassistantgpt) - ⭐ 413 / An open source platform for building chatbot using the OpenAI API Assistant.
  * 🟡 [ai-research-assistant](https://github.com/lifan0127/ai-research-assistant) - ⭐ 1.6k / Aria is Your AI Research Assistant Powered by GPT Large Language Models
  * 🟡 [aidea](https://github.com/mylxsw/aidea) - ⭐ 6.9k / AIdea 是一款支持 GPT  以及国产大语言模型通义千问、文心一言等，支持 Stable Diffusion 文生图、图生图、 SDXL1.0、超分辨率、图片上色的全能型 APP。
  * 🔴 [ChatGPT-weBot](https://github.com/snapdragonlee/chatgpt-webot) - ⭐ 658 / Chat with ChatGPT (gpt-3.5 or newer)，WeChat hook interface based
@@ -456,156 +453,157 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [Linly](https://github.com/cvi-szu/linly) - ⭐ 3.1k / Chinese-LLaMA 1&2、Chinese-Falcon 基础模型；ChatFlow中文对话模型；中文OpenLLaMA模型；NLP预训练/指令微调数据集
  * 🔴 [gpt-ai-assistant](https://github.com/memochou1993/gpt-ai-assistant) - ⭐ 7.7k / OpenAI + LINE + Vercel = GPT AI Assistant
  * 🟢 [TS-GPT](https://github.com/dulaiduwang003/ts-gpt) - ⭐ 741 / Dual-ended GPT application developed based on SpringCloudAlibaba, including voice dialogue, drawing, image recognition, and text dialogue
- * 🟡 [ChatGPT-YourChatRobot](https://github.com/ashinnotfound/chatgpt-yourchatrobot) - ⭐ 432 / ❤开箱即用❤an unofficial implement of ChatGPT in QQ/Wechat. 一个非官方的ChatGPT腾讯qq/微信(非公众号)实现版，快来把你的qq或微信变成chatgpt吧
- * 🟢 [wechat-bot](https://github.com/wangrongding/wechat-bot) - ⭐ 9.1k / 🤖一个基于OpenAi  ChatGPT + WeChaty 实现的微信机器人 ，可以用来帮助你自动回复微信消息，或者管理微信群/好友，检测僵尸粉等...
- * 🔴 [ChatFred](https://github.com/chrislemke/chatfred) - ⭐ 378 / Alfred workflow using ChatGPT, DALL·E 2 and other models for chatting, image generation and more.
+ * 🟡 [ChatGPT-YourChatRobot](https://github.com/ashinnotfound/chatgpt-yourchatrobot) - ⭐ 431 / ❤开箱即用❤an unofficial implement of ChatGPT in QQ/Wechat. 一个非官方的ChatGPT腾讯qq/微信(非公众号)实现版，快来把你的qq或微信变成chatgpt吧
+ * 🟢 [wechat-bot](https://github.com/wangrongding/wechat-bot) - ⭐ 9.3k / 🤖一个基于OpenAi  ChatGPT + WeChaty 实现的微信机器人 ，可以用来帮助你自动回复微信消息，或者管理微信群/好友，检测僵尸粉等...
+ * 🔴 [ChatFred](https://github.com/chrislemke/chatfred) - ⭐ 377 / Alfred workflow using ChatGPT, DALL·E 2 and other models for chatting, image generation and more.
  * 🟢 [catai](https://github.com/withcatai/catai) - ⭐ 479 / UI for 🦙model .
  * 🟢 [ChatGPT-Telegram-Bot](https://github.com/yym68686/chatgpt-telegram-bot) - ⭐ 1.2k / 🤖️ an AI chat Telegram bot can Web Search Powered by GPT and Claude2.1 using Python on Zeabur, fly.io and Replit.
- * 🟡 [chatgpt-mirai-qq-bot](https://github.com/lss233/chatgpt-mirai-qq-bot) - ⭐ 17k / 🚀 一键部署！真正的 AI 聊天机器人！支持ChatGPT、文心一言、讯飞星火、Bing、Bard、ChatGLM、POE，多账号，人设调教，虚拟女仆、图片渲染、语音发送 | 支持 QQ、Telegram、Discord、微信 等平台
+ * 🟡 [chatgpt-mirai-qq-bot](https://github.com/lss233/chatgpt-mirai-qq-bot) - ⭐ 18k / 🚀 一键部署！真正的 AI 聊天机器人！支持ChatGPT、文心一言、讯飞星火、Bing、Bard、ChatGLM、POE，多账号，人设调教，虚拟女仆、图片渲染、语音发送 | 支持 QQ、Telegram、Discord、微信 等平台
  * Local & Private alternative to OpenAI GPTs & ChatGPT powered by retrieval-augmented generation.
- * 🟡 [smalltalk](https://github.com/tinystruct/smalltalk) - ⭐ 356 / ChatGPT. @tinystruct
+ * 🟢 [smalltalk](https://github.com/tinystruct/smalltalk) - ⭐ 357 / ChatGPT. @tinystruct
  * 🟡 [maid](https://github.com/mobile-artificial-intelligence/maid) - ⭐ 2.2k / llama.cpp models locally, and with Ollama and OpenAI models remotely.
  * 🟡 [WeChatRobot](https://github.com/lich0821/wechatrobot) - ⭐ 1.9k / 微信机器人，接入Google Bard、ChatGPT、ChatGLM、讯飞星火、Tigerbot；成语接龙、天气预报、新闻摘要。
  * 🔴 [chatgptassistantautoblogger](https://github.com/incomestreamsurfer/chatgptassistantautoblogger) - ⭐ 458 / This autoblogger uses the GPT assistant's API to autoblog on ecommerce websites
  * 🟡 [chaty](https://github.com/cosin2077/chaty) - ⭐ 449 / one line code, satisfied all your ChatGPT imagination✨✨✨
  * 🟡 [wechat-assistant-pro](https://github.com/leochen-g/wechat-assistant-pro) - ⭐ repo not found / 智能微秘书，一个全能的微信机器人管理平台，最简单的方式接入 ChatGPT，FastGPT，Dify知识库，支持绘图，联网查询，语音识别，各种定时任务，支持企微、个微、公众号、5G 消息、WhatsApp
- * 🟡 [ChatGPT-Telegram-Bot](https://github.com/v-know/chatgpt-telegram-bot) - ⭐ 650 / A Telegram bot with a smooth AI experience.
+ * 🟡 [ChatGPT-Telegram-Bot](https://github.com/v-know/chatgpt-telegram-bot) - ⭐ 648 / A Telegram bot with a smooth AI experience.
  * 🟢 [nlux](https://github.com/nluxai/nlux) - ⭐ 1.3k / Javascript Library To Build Conversational AI Interfaces
  * 🔴 [ChatGPT-Line-Bot](https://github.com/theexplainthis/chatgpt-line-bot) - ⭐ 1.7k / This is a repository that allows you to integrate ChatGPT into Line.
- * 🔴 [langup-ai](https://github.com/jiran214/langup-ai) - ⭐ 694 / AGI 社交网络 Bot. BiliBili |  直播聊天数字人 | 视频@自动回复 | 私信bot | 终端聊天  |  语音交互
- * 🔴 [customizable-gpt-chatbot](https://github.com/shamspias/customizable-gpt-chatbot) - ⭐ 394 / A dynamic, scalable AI chatbot built with Django REST framework, supporting custom training from PDFs, documents, websites, and YouTube videos.
- * 🟡 [AI-Catalog](https://github.com/mehmetkahya0/ai-catalog) - ⭐ 469 / Huge AI models catalog.
- * 🔴 [Multi-Modality-Arena](https://github.com/opengvlab/multi-modality-arena) - ⭐ 552 / Chatbot Arena meets multi-modality! Multi-Modality Arena allows you to benchmark vision-language models side-by-side while providing images as inputs. Supports MiniGPT-4, LLaMA-Adapter V2, LLaVA, BLIP-2, and many more!
- * 🟢 [chatbot](https://github.com/zhaoyingjun/chatbot) - ⭐ 3.6k / ChatGPT带火了聊天机器人，主流的趋势都调整到了GPT类模式，本项目也与时俱进，会在近期更新GPT类版本。基于本项目和自己的语料可以训练出自己想要的聊天机器人，用于智能客服、在线问答、闲聊等场景。
- * 🟡 [WechatBotCMD](https://github.com/wechatapis/wechatbotcmd) - ⭐ 41 / 微信机器人WechatBotCMD是一个创新的基于Python 3.11开发的项目，通过结合ChatGPT模型和微信原生API，为用户提供智能聊天、自动绘画、自动发朋友圈、自动发视频号等多样的API集成服务，旨在提升日常沟通效率和趣味性。
+ * 🔴 [langup-ai](https://github.com/jiran214/langup-ai) - ⭐ 695 / AGI 社交网络 Bot. BiliBili |  直播聊天数字人 | 视频@自动回复 | 私信bot | 终端聊天  |  语音交互
+ * 🔴 [customizable-gpt-chatbot](https://github.com/shamspias/customizable-gpt-chatbot) - ⭐ 393 / A dynamic, scalable AI chatbot built with Django REST framework, supporting custom training from PDFs, documents, websites, and YouTube videos.
+ * 🟡 [AI-Catalog](https://github.com/mehmetkahya0/ai-catalog) - ⭐ 472 / Huge AI models catalog.
+ * 🔴 [Multi-Modality-Arena](https://github.com/opengvlab/multi-modality-arena) - ⭐ 553 / Chatbot Arena meets multi-modality! Multi-Modality Arena allows you to benchmark vision-language models side-by-side while providing images as inputs. Supports MiniGPT-4, LLaMA-Adapter V2, LLaVA, BLIP-2, and many more!
+ * 🟡 [chatbot](https://github.com/zhaoyingjun/chatbot) - ⭐ 3.6k / ChatGPT带火了聊天机器人，主流的趋势都调整到了GPT类模式，本项目也与时俱进，会在近期更新GPT类版本。基于本项目和自己的语料可以训练出自己想要的聊天机器人，用于智能客服、在线问答、闲聊等场景。
+ * 🔴 [WechatBotCMD](https://github.com/wechatapis/wechatbotcmd) - ⭐ 41 / 微信机器人WechatBotCMD是一个创新的基于Python 3.11开发的项目，通过结合ChatGPT模型和微信原生API，为用户提供智能聊天、自动绘画、自动发朋友圈、自动发视频号等多样的API集成服务，旨在提升日常沟通效率和趣味性。
  * 🟡 [agentcloud](https://github.com/rnadigital/agentcloud) - ⭐ 640 / Agent Cloud is like having your own GPT builder with a bunch extra goodies. The GUI features 1) RAG pipeline which can natively embed 260+ datasources 2) Create Conversational apps (like GPTs) 3) Create Multi Agent process automation apps (crewai) 4) Tools 5) Teams+user permissions. Get started fast with Docker and our install.sh
- * 🟡 [openlrc](https://github.com/zh-plus/openlrc) - ⭐ 613 / Transcribe and translate voice into LRC file using Whisper and LLMs (GPT, Claude, et,al). 使用whisper和LLM(GPT，Claude等)来转录、翻译你的音频为字幕文件。
+ * 🟡 [openlrc](https://github.com/zh-plus/openlrc) - ⭐ 616 / Transcribe and translate voice into LRC file using Whisper and LLMs (GPT, Claude, et,al). 使用whisper和LLM(GPT，Claude等)来转录、翻译你的音频为字幕文件。
  * 🟡 [wrest-chat](https://github.com/opentdp/wrest-chat) - ⭐ repo not found / 微信机器人，PC Wechat Api/Bot/Sdk，内置 WEB 管理界面，可接入GPT、Gemini 、星火、文心、混元 、通义千问等大语言模型
  * 拥有自己的移动端 ChatGPT/Gemini 应用。
  * 🔴 [MOSS](https://github.com/openmoss/moss) - ⭐ 12k / An open-source tool-augmented conversational language model from Fudan University
- * 🟡 [Wa-OpenAI](https://github.com/sansekai/wa-openai) - ⭐ 507 / WhatsApp Bot OpenAI ChatGPT NodeJS Using Library Baileys
- * 🟡 [gpt-assistant-android](https://github.com/skythinker616/gpt-assistant-android) - ⭐ 868 / 免费的ChatGPT API的安卓语音助手，可用音量键唤起并进行语音交流，支持联网、Vision拍照识图、提问模板等功能 | A free ChatGPT API voice assistant for Android, activated via volume keys for voice interaction, supporting features such as network connectivity, Vision photo recognition, and question templates.
+ * 🟡 [Wa-OpenAI](https://github.com/sansekai/wa-openai) - ⭐ 509 / WhatsApp Bot OpenAI ChatGPT NodeJS Using Library Baileys
+ * 🟡 [gpt-assistant-android](https://github.com/skythinker616/gpt-assistant-android) - ⭐ 870 / 免费的ChatGPT API的安卓语音助手，可用音量键唤起并进行语音交流，支持联网、Vision拍照识图、提问模板等功能 | A free ChatGPT API voice assistant for Android, activated via volume keys for voice interaction, supporting features such as network connectivity, Vision photo recognition, and question templates.
  * 🟡 [gpt-home](https://github.com/judahpaul16/gpt-home) - ⭐ 630 / ChatGPT at home! Basically a better Google Nest Hub or Amazon Alexa home assistant. Built on the Raspberry Pi using the OpenAI API.
  * 🟢 [gpt-computer-assistant](https://github.com/onuratakan/gpt-computer-assistant) - ⭐ 7.7k / gpt-4o for windows, macos and ubuntu
  * 🟢 [nlux](https://github.com/nlkitai/nlux) - ⭐ 1.3k / The 𝗣𝗼𝘄𝗲𝗿𝗳𝘂𝗹 Conversational AI JavaScript Library
  * 🟡 [Streamer-Sales](https://github.com/peterh0323/streamer-sales) - ⭐ 3.6k / Streamer-Sales 销冠 —— 卖货主播 LLM 大模型🛒🎁，一个能够根据给定的商品特点对商品进行解说并激发用户的购买意愿的卖货主播模型。🚀⭐内含详细的数据生成流程❗ 📦另外还集成了 LMDeploy 加速推理🚀、RAG检索增强生成 📚、TTS文字转语音🔊
  * 🔴 [Chatbase-Alternative](https://github.com/anil-matcha/chatbase-alternative) - ⭐ 628 / ChatGPT for every website.Instantly answer your visitors' questions with a personalized chatbot trained on your website content. Alternative to Chatbase, SiteGPT, Dante AI
  * 🟢 [speak-gpt](https://github.com/andraxdev/speak-gpt) - ⭐ 427 / Your personal voice assistant based on OpenAI ChatGPT.
- * 🟡 [unsaged](https://github.com/jorge-menjivar/unsaged) - ⭐ 255 / Open source chat kit engineered for seamless interaction with AI models.
- * 🟢 [discord-llm-chatbot](https://github.com/jakobdylanc/discord-llm-chatbot) - ⭐ 730 / llmcord.py • Talk to LLMs with your friends!
+ * 🔴 [unsaged](https://github.com/jorge-menjivar/unsaged) - ⭐ 255 / Open source chat kit engineered for seamless interaction with AI models.
+ * 🟢 [discord-llm-chatbot](https://github.com/jakobdylanc/discord-llm-chatbot) - ⭐ 733 / llmcord.py • Talk to LLMs with your friends!
  * 🔴 [Instruct2Act](https://github.com/opengvlab/instruct2act) - ⭐ 370 / Instruct2Act: Mapping Multi-modality Instructions to Robotic Actions with Large Language Model
  * 🟡 [GURU-Ai](https://github.com/guru322/guru-ai) - ⭐ 1.1k / A SIMPLE YET COMPLICATED AI Chat Robot LOADED WITH FEATURES🚩
- * 🟡 [XYBot](https://github.com/henryxiaoyang/xybot) - ⭐ 544 / 基于docker和pywxdll hook注入的微信机器人🤖️！✅高度可自定义！ ✅支持自我编写插件！非常多的功能：天气🌤️、获取新闻📰、ChatGPT聊天🗣️、Hypixel玩家查询🎮、随机图片📷、随机链接🔗、随机群成员👥、五子棋♟️、签到✅、查询积分📊、积分榜🏆、积分转送💰、积分抽奖🎁、积分红包🧧等
- * 🔴 [CreativeChatGLM](https://github.com/ypwhs/creativechatglm) - ⭐ 248 / 👋 欢迎来到 ChatGLM 创意世界！你可以使用修订和续写的功能来生成创意内容！
- * 🟡 [ChatPilot](https://github.com/shibing624/chatpilot) - ⭐ 586 / ChatPilot: 实现AgentChat对话，支持Google搜索、文件网址对话（RAG）、代码解释器功能，复现了Kimi Chat(文件，拖进来；网址，发出来)。
+ * 🟡 [XYBot](https://github.com/henryxiaoyang/xybot) - ⭐ 543 / 基于docker和pywxdll hook注入的微信机器人🤖️！✅高度可自定义！ ✅支持自我编写插件！非常多的功能：天气🌤️、获取新闻📰、ChatGPT聊天🗣️、Hypixel玩家查询🎮、随机图片📷、随机链接🔗、随机群成员👥、五子棋♟️、签到✅、查询积分📊、积分榜🏆、积分转送💰、积分抽奖🎁、积分红包🧧等
+ * 🔴 [CreativeChatGLM](https://github.com/ypwhs/creativechatglm) - ⭐ 249 / 👋 欢迎来到 ChatGLM 创意世界！你可以使用修订和续写的功能来生成创意内容！
+ * 🟡 [ChatPilot](https://github.com/shibing624/chatpilot) - ⭐ 585 / ChatPilot: 实现AgentChat对话，支持Google搜索、文件网址对话（RAG）、代码解释器功能，复现了Kimi Chat(文件，拖进来；网址，发出来)。
  * 🔴 [Whatsapp-Ai-BOT](https://github.com/yesbhautik/whatsapp-ai-bot) - ⭐ 277 / Introducing the AI Chatbot for WhatsApp - a cutting-edge solution powered by OpenAI's ChatGPT, Playground & DALL·E. This innovative chatbot has been developed using NodeJS technology and leverages the latest advancements in AI to provide an unmatched user experience for WhatsApp today!
- * 🔴 [fastui-chat](https://github.com/shroominic/fastui-chat) - ⭐ 227 / 💬 minimalistic ChatBot Interface in pure python
- * 🟢 [pokitoki](https://github.com/nalgeon/pokitoki) - ⭐ 340 / Humble GPT Telegram Bot
+ * 🔴 [fastui-chat](https://github.com/shroominic/fastui-chat) - ⭐ 226 / 💬 minimalistic ChatBot Interface in pure python
+ * 🟢 [pokitoki](https://github.com/nalgeon/pokitoki) - ⭐ 342 / Humble GPT Telegram Bot
  * 🔴 [AIUI](https://github.com/lspahija/aiui) - ⭐ 351 / AIUI is a platform enabling seamless two-way verbal communication with AI.
  * 🔴 [OPERA](https://github.com/shikiw/opera) - ⭐ 388 / [CVPR 2024 Highlight] OPERA: Alleviating Hallucination in Multi-Modal Large Language Models via Over-Trust Penalty and Retrospection-Allocation
  * 🟡 [bot-on-anything](https://github.com/zhayujie/bot-on-anything) - ⭐ 4.2k / Connect AI models (like ChatGPT-3.5/4.0, Baidu Yiyan, New Bing, Bard) to apps (like Wechat, public account, DingTalk, Telegram,  QQ). 将 ChatGPT、必应、文心一言、谷歌Bard 等对话模型连接各类应用，如微信、公众号、QQ、Telegram、Gmail、Slack、Web、企业微信、飞书、钉钉等。
  * 🟡 [psychic](https://github.com/psychic-api/psychic) - ⭐ repo not found / Data integration platform for LLMs. Connect to SaaS tools with turnkey auth and sync documents from N data sources with only one integration
  * 🟢 [gpt-computer-assistant](https://github.com/upsonic/gpt-computer-assistant) - ⭐ 7.7k / gpt-4o for windows, macos and linux
- * 🔴 [OpenAssistantGPT](https://github.com/openassistantgpt/openassistantgpt) - ⭐ 410 / A Community Open-Source Saas for Crafting/Building/Creating Chatbots with OpenAI's Assistant API that you can add to your website.
+ * 🔴 [OpenAssistantGPT](https://github.com/openassistantgpt/openassistantgpt) - ⭐ 413 / A Community Open-Source Saas for Crafting/Building/Creating Chatbots with OpenAI's Assistant API that you can add to your website.
  * 🔴 [ChatGPT](https://github.com/nisabmohd/chatgpt) - ⭐ 350 / I've developed a ChatGPT clone using Next.js 14, Shadcn-UI, Prisma ORM, and integrated it with the OpenAI API. It offers a user-friendly conversational AI experience.
  * 🔴 [ChatGPT-Linebot-using-python-flask-on-vercel](https://github.com/howarder3/chatgpt-linebot-using-python-flask-on-vercel) - ⭐ 243 / GPT-Linebot using python flask for vercel
  * 🔴 [ComfyUI-GPT_SoVITS](https://github.com/aifsh/comfyui-gpt_sovits) - ⭐ 247 / a comfyui custom node for GPT-SoVITS! you can voice cloning and tts in comfyui now
- * 🟢 [slack-bot](https://github.com/innogames/slack-bot) - ⭐ 203 / Ready to use Slack bot for lazy developers: start Jenkins jobs, watch Jira tickets, watch pull requests with AI support...
+ * 🟢 [slack-bot](https://github.com/innogames/slack-bot) - ⭐ 204 / Ready to use Slack bot for lazy developers: start Jenkins jobs, watch Jira tickets, watch pull requests with AI support...
  * 🟡 [psychic](https://github.com/finic-ai/psychic) - ⭐ repo not found / Data integration platform for LLMs. Connect to SaaS tools with turnkey auth and sync documents from N data sources with only one integration
  * 🟢 [repopack](https://github.com/yamadashy/repopack) - ⭐ 21k / 📦 Repopack is a powerful tool that packs your entire repository into a single, AI-friendly file.
  * 🟡 [finic](https://github.com/finic-ai/finic) - ⭐ repo not found / Data integration platform for LLMs. Connect to SaaS tools with turnkey auth and sync documents from N data sources with only one integration
- * 🟢 [llmcord.py](https://github.com/jakobdylanc/llmcord.py) - ⭐ 730 / A Discord LLM chat bot that supports any OpenAI compatible API (OpenAI, AI/ML API, Mistral, Groq, OpenRouter, ollama, oobabooga, Jan, LM Studio and more)
- * 🟢 [django-ai-assistant](https://github.com/vintasoftware/django-ai-assistant) - ⭐ 387 / Integrate AI Assistants with Django to build intelligent applications
- * 🟡 [MindSQL](https://github.com/mindinventory/mindsql) - ⭐ 432 / MindSQL: A Python Text-to-SQL RAG Library simplifying database interactions. Seamlessly integrates with PostgreSQL, MySQL, SQLite, Snowflake, and BigQuery. Supports ChromaDB and Faiss for context-aware responses.
- * 🔴 [insights-bot](https://github.com/nekomeowww/insights-bot) - ⭐ 277 / A bot works with OpenAI GPT models to provide insights for your info flows.
- * 🔴 [Babagaboosh](https://github.com/dougdouggithub/babagaboosh) - ⭐ 480 / App that lets you have a verbal conversation with OpenAi's GPT 4
+ * 🟢 [llmcord.py](https://github.com/jakobdylanc/llmcord.py) - ⭐ 733 / A Discord LLM chat bot that supports any OpenAI compatible API (OpenAI, AI/ML API, Mistral, Groq, OpenRouter, ollama, oobabooga, Jan, LM Studio and more)
+ * 🟢 [django-ai-assistant](https://github.com/vintasoftware/django-ai-assistant) - ⭐ 389 / Integrate AI Assistants with Django to build intelligent applications
+ * 🟡 [MindSQL](https://github.com/mindinventory/mindsql) - ⭐ 434 / MindSQL: A Python Text-to-SQL RAG Library simplifying database interactions. Seamlessly integrates with PostgreSQL, MySQL, SQLite, Snowflake, and BigQuery. Supports ChromaDB and Faiss for context-aware responses.
+ * 🔴 [insights-bot](https://github.com/nekomeowww/insights-bot) - ⭐ 278 / A bot works with OpenAI GPT models to provide insights for your info flows.
+ * 🔴 [Babagaboosh](https://github.com/dougdouggithub/babagaboosh) - ⭐ 479 / App that lets you have a verbal conversation with OpenAi's GPT 4
  * 🟢 [wandbot](https://github.com/wandb/wandbot) - ⭐ 309 / wandbot is a technical support bot for Weights & Biases' AI developer tools that can run in Discord, Slack, ChatGPT and Zendesk
  * 🟢 [ai-data-analysis-MulitAgent](https://github.com/starpig1129/ai-data-analysis-mulitagent) - ⭐ 1.5k / AI-Driven Research Assistant: An advanced multi-agent system for automating complex research processes. Leveraging LangChain, OpenAI GPT, and LangGraph, this tool streamlines hypothesis generation, data analysis, visualization, and report writing. Perfect for researchers and data scientists seeking to enhance their workflow and productivity.
- * 🟡 [lobe-vidol](https://github.com/lobehub/lobe-vidol) - ⭐ 867 / 🧸 Lobe Vidol - Making Virtual Idols Accessible for EveryOne
+ * 🟡 [lobe-vidol](https://github.com/lobehub/lobe-vidol) - ⭐ 874 / 🧸 Lobe Vidol - Making Virtual Idols Accessible for EveryOne
  * 🟢 [builderbot](https://github.com/codigoencasa/builderbot) - ⭐ 2.9k / 🤖 Crear Chatbot WhatsApp en minutos. Únete a este proyecto OpenSource
  * 🟢 [hey](https://github.com/lnxpy/hey) - ⭐ 238 / 💬 AI-Powered Pair Programming Friend!
  * 🔴 [Auto-Gmail-Creator](https://github.com/ai-to-ai/auto-gmail-creator) - ⭐ 1.1k / Open Source Bulk Auto Gmail Creator Bot with Selenium & Seleniumwire ( Python ). Feel free to contact me with Django/Flask, ML, AI, GPT, Automation, Scraping.
- * 🟢 [design-studio](https://github.com/tiledesk/design-studio) - ⭐ 430 / Tiledesk's open-source visual, no-code designer where LLM/GPT AI meets a flexible 'graph' approach. Create conversations and automations effortlessly – a Voiceflow and Botpress alternative.
+ * 🟢 [design-studio](https://github.com/tiledesk/design-studio) - ⭐ 432 / Tiledesk's open-source visual, no-code designer where LLM/GPT AI meets a flexible 'graph' approach. Create conversations and automations effortlessly – a Voiceflow and Botpress alternative.
  * 🔴 [chatgpt-voice](https://github.com/sonngdev/chatgpt-voice) - ⭐ 174 / Have a conversation with ChatGPT. Casually 🔈 🤖 ⚡️
  * 🔴 [Open-LLaVA-NeXT](https://github.com/xiaoachen98/open-llava-next) - ⭐ 427 / An open-source implementation for training LLaVA-NeXT.
- * 🟡 [langchain-chatbot](https://github.com/shashankdeshpande/langchain-chatbot) - ⭐ 270 / Examples of chatbot implementations with Langchain and Streamlit
- * 🟡 [OpsPilot](https://github.com/weops-lab/opspilot) - ⭐ 189 / OpsPilot is an open source intelligent operation and maintenance assistant based on deep learning and LLM technology developed by the WeOps team. OpsPilot是WeOps团队开源的一个基于深度学习与LLM技术的智能运维助理
+ * 🟡 [langchain-chatbot](https://github.com/shashankdeshpande/langchain-chatbot) - ⭐ 271 / Examples of chatbot implementations with Langchain and Streamlit
+ * 🟡 [OpsPilot](https://github.com/weops-lab/opspilot) - ⭐ 190 / OpsPilot is an open source intelligent operation and maintenance assistant based on deep learning and LLM technology developed by the WeOps team. OpsPilot是WeOps团队开源的一个基于深度学习与LLM技术的智能运维助理
  * 🔴 [AI-in-a-Box](https://github.com/azure/ai-in-a-box) - ⭐ 587 / AI-in-a-Box leverages the expertise of Microsoft across the globe to develop and provide AI and ML solutions to the technical community. Our intent is to present a curated collection of solution accelerators that can help engineers establish their AI/ML environments and solutions rapidly and with minimal friction.
- * 🟢 [LocalAI](https://github.com/mudler/localai) - ⭐ 40k / :robot: The free, Open Source alternative to OpenAI, Claude and others. Self-hosted and local-first. Drop-in replacement for OpenAI,  running on consumer-grade hardware. No GPU required. Runs gguf, transformers, diffusers and many more models architectures. Features: Generate Text, Audio, Video, Images, Voice Cloning, Distributed inference
+ * 🟢 [LocalAI](https://github.com/mudler/localai) - ⭐ 41k / :robot: The free, Open Source alternative to OpenAI, Claude and others. Self-hosted and local-first. Drop-in replacement for OpenAI,  running on consumer-grade hardware. No GPU required. Runs gguf, transformers, diffusers and many more models architectures. Features: Generate Text, Audio, Video, Images, Voice Cloning, Distributed inference
  * 🟢 [bisheng](https://github.com/dataelement/bisheng) - ⭐ 11k / BISHENG is an open LLM devops platform for next generation Enterprise AI applications. Powerful and comprehensive features include: GenAI workflow, RAG, Agent, Unified model management, Evaluation, SFT, Dataset Management, Enterprise-level System Management, Observability and more.
- * 🟢 [ragflow](https://github.com/infiniflow/ragflow) - ⭐ 69k / RAGFlow is an open-source RAG (Retrieval-Augmented Generation) engine based on deep document understanding.
+ * 🟢 [ragflow](https://github.com/infiniflow/ragflow) - ⭐ 70k / RAGFlow is an open-source RAG (Retrieval-Augmented Generation) engine based on deep document understanding.
  * 🟢 [LlamaIndexTS](https://github.com/run-llama/llamaindexts) - ⭐ 3k / Data framework for your LLM applications. Focus on server side solution
  * 🟢 [repomix](https://github.com/yamadashy/repomix) - ⭐ 21k / 📦 Repomix (formerly Repopack) is a powerful tool that packs your entire repository into a single, AI-friendly file.
- * 🟢 [LangBot](https://github.com/rockchinq/langbot) - ⭐ 14k / Agent 平台
+ * 🟢 [LangBot](https://github.com/rockchinq/langbot) - ⭐ 15k / Agent 平台
  * 🟢 [open-im-server](https://github.com/openimsdk/open-im-server) - ⭐ 16k / IM Chat ChatGPT
  * 🟢 [aws-genai-llm-chatbot](https://github.com/aws-samples/aws-genai-llm-chatbot) - ⭐ 1.4k / A modular and comprehensive solution to deploy a Multi-LLM and Multi-RAG powered chatbot (Amazon Bedrock, HuggingFace, OpenAI, Meta, AI21, Cohere, Mistral) using AWS CDK on AWS
- * 🟢 [podcastfy](https://github.com/souzatharsis/podcastfy) - ⭐ 5.7k / An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI
+ * 🟢 [podcastfy](https://github.com/souzatharsis/podcastfy) - ⭐ 5.8k / An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI
  * 🟢 [extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) - ⭐ 1.3k / Home Assistant custom component of conversation agent. It uses OpenAI to control your devices.
  * 🟢 [AI-Data-Analysis-MultiAgent](https://github.com/starpig1129/ai-data-analysis-multiagent) - ⭐ 1.5k / AI-Driven Research Assistant: An advanced multi-agent system for automating complex research processes. Leveraging LangChain, OpenAI GPT, and LangGraph, this tool streamlines hypothesis generation, data analysis, visualization, and report writing. Perfect for researchers and data scientists seeking to enhance their workflow and productivity.
- * 🟢 [ipranges](https://github.com/lord-alfred/ipranges) - ⭐ 917 / 🔨 List all IP ranges from: Google (Cloud & GoogleBot), Bing (Bingbot), Amazon (AWS), Microsoft, Oracle (Cloud), GitHub, Facebook (Meta), OpenAI and other with daily updates.
+ * 🟢 [ipranges](https://github.com/lord-alfred/ipranges) - ⭐ 931 / 🔨 List all IP ranges from: Google (Cloud & GoogleBot), Bing (Bingbot), Amazon (AWS), Microsoft, Oracle (Cloud), GitHub, Facebook (Meta), OpenAI and other with daily updates.
  * 🟡 [Open-Interface](https://github.com/ambersahdev/open-interface) - ⭐ 2.5k / Control Any Computer Using LLMs
  * 🟡 [OmAgent](https://github.com/om-ai-lab/omagent) - ⭐ 2.6k / A Multimodal Language Agent Framework for Smart Devices and More
  * 🟢 [whisper-standalone-win](https://github.com/purfview/whisper-standalone-win) - ⭐ 2.7k / Whisper & Faster-Whisper standalone executables for those who don't want to bother with Python.
- * 🟢 [Hexabot](https://github.com/hexastack/hexabot) - ⭐ 899 / agents with ease.
+ * 🟢 [Hexabot](https://github.com/hexastack/hexabot) - ⭐ 901 / agents with ease.
  * 🟡 [nextjs-ollama-llm-ui](https://github.com/jakobhoeg/nextjs-ollama-llm-ui) - ⭐ 1.4k / Fully-featured web interface for Ollama LLMs
- * 🟡 [denser-chat](https://github.com/denser-org/denser-chat) - ⭐ 149 / Chat with PDF files with source highlights
- * 🟢 [NextChat](https://github.com/chatgptnextweb/nextchat) - ⭐ 87k / ✨ Local and Fast AI Assistant. Support: Web | iOS | MacOS | Android |  Linux | Windows
+ * 🔴 [denser-chat](https://github.com/denser-org/denser-chat) - ⭐ 149 / Chat with PDF files with source highlights
+ * 🟡 [NextChat](https://github.com/chatgptnextweb/nextchat) - ⭐ 87k / ✨ Local and Fast AI Assistant. Support: Web | iOS | MacOS | Android |  Linux | Windows
  * 🟡 [ai-chatbot-framework](https://github.com/alfredfrancis/ai-chatbot-framework) - ⭐ 2.1k / A python chatbot framework with Natural Language Understanding and Artificial Intelligence.
  * 🟡 [ai-pdf-chatbot-langchain](https://github.com/mayooear/ai-pdf-chatbot-langchain) - ⭐ 16k / LangChain & LangGraph AI chatbot for large PDF docs
  * 🟡 [deep-research-web-ui](https://github.com/anotiawang/deep-research-web-ui) - ⭐ 2.1k / (Supports DeepSeek R1) An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.
  * 🟢 [voice-pro](https://github.com/abus-aikorea/voice-pro) - ⭐ 5.2k / Gradio WebUI for audio processing, powered by Whisper (OpenAI-Whisper, Faster-Whisper, Whisper-Timestamped). Features Voice Changer(RVC), zero-shot Voice Cloning (E2, F5-TTS, CosyVoice), YouTube downloading, vocal isolation(UVR5), Text-to-Speech (Edge-TTS, kokoro), and multi-language translation. Perfect for content creators and developers.
- * 🟢 [hollama](https://github.com/fmaclen/hollama) - ⭐ 1k / A minimal web-UI for talking to Ollama (and OpenAI) servers
+ * 🟢 [hollama](https://github.com/fmaclen/hollama) - ⭐ 1.1k / A minimal web-UI for talking to Ollama (and OpenAI) servers
  * 🔴 [openai-assistants-quickstart](https://github.com/openai/openai-assistants-quickstart) - ⭐ 2k / OpenAI Assistants API quickstart with Next.js.
- * 🟢 [Sidekick](https://github.com/johnbean393/sidekick) - ⭐ 3.1k / A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp.
- * 🟡 [kirara-ai](https://github.com/lss233/kirara-ai) - ⭐ 17k / 🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |
+ * 🟢 [Sidekick](https://github.com/johnbean393/sidekick) - ⭐ 3.2k / A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp.
+ * 🟡 [kirara-ai](https://github.com/lss233/kirara-ai) - ⭐ 18k / 🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |
  * 🟡 [autoMate](https://github.com/yuruotong1/automate) - ⭐ 3.8k / Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make computers work by themselves
  * 🟢 [AstrBot](https://github.com/astrbotdevs/astrbot) - ⭐ 14k / ✨ 易上手的多平台 LLM 聊天机器人及开发框架 ✨ 平台支持 QQ、QQ频道、Telegram、微信、企微、飞书 | MCP 服务器、OpenAI、DeepSeek、Gemini、硅基流动、月之暗面、Ollama、OneAPI、Dify 等。附带 WebUI。
- * 🟡 [gurubase](https://github.com/gurubase/gurubase) - ⭐ 738 / Gurubase lets you add an "Ask AI" button to your technical docs, turning your content into a searchable Q&A assistant. It uses web pages, PDFs, YouTube videos, and GitHub repos as sources to generate instant, accurate answers with references. Deploy it via Slack, Discord, or a web widget.
+ * 🟡 [gurubase](https://github.com/gurubase/gurubase) - ⭐ 740 / Gurubase lets you add an "Ask AI" button to your technical docs, turning your content into a searchable Q&A assistant. It uses web pages, PDFs, YouTube videos, and GitHub repos as sources to generate instant, accurate answers with references. Deploy it via Slack, Discord, or a web widget.
  * 🟢 [Auto-Deep-Research](https://github.com/hkuds/auto-deep-research) - ⭐ 1.3k / "Your Fully-Automated Personal AI Assistant, and Open-Source & Cost-Efficient Alternative to OpenAI's Deep Research"
- * 🟢 [llmcord](https://github.com/jakobdylanc/llmcord) - ⭐ 730 / Make Discord your LLM frontend ● Supports any OpenAI compatible API (Ollama, AI/ML API, LM Studio, vLLM, OpenRouter, xAI, Mistral, Groq and more)
+ * 🟢 [llmcord](https://github.com/jakobdylanc/llmcord) - ⭐ 733 / Make Discord your LLM frontend ● Supports any OpenAI compatible API (Ollama, AI/ML API, LM Studio, vLLM, OpenRouter, xAI, Mistral, Groq and more)
  * 🟡 [flock](https://github.com/onelevenvy/flock) - ⭐ 1.1k / Flock is a workflow-based low-code platform for rapidly building chatbots, RAG, and coordinating multi-agent teams, powered by LangGraph, Langchain, FastAPI, and NextJS.（Flock 是一个基于workflow工作流的低代码平台，用于快速构建聊天机器人、RAG、Agent和Muti-Agent应用，采用 LangGraph、Langchain、FastAPI 和 NextJS 构建。）
  * 🟡 [Robby-chatbot](https://github.com/yvann-ba/robby-chatbot) - ⭐ 809 / AI chatbot 🤖 for chat with CSV, PDF, TXT files 📄 and YTB videos 🎥 | using Langchain🦜 | OpenAI | Streamlit ⚡
- * 🟢 [bytebot](https://github.com/bytebot-ai/bytebot) - ⭐ 9.9k / Bytebot is the container for desktop agents.
- * 🟢 [agentica](https://github.com/wrtnlabs/agentica) - ⭐ 974 / TypeScript AI Framework specialized AI Function Calling enhanced by compiler skills.
+ * 🟡 [bytebot](https://github.com/bytebot-ai/bytebot) - ⭐ 10k / Bytebot is the container for desktop agents.
+ * 🟢 [agentica](https://github.com/wrtnlabs/agentica) - ⭐ 983 / TypeScript AI Framework specialized AI Function Calling enhanced by compiler skills.
  * 🟢 [ElatoAI](https://github.com/akdeb/elatoai) - ⭐ 1.3k / Realtime AI speech with OpenAI Realtime API on Arduino ESP32 with Secure Websockets and Deno edge functions with >10min uninterrupted conversations globally for AI toys, AI companions, AI devices and more
- * 🟡 [XYBotV2](https://github.com/henryxiaoyang/xybotv2) - ⭐ 785 / 🤖 功能丰富的微信机器人框架 | AI对话、对接Dify、积分系统、游戏互动、每日新闻、天气查询 | 非Hook非Web实现 | 支持 Windows✅ Linux✅ MacOS✅ | 全新架构解决XYBot第一代痛点！
- * 🟢 [MCP-SuperAssistant](https://github.com/srbhptl39/mcp-superassistant) - ⭐ 2.1k / Brings MCP to ChatGPT, AI/ML API, Perplexity, Grok, Gemini, Google AI Studio, OpenRouter and more...
- * 🟢 [sanic-web](https://github.com/apconw/sanic-web) - ⭐ 1.7k / 一个轻量级、支持全链路且易于二次开发的大模型应用项目(Large Model Data Assistant) 支持DeepSeek/Qwen2.5等大模型 基于 Dify 、Ollama&Vllm、Sanic 和 Text2SQL 📊 等技术构建的一站式大模型应用开发项目，采用 Vue3、TypeScript 和 Vite 5 打造现代UI。它支持通过 ECharts 📈 实现基于大模型的数据图形化问答，具备处理 CSV 文件 📂 表格问答的能力。同时，能方便对接第三方开源 RAG 系统 检索系统 🌐等，以支持广泛的通用知识问答。
- * 🟢 [evolution-api](https://github.com/evolutionapi/evolution-api) - ⭐ 6.5k / Evolution API is an open-source WhatsApp integration API
- * 🟢 [deepchat](https://github.com/thinkinaixyz/deepchat) - ⭐ 5.1k / 🐬DeepChat - A smart assistant that connects powerful AI to your personal world
+ * 🟡 [XYBotV2](https://github.com/henryxiaoyang/xybotv2) - ⭐ 786 / 🤖 功能丰富的微信机器人框架 | AI对话、对接Dify、积分系统、游戏互动、每日新闻、天气查询 | 非Hook非Web实现 | 支持 Windows✅ Linux✅ MacOS✅ | 全新架构解决XYBot第一代痛点！
+ * 🟢 [MCP-SuperAssistant](https://github.com/srbhptl39/mcp-superassistant) - ⭐ 2.2k / Brings MCP to ChatGPT, AI/ML API, Perplexity, Grok, Gemini, Google AI Studio, OpenRouter and more...
+ * 🟢 [sanic-web](https://github.com/apconw/sanic-web) - ⭐ 1.8k / 一个轻量级、支持全链路且易于二次开发的大模型应用项目(Large Model Data Assistant) 支持DeepSeek/Qwen2.5等大模型 基于 Dify 、Ollama&Vllm、Sanic 和 Text2SQL 📊 等技术构建的一站式大模型应用开发项目，采用 Vue3、TypeScript 和 Vite 5 打造现代UI。它支持通过 ECharts 📈 实现基于大模型的数据图形化问答，具备处理 CSV 文件 📂 表格问答的能力。同时，能方便对接第三方开源 RAG 系统 检索系统 🌐等，以支持广泛的通用知识问答。
+ * 🟢 [evolution-api](https://github.com/evolutionapi/evolution-api) - ⭐ 6.6k / Evolution API is an open-source WhatsApp integration API
+ * 🟢 [deepchat](https://github.com/thinkinaixyz/deepchat) - ⭐ 5.2k / 🐬DeepChat - A smart assistant that connects powerful AI to your personal world
  * 🔴 [AChat](https://github.com/aprilnea/achat) - ⭐ 3.3k / 🌊 AChat - An open-source/self-hosted/local-first AI platform, designed for enterprises and teams, perfectly combining powerful local processing capabilities with seamless remote synchronization.
  * Sim Studio's interface is a lightweight, intuitive way to quickly build and deploy LLMs that connect with your favorite tools.
- * 🟢 [agents-flex](https://github.com/agents-flex/agents-flex) - ⭐ 582 / Agents-Flex is an elegant LLM Application Framework like LangChain with Java.
- * 🟢 [openai-agents-js](https://github.com/openai/openai-agents-js) - ⭐ 2k / A lightweight, powerful framework for multi-agent workflows and voice agents
- * 🟢 [atom](https://github.com/rush86999/atom) - ⭐ 655 / Atom Agent, your personal assistant for time, tasks, notes and research
- * 🟢 [Narratium.ai](https://github.com/narratium/narratium.ai) - ⭐ 782 / Open-source platform for AI-driven storytelling, worldbuilding, and immersive roleplay
- * 🟢 [ai_automation_suggester](https://github.com/itspecialist111/ai_automation_suggester) - ⭐ 637 / This custom Home Assistant integration automatically scans your entities, detects new devices, and uses AI (via cloud and local APIs) to suggest tailored automations. The integration provides automation suggestions via HASS notifications
- * 🟢 [ttsfm](https://github.com/dbccccccc/ttsfm) - ⭐ 712 / TTSFM mirrors OpenAI's TTS service, providing a compatible interface for text-to-speech conversion with multiple voice options for free.
- * 🟢 [macai](https://github.com/renset/macai) - ⭐ 770 / All-in-one native macOS AI chat application: Deepseek, ChatGPT, Claude, xAI Grok, Google Gemini, Perplexity, OpenRouter, and all Open AI-compatible API services
- * 🟡 [Orpheus-FastAPI](https://github.com/lex-au/orpheus-fastapi) - ⭐ 614 / High-performance Text-to-Speech server with OpenAI-compatible API, 8 voices, emotion tags, and modern web UI. Optimized for RTX GPUs.
- * 🟢 [LangBot](https://github.com/langbot-app/langbot) - ⭐ 14k / Slack 🧩 Integrated with ChatGPT、DeepSeek、Dify、n8n、Claude、Google Gemini、xAI、PPIO、Ollama、阿里云百炼、SiliconFlow、Qwen、Moonshot、SillyTraven、MCP、WeClone etc. LLM & Agent
+ * 🟢 [agents-flex](https://github.com/agents-flex/agents-flex) - ⭐ 603 / Agents-Flex is an elegant LLM Application Framework like LangChain with Java.
+ * 🟢 [openai-agents-js](https://github.com/openai/openai-agents-js) - ⭐ 2.1k / A lightweight, powerful framework for multi-agent workflows and voice agents
+ * 🟢 [atom](https://github.com/rush86999/atom) - ⭐ 664 / Atom Agent, your personal assistant for time, tasks, notes and research
+ * 🟢 [Narratium.ai](https://github.com/narratium/narratium.ai) - ⭐ 790 / Open-source platform for AI-driven storytelling, worldbuilding, and immersive roleplay
+ * 🟢 [ai_automation_suggester](https://github.com/itspecialist111/ai_automation_suggester) - ⭐ 656 / This custom Home Assistant integration automatically scans your entities, detects new devices, and uses AI (via cloud and local APIs) to suggest tailored automations. The integration provides automation suggestions via HASS notifications
+ * 🟢 [ttsfm](https://github.com/dbccccccc/ttsfm) - ⭐ 713 / TTSFM mirrors OpenAI's TTS service, providing a compatible interface for text-to-speech conversion with multiple voice options for free.
+ * 🟢 [macai](https://github.com/renset/macai) - ⭐ 778 / All-in-one native macOS AI chat application: Deepseek, ChatGPT, Claude, xAI Grok, Google Gemini, Perplexity, OpenRouter, and all Open AI-compatible API services
+ * 🟡 [Orpheus-FastAPI](https://github.com/lex-au/orpheus-fastapi) - ⭐ 623 / High-performance Text-to-Speech server with OpenAI-compatible API, 8 voices, emotion tags, and modern web UI. Optimized for RTX GPUs.
+ * 🟢 [LangBot](https://github.com/langbot-app/langbot) - ⭐ 15k / Slack 🧩 Integrated with ChatGPT、DeepSeek、Dify、n8n、Claude、Google Gemini、xAI、PPIO、Ollama、阿里云百炼、SiliconFlow、Qwen、Moonshot、SillyTraven、MCP、WeClone etc. LLM & Agent
  * 🟢 [MuseBot](https://github.com/yincongcyincong/musebot) - ⭐ 1.4k / AI chatbot that supports both Telegram, Discord, Slack, Lark, Work Wechat, compatible with various LLMs including OpenAI, Gemini, DeepSeek, Doubao, and OpenRouter. It offers intelligent conversation, image generation, video creation, and more. Works seamlessly in both private chats and group settings.
- * 🟢 [nekro-agent](https://github.com/kromiose/nekro-agent) - ⭐ 627 / 集代码执行能力/高度可扩展性为一体的多人跨平台聊天机器人：沙盒驱动｜可视化｜高扩展｜多模态; An Extensible Multi-person interactive Agent Framework Powered by LLM Code Generation; Support: QQ, Discord, Minecraft, Bilibili Live, SSE(SDK) ...
+ * 🟢 [nekro-agent](https://github.com/kromiose/nekro-agent) - ⭐ 641 / 集代码执行能力/高度可扩展性为一体的多人跨平台聊天机器人：沙盒驱动｜可视化｜高扩展｜多模态; An Extensible Multi-person interactive Agent Framework Powered by LLM Code Generation; Support: QQ, Discord, Minecraft, Bilibili Live, SSE(SDK) ...
  * Built with Tauri for native performance, just 10MB. Completely undetectable in video calls, screen shares, and recordings.
- * 🟢 [angular-node-java-ai](https://github.com/ganatan/angular-node-java-ai) - ⭐ 818 / Angular 20 Fullstack Starter with Node.js (JavaScript & TypeScript), Spring Boot, and AI (LLM, Voice, Podcast). Includes SSR, PWA, REST APIs, Docker, and CI/CD pipelines.
- * 🟢 [WeKnora](https://github.com/tencent/weknora) - ⭐ 7.9k / LLM-powered framework for deep document understanding, semantic retrieval, and context-aware answers using RAG paradigm.
- * 🟢 [aiavatarkit](https://github.com/uezo/aiavatarkit) - ⭐ 452 / 🥰 Building AI-based conversational avatars lightning fast ⚡️💬
- * 🟢 [sparka](https://github.com/franciscomoretti/sparka) - ⭐ 824 / AI Chat - Claude, ChatGPT, Gemini, and Grok. Advanced features, open-source, production-ready.
- * 🟢 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) - ⭐ 487 / 💭 一个可二次开发 Chat Bot 单轮对话 Web 端 MVP 原型模板, 基于 Vue 3, Vite7, TypeScript, Naive UI, Pinia(v3), UnoCSS 等主流技术构建, 🧤简单集成大模型 API, 采用单轮 AI 问答对话模式, 每次提问独立响应, 无需上下文, 支持 SSE 打字机效果流式输出, 集成 markdown-it  Mermaid/KaTex/LaTex 公式高亮预览, 星火, 智谱, 硅基流动, Deepseek V3/R1 深度思考推理模型预览, 兼容 <think> 标签, 💼 易于定制和快速搭建 Chat  类大语言模型产品 (附示例截图)
+ * 🟢 [angular-node-java-ai](https://github.com/ganatan/angular-node-java-ai) - ⭐ 816 / Angular 20 Fullstack Starter with Node.js (JavaScript & TypeScript), Spring Boot, and AI (LLM, Voice, Podcast). Includes SSR, PWA, REST APIs, Docker, and CI/CD pipelines.
+ * 🟢 [WeKnora](https://github.com/tencent/weknora) - ⭐ 10k / LLM-powered framework for deep document understanding, semantic retrieval, and context-aware answers using RAG paradigm.
+ * 🟢 [aiavatarkit](https://github.com/uezo/aiavatarkit) - ⭐ 466 / 🥰 Building AI-based conversational avatars lightning fast ⚡️💬
+ * 🟢 [sparka](https://github.com/franciscomoretti/sparka) - ⭐ 836 / AI Chat - Claude, ChatGPT, Gemini, and Grok. Advanced features, open-source, production-ready.
+ * 🟢 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) - ⭐ 492 / 💭 一个可二次开发 Chat Bot 单轮对话 Web 端 MVP 原型模板, 基于 Vue 3, Vite7, TypeScript, Naive UI, Pinia(v3), UnoCSS 等主流技术构建, 🧤简单集成大模型 API, 采用单轮 AI 问答对话模式, 每次提问独立响应, 无需上下文, 支持 SSE 打字机效果流式输出, 集成 markdown-it  Mermaid/KaTex/LaTex 公式高亮预览, 星火, 智谱, 硅基流动, Deepseek V3/R1 深度思考推理模型预览, 兼容 <think> 标签, 💼 易于定制和快速搭建 Chat  类大语言模型产品 (附示例截图)
  * 🟢 [TuyaOpen](https://github.com/tuya/tuyaopen) - ⭐ 1.2k / Next-gen AI+IoT framework for T2/T3/T5AI/ESP32/and more – Fast IoT and AI Agent hardware integration
- * 🟢 [bagel](https://github.com/extelligence-ai/bagel) - ⭐ 364 / Understand robotics and drone data with MCP and LLMs. ChatGPT for Physical AI.
- * 🟢 [Hacx-GPT](https://github.com/blacktechx011/hacx-gpt) - ⭐ 771 / Hacx GPT a powerful, evil brother of WormGPT.
+ * 🟢 [bagel](https://github.com/extelligence-ai/bagel) - ⭐ 369 / Understand robotics and drone data with MCP and LLMs. ChatGPT for Physical AI.
+ * 🟢 [Hacx-GPT](https://github.com/blacktechx011/hacx-gpt) - ⭐ 807 / Hacx GPT a powerful, evil brother of WormGPT.
  * Ready to respond intelligently, seamlessly integrating multiple LLMs and MCP tools.
  * 🟢 [Silo](https://github.com/kwokkwok/silo) - ⭐ 246 / 多模型同时对话、文生图，纯前端。Multi-model simultaneous chat、text-to-image generation, all done through pure front-end (API mode, no server-side needed).
- * 🟢 [DeepAnalyze](https://github.com/ruc-datalab/deepanalyze) - ⭐ 3k / DeepAnalyze is the first agentic LLM for autonomous data science.
- * 🟢 [lyra-exporter](https://github.com/yalums/lyra-exporter) - ⭐ 296 / Open-source multi-platform AI conversation manager supporting Claude, ChatGPT, Gemini, NotebookLM, Google AI Studio, SillyTavern and more. Actively improving mobile experience and expanding platform support
- * 🟢 [llm-x](https://github.com/mrdjohnson/llm-x) - ⭐ 282 / LLMX; Easiest 3rd party Local LLM UI for the web!
- * 🟢 [chatgpt-conversation-timeline](https://github.com/reborn14/chatgpt-conversation-timeline) - ⭐ 271 / 本插件为 ChatGPT、DeepSeek 与 Google Gemini 的对话页面添加了时间轴导航功能，让你能轻松地跳转至任意消息，提升浏览效率。
- * 🟢 [PDR_AI_v2](https://github.com/deodat-lawson/pdr_ai_v2) - ⭐ 696 / AI-powered document analysis platform built with Next.js, LangChain, PostgreSQL + pgvector. Upload, organize, and chat with documents. Includes predictive missing-document detection, role-based workflows, and page-level insight extraction.
- * 🟢 [open-whispr](https://github.com/herotools/open-whispr) - ⭐ 492 / Voice-to-text dictation app with local Whisper models and OpenAI API. Privacy-first, cross-platform, global hotkey activated.
+ * 🟢 [DeepAnalyze](https://github.com/ruc-datalab/deepanalyze) - ⭐ 3.3k / DeepAnalyze is the first agentic LLM for autonomous data science.
+ * 🟢 [lyra-exporter](https://github.com/yalums/lyra-exporter) - ⭐ 330 / Open-source multi-platform AI conversation manager supporting Claude, ChatGPT, Gemini, NotebookLM, Google AI Studio, SillyTavern and more. Actively improving mobile experience and expanding platform support
+ * 🟡 [llm-x](https://github.com/mrdjohnson/llm-x) - ⭐ 284 / LLMX; Easiest 3rd party Local LLM UI for the web!
+ * 🟢 [chatgpt-conversation-timeline](https://github.com/reborn14/chatgpt-conversation-timeline) - ⭐ 283 / 本插件为 ChatGPT、DeepSeek 与 Google Gemini 的对话页面添加了时间轴导航功能，让你能轻松地跳转至任意消息，提升浏览效率。
+ * 🟢 [PDR_AI_v2](https://github.com/deodat-lawson/pdr_ai_v2) - ⭐ 698 / AI-powered document analysis platform built with Next.js, LangChain, PostgreSQL + pgvector. Upload, organize, and chat with documents. Includes predictive missing-document detection, role-based workflows, and page-level insight extraction.
+ * 🟢 [open-whispr](https://github.com/herotools/open-whispr) - ⭐ 549 / Voice-to-text dictation app with local Whisper models and OpenAI API. Privacy-first, cross-platform, global hotkey activated.
  * Built with React, TypeScript, and Capacitor, it delivers a seamless conversational experience. Key features include customizable model configurations, multi-topic chat management, AI reasoning vi
- * 🟢 [conversational-agent-langchain](https://github.com/mfmezger/conversational-agent-langchain) - ⭐ 234 / FastAPI Backend for a Conversational Agent using Cohere, (Azure) OpenAI, Langchain & Langgraph and Qdrant as VectorDB
- * [Chatterbox-TTS-Server](https://github.com/devnen/chatterbox-tts-server) - Self-host the powerful Chatterbox TTS model. This server offers a user-friendly Web UI, flexible API endpoints (incl. OpenAI compatible), predefined voices, voice cloning, and large audiobook-scale text processing. Runs accelerated on NVIDIA (CUDA), AMD (ROCm), and CPU.
+ * 🟢 [conversational-agent-langchain](https://github.com/mfmezger/conversational-agent-langchain) - ⭐ 238 / FastAPI Backend for a Conversational Agent using Cohere, (Azure) OpenAI, Langchain & Langgraph and Qdrant as VectorDB
+ * 🟢 [Chatterbox-TTS-Server](https://github.com/devnen/chatterbox-tts-server) - ⭐ 715 / Self-host the powerful Chatterbox TTS model. This server offers a user-friendly Web UI, flexible API endpoints (incl. OpenAI compatible), predefined voices, voice cloning, and large audiobook-scale text processing. Runs accelerated on NVIDIA (CUDA), AMD (ROCm), and CPU.
+ * [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - This MCP server allows Claude and other AI assistants to access your LinkedIn. Scrape LinkedIn profiles and companies, get your recommended jobs, and perform job searches.
 
 ## Browser-extensions
 
@@ -613,13 +611,13 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) - ⭐ 21k / The ChatGPT Retrieval Plugin lets you easily search and find personal or work documents by asking questions in everyday language.
  * 🟢 [Gepetto](https://github.com/justicerage/gepetto) - ⭐ 3.3k / IDA plugin which queries OpenAI's gpt-3.5-turbo language model to speed up reverse-engineering
  * 🔴 [google-chatgpt-plugin](https://github.com/sogody/google-chatgpt-plugin) - ⭐ 119 / @ykdojo awesome @ykdojo! there is already a google chatgpt plugin too  🤯
- * 🟡 [DAILA](https://github.com/mahaloz/daila) - ⭐ 647 / A decompiler-unified plugin for accessing the OpenAI API to improve your decompilation experience
+ * 🟢 [DAILA](https://github.com/mahaloz/daila) - ⭐ 669 / A decompiler-unified plugin for accessing the OpenAI API to improve your decompilation experience
  * 🔴 [regexplore](https://github.com/0xhasanm/regexplore) - ⭐ 17 / Regexplore is a Volatility plugin designed to mimic the functionality of the Registry Explorer plugins in EZsuite
  * 🔴 [chat-todo-plugin](https://github.com/lencx/chat-todo-plugin) - ⭐ 258 / ✅ ChatGPT Plugin for managing a TODO list
  * 🟢 [textual](https://github.com/textualize/textual) - ⭐ 33k / Textual is a Rapid Application Development framework for Python. Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and (coming soon) a web browser!
  * 🟢 [Agent-LLM](https://github.com/josh-xt/agent-llm) - ⭐ 3.1k / An Artificial Intelligence Automation Platform. AI Instruction management from various providers, has an adaptive memory, and a versatile plugin system with many commands including web browsing. Supports many AI providers and models and growing support every day.
  * 🟢 [web-llm](https://github.com/mlc-ai/web-llm) - ⭐ 17k / Bringing large-language models and chat to web browsers. Everything runs inside the browser with no server support.
- * 🟢 [langchain-aiplugin](https://github.com/langchain-ai/langchain-aiplugin) - ⭐ 507 / "langchain as an aiplugin"🔥-super cool .@hwchase17 @langchainai this is like giving #chatgpt superpowers as it can now easily use langchain components(agents,chains etc)as plugins. this repo will scale up in no time.example: retrievalqa chain as a plugin
+ * 🟢 [langchain-aiplugin](https://github.com/langchain-ai/langchain-aiplugin) - ⭐ 508 / "langchain as an aiplugin"🔥-super cool .@hwchase17 @langchainai this is like giving #chatgpt superpowers as it can now easily use langchain components(agents,chains etc)as plugins. this repo will scale up in no time.example: retrievalqa chain as a plugin
  * 🔴 [plugins-quickstart](https://github.com/openai/plugins-quickstart) - ⭐ 4.2k / Get a ChatGPT plugin up and running in under 5 minutes!
  * 🔴 [dangermode](https://github.com/rgbkrk/dangermode) - ⭐ 78 / Dangermode is a ChatGPT Plugin written with Python and FastAPI that allows ChatGPT to execute code snippets in an IPython session.
  * 🟡 [examples](https://github.com/pinecone-io/examples) - ⭐ 3k / 如果你对如何开发chatgpt plugin感兴趣，推荐看一下这个视频，完整的介绍了：1. 什么是chatgpt plugin2. 如何开发一个langchain文档查询的chatgpt plugin3. 如何安装调试chatgpt plugin视频：：
@@ -629,7 +627,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [tweetGPT](https://github.com/yaroslav-n/tweetgpt) - ⭐ 669 / TweetGPT is a chrome extension that generates tweets and replies using chatGPT
  * 🔴 [ChatGPT-pdf](https://github.com/liady/chatgpt-pdf) - ⭐ 1.5k / A Chrome extension for downloading your ChatGPT history to PNG, PDF or a sharable link
  * 🔴 [chatgpt-chrome-extension](https://github.com/gragland/chatgpt-chrome-extension) - ⭐ 3k / A ChatGPT Chrome extension. Integrates ChatGPT into every text box on the internet.
- * 🔴 [summarize.site](https://github.com/clmnin/summarize.site) - ⭐ 752 / Summarize web pages using OpenAI ChatGPT
+ * 🔴 [summarize.site](https://github.com/clmnin/summarize.site) - ⭐ 753 / Summarize web pages using OpenAI ChatGPT
  * 🟢 [transformers.js](https://github.com/xenova/transformers.js) - ⭐ 15k / Run 🤗 Transformers in your browser!
  * 🟢 [bob-plugin-openai-translator](https://github.com/yetone/bob-plugin-openai-translator) - ⭐ 5.7k / 基于 ChatGPT API 的文本翻译、文本润色、语法纠错 Bob 插件，让我们一起迎接不需要巴别塔的新时代！
  * 🔴 [chatgpt-extension](https://github.com/iolivernguyen/chatgpt-extension) - ⭐ 156 / Minimal require.js implements CommonJS
@@ -637,7 +635,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [ChatGPT-Assistant](https://github.com/pdparchitect/chatgpt-assistant) - ⭐ 186 / say goodbye to manual extension development with chatgpt!   i made this extension automatically with chatgpt. #openai #openaichat
  * 🟢 [chatGPTBox](https://github.com/josstorer/chatgptbox) - ⭐ 11k / Integrating ChatGPT into your browser deeply, everything you need is here
  * 🔴 [YouTube_Summary_with_ChatGPT](https://github.com/kazuki-sf/youtube_summary_with_chatgpt) - ⭐ 849 / YouTube Summary with ChatGPT is a simple Chrome Extension (manifest v3) that allows you to get both YouTube video transcripts and summary of the video with OpenAI's ChatGPT AI technology.
- * 🟢 [simpread](https://github.com/kenshin/simpread) - ⭐ 8.5k / 简悦 ( SimpRead ) - 让你瞬间进入沉浸式阅读的扩展
+ * 🟡 [simpread](https://github.com/kenshin/simpread) - ⭐ 8.5k / 简悦 ( SimpRead ) - 让你瞬间进入沉浸式阅读的扩展
  * 🔴 [chatgpt-wechat-landing-page](https://github.com/1cloudy/chatgpt-wechat-landing-page) - ⭐ 111 / 一个 Chrome 浏览器插件，通过 ChatGPT 来自动响应微信私信或群聊中 @你 的消息的智能聊天机器人
  * 🔴 [WebGPT](https://github.com/0hq/webgpt) - ⭐ 3.8k / Run GPT model on the browser with WebGPU. An implementation of GPT inference in less than ~2000 lines of vanilla Javascript.
  * 🟢 [tabSidian](https://github.com/cgranier/tabsidian) - ⭐ 81 / tabSidian gathers your open browser tabs and turns them into a markdown list.
@@ -654,33 +652,33 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [butler.vim](https://github.com/lambdalisue/butler.vim) - ⭐ 30 / 🫖 Your butler. A ChatGPT like Vim/Neovim plugin that communicate with the OpenAI APIs
  * 🟡 [AgentGPT](https://github.com/reworkd/agentgpt) - ⭐ 35k / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.
  * 🔴 [gpt-assistant](https://github.com/builderio/gpt-assistant) - ⭐ 519 / An experiment to give an autonomous GPT agent access to a browser and have it accomplish tasks
- * 🔴 [AutoGPT-Next-Web](https://github.com/dogtiti/autogpt-next-web) - ⭐ 188 / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.一键免费部署你的私人AutoGPT 网页应用
+ * 🔴 [AutoGPT-Next-Web](https://github.com/dogtiti/autogpt-next-web) - ⭐ 189 / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.一键免费部署你的私人AutoGPT 网页应用
  * 🔴 [chatgpt-plugin-ts](https://github.com/transitive-bullshit/chatgpt-plugin-ts) - ⭐ 541 / Everything you need to start building ChatGPT Plugins in JS/TS 🔥
  * 🔴 [whisper_ros](https://github.com/ouxt-polaris/whisper_ros) - ⭐ 19 / whisper_ros://t.co/rqb3qulyyospeak_ros_voicevox_plugin、ros2があれば音声対話システムが作れますね（vad未実装なので音声認識精度はガバガバですが
  * 🔴 [pg_gpt](https://github.com/cloudquery/pg_gpt) - ⭐ 463 / Experimental extension that brings OpenAI API to your PostgreSQL to run queries in human language.
  * 🔴 [kubectl-ai](https://github.com/sozercan/kubectl-ai) - ⭐ 1.2k / ✨ Kubectl plugin for OpenAI GPT
  * 🔴 [ChatGPT_Extension](https://github.com/kazuki-sf/chatgpt_extension) - ⭐ 457 / ChatGPT Extension is a really simple Chrome Extension (manifest v3) that you can access OpenAI's ChatGPT from anywhere on the web.
- * 🟡 [ChatGPT](https://github.com/wieslawsoltes/chatgpt) - ⭐ 1.5k / A ChatGPT C# client for MacOS, Windows, Linux, Android, iOS and Browser. Powered by Avalonia UI framework.
+ * 🔴 [ChatGPT](https://github.com/wieslawsoltes/chatgpt) - ⭐ 1.5k / A ChatGPT C# client for MacOS, Windows, Linux, Android, iOS and Browser. Powered by Avalonia UI framework.
  * 🟡 [CodeGPT.nvim](https://github.com/dpayne/codegpt.nvim) - ⭐ repo not found / CodeGPT is a plugin for neovim that provides commands to interact with ChatGPT.
  * 🔴 [mind-wave](https://github.com/manateelazycat/mind-wave) - ⭐ 158 / Emacs AI plugin based on ChatGPT API
  * 🔴 [askgpt.vim](https://github.com/macrat/askgpt.vim) - ⭐ 3 / A plugin for Vim that incorporates ChatGPT to allow you to ask questions about your code.
- * 🔴 [ChatGPT-Plugins-Collection](https://github.com/logankilpatrick/chatgpt-plugins-collection) - ⭐ 669 / An unofficial collection of Plugins for ChatGPT, in any programming language!
+ * 🔴 [ChatGPT-Plugins-Collection](https://github.com/logankilpatrick/chatgpt-plugins-collection) - ⭐ 670 / An unofficial collection of Plugins for ChatGPT, in any programming language!
  * 🔴 [burpgpt](https://github.com/aress31/burpgpt) - ⭐ 2.2k / A Burp Suite extension that integrates OpenAI's GPT to perform an additional passive scan for discovering highly bespoke vulnerabilities, and enables running traffic-based analysis of any type.
  * 🔴 [openai-chatgpt-everywhere-extension](https://github.com/1997roylee/openai-chatgpt-everywhere-extension) - ⭐ 30 / Sample CSV file
  * 🔴 [awesome-chatgpt-plugins](https://github.com/imaurer/awesome-chatgpt-plugins) - ⭐ 92 / List of interesting resources for building and using ChatGPT plugins.
  * 🔴 [Chrome-GPT](https://github.com/richardyc/chrome-gpt) - ⭐ 1.8k / An AutoGPT agent that controls Chrome on your desktop
- * 🔴 [Auto-GPT-MetaTrader-Plugin](https://github.com/isaiahbjork/auto-gpt-metatrader-plugin) - ⭐ 534 / The AutoGPT MetaTrader Plugin is a software tool that enables traders to connect their MetaTrader 4 or 5 trading account to Auto-GPT.
+ * 🔴 [Auto-GPT-MetaTrader-Plugin](https://github.com/isaiahbjork/auto-gpt-metatrader-plugin) - ⭐ 536 / The AutoGPT MetaTrader Plugin is a software tool that enables traders to connect their MetaTrader 4 or 5 trading account to Auto-GPT.
  * 🔴 [Auto-GPT-Plugins](https://github.com/significant-gravitas/auto-gpt-plugins) - ⭐ 3.9k / Plugins for Auto-GPT
  * 🔴 [nextjs-chatgpt-plugin-starter](https://github.com/dabit3/nextjs-chatgpt-plugin-starter) - ⭐ 207 / ChatGPT plugin starter project using Next.js
  * 🔴 [sftly-replace](https://github.com/kmizu/sftly-replace) - ⭐ 4 / A Chrome extention to replace the selected text softly
  * 🔴 [chatgpt-plugin](https://github.com/solana-labs/chatgpt-plugin) - ⭐ 193 / 🧬@Solanalabs has developed an open-source reference implementation for a ChatGPT plugin.🧬The availability of #ChatGPT plugins will enable #Solana users to verify their wallet balances, transfer tokens, and acquire NFTs.🔽INFO
  * 🔴 [bmtools](https://github.com/openbmb/bmtools) - ⭐ 2.8k / BMTools: Tool Learning for Big Models, Open-Source Solutions of ChatGPT-Plugins, supports BabyAGI and Auto-GPTgithub:
  * 🟢 [pake](https://github.com/tw93/pake#popular-packages) - ⭐ 44k / The chrome-extension of 900Month is built by AngularJS.
- * 🟢 [CopilotForXcode](https://github.com/intitni/copilotforxcode) - ⭐ 8.2k / The missing GitHub Copilot and ChatGPT Xcode Source Editor Extension
+ * 🟢 [CopilotForXcode](https://github.com/intitni/copilotforxcode) - ⭐ 8.3k / The missing GitHub Copilot and ChatGPT Xcode Source Editor Extension
  * 🔴 [gpt-terminal-plugin](https://github.com/etherlegend/gpt-terminal-plugin) - ⭐ 34 / Universal command line plugin for ChatGPT
  * 🔴 [smartgpt](https://github.com/cormanz/smartgpt) - ⭐ 1.8k / A program that provides LLMs with the ability to complete complex tasks using plugins.
  * 🔴 [QGPTAgent](https://github.com/momaabna/qgptagent) - ⭐ 85 / The QGPT Agent is a powerful plugin for QGIS that utilizes the advanced natural language processing capabilities of the OpenAI GPT model to automate various processes in QGIS. With this plugin, users can interact with the QGIS software using natural language commands, significantly reducing the time and effort required to complete various tasks.
- * 🟢 [dify](https://github.com/langgenius/dify) - ⭐ 121k / One API for plugins and datasets, one interface for prompt engineering and visual operation, all for creating powerful AI applications.
+ * 🟢 [dify](https://github.com/langgenius/dify) - ⭐ 123k / One API for plugins and datasets, one interface for prompt engineering and visual operation, all for creating powerful AI applications.
  * [chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin#supabase) - The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language.
  * 🔴 [GameDealGenie-ChatGPT-Plugin](https://github.com/cyrisxd/gamedealgenie-chatgpt-plugin) - ⭐ 55 / ChatGPT plugin to get the current deals on PC games from multiple stores. Powered by Cheapshark
  * 🔴 [openai-plugin-fastapi](https://github.com/azure-samples/openai-plugin-fastapi) - ⭐ 432 / Scott Guthrie の基調講演で紹介された OpenAI プラグインのサンプルコードChatGPT Plugin Quickstart using Python and FastAPI #MSBuild
@@ -691,11 +689,11 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [Auto-GPT-Crypto-Plugin](https://github.com/isaiahbjork/auto-gpt-crypto-plugin) - ⭐ 279 / The AutoGPT Crypto Plugin is a software tool that enables traders to connect their Crypto wallet or exchange to Auto-GPT.
  * 🔴 [ChatGPT-Developer-Plugins](https://github.com/samuraigpt/chatgpt-developer-plugins) - ⭐ 1.6k / Run ChatGPT plugins for free without having access to Plus subscription
  * 🔴 [chatgpt-simple-todo-plugin](https://github.com/yoshinorisano/chatgpt-simple-todo-plugin) - ⭐ 22 / With this minimal code and instructions, you can get started on developing a ChatGPT Plugin. It's perfect as an example for your first plugin development.
- * 🟢 [chatgpt-export](https://github.com/yaph/chatgpt-export) - ⭐ 113 / A browser bookmarklet for exporting conversations with ChatGPT as markdown files.
+ * 🟡 [chatgpt-export](https://github.com/yaph/chatgpt-export) - ⭐ 114 / A browser bookmarklet for exporting conversations with ChatGPT as markdown files.
  * 🔴 [logseq-chatgpt-plugin](https://github.com/debanjandhar12/logseq-chatgpt-plugin) - ⭐ 120 / A tightly integrated ChatGPT plugin for Logseq.
  * 🔴 [autogpt-package](https://github.com/kurtosis-tech/autogpt-package) - ⭐ 162 / It's like Auto-GPT met Brew. The easiest and fastest way to get started with AutoGPT with any backend of your choice & whatever plugins you may need
  * 🔴 [PowerToys4OpenAI](https://github.com/robert-hoffmann/powertoys4openai) - ⭐ 41 / GPT chat extension for Chrome, Edge, and Opera. Direct integration with search results. Full chat interface with history management. No server needed & cost effective.
- * 🟢 [napari-chatgpt](https://github.com/royerlab/napari-chatgpt) - ⭐ 281 / A napari plugin to process and analyse images with chatGPT!
+ * 🟡 [napari-chatgpt](https://github.com/royerlab/napari-chatgpt) - ⭐ 281 / A napari plugin to process and analyse images with chatGPT!
  * 🔴 [kaguya](https://github.com/ykdojo/kaguya) - ⭐ 1.2k / A ChatGPT plugin that allows you to load and edit your local files in a controlled way, as well as run any Python, JavaScript, and bash script.
  * 🔴 [listennotes-chatgpt-plugin](https://github.com/listennotes/listennotes-chatgpt-plugin) - ⭐ 26 / Listen Notes ChatGPT Plugin for AI-powered podcast search.
  * 🔴 [chatgpt-github-plugin](https://github.com/carlos-lugo/chatgpt-github-plugin) - ⭐ 10 / This repository contains a plugin for ChatGPT that interacts with the GitHub API. It can fetch information about GitHub repositories, including the list of repositories, branch and files in a repository, and the content of a specific file.
@@ -706,31 +704,31 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [continue](https://github.com/continuedev/continue) - ⭐ 30k / ⏩ the open-source autopilot for software development—a VS Code extension that brings the power of ChatGPT to your IDE
  * 🟢 [GPT-Plugins](https://github.com/targed/gpt-plugins) - ⭐ 145 / GPT-Plugins is a GitHub repository that serves as a comprehensive list of plugins, add-ons, and extensions for ChatGPT, as well as other language models that are compatible with the GPT architecture.
  * 🔴 [web5-chatgpt-plugin](https://github.com/tbd54566975/web5-chatgpt-plugin) - ⭐ 21 / A chatGPT plugin that adds web5 code assistance and knowledge to ChatGPT
- * 🔴 [chatgpt-plugin](https://github.com/e2b-dev/chatgpt-plugin) - ⭐ 485 / Code interpreter on steroids for ChatGPT. Run any language, any terminal process, use filesystem freely. All with access to the internet.
+ * 🔴 [chatgpt-plugin](https://github.com/e2b-dev/chatgpt-plugin) - ⭐ 486 / Code interpreter on steroids for ChatGPT. Run any language, any terminal process, use filesystem freely. All with access to the internet.
  * 🔴 [awesome-chatgpt-plugins](https://github.com/highwayoflife/awesome-chatgpt-plugins) - ⭐ 165 / A curated list of all of the ChatGPT plugins available within ChatGPT plus, includes detailed descriptions and usage docs, as well as unofficial sources of plugins
- * 🟡 [meeper](https://github.com/pas1ko/meeper) - ⭐ 78 / Meeper 📝 - is your secretary for any in-browser conference.
+ * 🟡 [meeper](https://github.com/pas1ko/meeper) - ⭐ 79 / Meeper 📝 - is your secretary for any in-browser conference.
  * 🔴 [codesherpa](https://github.com/iamgreggarcia/codesherpa) - ⭐ 258 / A code interpreter and ChatGPT plugin
  * 🔴 [ethgpt](https://github.com/xinbenlv/ethgpt) - ⭐ 42 / smart contract functionalities
  * 🔴 [GodMode](https://github.com/smol-ai/godmode) - ⭐ 4.3k / Llama2! I use this 20 times a day.
  * 🔴 [Image-To-Text-OCR-extension-for-ChatGPT](https://github.com/tshetrim/image-to-text-ocr-extension-for-chatgpt) - ⭐ 84 / Image To Text (OCR) Chrome extension for ChatGPT
- * 🔴 [search-recommendations](https://github.com/niemingxing/search-recommendations) - ⭐ 199 / 搜索推荐词采集与内容生成助手是一款强大的Chrome插件，专为小红书、抖音、B站、知乎、百度、google用户设计。它能够自动收集并显示这些平台的搜索推荐词或联想词，保存下载为csv文件，帮助您更轻松地进行搜索、浏览和发现感兴趣的内容。同时可以利用chatgpt自动化批量生产与采集内容发布到wordpress站点。
+ * 🔴 [search-recommendations](https://github.com/niemingxing/search-recommendations) - ⭐ 201 / 搜索推荐词采集与内容生成助手是一款强大的Chrome插件，专为小红书、抖音、B站、知乎、百度、google用户设计。它能够自动收集并显示这些平台的搜索推荐词或联想词，保存下载为csv文件，帮助您更轻松地进行搜索、浏览和发现感兴趣的内容。同时可以利用chatgpt自动化批量生产与采集内容发布到wordpress站点。
  * 🔴 [openai.mini](https://github.com/llmapp/openai.mini) - ⭐ 121 / Implement OpenAI APIs and plugin-enabled ChatGPT with open source LLM and other models.
  * 🔴 [openplugin](https://github.com/openpluginaci/openplugin) - ⭐ 213 / Seamlessly integrate with OpenAI's ChatGPT plugins via API (or client), offering the same powerful functionality as the ChatGPT api + plugins!
  * 🟡 [chatgpt-desktop](https://github.com/inplex-sys/chatgpt-desktop) - ⭐ repo not found / ChatGPT in windows including AIPRM in it ( for people who can't install it on firefox )
  * 🔴 [superpower-chatgpt](https://github.com/saeedezzati/superpower-chatgpt) - ⭐ 1.6k / ChatGPT with superpowers! Search chat history, create folders, export all chats, pin messages, access thousands of community prompts, incognito mode, language and tone selection, and many more features
  * 🔴 [show-me-chatgpt-plugin](https://github.com/bra1ndump/show-me-chatgpt-plugin) - ⭐ 677 / Create and edit diagrams in ChatGPT
- * 🔴 [ChatGPT-Plugins](https://github.com/serp-ai/chatgpt-plugins) - ⭐ 245 / Repo for giving ChatGPT the ability to use web browsing, python code execution, and custom plugins
+ * 🔴 [ChatGPT-Plugins](https://github.com/serp-ai/chatgpt-plugins) - ⭐ 244 / Repo for giving ChatGPT the ability to use web browsing, python code execution, and custom plugins
  * 🔴 [ChatIDE](https://github.com/yagil/chatide) - ⭐ 223 / AI Coding Assistant in your IDE - ChatGPT (OpenAI) and Claude in a VSCode extension.
  * 🟡 [vim-chatgpt](https://github.com/codercooke/vim-chatgpt) - ⭐ 266 / Vim Plugin For ChatGPT
  * This plugin makes it easy to access AI-generated suggestions and insights within Obsidian, helping you improve your writing and brainstorming process.
- * 🔴 [chatgpt-plugins](https://github.com/copilot-us/chatgpt-plugins) - ⭐ 216 / Official ChatGPT Plugins🧩
+ * 🔴 [chatgpt-plugins](https://github.com/copilot-us/chatgpt-plugins) - ⭐ 215 / Official ChatGPT Plugins🧩
  * 🔴 [auto-chatgpt](https://github.com/ryuseisan/auto-chatgpt) - ⭐ 57 / Automate interaction with the browser version of ChatGPT.
- * 🔴 [chatlab](https://github.com/rgbkrk/chatlab) - ⭐ 152 / Bringing ChatGPT Plugins to your notebooks
+ * 🔴 [chatlab](https://github.com/rgbkrk/chatlab) - ⭐ 154 / Bringing ChatGPT Plugins to your notebooks
  * 🔴 [paperchat](https://github.com/forward-operators/paperchat) - ⭐ 38 / PaperChat - cli, API and ChatGPT plugin to query arXiv's dataset
  * 🔴 [chatgpt-microphone](https://github.com/davidmvenegas/chatgpt-microphone) - ⭐ 23 / Add voice-to-text and shortcut snippets to ChatGPT
  * 🔴 [github-chatgpt-plugin](https://github.com/aavetis/github-chatgpt-plugin) - ⭐ 25 / ChatGPT plugin to interact with anything in GitHub. Install “Chat With Code” from the ChatGPT plugin store.
- * 🟢 [eclipse-chatgpt-plugin](https://github.com/gradusnikov/eclipse-chatgpt-plugin) - ⭐ 124 / An Eclipse plugin that integrates with ChatGPT
- * 🔴 [automatic-chatgpt-dan](https://github.com/madkarmaa/automatic-chatgpt-dan) - ⭐ 135 / Browser userscript to automatically send DAN messages to ChatGPT
+ * 🟢 [eclipse-chatgpt-plugin](https://github.com/gradusnikov/eclipse-chatgpt-plugin) - ⭐ 125 / An Eclipse plugin that integrates with ChatGPT
+ * 🔴 [automatic-chatgpt-dan](https://github.com/madkarmaa/automatic-chatgpt-dan) - ⭐ 136 / Browser userscript to automatically send DAN messages to ChatGPT
  * 🔴 [sk-nl2ef-plugin](https://github.com/anthonypuppo/sk-nl2ef-plugin) - ⭐ 55 / A ChatGPT plugin built with Semantic Kernel that queries a database via natural language. Winner of Microsoft's first Semantic Kernel hackathon in the "Most Useful for the Enterprise" category.
  * 🟢 [Awesome-Plugins](https://github.com/targed/awesome-plugins) - ⭐ 145 / Awesome-Plugins is a GitHub repository that serves as a comprehensive list of plugins, add-ons, and extensions for ChatGPT, as well as other language models that are compatible with the GPT architecture.
  * This is the solution! With this repository you can have free clone of ChatGPT with plugin
@@ -742,86 +740,86 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [Openaibot](https://github.com/llmkira/openaibot) - ⭐ 2k / ⚡️ Build Your Own AssistantBot|🧀 Discord/Slack/Kook/Telegram |🍓 复刻 ChatGpt 架构 |⛓ ToolCall/FunctionCall|🔖  Plugin Support | 🌻 sh & docker-compose
  * More features in development
  * 🟢 [AI-Prompt-Genius](https://github.com/benf2004/ai-prompt-genius) - ⭐ 1.2k / Curate a custom library of AI Prompts
- * 🟢 [Ebook-Translator-Calibre-Plugin](https://github.com/bookfere/ebook-translator-calibre-plugin) - ⭐ 2.3k / A Calibre plugin to translate ebook into a specified language.
+ * 🟡 [Ebook-Translator-Calibre-Plugin](https://github.com/bookfere/ebook-translator-calibre-plugin) - ⭐ 2.3k / A Calibre plugin to translate ebook into a specified language.
  * 🟢 [chatgpt-plugin](https://github.com/ikechan8370/chatgpt-plugin) - ⭐ 1.1k / 云崽qq机器人的chatgpt插件
  * 🔴 [chatgpt-google-summary-extension](https://github.com/sparticleinc/chatgpt-google-summary-extension) - ⭐ 2k / Chrome extension to view ChatGPT summaries alongside Google search results and YouTube videos, also supports Yahoo! ニュース、PubMed、PMC、NewsPicks、Github、Nikkei、 Bing、Google Patents, and any page summary.
- * 🟢 [ReadSomething](https://github.com/readsomething/readsomething) - ⭐ 509 / 📖 一个开源的 Chrome 插件，可以将网页转成阅读模式，并且内置了 AI 总结、翻译、Markdown 转换等功能。
+ * 🟢 [ReadSomething](https://github.com/readsomething/readsomething) - ⭐ 511 / 📖 一个开源的 Chrome 插件，可以将网页转成阅读模式，并且内置了 AI 总结、翻译、Markdown 转换等功能。
  * 🟡 [writely](https://github.com/anc95/writely) - ⭐ 1.3k / ❤️‍🔥 A chrome extension as an alternative to Notion AI that goes beyond Notion AI. | 一个替代 Notion AI 的浏览器插件，不止于 Notion AI
  * 🟡 [CoDeveloperGPTengine](https://github.com/stoerr/codevelopergptengine) - ⭐ 16 / writing files, executing (build) actions
- * 🟡 [neoai.nvim](https://github.com/bryley/neoai.nvim) - ⭐ 576 / Neovim plugin for intracting with GPT models from OpenAI
- * 🟡 [nonebot_plugin_naturel_gpt](https://github.com/kromiose/nonebot_plugin_naturel_gpt) - ⭐ 508 / 一个基于NoneBot框架的Ai聊天插件，对接OpenAi文本生成接口，实现了机器人的人格 自定义/切换，聊天记忆等功能
+ * 🟡 [neoai.nvim](https://github.com/bryley/neoai.nvim) - ⭐ 575 / Neovim plugin for intracting with GPT models from OpenAI
+ * 🟡 [nonebot_plugin_naturel_gpt](https://github.com/kromiose/nonebot_plugin_naturel_gpt) - ⭐ 510 / 一个基于NoneBot框架的Ai聊天插件，对接OpenAi文本生成接口，实现了机器人的人格 自定义/切换，聊天记忆等功能
  * 🟢 [vim-ai](https://github.com/madox2/vim-ai) - ⭐ 1.1k / AI-powered code assistant for Vim. OpenAI and ChatGPT plugin for Vim and Neovim.
  * 🟢 [raycast-openai-translator](https://github.com/openai-translator/raycast-openai-translator) - ⭐ 435 / 基于 ChatGPT API 的 Raycast 翻译插件 - Raycast extension for translation based on ChatGPT API.
  * 🟢 [AI-Prompt-Genius](https://github.com/ai-prompt-genius/ai-prompt-genius) - ⭐ 1.2k / Curate a custom library of AI Prompts
  * 🟢 [supermemory](https://github.com/dhravya/supermemory) - ⭐ 14k / Build your own second brain with supermemory. It's a ChatGPT for your bookmarks. Import tweets or save websites and content using the chrome extension.
- * 🟡 [OpenCharacters](https://github.com/josephrocca/opencharacters) - ⭐ 398 / Simple little web interface for creating characters and chatting with them. It's basically a single HTML file - no server. Share characters using a link (character data is stored within the URL itself). All chat data is stored in your browser using IndexedDB. Currently supports OpenAI APIs and ~any Hugging Face model.
+ * 🟡 [OpenCharacters](https://github.com/josephrocca/opencharacters) - ⭐ 397 / Simple little web interface for creating characters and chatting with them. It's basically a single HTML file - no server. Share characters using a link (character data is stored within the URL itself). All chat data is stored in your browser using IndexedDB. Currently supports OpenAI APIs and ~any Hugging Face model.
  * Linux, Windows, Mac.
- * 🟡 [chatgpt-to-notion](https://github.com/l-a-r-t/chatgpt-to-notion) - ⭐ 389 / ChatGPT to Notion brings the cleverness of ChatGPT right into your Notion workspace!
+ * 🟡 [chatgpt-to-notion](https://github.com/l-a-r-t/chatgpt-to-notion) - ⭐ 390 / ChatGPT to Notion brings the cleverness of ChatGPT right into your Notion workspace!
  * 🟡 [neural](https://github.com/dense-analysis/neural) - ⭐ 509 / AI Vim/Neovim code generation plugin (OpenAI, ChatGPT, and more)
- * 🔴 [Sophia](https://github.com/kyegomez/sophia) - ⭐ 384 / Effortless plugin and play Optimizer to cut model training costs by 50%. New optimizer that is 2x faster than Adam on LLMs.
+ * 🔴 [Sophia](https://github.com/kyegomez/sophia) - ⭐ 383 / Effortless plugin and play Optimizer to cut model training costs by 50%. New optimizer that is 2x faster than Adam on LLMs.
  * 🟢 [ChatGPT-Gnome-Desktop-Extension](https://github.com/horrorpills/chatgpt-gnome-desktop-extension) - ⭐ 556 / ChatGPT Gnome Desktop Extension | Talk with ChatGPT from your menubar!
  * 🟢 [privacy-settings](https://github.com/stellarsand/privacy-settings) - ⭐ 1.7k / Guide to privacy settings for most major softwares and services.
- * 🟢 [nonebot-plugin-bilichat](https://github.com/well2333/nonebot-plugin-bilichat) - ⭐ 267 / 一个通过 OpenAI 来对b站视频进行总结的多功能 B站解析插件
- * 🟡 [Raycast-Easydict](https://github.com/tisfeng/raycast-easydict) - ⭐ 508 / A Raycast Extension for looking up words or translating text in an easy way. Support 48+ languages, support Linguee and Youdao dictionary, support OpenAI, DeepL, Google, Bing, Apple, Baidu, Tencent, Volcano, Youdao and Caiyun translation.
- * 🟡 [model.nvim](https://github.com/gsuuon/model.nvim) - ⭐ 392 / Neovim plugin for interacting with LLM's and building editor integrated prompts.
- * 🟢 [BrowserGPT](https://github.com/mayt/browsergpt) - ⭐ 421 / Command your browser with GPT
- * 🟢 [VisualChatGPTStudio](https://github.com/jeffdapaz/visualchatgptstudio) - ⭐ 271 / Add chatGPT functionalities directly on Visual Studio
+ * 🟡 [nonebot-plugin-bilichat](https://github.com/well2333/nonebot-plugin-bilichat) - ⭐ 267 / 一个通过 OpenAI 来对b站视频进行总结的多功能 B站解析插件
+ * 🟡 [Raycast-Easydict](https://github.com/tisfeng/raycast-easydict) - ⭐ 512 / A Raycast Extension for looking up words or translating text in an easy way. Support 48+ languages, support Linguee and Youdao dictionary, support OpenAI, DeepL, Google, Bing, Apple, Baidu, Tencent, Volcano, Youdao and Caiyun translation.
+ * 🟡 [model.nvim](https://github.com/gsuuon/model.nvim) - ⭐ 393 / Neovim plugin for interacting with LLM's and building editor integrated prompts.
+ * 🟢 [BrowserGPT](https://github.com/mayt/browsergpt) - ⭐ 422 / Command your browser with GPT
+ * 🟢 [VisualChatGPTStudio](https://github.com/jeffdapaz/visualchatgptstudio) - ⭐ 273 / Add chatGPT functionalities directly on Visual Studio
  * 🟢 [crawlee-python](https://github.com/apify/crawlee-python) - ⭐ 7.3k / Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with BeautifulSoup, Playwright, and raw HTTP. Both headful and headless mode. With proxy rotation.
  * 🟢 [supermemory](https://github.com/supermemoryai/supermemory) - ⭐ 14k / Build your own second brain with supermemory. It's a ChatGPT for your bookmarks. Import tweets or save websites and content using the chrome extension.
  * 🔴 [Auto-GPT-Plugin-Template](https://github.com/significant-gravitas/auto-gpt-plugin-template) - ⭐ 785 / A starting point for developing your own plug-in for Auto-GPT
- * 🟢 [joplin-plugin-jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) - ⭐ 317 / Joplin (note-taking) assistant running a very intelligent system (OpenAI/GPT, Hugging Face, Gemini, Llama, Universal Sentence Encoder, etc.)
- * 🔴 [ChatLLM-Web](https://github.com/ryan-yang125/chatllm-web) - ⭐ 635 / 🗣️ Chat with LLM like Vicuna totally in your browser with WebGPU, safely, privately, and with no server. Powered by web llm.
+ * 🟢 [joplin-plugin-jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) - ⭐ 318 / Joplin (note-taking) assistant running a very intelligent system (OpenAI/GPT, Hugging Face, Gemini, Llama, Universal Sentence Encoder, etc.)
+ * 🔴 [ChatLLM-Web](https://github.com/ryan-yang125/chatllm-web) - ⭐ 634 / 🗣️ Chat with LLM like Vicuna totally in your browser with WebGPU, safely, privately, and with no server. Powered by web llm.
  * No API Key required!
  * 🟡 [bob-plugin-openai-polisher](https://github.com/openai-translator/bob-plugin-openai-polisher) - ⭐ 669 / 使用 OpenAI API 给文本进行润色和语法纠错的 Bob 插件！完美代替 Grammarly！Licensed under CC BY-NC-SA 4.0
- * 🟢 [web-llm-chat](https://github.com/mlc-ai/web-llm-chat) - ⭐ 903 / Chat with AI large language models running natively in your browser. Enjoy private, server-free, seamless AI conversations.
+ * 🟡 [web-llm-chat](https://github.com/mlc-ai/web-llm-chat) - ⭐ 915 / Chat with AI large language models running natively in your browser. Enjoy private, server-free, seamless AI conversations.
  * 🔴 [chatgpt-advanced](https://github.com/interstellard/chatgpt-advanced) - ⭐ 6.5k / WebChatGPT: A browser extension that augments your ChatGPT prompts with web results.
  * 🟢 [linkedIn_auto_jobs_applier_with_AI](https://github.com/feder-cr/linkedin_auto_jobs_applier_with_ai) - ⭐ 29k / LinkedIn_AIHawk is a tool that automates  the jobs application process on LinkedIn. Utilizing artificial intelligence, it enables users to apply for multiple job offers in an automated and personalized way.
  * 🟢 [Plugin-VoiceGPT](https://github.com/wstxda/plugin-voicegpt) - ⭐ 1.2k / Use ChatGPT instead of Google Assistant
  * 🟢 [codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) - ⭐ 5.8k / ✨ A Copilot Chat experience in Neovim, complete with inline assistant.
  * It also supports seamless integration with the openai/langchain sdk.
- * 🟢 [parrot.nvim](https://github.com/frankroeder/parrot.nvim) - ⭐ 754 / parrot.nvim 🦜 - the plugin that brings stochastic parrots to Neovim. This is a gp.nvim-fork focused on simplicity.
+ * 🟢 [parrot.nvim](https://github.com/frankroeder/parrot.nvim) - ⭐ 760 / parrot.nvim 🦜 - the plugin that brings stochastic parrots to Neovim. This is a gp.nvim-fork focused on simplicity.
  * 🔴 [ChatGPTWizard](https://github.com/alidehbansiahkarbon/chatgptwizard) - ⭐ 268 / A ChatGPT, WriteSonic, YouChat, and Ollama(offline) plug-in for Embarcadero RAD Studio IDE XE5 to 12.1. https://getitnow.embarcadero.com/chatgptwizard
  * 🟢 [Auto_Jobs_Applier_AIHawk](https://github.com/feder-cr/auto_jobs_applier_aihawk) - ⭐ 29k / Auto_Jobs_Applier_AIHawk is a tool that automates  the jobs application process. Utilizing artificial intelligence, it enables users to apply for multiple job offers in an automated and personalized way.
- * 🟢 [ai-commits-intellij-plugin](https://github.com/blarc/ai-commits-intellij-plugin) - ⭐ 734 / AI Commits for IntelliJ based IDEs/Android Studio.
+ * 🟢 [ai-commits-intellij-plugin](https://github.com/blarc/ai-commits-intellij-plugin) - ⭐ 744 / AI Commits for IntelliJ based IDEs/Android Studio.
  * 🟢 [ChatGPTToolkitExtension](https://github.com/doggy8088/chatgpttoolkitextension) - ⭐ 176 / 提升 ChatGPT, Gemini, Claude, phind, Groq 網站的使用體驗，提供一些好用功能。像是自動從 URL 填入提示、在回應的地方出現自動提示按鈕。
- * 🟢 [LLM_Web_search](https://github.com/mamei16/llm_web_search) - ⭐ 271 / An extension for  oobabooga/text-generation-webui that enables the LLM to search the web using DuckDuckGo
+ * 🟢 [LLM_Web_search](https://github.com/mamei16/llm_web_search) - ⭐ 274 / An extension for  oobabooga/text-generation-webui that enables the LLM to search the web using DuckDuckGo
  * Combining adaptive memory, smart features, and a versatile plugin system, AGiXT delivers efficient and comprehensive AI solutions.
- * 🟡 [AutoGPT-Next-Web](https://github.com/connectai-e/autogpt-next-web) - ⭐ 3k / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.一键免费部署你的私人AutoGPT 网页应用
+ * 🔴 [AutoGPT-Next-Web](https://github.com/connectai-e/autogpt-next-web) - ⭐ 3k / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.一键免费部署你的私人AutoGPT 网页应用
  * 🟢 [Auto_Jobs_Applier](https://github.com/aihawk-app/auto_jobs_applier) - ⭐ 29k / Auto_Jobs_Applier_AIHawk is a tool that automates  the jobs application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in an automated and personalized way.
  * 🟢 [browser-use](https://github.com/gregpr07/browser-use) - ⭐ 74k / Open-Source Web Automation library with any LLM
  * 🟢 [Auto_Jobs_Applier](https://github.com/aihawk-co/auto_jobs_applier) - ⭐ 29k / Auto_Jobs_Applier by AIHawk is an Agen that automates  the jobs application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in an automated and personalized way.
  * 🟢 [Auto_Jobs_Applier_AI_Agent](https://github.com/aihawk-co/auto_jobs_applier_ai_agent) - ⭐ 29k / Auto_Jobs_Applier_AI_Agent by AIHawk is an AI Agent that automates  the jobs application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in an automated and personalized way.
  * 🟡 [pipelines](https://github.com/open-webui/pipelines) - ⭐ 2.2k / Pipelines: Versatile, UI-Agnostic OpenAI-Compatible Plugin Framework
  * 🟢 [aura-voice](https://github.com/ntegrals/aura-voice) - ⭐ 1.3k / Aura is like Siri, but in your browser. An AI voice assistant optimized for low latency responses.
- * 🟡 [AutoGPT-Next-Web](https://github.com/elricliu/autogpt-next-web) - ⭐ 3k / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.一键免费部署你的私人AutoGPT 网页应用
- * 🔴 [obsidian-Smart2Brain](https://github.com/your-papa/obsidian-smart2brain) - ⭐ 950 / An Obsidian plugin to interact with your privacy focused AI-Assistant making your second brain even smarter!
+ * 🔴 [AutoGPT-Next-Web](https://github.com/elricliu/autogpt-next-web) - ⭐ 3k / 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.一键免费部署你的私人AutoGPT 网页应用
+ * 🔴 [obsidian-Smart2Brain](https://github.com/your-papa/obsidian-smart2brain) - ⭐ 954 / An Obsidian plugin to interact with your privacy focused AI-Assistant making your second brain even smarter!
  * 🟢 [Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/jobs_applier_ai_agent_aihawk) - ⭐ 29k / Jobs_Applier_AI_Agent_AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way.
- * 🟡 [vscode-extension](https://github.com/flexpilot-ai/vscode-extension) - ⭐ 820 / Flexpilot - Open-Source, Native and a True GitHub Copilot Alternative for VS Code
+ * 🟡 [vscode-extension](https://github.com/flexpilot-ai/vscode-extension) - ⭐ 821 / Flexpilot - Open-Source, Native and a True GitHub Copilot Alternative for VS Code
  * 🟢 [nanobrowser](https://github.com/nanobrowser/nanobrowser) - ⭐ 12k / Open-source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator.
  * 🟢 [solon](https://github.com/opensolon/solon) - ⭐ 2.7k / 🔥 Java enterprise application development framework for full scenario: Restrained, Efficient, Open, Ecologicalll!!! 700% higher concurrency 50% memory savings Startup is 10 times faster. Packing 90% smaller; Compatible with java8 ~ java24. (Replaceable spring)
  * 🟢 [mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) - ⭐ 1.7k / A powerful Neovim plugin for managing MCP (Model Context Protocol) servers
- * 🟢 [notte](https://github.com/nottelabs/notte) - ⭐ 1.7k / 🔥 Opensource browser using agent
+ * 🟢 [notte](https://github.com/nottelabs/notte) - ⭐ 1.8k / 🔥 Opensource browser using agent
  * 🟡 [llm-scraper](https://github.com/mishushakov/llm-scraper) - ⭐ 6.1k / Turn any webpage into structured data using LLMs
  * 🟢 [SwitchAI](https://github.com/wstxda/switchai) - ⭐ 1.2k / Easily select, start, and manage your preferred AI digital assistant
  * 🟢 [chatGPTBox](https://github.com/chatgptbox-dev/chatgptbox) - ⭐ 11k / Integrating ChatGPT into your browser deeply, everything you need is here
- * 🟢 [ai-web-extensions](https://github.com/adamlui/ai-web-extensions) - ⭐ 522 / 🤖 AI browser extensions & userscripts to augment your web experience
+ * 🟢 [ai-web-extensions](https://github.com/adamlui/ai-web-extensions) - ⭐ 528 / 🤖 AI browser extensions & userscripts to augment your web experience
  * 🟡 [PotPlayer_ChatGPT_Translate](https://github.com/felix3322/potplayer_chatgpt_translate) - ⭐ repo not found / 这个实时字幕翻译插件将OpenAI的ChatGPT API（或任何具有相同API调用方法的模型）集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 This real-time subtitle translation plugin integrates OpenAI's ChatGPT API (or any model with the same API calling method) into PotPlayer. It enables you to translate subtitles on-the-fly while watching videos.
  * 🟡 [meta-vision-api](https://github.com/dcrebbin/meta-vision-api) - ⭐ 650 / Mai - Hacky Messenger browser extension & API for the Meta Glasses. "Hey Meta send a message to ChatGPT"
- * 🟢 [mcp-unity](https://github.com/codergamester/mcp-unity) - ⭐ 1.1k / Unity plugin for integrating Model Context Protocol (MCP) with the Unity Editor — designed for AI-assisted development and OpenAI, Gemini and Claude interoperability
+ * 🟢 [mcp-unity](https://github.com/codergamester/mcp-unity) - ⭐ 1.2k / Unity plugin for integrating Model Context Protocol (MCP) with the Unity Editor — designed for AI-assisted development and OpenAI, Gemini and Claude interoperability
  * 🟡 [meta-glasses-api](https://github.com/dcrebbin/meta-glasses-api) - ⭐ 650 / "Hey Meta send a message to ChatGPT" Mai: A Hacky Messenger browser extension & pseudo API for the Meta Glasses :eyeglasses:
- * 🟢 [innoshop](https://github.com/innocommerce/innoshop) - ⭐ 571 / Innoshop is an Open Source eCommerce System based on Laravel 12, supporting multiple languages, multiple currencies, integrated with OpenAI, and featuring plugin mechanisms and theme template development for enhanced user experience and system extensibility.
- * 🟢 [read-frog](https://github.com/mengxi-ream/read-frog) - ⭐ 3.1k / 🐸 Read Frog - Open Source Immersive Translate | 🐸 陪读蛙 - 开源沉浸式翻译
+ * 🟢 [innoshop](https://github.com/innocommerce/innoshop) - ⭐ 577 / Innoshop is an Open Source eCommerce System based on Laravel 12, supporting multiple languages, multiple currencies, integrated with OpenAI, and featuring plugin mechanisms and theme template development for enhanced user experience and system extensibility.
+ * 🟢 [read-frog](https://github.com/mengxi-ream/read-frog) - ⭐ 3.2k / 🐸 Read Frog - Open Source Immersive Translate | 🐸 陪读蛙 - 开源沉浸式翻译
  * Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems
- * 🟢 [Unity-MCP](https://github.com/ivanmurzak/unity-mcp) - ⭐ 574 / MCP Server + Plugin for Unity Editor and Unity game. The Plugin allows to connect to MCP clients like Claude Desktop or others.
- * 🟢 [chatluna](https://github.com/chatlunalab/chatluna) - ⭐ 371 / 多平台模型接入，可扩展，多种输出格式，提供大语言模型聊天服务的插件 | A bot plugin for LLM chat with multi-model integration, extensibility, and various output formats
+ * 🟢 [Unity-MCP](https://github.com/ivanmurzak/unity-mcp) - ⭐ 640 / MCP Server + Plugin for Unity Editor and Unity game. The Plugin allows to connect to MCP clients like Claude Desktop or others.
+ * 🟢 [chatluna](https://github.com/chatlunalab/chatluna) - ⭐ 375 / 多平台模型接入，可扩展，多种输出格式，提供大语言模型聊天服务的插件 | A bot plugin for LLM chat with multi-model integration, extensibility, and various output formats
  * 🟢 [Translate-It](https://github.com/isegaro/translate-it) - ⭐ 261 / Chrome/Firefox extension for translating(Read/Write/Listen) from Any Languages to Any Languages using API of  Google Gemini , OpenAi , OpenRouter and  WebAi.
  * 🟢 [nextai-translator](https://github.com/nextai-translator/nextai-translator) - ⭐ 25k / 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用    -    Browser extension and cross-platform desktop application for translation based on ChatGPT API.
- * 🟢 [AIPex](https://github.com/aipexstudio/aipex) - ⭐ 888 / AIPex: agentic assistant in your browser, automate your browser using natural language. ChatGPT Atlas Alternative, no migration need
- * 🟢 [BrowserOS](https://github.com/browseros-ai/browseros) - ⭐ 8.1k / 🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Arc/Dia.
- * 🟢 [GhidrAssist](https://github.com/jtang613/ghidrassist) - ⭐ 370 / An LLM extension for Ghidra to enable AI assistance in RE.
+ * 🟢 [AIPex](https://github.com/aipexstudio/aipex) - ⭐ 957 / AIPex: agentic assistant in your browser, automate your browser using natural language. ChatGPT Atlas Alternative, no migration need
+ * 🟢 [BrowserOS](https://github.com/browseros-ai/browseros) - ⭐ 8.3k / 🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Arc/Dia.
+ * 🟢 [GhidrAssist](https://github.com/jtang613/ghidrassist) - ⭐ 389 / An LLM extension for Ghidra to enable AI assistance in RE.
  * 🟢 [bob-plugin-openai-translator](https://github.com/nextai-translator/bob-plugin-openai-translator) - ⭐ 5.7k / 基于 OpenAI API 的文本翻译、文本润色、语法纠错 Bob 插件，让我们一起迎接不需要巴别塔的新时代！Licensed under CC BY-NC-SA 4.0
- * 🟢 [browser-operator-core](https://github.com/browseroperator/browser-operator-core) - ⭐ 344 / Browser Operator - The AI browser with built in Multi-Agent platform! Open source alternative to ChatGPT Atlas, Perplexity Comet, Dia and Microsoft CoPilot Edge Browser
- * [wp-autoplugin](https://github.com/wp-autoplugin/wp-autoplugin) - Quickly create functional plugins from simple descriptions, addressing specific needs without unnecessary bloat.
+ * 🟢 [browser-operator-core](https://github.com/browseroperator/browser-operator-core) - ⭐ 352 / Browser Operator - The AI browser with built in Multi-Agent platform! Open source alternative to ChatGPT Atlas, Perplexity Comet, Dia and Microsoft CoPilot Edge Browser
+ * 🟢 [wp-autoplugin](https://github.com/wp-autoplugin/wp-autoplugin) - ⭐ 349 / Quickly create functional plugins from simple descriptions, addressing specific needs without unnecessary bloat.
 
 ## CLIs
 
@@ -829,22 +827,22 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [shell_gpt](https://github.com/ther1d/shell_gpt) - ⭐ 12k / A command-line productivity tool powered by ChatGPT, will help you accomplish your tasks faster and more efficiently.
  * 🔴 [PyChatGPT](https://github.com/rawandahmad698/pychatgpt) - ⭐ 4.2k / ⚡️ Python client for the unofficial ChatGPT API with auto token regeneration, conversation tracking, proxy support and more.
  * 🔴 [chatblade](https://github.com/npiv/chatblade) - ⭐ 2.6k / A CLI Swiss Army Knife for ChatGPT
- * 🔴 [Alice](https://github.com/greshake/alice) - ⭐ 372 / Giving ChatGPT access to a real terminal
+ * 🔴 [Alice](https://github.com/greshake/alice) - ⭐ 373 / Giving ChatGPT access to a real terminal
  * 🔴 [command-ai](https://github.com/amachino/command-ai) - ⭐ 22 / AI chatbot in your terminal, powered by OpenAI API
  * 🔴 [shell-genie](https://github.com/dylanjcastillo/shell-genie) - ⭐ 480 / Your wishes are my commands
  * 🔴 [DirectAI](https://github.com/ustayready/directai) - ⭐ 62 / ChatGPT queries via OpenAI API in your terminal
  * 🔴 [Reptyl](https://github.com/0ut0flin3/reptyl) - ⭐ 145 / Cross-platform command line shell that supports execution of commands in natural language
  * 🔴 [wanna](https://github.com/hirokidaichi/wanna) - ⭐ 142 / Shell command launcher with natural language
- * 🔴 [datasetGPT](https://github.com/radi-cho/datasetgpt) - ⭐ 299 / A command-line interface to generate textual and conversational datasets with LLMs.
+ * 🔴 [datasetGPT](https://github.com/radi-cho/datasetgpt) - ⭐ 298 / A command-line interface to generate textual and conversational datasets with LLMs.
  * 🟡 [chatgpt-cli](https://github.com/j178/chatgpt-cli) - ⭐ 777 / fanfou bots
- * 🟡 [engshell](https://github.com/emcf/engshell) - ⭐ 2.2k / An English-language shell for any OS, powered by LLMs
+ * 🔴 [engshell](https://github.com/emcf/engshell) - ⭐ 2.2k / An English-language shell for any OS, powered by LLMs
  * 🔴 [node-chatgpt-api](https://github.com/waylaidwanderer/node-chatgpt-api) - ⭐ 4.2k / A client implementation for ChatGPT and Bing AI. Available as a Node.js module, REST API server, and CLI app.
  * 🔴 [chat-gpt-cli](https://github.com/jseguillon/chat-gpt-cli) - ⭐ 52 / PhantomJS QUnit testrunner which export results to JUnit XML format and coverage to Cobertura XML format to use with CI tools like Jenkins.
  * 🟡 [terminalGPT](https://github.com/jucasoliveira/terminalgpt) - ⭐ 1k / Get GPT like chatGPT on your terminal
  * 🔴 [chatgpt-gsheets](https://github.com/amrrs/chatgpt-gsheets) - ⭐ 31 / [new] #chatgpt in sheets! 🤯integrate the #chatgpt #api in @googlesheets in a few clicks, @1littlecoder shows you how!use cases: #seo, #socialmedia, #marketing, you name it! 🔥- tutorial:  code:  cost: $2/million tokens! 🙃
  * 🟢 [chatgpt-api](https://github.com/transitive-bullshit/chatgpt-api) - ⭐ 18k / Node.js client for the official ChatGPT API. 🔥
- * 🟢 [ChatGPT-Next-Web](https://github.com/yidadaa/chatgpt-next-web) - ⭐ 87k / 一键拥有你自己的 ChatGPT 网页服务。 One-Click to deploy your own ChatGPT web UI.
- * 🟡 [chathub](https://github.com/chathub-dev/chathub) - ⭐ 10k / All-in-one chatbot client
+ * 🟡 [ChatGPT-Next-Web](https://github.com/yidadaa/chatgpt-next-web) - ⭐ 87k / 一键拥有你自己的 ChatGPT 网页服务。 One-Click to deploy your own ChatGPT web UI.
+ * 🟡 [chathub](https://github.com/chathub-dev/chathub) - ⭐ 11k / All-in-one chatbot client
  * 🔴 [bing-chat](https://github.com/transitive-bullshit/bing-chat) - ⭐ 1.2k / Node.js client for Bing's new AI-powered search. It's like ChatGPT on steroids 🔥
  * 🟢 [aicommits](https://github.com/nutlope/aicommits) - ⭐ 8.8k / A CLI that writes your git commit messages for you with AI
  * 🟡 [opencommit](https://github.com/di-sukharev/opencommit) - ⭐ 7.1k / GPT CLI to auto-generate impressive commits in 1 second 🤯🔫
@@ -868,136 +866,136 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [chatgpt-ui](https://github.com/wongsaang/chatgpt-ui) - ⭐ 1.6k / A ChatGPT web client that supports multiple users, multiple database connections for persistent data storage, supports i18n. Provides Docker images and quick deployment scripts.
  * 🟢 [hfuzz](https://github.com/thehlopster/hfuzz) - ⭐ 104 / Wordlist for web fuzzing, made from a variety of reliable sources including: result from my pentests, git.rip, ChatGPT, Lex, nuclei templates, web-scanners, seclist, bo0m, and more.
  * 🔴 [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) - ⭐ 159k / Master the command line, in one page
- * 🟡 [DelphiOpenAI](https://github.com/hemulgm/delphiopenai) - ⭐ 296 / OpenAI API client for Delphi. Use ChatGPT, DALL-E and other products.
- * 🔴 [duet-gpt](https://github.com/kristoferlund/duet-gpt) - ⭐ 168 / A conversational semi-autonomous developer assistant. AI pair programming without the copypasta.
+ * 🟡 [DelphiOpenAI](https://github.com/hemulgm/delphiopenai) - ⭐ 299 / OpenAI API client for Delphi. Use ChatGPT, DALL-E and other products.
+ * 🔴 [duet-gpt](https://github.com/kristoferlund/duet-gpt) - ⭐ 169 / A conversational semi-autonomous developer assistant. AI pair programming without the copypasta.
  * 🔴 [elia](https://github.com/darrenburns/elia) - ⭐ 2.4k / A terminal ChatGPT client built with Textual
  * 🟡 [README-AI](https://github.com/eli64s/readme-ai) - ⭐ 2.8k / 🚀 CLI tool that generates beautiful and informative README Markdown files. Powered by OpenAI's GPT APIs 💫
  * 🔴 [openai-powershell-samples](https://github.com/dfinke/openai-powershell-samples) - ⭐ 15 / 🚀 Launched my @OpenAI/@Azure PowerShell Samples! With the PowerShellAI module, you'll have the power of ChatGPT at your fingertips. Explore the samples in Polyglot Interactive Notebooks. Let's redefine what's possible with AI! 👇  #PowerShell #MSBuild
- * 🟢 [chatgpt-cli](https://github.com/marcolardera/chatgpt-cli) - ⭐ 478 / Simple yet effective command line client for chatting with ChatGPT using the official API
+ * 🟢 [chatgpt-cli](https://github.com/marcolardera/chatgpt-cli) - ⭐ 479 / Simple yet effective command line client for chatting with ChatGPT using the official API
  * 🔴 [OpenAIR](https://github.com/umatter/openair) - ⭐ 15 / OpenAI R client
  * 🔴 [ChatGPT-Midjourney](https://github.com/licoy/chatgpt-midjourney) - ⭐ 6.5k / 🎨 一键拥有你自己的 ChatGPT+Midjourney 网页服务 \ Own your own ChatGPT+Midjourney web service with one click
  * 🟡 [termGPT](https://github.com/tcapelle/termgpt) - ⭐ 80 / A simple wrapper to call openAI's chatGPT on the terminal written in Python
  * 🔴 [Chat2DB](https://github.com/alibaba/chat2db) - ⭐ 8.1k / 🔥 🔥 🔥 An intelligent and versatile general-purpose SQL client and reporting tool for databases which integrates ChatGPT capabilities.(智能的通用数据库SQL客户端和报表工具)
  * 🟢 [llm-toolbox](https://github.com/sderev/llm-toolbox) - ⭐ 40 / LLM-Toolbox is a versatile collection of command-line interface (CLI) tools that utilize AI to perform various tasks, including proofreading, identifying appropriate shell commands, generating automatic commit messages, and more.
  * 🟢 [chatgpt.js](https://github.com/chatgptjs/chatgpt.js) - ⭐ 2k / 🤖 A powerful client-side JavaScript library for ChatGPT
- * 🟡 [Clippy](https://github.com/firecubestudios/clippy) - ⭐ 392 / Clippy by FireCube.
+ * 🟡 [Clippy](https://github.com/firecubestudios/clippy) - ⭐ 395 / Clippy by FireCube.
  * 🟢 [aider](https://github.com/paul-gauthier/aider) - ⭐ 39k / aider is GPT powered coding in your terminal
  * 🟢 [Chat2DB](https://github.com/chat2db/chat2db) - ⭐ 25k / 🔥 🔥 🔥 An intelligent and versatile general-purpose SQL client and reporting tool for databases which integrates ChatGPT capabilities.(智能的通用数据库SQL客户端和报表工具)
  * 🔴 [gpt-web-terminal](https://github.com/ltyzzzxxx/gpt-web-terminal) - ⭐ 248 / ✨ Open ChatGPT with Programmer's Approach! GPT Terminal is a platform that allows you to communicate with GPT in a terminal.
- * 🔴 [chatgpt-web](https://github.com/dqzboy/chatgpt-web) - ⭐ 154 / ChatGPT Web One-click deployment
+ * 🔴 [chatgpt-web](https://github.com/dqzboy/chatgpt-web) - ⭐ 153 / ChatGPT Web One-click deployment
  * 🟢 [tgpt](https://github.com/aandrew-me/tgpt) - ⭐ 3k / ChatGPT in terminal without needing API keys
- * 🟢 [chatgpt-cli](https://github.com/kardolus/chatgpt-cli) - ⭐ 849 / ChatGPT CLI is an advanced command-line interface for OpenAI's ChatGPT, offering streaming, query mode, and history tracking for seamless and context-aware conversations. Ideal for both users and developers, it provides advanced configuration and easy setup options to ensure a tailored conversational experience with the GPT model.
- * 🟡 [lobe-commit](https://github.com/lobehub/lobe-commit) - ⭐ 372 / 💌 Lobe Commit is a CLI tool that uses Langchain/ChatGPT to generate Gitmoji-based commit messages
+ * 🟢 [chatgpt-cli](https://github.com/kardolus/chatgpt-cli) - ⭐ 855 / ChatGPT CLI is an advanced command-line interface for OpenAI's ChatGPT, offering streaming, query mode, and history tracking for seamless and context-aware conversations. Ideal for both users and developers, it provides advanced configuration and easy setup options to ensure a tailored conversational experience with the GPT model.
+ * 🟡 [lobe-commit](https://github.com/lobehub/lobe-commit) - ⭐ 378 / 💌 Lobe Commit is a CLI tool that uses Langchain/ChatGPT to generate Gitmoji-based commit messages
  * 🔴 [SuperSummarizeAI](https://github.com/alexandrevl/supersummarizeai) - ⭐ 13 / Unleash the power of AI with SuperSummarizeAI! Effortlessly extract, condense, and clip content from webpages and YouTube videos using ChatGPT. Turning endless streams of content into digestible summaries.
  * 🔴 [minion](https://github.com/mikaelvesavuori/minion) - ⭐ 18 / The easiest and most lightweight way for developers to use ChatGPT in a CLI.
  * 🔴 [chai-ruby](https://github.com/rogueocelot/chai-ruby) - ⭐ 8 / cd into the directory open in GNOME Files with a terminal emulator of your choice
- * 🔴 [llm-code-interpreter](https://github.com/e2b-dev/llm-code-interpreter) - ⭐ 485 / Powered by AI Playgrounds by E2B. Code interpreter on steroids for ChatGPT. Run any language, any terminal process, use filesystem freely. All with access to the internet.
+ * 🔴 [llm-code-interpreter](https://github.com/e2b-dev/llm-code-interpreter) - ⭐ 486 / Powered by AI Playgrounds by E2B. Code interpreter on steroids for ChatGPT. Run any language, any terminal process, use filesystem freely. All with access to the internet.
  * 🟢 [lobe-chat](https://github.com/lobehub/lobe-chat) - ⭐ 69k / 🤖 Lobe Chat - an open-source, extensible (Function Calling), high-performance chatbot framework. It supports one-click free deployment of your private ChatGPT/LLM web application.
  * 🔴 [paperify](https://github.com/jstrieb/paperify) - ⭐ 376 / Transform any document, web page, or eBook into a research paper (ChatGPT not required)
  * 🔴 [cli](https://github.com/bashsenpai/cli) - ⭐ 45 / BashSenpai is a terminal assistant powered by ChatGPT.
  * 🔴 [unit-runtime](https://github.com/unit-mesh/unit-runtime) - ⭐ 116 / Unit Runtime 是一个 ChatGPT 等 AI 代码的运行环境，可一键启动并实时交互，帮助您快速构建和测试 AI 代码。Unit Runtime is an efficient and user-friendly AI code execution environment that allows for one-click startup and real-time interaction, helping you quickly build and test AI code.
  * 🔴 [aih](https://github.com/databingo/aih) - ⭐ 158 / Talk to AI modes in terminal.
- * 🔴 [Sense](https://github.com/f0x1d/sense) - ⭐ 85 / OpenAI client for Android with ChatGPT support
+ * 🔴 [Sense](https://github.com/f0x1d/sense) - ⭐ 86 / OpenAI client for Android with ChatGPT support
  * 🔴 [sparrow](https://github.com/soulteary/sparrow) - ⭐ 96 / ChatGPT Style client-compatible Backend Server, open source implementation.
- * 🟡 [chatgpt-md-translator](https://github.com/smikitky/chatgpt-md-translator) - ⭐ 318 / CLI to translate Markdown docs using ChatGPT API
- * 🟢 [ollama-webui](https://github.com/ollama-webui/ollama-webui) - ⭐ 117k / ChatGPT-Style Responsive Chat Web UI Client (GUI) for Ollama 🦙
+ * 🟡 [chatgpt-md-translator](https://github.com/smikitky/chatgpt-md-translator) - ⭐ 319 / CLI to translate Markdown docs using ChatGPT API
+ * 🟢 [ollama-webui](https://github.com/ollama-webui/ollama-webui) - ⭐ 119k / ChatGPT-Style Responsive Chat Web UI Client (GUI) for Ollama 🦙
  * 🔴 [BibiGPT-v1](https://github.com/jimmylv/bibigpt-v1) - ⭐ 5.8k / BibiGPT v1 · one-Click AI Summary for Audio/Video & Chat with Learning Content: Bilibili | YouTube | Tweet丨TikTok丨Dropbox丨Google Drive丨Local files | Websites丨Podcasts | Meetings | Lectures, etc. 音视频内容 AI 一键总结 & 对话：哔哩哔哩丨YouTube丨推特丨小红书丨抖音丨快手丨百度网盘丨阿里云盘丨网页丨播客丨会议丨本地文件等 (原 BiliGPT 省流神器 & AI课代表)
  * 🟢 [open-interpreter](https://github.com/killianlucas/open-interpreter) - ⭐ 61k / OpenAI's Code Interpreter in your terminal, running locally
  * 🟢 [llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine) - ⭐ 3.7k / Power CLI and Workflow manager for LLMs (core package)
  * 🟡 [openai-kotlin](https://github.com/aallam/openai-kotlin) - ⭐ 1.8k / OpenAI API client for Kotlin with multiplatform and coroutines capabilities.
  * 🟡 [sqlchat](https://github.com/sqlchat/sqlchat) - ⭐ 5.6k / Chat-based SQL Client and Editor for the next decade
- * 🟢 [gptel](https://github.com/karthink/gptel) - ⭐ 3k / A simple LLM client for Emacs
- * 🟢 [OpenAI-DotNet](https://github.com/rageagainstthepixel/openai-dotnet) - ⭐ 761 / A Non-Official OpenAI RESTful API Client for DotNet
+ * 🟢 [gptel](https://github.com/karthink/gptel) - ⭐ 3.1k / A simple LLM client for Emacs
+ * 🟢 [OpenAI-DotNet](https://github.com/rageagainstthepixel/openai-dotnet) - ⭐ 763 / A Non-Official OpenAI RESTful API Client for DotNet
  * 🟢 [every-chatgpt-gui](https://github.com/billmei/every-chatgpt-gui) - ⭐ 3.9k / Every front-end GUI client for ChatGPT
- * 🔴 [yai](https://github.com/ekkinox/yai) - ⭐ 848 / Your AI powered terminal assistant.
- * 🟡 [gpt-cli](https://github.com/kharvd/gpt-cli) - ⭐ 727 / Command-line interface for ChatGPT, Claude and Bard
+ * 🔴 [yai](https://github.com/ekkinox/yai) - ⭐ 852 / Your AI powered terminal assistant.
+ * 🟡 [gpt-cli](https://github.com/kharvd/gpt-cli) - ⭐ 725 / Command-line interface for ChatGPT, Claude and Bard
  * 🔴 [Gemini](https://github.com/kyegomez/gemini) - ⭐ 459 / The open source implementation of Gemini, the model that will "eclipse ChatGPT" by Google
- * 🟡 [MoneyPrinterTurbo](https://github.com/harry0703/moneyprinterturbo) - ⭐ 48k / 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.
- * 🟡 [zap-gpt](https://github.com/marcusgoncalvess/zap-gpt) - ⭐ 597 / Este projeto explora a integração do ChatGPT com o WhatsApp, transformando o chatbot em um assistente virtual capaz de realizar tarefas como falar com amigos, responder a perguntas de clientes, e muito mais, com um toque de humanização nas conversas.
- * 🟡 [zap-gpt-free](https://github.com/marcusgoncalvess/zap-gpt-free) - ⭐ 597 / Este projeto explora a integração do ChatGPT com o WhatsApp, transformando o chatbot em um assistente virtual capaz de realizar tarefas como falar com amigos, responder a perguntas de clientes, e muito mais, com um toque de humanização nas conversas.
- * 🟡 [chatAir](https://github.com/flyun/chatair) - ⭐ 781 / ☁️A native Android client for OpenAI and Gemini ☁️OpenAI 和 Gemini 的原生安卓客户端
+ * 🟢 [MoneyPrinterTurbo](https://github.com/harry0703/moneyprinterturbo) - ⭐ 48k / 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.
+ * 🔴 [zap-gpt](https://github.com/marcusgoncalvess/zap-gpt) - ⭐ 597 / Este projeto explora a integração do ChatGPT com o WhatsApp, transformando o chatbot em um assistente virtual capaz de realizar tarefas como falar com amigos, responder a perguntas de clientes, e muito mais, com um toque de humanização nas conversas.
+ * 🔴 [zap-gpt-free](https://github.com/marcusgoncalvess/zap-gpt-free) - ⭐ 597 / Este projeto explora a integração do ChatGPT com o WhatsApp, transformando o chatbot em um assistente virtual capaz de realizar tarefas como falar com amigos, responder a perguntas de clientes, e muito mais, com um toque de humanização nas conversas.
+ * 🟡 [chatAir](https://github.com/flyun/chatair) - ⭐ 782 / ☁️A native Android client for OpenAI and Gemini ☁️OpenAI 和 Gemini 的原生安卓客户端
  * 🔴 [matrix-chatgpt-bot](https://github.com/matrixgpt/matrix-chatgpt-bot) - ⭐ 240 / Talk to ChatGPT via any Matrix client!
- * 🟡 [lobe-cli-toolbox](https://github.com/lobehub/lobe-cli-toolbox) - ⭐ 372 / 🪀 Lobe CLI Toolbox - AI CLI Toolbox, enhancing git commit and i18n workflow efficiency
+ * 🟡 [lobe-cli-toolbox](https://github.com/lobehub/lobe-cli-toolbox) - ⭐ 378 / 🪀 Lobe CLI Toolbox - AI CLI Toolbox, enhancing git commit and i18n workflow efficiency
  * 🟢 [openai-scala-client](https://github.com/cequence-io/openai-scala-client) - ⭐ 240 / Scala client for OpenAI API
- * 🔴 [ChatGPTCLIBot](https://github.com/lagpixellol/chatgptclibot) - ⭐ 341 / ChatGPT Bot in CLI with long term memory support using Embeddings.
+ * 🔴 [ChatGPTCLIBot](https://github.com/lagpixellol/chatgptclibot) - ⭐ 340 / ChatGPT Bot in CLI with long term memory support using Embeddings.
  * 🟡 [openai4j](https://github.com/lambdua/openai4j) - ⭐ 407 / Java client library for OpenAI API.Full support for all OpenAI API models including Completions, Chat, Edits, Embeddings, Audio, Files, Assistants-v2, Images, Moderations, Batch, and Fine-tuning.
- * 🟢 [json-translator](https://github.com/mololab/json-translator) - ⭐ 586 / Argos
+ * 🟡 [json-translator](https://github.com/mololab/json-translator) - ⭐ 592 / Argos
  * 🟢 [gptme](https://github.com/erikbjare/gptme) - ⭐ 4.1k / Chat with LLMs equipped with local tools: executes python and bash, edits local files, browses the web.
- * 🟡 [Apt](https://github.com/rnchg/apt) - ⭐ 766 / AI Productivity Tool - Free and open-source, enhancing user productivity while ensuring privacy and data security. It provides efficient and convenient AI solutions, including but not limited to: built-in exclusive ChatGPT, one-click batch intelligent processing of images and videos, and more.
+ * 🟢 [Apt](https://github.com/rnchg/apt) - ⭐ 770 / AI Productivity Tool - Free and open-source, enhancing user productivity while ensuring privacy and data security. It provides efficient and convenient AI solutions, including but not limited to: built-in exclusive ChatGPT, one-click batch intelligent processing of images and videos, and more.
  * 🟢 [chatgpt-subtitle-translator](https://github.com/cerlancism/chatgpt-subtitle-translator) - ⭐ 359 / Efficient translation tool based on ChatGPT API
- * 🟢 [tenere](https://github.com/pythops/tenere) - ⭐ 620 / 🔥 TUI interface for LLMs written in Rust
+ * 🟡 [tenere](https://github.com/pythops/tenere) - ⭐ 624 / 🔥 TUI interface for LLMs written in Rust
  * 🟢 [Chat2DB](https://github.com/codephiliax/chat2db) - ⭐ 25k / 🔥🔥🔥AI-driven database tool and SQL client, The hottest GUI client, supporting MySQL, Oracle, PostgreSQL, DB2, SQL Server, DB2, SQLite, H2, ClickHouse, and more.
  * 🟢 [OpenHands](https://github.com/all-hands-ai/openhands) - ⭐ 66k / 🙌 OpenHands: Code Less, Make More
  * 🟡 [ai-digest](https://github.com/khromov/ai-digest) - ⭐ 660 / A CLI tool to aggregate your codebase into a single Markdown file for use with Claude Projects or custom ChatGPTs.
- * 🔴 [web-mirai-panel](https://github.com/zmh-program/web-mirai-panel) - ⭐ 229 / 🍉 Web UI 一键配置 ChatGPT Mirai QQ Bot 机器人，支持多实例管理，配置编辑，文件提交，健康检查，终端执行，支持密码访问。 🍉 Web UI of ChatGPT Mirai QQ Bot robot, support for multi-instance management, configuration editing, file submission, health check, terminal execution, support for password access.
- * 🟢 [Nexior](https://github.com/acedatacloud/nexior) - ⭐ 332 / One click to deploy your own AI Application Web UI, including GPT, Midjourney, ChatDoc, QrArt and easily earn profits.
+ * 🔴 [web-mirai-panel](https://github.com/zmh-program/web-mirai-panel) - ⭐ 227 / 🍉 Web UI 一键配置 ChatGPT Mirai QQ Bot 机器人，支持多实例管理，配置编辑，文件提交，健康检查，终端执行，支持密码访问。 🍉 Web UI of ChatGPT Mirai QQ Bot robot, support for multi-instance management, configuration editing, file submission, health check, terminal execution, support for password access.
+ * 🟢 [Nexior](https://github.com/acedatacloud/nexior) - ⭐ 334 / One click to deploy your own AI Application Web UI, including GPT, Midjourney, ChatDoc, QrArt and easily earn profits.
  * 🟢 [aider](https://github.com/aider-ai/aider) - ⭐ 39k / aider is AI pair programming in your terminal
- * 🟢 [laravel](https://github.com/openai-php/laravel) - ⭐ 3.6k / ⚡️ OpenAI PHP for Laravel is a supercharged PHP API client that allows you to interact with OpenAI API
+ * 🟢 [laravel](https://github.com/openai-php/laravel) - ⭐ 3.7k / ⚡️ OpenAI PHP for Laravel is a supercharged PHP API client that allows you to interact with OpenAI API
  * 🟢 [WrenAI](https://github.com/canner/wrenai) - ⭐ 13k / 🚀 Open-source SQL AI Agent for Text-to-SQL. Supporting PostgreSQL, DuckDB, MySQL, MS SQL, ClickHouse, Trino, JSON, CSV, Parquet data sources, and more! 🚀
  * 🟡 [Queryable](https://github.com/mazzzystar/queryable) - ⭐ 2.9k / Run OpenAI's CLIP and Apple's MobileCLIP model on iOS to search photos.
  * 🔴 [ChatGPTs](https://github.com/licoy/chatgpts) - ⭐ 6.5k / 🍭 一键拥有你自己的ChatGPT+众多AI网页服务 | One click access to your own ChatGPT+numerous AI web services
  * 🔴 [ChatAny](https://github.com/licoy/chatany) - ⭐ 6.5k / 🌻 一键拥有你自己的 ChatGPT+众多AI 网页服务 | One click access to your own ChatGPT+Many AI web services
  * 🔴 [ChatAny](https://github.com/chatanyteam/chatany) - ⭐ 6.5k / 🌻 一键拥有你自己的 ChatGPT+众多AI 网页服务 | One click access to your own ChatGPT+Many AI web services
  * 🟢 [cz-git](https://github.com/zhengqbbb/cz-git) - ⭐ 1.4k / cz-git | czg  🛠️ DX first and more engineered, lightweight, customizable, standard output format Commitizen adapter and CLI
- * 🟢 [cherry-studio](https://github.com/kangfenmao/cherry-studio) - ⭐ 36k / 🍒 Cherry Studio is a desktop client that supports for multiple LLM providers
+ * 🟢 [cherry-studio](https://github.com/kangfenmao/cherry-studio) - ⭐ 37k / 🍒 Cherry Studio is a desktop client that supports for multiple LLM providers
  * 🟢 [plandex](https://github.com/plandex-ai/plandex) - ⭐ 15k / AI driven development in your terminal. Designed for large, real-world tasks.
- * 🟢 [PDFMathTranslate](https://github.com/byaidu/pdfmathtranslate) - ⭐ 30k / PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/Docker
+ * 🟢 [PDFMathTranslate](https://github.com/byaidu/pdfmathtranslate) - ⭐ 31k / PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/Docker
  * 🔴 [gpt-engineer](https://github.com/gpt-engineer-org/gpt-engineer) - ⭐ 55k / Platform to experiment with the AI Software Engineer. Terminal based. NOTE: Very different from https://gptengineer.app
  * 🟢 [whisper-ctranslate2](https://github.com/softcatala/whisper-ctranslate2) - ⭐ 1.2k / Whisper command line client compatible with original OpenAI client based on CTranslate2.
- * 🟢 [shell-ai](https://github.com/ricklamers/shell-ai) - ⭐ 1.1k / LangChain powered shell command generator and build script CLI
+ * 🟡 [shell-ai](https://github.com/ricklamers/shell-ai) - ⭐ 1.1k / LangChain powered shell command generator and build script CLI
  * 🟢 [uform](https://github.com/unum-cloud/uform) - ⭐ 1.2k / Pocket-Sized Multimodal AI for content understanding and generation across multilingual texts, images, and 🔜 video, up to 5x faster than OpenAI CLIP and LLaVA 🖼️ & 🖋️
- * 🟢 [subsai](https://github.com/absadiki/subsai) - ⭐ 1.6k / 🎞️ Subtitles generation tool (Web-UI + CLI + Python package) powered by OpenAI's Whisper and its variants 🎞️
- * 🟢 [cherry-studio](https://github.com/cherryhq/cherry-studio) - ⭐ 36k / 🍒 Cherry Studio is a desktop client that supports for multiple LLM providers
- * 🟡 [gpt_mobile](https://github.com/taewan-p/gpt_mobile) - ⭐ 929 / Chat app for Android that supports answers from multiple LLMs at once. Bring your own API key AI client. Designed with Material3 & Compose.
- * 🟢 [com.openai.unity](https://github.com/rageagainstthepixel/com.openai.unity) - ⭐ 580 / A Non-Official OpenAI Rest Client for Unity (UPM)
+ * 🟡 [subsai](https://github.com/absadiki/subsai) - ⭐ 1.6k / 🎞️ Subtitles generation tool (Web-UI + CLI + Python package) powered by OpenAI's Whisper and its variants 🎞️
+ * 🟢 [cherry-studio](https://github.com/cherryhq/cherry-studio) - ⭐ 37k / 🍒 Cherry Studio is a desktop client that supports for multiple LLM providers
+ * 🟡 [gpt_mobile](https://github.com/taewan-p/gpt_mobile) - ⭐ 941 / Chat app for Android that supports answers from multiple LLMs at once. Bring your own API key AI client. Designed with Material3 & Compose.
+ * 🟢 [com.openai.unity](https://github.com/rageagainstthepixel/com.openai.unity) - ⭐ 581 / A Non-Official OpenAI Rest Client for Unity (UPM)
  * 🟡 [ai-renamer](https://github.com/ozgrozer/ai-renamer) - ⭐ 2k / A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their contents
- * 🟡 [lumen](https://github.com/jnsahaj/lumen) - ⭐ 959 / Instant AI Git Commit message, Git changes summary from the CLI (no API key required)
+ * 🟢 [lumen](https://github.com/jnsahaj/lumen) - ⭐ 966 / Instant AI Git Commit message, Git changes summary from the CLI (no API key required)
  * 🟡 [cookiecutter-fastapi](https://github.com/arthurhenrique/cookiecutter-fastapi) - ⭐ 690 / Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests
  * 🟡 [story-flicks](https://github.com/alecm20/story-flicks) - ⭐ 2.1k / 使用AI大模型，一键生成高清故事短视频。Generate high-definition story short videos with one click using AI large models.
  * 🟢 [gptme](https://github.com/gptme/gptme) - ⭐ 4.1k / Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web, vision.
  * 🟢 [chatbox](https://github.com/chatboxai/chatbox) - ⭐ 38k / User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)
- * 🟡 [contoso-real-estate](https://github.com/azure-samples/contoso-real-estate) - ⭐ 966 / Intelligent enterprise-grade reference architecture for JavaScript, featuring OpenAI integration, Azure Developer CLI template and Playwright tests.
- * 🟢 [tmuxai](https://github.com/alvinunreal/tmuxai) - ⭐ 1.3k / AI-Powered, Non-Intrusive Terminal Assistant
+ * 🟡 [contoso-real-estate](https://github.com/azure-samples/contoso-real-estate) - ⭐ 965 / Intelligent enterprise-grade reference architecture for JavaScript, featuring OpenAI integration, Azure Developer CLI template and Playwright tests.
+ * 🟢 [tmuxai](https://github.com/alvinunreal/tmuxai) - ⭐ 1.4k / AI-Powered, Non-Intrusive Terminal Assistant
  * 🟢 [forge](https://github.com/antinomyhq/forge) - ⭐ 4.6k / AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
  * We're a superset of Roo, Cline, and our own features. Follow us: kilocode.ai/social
  * 🟢 [xiaozhi-android-client](https://github.com/tom88812/xiaozhi-android-client) - ⭐ 1.3k / 一个基于小智、xiaozhi-server的Android、IOS语音对话应用,支持实时语音交互和文字对话。现在是flutter版本，打通IOS、Android端。请同志们动动小手，点点小星星，予以鼓励。
- * 🟢 [arcade-ai](https://github.com/arcadeai/arcade-ai) - ⭐ 767 / Arcade Python SDK, CLI, and toolkits
- * 🟢 [rust-genai](https://github.com/jeremychone/rust-genai) - ⭐ 580 / Rust multiprovider generative AI client (Ollama, OpenAi, Gemini, DeepSeek, xAI/Grok, Groq,Cohere,...)
- * 🟢 [clickclickclick](https://github.com/bandarlabs/clickclickclick) - ⭐ 529 / A framework to enable autonomous android and computer use using any LLM (local or remote)
- * 🟡 [scira-mcp-chat](https://github.com/zaidmukaddam/scira-mcp-chat) - ⭐ 818 / A minimalistic MCP client with a good feature set.
- * 🟢 [code-context](https://github.com/zilliztech/code-context) - ⭐ 4.7k / MCP for code search, build for Claude Code, Gemini CLI or any code agents.
- * 🟢 [unity-mcp](https://github.com/coplaydev/unity-mcp) - ⭐ 4.2k / A Unity MCP server that allows MCP clients like Claude Desktop or Cursor to perform Unity Editor actions.
- * 🟢 [tome](https://github.com/runebookai/tome) - ⭐ 570 / a magical LLM desktop client that makes it easy for *anyone* to use LLMs and MCP
- * 🟢 [openai-api-rs](https://github.com/dongri/openai-api-rs) - ⭐ 468 / OpenAI API client library for Rust (unofficial)
- * 🟢 [mlx-omni-server](https://github.com/madroidmaq/mlx-omni-server) - ⭐ 621 / MLX Omni Server is a local inference server powered by Apple's MLX framework, specifically designed for Apple Silicon (M-series) chips. It implements OpenAI-compatible API endpoints, enabling seamless integration with existing OpenAI SDK clients while leveraging the power of local ML inference.
- * 🟢 [better-chatbot](https://github.com/cgoinglove/better-chatbot) - ⭐ 939 / Just a Better Chatbot. Powered by MCP Client & Workflows.
- * 🟢 [argo](https://github.com/xark-argo/argo) - ⭐ 441 / ARGO is an open-source AI Agent platform that brings Local Manus to your desktop. With one-click model downloads, seamless closed LLM integration, and offline-first RAG knowledge bases, ARGO becomes a DeepResearch powerhouse for autonomous thinking, task planning, and 100% of your data stays locally. Support Win/Mac/Docker.
- * 🟢 [AIClient-2-API](https://github.com/justlovemaki/aiclient-2-api) - ⭐ 1.6k / AIClient2API：模拟Gemini CLI和Kiro 客户端请求，兼容OpenAI API。可每日千次Gemini模型请求， 免费使用Kiro内置Claude模型。通过API轻松接入任何客户端，让AI开发更高效！
- * 🟢 [claude-context](https://github.com/zilliztech/claude-context) - ⭐ 4.7k / MCP for code search, build for Claude Code, Gemini CLI or any code agents.
+ * 🟢 [arcade-ai](https://github.com/arcadeai/arcade-ai) - ⭐ 774 / Arcade Python SDK, CLI, and toolkits
+ * 🟢 [rust-genai](https://github.com/jeremychone/rust-genai) - ⭐ 594 / Rust multiprovider generative AI client (Ollama, OpenAi, Gemini, DeepSeek, xAI/Grok, Groq,Cohere,...)
+ * 🟢 [clickclickclick](https://github.com/bandarlabs/clickclickclick) - ⭐ 535 / A framework to enable autonomous android and computer use using any LLM (local or remote)
+ * 🟢 [scira-mcp-chat](https://github.com/zaidmukaddam/scira-mcp-chat) - ⭐ 822 / A minimalistic MCP client with a good feature set.
+ * 🟡 [code-context](https://github.com/zilliztech/code-context) - ⭐ 4.8k / MCP for code search, build for Claude Code, Gemini CLI or any code agents.
+ * 🟢 [unity-mcp](https://github.com/coplaydev/unity-mcp) - ⭐ 4.4k / A Unity MCP server that allows MCP clients like Claude Desktop or Cursor to perform Unity Editor actions.
+ * 🟢 [tome](https://github.com/runebookai/tome) - ⭐ 577 / a magical LLM desktop client that makes it easy for *anyone* to use LLMs and MCP
+ * 🟢 [openai-api-rs](https://github.com/dongri/openai-api-rs) - ⭐ 471 / OpenAI API client library for Rust (unofficial)
+ * 🟢 [mlx-omni-server](https://github.com/madroidmaq/mlx-omni-server) - ⭐ 625 / MLX Omni Server is a local inference server powered by Apple's MLX framework, specifically designed for Apple Silicon (M-series) chips. It implements OpenAI-compatible API endpoints, enabling seamless integration with existing OpenAI SDK clients while leveraging the power of local ML inference.
+ * 🟢 [better-chatbot](https://github.com/cgoinglove/better-chatbot) - ⭐ 954 / Just a Better Chatbot. Powered by MCP Client & Workflows.
+ * 🟡 [argo](https://github.com/xark-argo/argo) - ⭐ 446 / ARGO is an open-source AI Agent platform that brings Local Manus to your desktop. With one-click model downloads, seamless closed LLM integration, and offline-first RAG knowledge bases, ARGO becomes a DeepResearch powerhouse for autonomous thinking, task planning, and 100% of your data stays locally. Support Win/Mac/Docker.
+ * 🟢 [AIClient-2-API](https://github.com/justlovemaki/aiclient-2-api) - ⭐ 1.9k / AIClient2API：模拟Gemini CLI和Kiro 客户端请求，兼容OpenAI API。可每日千次Gemini模型请求， 免费使用Kiro内置Claude模型。通过API轻松接入任何客户端，让AI开发更高效！
+ * 🟡 [claude-context](https://github.com/zilliztech/claude-context) - ⭐ 4.8k / MCP for code search, build for Claude Code, Gemini CLI or any code agents.
  * 🟢 [gonzo](https://github.com/control-theory/gonzo) - ⭐ 2.3k / Gonzo! The Go based TUI log analysis tool
- * 🟢 [gcli2api](https://github.com/su-kaka/gcli2api) - ⭐ 1.9k / 将 GeminiCLI 转换为 OpenAI 和 GEMINI API 接口
- * 🟢 [snapai](https://github.com/betomoedano/snapai) - ⭐ 1.3k / AI-powered icon generation CLI for React Native & Expo developers. Generate stunning app icons in seconds using OpenAI's latest models.
- * 🟢 [Conversation-Knowledge-Mining-Solution-Accelerator](https://github.com/microsoft/conversation-knowledge-mining-solution-accelerator) - ⭐ 394 / ⚡ Microsoft Fabric CLI
- * 🟢 [AIProxySwift](https://github.com/lzell/aiproxyswift) - ⭐ 384 / Swift client for AI providers. Can make requests straight to the provider or proxied through our API key protection backend
- * 🟢 [redis-vl-python](https://github.com/redis/redis-vl-python) - ⭐ 352 / Redis Vector Library (RedisVL) -- the AI-native Python client for Redis.
- * 🟢 [aicommit2](https://github.com/tak-bro/aicommit2) - ⭐ 452 / A Reactive CLI that generates commit messages for Git and Jujutsu with Ollama, ChatGPT, Gemini, Claude, Mistral and other AI
- * 🟢 [arcade-mcp](https://github.com/arcadeai/arcade-mcp) - ⭐ 767 / Arcade Tool Development Kit (TDK), Worker, Evals, and CLI
- * 🟢 [symfony](https://github.com/openai-php/symfony) - ⭐ 213 / ⚡️ OpenAI PHP for Symfony is a supercharged PHP API client that allows you to interact with OpenAI API
+ * 🟢 [gcli2api](https://github.com/su-kaka/gcli2api) - ⭐ 2.5k / 将 GeminiCLI 转换为 OpenAI 和 GEMINI API 接口
+ * 🟡 [snapai](https://github.com/betomoedano/snapai) - ⭐ 1.3k / AI-powered icon generation CLI for React Native & Expo developers. Generate stunning app icons in seconds using OpenAI's latest models.
+ * 🟢 [Conversation-Knowledge-Mining-Solution-Accelerator](https://github.com/microsoft/conversation-knowledge-mining-solution-accelerator) - ⭐ 400 / ⚡ Microsoft Fabric CLI
+ * 🟢 [AIProxySwift](https://github.com/lzell/aiproxyswift) - ⭐ 389 / Swift client for AI providers. Can make requests straight to the provider or proxied through our API key protection backend
+ * 🟢 [redis-vl-python](https://github.com/redis/redis-vl-python) - ⭐ 356 / Redis Vector Library (RedisVL) -- the AI-native Python client for Redis.
+ * 🟢 [aicommit2](https://github.com/tak-bro/aicommit2) - ⭐ 464 / A Reactive CLI that generates commit messages for Git and Jujutsu with Ollama, ChatGPT, Gemini, Claude, Mistral and other AI
+ * 🟢 [arcade-mcp](https://github.com/arcadeai/arcade-mcp) - ⭐ 774 / Arcade Tool Development Kit (TDK), Worker, Evals, and CLI
+ * 🟢 [symfony](https://github.com/openai-php/symfony) - ⭐ 212 / ⚡️ OpenAI PHP for Symfony is a supercharged PHP API client that allows you to interact with OpenAI API
  * 🟢 [higlabo](https://github.com/higty/higlabo) - ⭐ 203 / HigLabo library provide 1.AI client library(OpenAI, Anthoripic, Groq) 2.Object Mapper(fastest in the world) 3.DbSharp(DAL generator) 4.Other.(Mail, Ftp, Utility...etc)
- * 🟢 [deepseek-ocr.rs](https://github.com/timmyovo/deepseek-ocr.rs) - ⭐ 2k / Rust implementation of DeepSeek-OCR with OpenAI-compatible server. & CLI No Python environment needed - just download and run.
+ * 🟢 [deepseek-ocr.rs](https://github.com/timmyovo/deepseek-ocr.rs) - ⭐ 2.1k / Rust implementation of DeepSeek-OCR with OpenAI-compatible server. & CLI No Python environment needed - just download and run.
  * 🟢 [ShellOracle](https://github.com/djcopley/shelloracle) - ⭐ 310 / A terminal utility for intelligent shell command generation
- * 🟢 [daan](https://github.com/pluveto/daan) - ⭐ 338 / ✨Lightweight LLM Client with MCP 🔌 & Characters 👤
- * [pal-mcp-server](https://github.com/beehiveinnovations/pal-mcp-server) - All Of The Above] working as one.
- * [PasteMD](https://github.com/richqaq/pastemd) - 一键将 Markdown 和网页 AI 对话（ChatGPT/DeepSeek等）完美粘贴到 Word、WPS 和 Excel 的效率工具 | One-click paste Markdown and AI responses (ChatGPT/DeepSeek) into Word, WPS, and Excel perfectly.
+ * 🟢 [daan](https://github.com/pluveto/daan) - ⭐ 341 / ✨Lightweight LLM Client with MCP 🔌 & Characters 👤
+ * 🟢 [pal-mcp-server](https://github.com/beehiveinnovations/pal-mcp-server) - ⭐ 11k / All Of The Above] working as one.
+ * 🟢 [PasteMD](https://github.com/richqaq/pastemd) - ⭐ 2k / 一键将 Markdown 和网页 AI 对话（ChatGPT/DeepSeek等）完美粘贴到 Word、WPS 和 Excel 的效率工具 | One-click paste Markdown and AI responses (ChatGPT/DeepSeek) into Word, WPS, and Excel perfectly.
 
 ## Reimplementations
 
  * 🟢 [PaLM-rlhf-pytorch](https://github.com/lucidrains/palm-rlhf-pytorch) - ⭐ 7.9k / Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Basically ChatGPT but with PaLM
  * 🔴 [minGPT](https://github.com/karpathy/mingpt) - ⭐ 23k / A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training
  * 🔴 [mm-cot](https://github.com/amazon-science/mm-cot) - ⭐ 4k / Official implementation for "Multimodal Chain-of-Thought Reasoning in Language Models" (stay tuned and more will be updated)
- * 🟡 [gpt-neox](https://github.com/eleutherai/gpt-neox) - ⭐ 7.3k / An implementation of model parallel autoregressive transformers on GPUs, based on the DeepSpeed library.
- * 🔴 [GPTZero](https://github.com/burhanultayyab/gptzero) - ⭐ 566 / An open-source implementation of GPTZero
- * 🟡 [SpikeGPT](https://github.com/ridgerchu/spikegpt) - ⭐ 871 / Implementation of "SpikeGPT: Generative Pre-trained Language Model with Spiking Neural Networks"
+ * 🟡 [gpt-neox](https://github.com/eleutherai/gpt-neox) - ⭐ 7.4k / An implementation of model parallel autoregressive transformers on GPUs, based on the DeepSpeed library.
+ * 🔴 [GPTZero](https://github.com/burhanultayyab/gptzero) - ⭐ 569 / An open-source implementation of GPTZero
+ * 🟡 [SpikeGPT](https://github.com/ridgerchu/spikegpt) - ⭐ 874 / Implementation of "SpikeGPT: Generative Pre-trained Language Model with Spiking Neural Networks"
  * 🔴 [ml-ane-transformers](https://github.com/apple/ml-ane-transformers) - ⭐ 2.7k / Reference implementation of the Transformer architecture optimized for Apple Neural Engine (ANE)
  * 🔴 [memorizing-transformers-pytorch](https://github.com/lucidrains/memorizing-transformers-pytorch) - ⭐ 637 / Implementation of Memorizing Transformers (ICLR 2022), attention net augmented with indexing and retrieval of memories using approximate nearest neighbors, in Pytorch
  * 🟡 [lit-llama](https://github.com/lightning-ai/lit-llama) - ⭐ 6.1k / Implementation of the LLaMA language model based on nanoGPT. Supports flash attention, Int8 and GPTQ 4bit quantization, LoRA and LLaMA-Adapter fine-tuning, pre-training. Apache 2.0-licensed.
@@ -1007,51 +1005,51 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [lit-parrot](https://github.com/lightning-ai/lit-parrot) - ⭐ 13k / Implementation of the StableLM/Pythia/INCITE language models based on nanoGPT. Supports flash attention, LLaMA-Adapter fine-tuning, pre-training. Apache 2.0-licensed.
  * 🔴 [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) - ⭐ 3.6k / An open source implementation of OpenAI's ChatGPT Code interpreter
  * 🔴 [DragGAN](https://github.com/zeqiang-lai/draggan) - ⭐ 5k / Online Demo and Implementation of DragGAN - "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold"
- * 🟢 [femtoGPT](https://github.com/keyvank/femtogpt) - ⭐ 929 / Pure Rust implementation of a minimal Generative Pretrained Transformer
+ * 🟢 [femtoGPT](https://github.com/keyvank/femtogpt) - ⭐ 931 / Pure Rust implementation of a minimal Generative Pretrained Transformer
  * 🟢 [lit-gpt](https://github.com/lightning-ai/lit-gpt) - ⭐ 13k / Hackable implementation of state-of-the-art open-source LLMs based on nanoGPT. Supports flash attention, Int8 and GPTQ 4bit quantization, LoRA and LLaMA-Adapter fine-tuning, pre-training. Apache 2.0-licensed.
  * 🔴 [exllama](https://github.com/turboderp/exllama) - ⭐ 2.9k / A more memory-efficient rewrite of the HF transformers implementation of Llama for use with quantized weights.
- * 🔴 [AStarNet](https://github.com/deepgraphlearning/astarnet) - ⭐ 153 / Official implementation of A* Networks
+ * 🔴 [AStarNet](https://github.com/deepgraphlearning/astarnet) - ⭐ 152 / Official implementation of A* Networks
  * 🔴 [codeinterpreter-api](https://github.com/shroominic/codeinterpreter-api) - ⭐ 3.9k / Open source implementation of the ChatGPT Code Interpreter 👾
- * 🔴 [Local-Code-Interpreter](https://github.com/mrgreyfun/local-code-interpreter) - ⭐ 315 / A local implementation of OpenAI's ChatGPT Code Interpreter.
- * 🟡 [ChatPiXiu](https://github.com/openllmai/chatpixiu) - ⭐ 262 / ChatPiXiu: Docs of OpenLLMAI. Survey, reproduction and domain/task adaptation of open source chatgpt alternatives/implementations. PiXiu-貔貅 means fortune.
+ * 🔴 [Local-Code-Interpreter](https://github.com/mrgreyfun/local-code-interpreter) - ⭐ 314 / A local implementation of OpenAI's ChatGPT Code Interpreter.
+ * 🔴 [ChatPiXiu](https://github.com/openllmai/chatpixiu) - ⭐ 262 / ChatPiXiu: Docs of OpenLLMAI. Survey, reproduction and domain/task adaptation of open source chatgpt alternatives/implementations. PiXiu-貔貅 means fortune.
  * 🔴 [vall-e](https://github.com/lifeiteng/vall-e) - ⭐ 2.2k / PyTorch implementation of VALL-E(Zero-Shot Text-To-Speech), Reproduced Demo https://lifeiteng.github.io/valle/index.html
  * 🔴 [LaMDA-rlhf-pytorch](https://github.com/conceptofmind/lamda-rlhf-pytorch) - ⭐ 472 / Open-source pre-training implementation of Google's LaMDA in PyTorch. Adding RLHF similar to ChatGPT.
  * 🟢 [langchain](https://github.com/brainlid/langchain) - ⭐ 1k / Elixir implementation of a LangChain style framework.
- * 🔴 [kan-gpt](https://github.com/adityang/kan-gpt) - ⭐ 725 / The PyTorch implementation of Generative Pre-trained Transformers (GPTs) using Kolmogorov-Arnold Networks (KANs) for language modeling
- * 🔴 [TextRL](https://github.com/voidful/textrl) - ⭐ 566 / Implementation of ChatGPT RLHF (Reinforcement Learning with Human Feedback) on any generation model in huggingface's transformer (blommz-176B/bloom/gpt/bart/T5/MetaICL)
+ * 🔴 [kan-gpt](https://github.com/adityang/kan-gpt) - ⭐ 726 / The PyTorch implementation of Generative Pre-trained Transformers (GPTs) using Kolmogorov-Arnold Networks (KANs) for language modeling
+ * 🔴 [TextRL](https://github.com/voidful/textrl) - ⭐ 567 / Implementation of ChatGPT RLHF (Reinforcement Learning with Human Feedback) on any generation model in huggingface's transformer (blommz-176B/bloom/gpt/bart/T5/MetaICL)
  * 🔴 [ShareGPT4Video](https://github.com/sharegpt4omni/sharegpt4video) - ⭐ 1.1k / An official implementation of ShareGPT4Video: Improving Video Understanding and Generation with Better Captions
- * 🔴 [T2M-GPT](https://github.com/mael-zys/t2m-gpt) - ⭐ 725 / (CVPR 2023) Pytorch implementation of “T2M-GPT: Generating Human Motion from Textual Descriptions with Discrete Representations”
+ * 🔴 [T2M-GPT](https://github.com/mael-zys/t2m-gpt) - ⭐ 730 / (CVPR 2023) Pytorch implementation of “T2M-GPT: Generating Human Motion from Textual Descriptions with Discrete Representations”
  * 🟢 [stable-baselines3](https://github.com/dlr-rm/stable-baselines3) - ⭐ 12k / PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms.
- * 🟢 [WhisperLive](https://github.com/collabora/whisperlive) - ⭐ 3.7k / A nearly-live implementation of OpenAI's Whisper.
- * 🟢 [GenAI_Agents](https://github.com/nirdiamant/genai_agents) - ⭐ 18k / This repository provides tutorials and implementations for various Generative AI Agent techniques, from basic to advanced. It serves as a comprehensive guide for building intelligent, interactive AI systems.
+ * 🟡 [WhisperLive](https://github.com/collabora/whisperlive) - ⭐ 3.7k / A nearly-live implementation of OpenAI's Whisper.
+ * 🟢 [GenAI_Agents](https://github.com/nirdiamant/genai_agents) - ⭐ 19k / This repository provides tutorials and implementations for various Generative AI Agent techniques, from basic to advanced. It serves as a comprehensive guide for building intelligent, interactive AI systems.
  * 🟡 [chatllama](https://github.com/juncongmoo/chatllama) - ⭐ 1.2k / ChatLLaMA 📢 Open source implementation for LLaMA-based ChatGPT runnable in a single GPU. 15x faster training process than ChatGPT
- * 🟢 [deep-research](https://github.com/dzhng/deep-research) - ⭐ 18k / My own open source implementation of OpenAI's new Deep Research agent. Get the same capability without paying $200. You can even tweak the behavior of the agent with adjustable breadth and depth. Run it for 5 min or 5 hours, it'll auto adjust.
+ * 🟡 [deep-research](https://github.com/dzhng/deep-research) - ⭐ 18k / My own open source implementation of OpenAI's new Deep Research agent. Get the same capability without paying $200. You can even tweak the behavior of the agent with adjustable breadth and depth. Run it for 5 min or 5 hours, it'll auto adjust.
  * 🟡 [all-rl-algorithms](https://github.com/fareedkhan-dev/all-rl-algorithms) - ⭐ 1.3k / Implementation of all RL algorithms in a simpler way
  * 🟡 [all-rag-techniques](https://github.com/fareedkhan-dev/all-rag-techniques) - ⭐ repo not found / Implementation of all RAG techniques in a simpler way
- * 🟡 [TokenDagger](https://github.com/m4thyou/tokendagger) - ⭐ 464 / High-Performance Implementation of OpenAI's TikToken.
- * 🟢 [LiteCommands](https://github.com/rollczi/litecommands) - ⭐ 183 / ☄️ LiteCommands - Command framework for Velocity, Bukkit, Paper, BungeeCord, Minestom, Sponge, Fabric, JDA and future implementations.
+ * 🟡 [TokenDagger](https://github.com/m4thyou/tokendagger) - ⭐ 465 / High-Performance Implementation of OpenAI's TikToken.
+ * 🟢 [LiteCommands](https://github.com/rollczi/litecommands) - ⭐ 184 / ☄️ LiteCommands - Command framework for Velocity, Bukkit, Paper, BungeeCord, Minestom, Sponge, Fabric, JDA and future implementations.
 
 ## Tutorials
 
  * 🟡 [Hello-Python](https://github.com/mouredev/hello-python) - ⭐ 33k / Curso para aprender el lenguaje de programación Python desde cero y para principiantes. Más de 30 clases, 25 horas en vídeo, código y grupo de chat. Desde sus fundamentos hasta la creación de un API Backend con base de datos y más...
- * 🟡 [notebooks](https://github.com/dataflowr/notebooks) - ⭐ 1.1k / code for deep learning courses
+ * 🟢 [notebooks](https://github.com/dataflowr/notebooks) - ⭐ 1.2k / code for deep learning courses
  * 🔴 [gpt4all-colab](https://github.com/camenduru/gpt4all-colab) - ⭐ 103 / 🔥gpt4all (the best chatgpt clone) running locally and on colab tutorial -  -  to @camenduru's colab -
  * 🔴 [X-Decoder](https://github.com/microsoft/x-decoder) - ⭐ 1.3k / Tutorials and programming exercises for learning Q# and quantum computing
- * 🔴 [AI-Powered-Video-Tutorial-Generator](https://github.com/akshitireddy/ai-powered-video-tutorial-generator) - ⭐ 292 / Create AI-Generated Video Tutorials with Character Animation and Slides!
- * 🔴 [semantic-kernel-rag-chat](https://github.com/azure-samples/semantic-kernel-rag-chat) - ⭐ 168 / Tutorial for ChatGPT + Enterprise Data with Semantic Kernel, OpenAI, and Azure Cognitive Search
- * 🟡 [alexa-gpt](https://github.com/k4l1sh/alexa-gpt) - ⭐ 335 / A tutorial on how to use ChatGPT in Alexa
- * 🔴 [qxresearch-event-1](https://github.com/qxresearch/qxresearch-event-1) - ⭐ 2.3k / Python hands on tutorial with 50+ Python Application (10 lines of code) @xiaowuc2
+ * 🔴 [AI-Powered-Video-Tutorial-Generator](https://github.com/akshitireddy/ai-powered-video-tutorial-generator) - ⭐ 293 / Create AI-Generated Video Tutorials with Character Animation and Slides!
+ * 🔴 [semantic-kernel-rag-chat](https://github.com/azure-samples/semantic-kernel-rag-chat) - ⭐ 167 / Tutorial for ChatGPT + Enterprise Data with Semantic Kernel, OpenAI, and Azure Cognitive Search
+ * 🟢 [alexa-gpt](https://github.com/k4l1sh/alexa-gpt) - ⭐ 339 / A tutorial on how to use ChatGPT in Alexa
+ * 🔴 [qxresearch-event-1](https://github.com/qxresearch/qxresearch-event-1) - ⭐ 2.4k / Python hands on tutorial with 50+ Python Application (10 lines of code) @xiaowuc2
  * 🟢 [leedl-tutorial](https://github.com/datawhalechina/leedl-tutorial) - ⭐ 16k / 《李宏毅深度学习教程》，PDF下载地址：https://github.com/datawhalechina/leedl-tutorial/releases
  * 🟢 [bpf-developer-tutorial](https://github.com/eunomia-bpf/bpf-developer-tutorial) - ⭐ 3.8k / Learn eBPF by examples | eBPF 开发者教程与知识库：通过小工具和示例一步步学习 eBPF，包含性能、网络、安全等多种应用场景
- * 🟡 [tensorflow-nlp-tutorial](https://github.com/ukairia777/tensorflow-nlp-tutorial) - ⭐ 567 / tensorflow를 사용하여 텍스트 전처리부터, Topic Models, BERT, GPT, LLM과 같은 최신 모델의 다운스트림 태스크들을 정리한 Deep Learning NLP 저장소입니다.
+ * 🟡 [tensorflow-nlp-tutorial](https://github.com/ukairia777/tensorflow-nlp-tutorial) - ⭐ 569 / tensorflow를 사용하여 텍스트 전처리부터, Topic Models, BERT, GPT, LLM과 같은 최신 모델의 다운스트림 태스크들을 정리한 Deep Learning NLP 저장소입니다.
  * 🟡 [langchain-kr](https://github.com/teddylee777/langchain-kr) - ⭐ 1.9k / LangChain 공식 Document, Cookbook, 그 밖의 실용 예제를 바탕으로 작성한 한국어 튜토리얼입니다. 본 튜토리얼을 통해 LangChain을 더 쉽고 효과적으로 사용하는 방법을 배울 수 있습니다.
- * 🟡 [llm-python](https://github.com/onlyphantom/llm-python) - ⭐ 890 / Large Language Models (LLMs) tutorials & sample scripts, ft. langchain, openai, llamaindex, gpt, chromadb & pinecone
+ * 🟡 [llm-python](https://github.com/onlyphantom/llm-python) - ⭐ 893 / Large Language Models (LLMs) tutorials & sample scripts, ft. langchain, openai, llamaindex, gpt, chromadb & pinecone
  * 🟡 [Play-with-LLMs](https://github.com/evilpsycho/play-with-llms) - ⭐ repo not found / Tutorial on training, evaluating LLM, as well as utilizing RAG, Agent, Chain to build entertaining applications with LLMs.分享如何训练、评估LLMs，如何基于RAG、Agent、Chain构建有趣的LLMs应用。
  * 🔴 [zero_to_gpt](https://github.com/vikparuchuri/zero_to_gpt) - ⭐ 1.3k / Go from no deep learning knowledge to implementing GPT.
  * 🟡 [rag-cookbooks](https://github.com/athina-ai/rag-cookbooks) - ⭐ 2.4k / This repository contains various advanced techniques for Retrieval-Augmented Generation (RAG) systems.
  * 🟢 [e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - ⭐ 1.2k / Examples of using E2B
  * 🟡 [openai-quickstart-node](https://github.com/openai/openai-quickstart-node) - ⭐ 2.6k / Node.js example app from the OpenAI API quickstart tutorial
- * 🟢 [ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) - ⭐ 3.5k / Examples and tutorials to help developers build AI systems
+ * 🟢 [ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) - ⭐ 3.6k / Examples and tutorials to help developers build AI systems
 
 ## NLP
 
@@ -1068,8 +1066,8 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [GPTSAN](https://github.com/tanreinama/gptsan) - ⭐ 118 / General-purpose Swich transformer based Japanese language model
  * 🔴 [gpt-2](https://github.com/openai/gpt-2) - ⭐ 24k / Code for the paper "Language Models are Unsupervised Multitask Learners"
  * 🔴 [BIG-bench](https://github.com/google/big-bench) - ⭐ 3.2k / Beyond the Imitation Game collaborative benchmark for measuring and extrapolating the capabilities of language models
- * 🔴 [hlb-gpt](https://github.com/tysam-code/hlb-gpt) - ⭐ 354 / Minimalistic, fast, and experimentation-friendly researcher's toolbench for GPT-like models in ~<365 lines of code. Reaches <3.8 validation loss on wikitext-103 on a single A100 in ~138 seconds.
- * 🔴 [hn_summary](https://github.com/jiggy-ai/hn_summary) - ⭐ 250 / Summarizes top stories from Hacker News using a large language model and post them to a Telegram channel.
+ * 🔴 [hlb-gpt](https://github.com/tysam-code/hlb-gpt) - ⭐ 355 / Minimalistic, fast, and experimentation-friendly researcher's toolbench for GPT-like models in ~<365 lines of code. Reaches <3.8 validation loss on wikitext-103 on a single A100 in ~138 seconds.
+ * 🔴 [hn_summary](https://github.com/jiggy-ai/hn_summary) - ⭐ 251 / Summarizes top stories from Hacker News using a large language model and post them to a Telegram channel.
  * 🟢 [transformers](https://github.com/huggingface/transformers) - ⭐ 154k / 🤗 Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow, and JAX.
  * 🔴 [knowledge_gpt](https://github.com/mmz-001/knowledge_gpt) - ⭐ 1.7k / Accurate answers and instant citations for your documents.
  * 🔴 [lqae](https://github.com/lhao499/lqae) - ⭐ 111 / Language Quantized AutoEncoders
@@ -1078,49 +1076,49 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [petals](https://github.com/bigscience-workshop/petals) - ⭐ 9.9k / 🌸 Run 100B+ language models at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
  * 🟡 [emailGPT](https://github.com/lucasmccabe/emailgpt) - ⭐ repo not found / a quick and easy interface to generate emails with ChatGPT
  * 🟢 [camel](https://github.com/lightaime/camel) - ⭐ 15k / CAMEL: Communicative Agents for “Mind” Exploration of Large Scale Language Model Society
- * 🔴 [pubmed-gpt](https://github.com/arokem/pubmed-gpt) - ⭐ 39 / Use gpt to summarize abstracts for a pubmed query
+ * 🔴 [pubmed-gpt](https://github.com/arokem/pubmed-gpt) - ⭐ 40 / Use gpt to summarize abstracts for a pubmed query
  * 🔴 [haltt4llm](https://github.com/manyoso/haltt4llm) - ⭐ 224 / This project is an attempt to create a common metric to test LLM's for progress in eliminating hallucinations which is the most serious current problem in widespread adoption of LLM's for many real purposes.
- * 🔴 [olm-datasets](https://github.com/huggingface/olm-datasets) - ⭐ 178 / Pipeline for pulling and processing online language model pretraining data from the web
+ * 🔴 [olm-datasets](https://github.com/huggingface/olm-datasets) - ⭐ 179 / Pipeline for pulling and processing online language model pretraining data from the web
  * 🔴 [sat-reading](https://github.com/jquesnelle/sat-reading) - ⭐ 19 / new blog: language models vs. the sat reading test! they score ~90%, and flan-t5 does as well as gpt-3.5! finetuning even better!all the deets:  available here, including a new huggingface dataset with questions (+models):
  * 🔴 [tenetlang](https://github.com/tenetlang/tenetlang) - ⭐ 187 / A GPT-Designed Language Built for Humans
  * 🔴 [ebook-GPT-translator](https://github.com/jesselau76/ebook-gpt-translator) - ⭐ 1.7k / Enjoy reading with your favorite style.
  * 🔴 [srt-gpt-translator](https://github.com/jesselau76/srt-gpt-translator) - ⭐ 146 / Subtitle translator
  * 🟢 [trl](https://github.com/lvwerra/trl) - ⭐ 17k / Train transformer language models with reinforcement learning.
  * 🔴 [ChatGPT-vs.-BERT](https://github.com/whu-zqh/chatgpt-vs.-bert) - ⭐ 192 / 🎁[ChatGPT4NLU] A Comparative  Study on ChatGPT and Fine-tuned BERT
- * 🟡 [unilm](https://github.com/microsoft/unilm) - ⭐ 22k / Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities
+ * 🟢 [unilm](https://github.com/microsoft/unilm) - ⭐ 22k / Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities
  * 🔴 [LAVIS](https://github.com/salesforce/lavis) - ⭐ 11k / LAVIS - A One-stop Library for Language-Vision Intelligence
- * 🟢 [gpt-subtrans](https://github.com/machinewrapped/gpt-subtrans) - ⭐ 522 / Project using OpenAI/ChatGPT to translate subtitle files
+ * 🟢 [gpt-subtrans](https://github.com/machinewrapped/gpt-subtrans) - ⭐ 527 / Project using OpenAI/ChatGPT to translate subtitle files
  * 🟡 [paper-qa](https://github.com/whitead/paper-qa) - ⭐ repo not found / LLM Chain for answering questions from documents with citations
- * 🟢 [guardrails](https://github.com/shreyar/guardrails) - ⭐ 6.1k / Adding guardrails to large language models.
+ * 🟢 [guardrails](https://github.com/shreyar/guardrails) - ⭐ 6.2k / Adding guardrails to large language models.
  * 🔴 [chatgpt-document-extraction](https://github.com/brandonrobertz/chatgpt-document-extraction) - ⭐ 122 / A proof of concept tool for using ChatGPT to transform messy text documents into structured JSON
  * 🟢 [h2ogpt](https://github.com/h2oai/h2ogpt) - ⭐ 12k / Come join the movement to make the world's best open source GPT led by H2O.ai
  * 🔴 [LLMZoo](https://github.com/freedomintelligence/llmzoo) - ⭐ 3k / ⚡LLM Zoo is a project that provides data, models, and evaluation benchmark for large language models.⚡
- * 🔴 [INSIGHT](https://github.com/oneil512/insight) - ⭐ 418 / INSIGHT is an autonomous AI that can do medical research!
+ * 🔴 [INSIGHT](https://github.com/oneil512/insight) - ⭐ 420 / INSIGHT is an autonomous AI that can do medical research!
  * 🟢 [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) - ⭐ 4.8k / H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs
  * 🔴 [chatgpt-clone](https://github.com/xtekky/chatgpt-clone) - ⭐ 3.5k / ChatGPT interface with better UI
  * [camel](https://github.com/lightaime/camel#data-hosted-on-hugging-face) - 🐫 CAMEL: Communicative Agents for “Mind” Exploration of Large Scale Language Model Society
  * 🔴 [auto-redteam](https://github.com/traghav/auto-redteam) - ⭐ 256 / Redteaming LLMs using other LLMs
  * 🔴 [self-ask](https://github.com/ofirpress/self-ask) - ⭐ 323 / Code and data for "Measuring and Narrowing the Compositionality Gap in Language Models"
- * 🔴 [llm-lobbyist](https://github.com/johnnay/llm-lobbyist) - ⭐ 172 / Code for the paper: "Large Language Models as Corporate Lobbyists" (2023).
+ * 🔴 [llm-lobbyist](https://github.com/johnnay/llm-lobbyist) - ⭐ 171 / Code for the paper: "Large Language Models as Corporate Lobbyists" (2023).
  * 🟡 [Transformers-Tutorials](https://github.com/nielsrogge/transformers-tutorials) - ⭐ 11k / This repository contains demos I made with the Transformers library by HuggingFace.
  * 🟢 [dsp](https://github.com/stanfordnlp/dsp) - ⭐ 31k / 𝗗𝗦𝗣: Demonstrate-Search-Predict. A framework for composing retrieval and language models for knowledge-intensive NLP.
  * 🔴 [OpenAGI](https://github.com/agiresearch/openagi) - ⭐ 2.2k / OpenAGI: When LLM Meets Domain Experts
  * 🔴 [backend-GPT](https://github.com/theappletucker/backend-gpt) - ⭐ 2.9k / 6/ "gpt is all you need for the backend" : use an llm to help you write a backendwired: llm is the backendinspiring project from a recent scale hackathon. the llm backend takes state as json blob and modifies it based on... english description.
- * 🔴 [gpt-commit-summarizer](https://github.com/kanhari/gpt-commit-summarizer) - ⭐ 559 / gpt based tool that writes the commit message for you
+ * 🔴 [gpt-commit-summarizer](https://github.com/kanhari/gpt-commit-summarizer) - ⭐ 561 / gpt based tool that writes the commit message for you
  * 🟢 [tesseract.js](https://github.com/naptha/tesseract.js) - ⭐ 38k / Pure Javascript OCR for more than 100 Languages 📖🎉🖥
- * 🔴 [subtitle-translator](https://github.com/gnehs/subtitle-translator) - ⭐ 368 / Translate subtitle using ChatGPT
+ * 🔴 [subtitle-translator](https://github.com/gnehs/subtitle-translator) - ⭐ 370 / Translate subtitle using ChatGPT
  * 🟡 [vault-ai](https://github.com/pashpashpash/vault-ai) - ⭐ 3.4k / OP Vault ChatGPT: Give ChatGPT long-term memory using the OP Stack (OpenAI + Pinecone Vector Database). Upload your own custom knowledge base files (PDF, txt, etc) using a simple React frontend.
  * 🔴 [ai-code-translator](https://github.com/mckaywrigley/ai-code-translator) - ⭐ 4.2k / Use AI to translate code from one language to another.
- * 🔴 [chatgpt-i18n](https://github.com/observedobserver/chatgpt-i18n) - ⭐ 814 / Translate your locale json files with AI assistance.
- * 🟡 [flux](https://github.com/transmissions11/flux) - ⭐ 862 / LLM Power Tool
+ * 🔴 [chatgpt-i18n](https://github.com/observedobserver/chatgpt-i18n) - ⭐ 815 / Translate your locale json files with AI assistance.
+ * 🟡 [flux](https://github.com/transmissions11/flux) - ⭐ 864 / LLM Power Tool
  * 🔴 [platform](https://github.com/cognosisai/platform) - ⭐ 174 / @erikschluntz when i initially played with gpt-3 agents in the summer of last year (you can see an example here:  whereby you can give a gpt-3 agent with access to a javascript repl a goal to accomplish), that's where i ended up, and i didn't think it was that…
  * 🟢 [minds](https://github.com/dosco/minds) - ⭐ 2.3k / MindsJS - Build AI powered workflows easily
  * 🔴 [FreedomGPT](https://github.com/ohmplatform/freedomgpt) - ⭐ 2.7k / This codebase is for a React and Electron-based app that executes the FreedomGPT LLM locally (offline and private) on Mac and Windows using a chat-based interface (based on Alpaca Lora)
  * 🔴 [alpaca.cpp](https://github.com/antimatter15/alpaca.cpp) - ⭐ 10k / Locally run an Instruction-Tuned Chat-Style LLM
  * 🔴 [ChatARKit](https://github.com/trzy/chatarkit) - ⭐ 439 / Using ChatGPT to create AR experiences with natural language.
  * 🔴 [alpaca.cpp](https://github.com/rupeshs/alpaca.cpp) - ⭐ 263 / Locally run an Instruction-Tuned Chat-Style LLM (Android/Linux/Windows/Mac)
- * 🟡 [PentestGPT](https://github.com/greydgl/pentestgpt) - ⭐ 9.3k / A GPT-empowered penetration testing tool
- * 🔴 [gpttools](https://github.com/jameshwade/gpttools) - ⭐ 298 / gpttools extends gptstudio for package development to help you document code, write tests, or even explain code
+ * 🟢 [PentestGPT](https://github.com/greydgl/pentestgpt) - ⭐ 11k / A GPT-empowered penetration testing tool
+ * 🔴 [gpttools](https://github.com/jameshwade/gpttools) - ⭐ 299 / gpttools extends gptstudio for package development to help you document code, write tests, or even explain code
  * 🟢 [semantic-kernel](https://github.com/microsoft/semantic-kernel) - ⭐ 27k / Integrate cutting-edge LLM technology quickly and easily into your apps
  * 🔴 [CoCoGen](https://github.com/madaan/cocogen) - ⭐ 86 / there are nlp tasks in which codex performs better than gpt-3 and t5,if you convert the nl problem into pseudo-python!:  appear in #emnlp2022)work led by @aman_madaan , with @shuyanzhxyc yiming yang @gneubig and me
  * 🔴 [github-summarizer](https://github.com/stevebauman/github-summarizer) - ⭐ 45 / A PHP GitHub summarizer using Chat GPT.
@@ -1135,20 +1133,20 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [AutoPR](https://github.com/irgolic/autopr) - ⭐ 1.4k / Fix issues with AI-generated pull requests, powered by ChatGPT
  * 🔴 [privateGPT](https://github.com/imartinez/privategpt) - ⭐ 57k / Interact privately with your documents using the power of GPT, 100% privately, no data leaks
  * 🔴 [SalesGPT](https://github.com/filip-michalsky/salesgpt) - ⭐ 2.5k / Context-aware AI Sales Agent to automate sales outreach.
- * 🟢 [evalplus](https://github.com/evalplus/evalplus) - ⭐ 1.6k / EvalPlus for rigourous evaluation of LLM-synthesized code
+ * 🟢 [evalplus](https://github.com/evalplus/evalplus) - ⭐ 1.7k / EvalPlus for rigourous evaluation of LLM-synthesized code
  * 🔴 [chat2plot](https://github.com/nyanp/chat2plot) - ⭐ 271 / chat to visualization with LLM
  * 🔴 [databerry](https://github.com/gmpetrov/databerry) - ⭐ 2.9k / The no-code platform for building custom LLM Agents
  * 🟢 [guidance](https://github.com/microsoft/guidance) - ⭐ 21k / A guidance language for controlling large language models.
  * 🔴 [developer](https://github.com/smol-ai/developer) - ⭐ 12k / with 100k context windows on the way, it's now feasible for every dev to have their own smol developer
  * 🔴 [llm-numbers](https://github.com/ray-project/llm-numbers) - ⭐ 4.3k / Numbers every LLM developer should know
- * 🔴 [StructGPT](https://github.com/rucaibox/structgpt) - ⭐ 418 / The code and data for "StructGPT: A general framework for Large Language Model to Reason on Structured Data"
- * 🟢 [scikit-llm](https://github.com/iryna-kondr/scikit-llm) - ⭐ 3.5k / Seamlessly integrate powerful language models like ChatGPT into scikit-learn for enhanced text analysis tasks.
+ * 🔴 [StructGPT](https://github.com/rucaibox/structgpt) - ⭐ 420 / The code and data for "StructGPT: A general framework for Large Language Model to Reason on Structured Data"
+ * 🟡 [scikit-llm](https://github.com/iryna-kondr/scikit-llm) - ⭐ 3.5k / Seamlessly integrate powerful language models like ChatGPT into scikit-learn for enhanced text analysis tasks.
  * 🔴 [zeno-build](https://github.com/zeno-ml/zeno-build) - ⭐ 492 / Build, evaluate, analyze, and understand LLM-based apps
  * [privateGPT](https://github.com/imartinez/privategpt?utm_source=tldrnewsletter) - Interact privately with your documents using the power of GPT, 100% privately, no data leaks
  * 🔴 [Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding](https://github.com/appointat/chat-with-document-s-using-chatgpt-api-and-text-embedding) - ⭐ 144 / Chat with Document(s) using ChatGPT API and Text Embedding
  * 🔴 [qlora](https://github.com/artidoro/qlora) - ⭐ 11k / QLoRA: Efficient Finetuning of Quantized LLMs
  * 🔴 [BriefGPT](https://github.com/e-johnstonn/briefgpt) - ⭐ 799 / Locally hosted tool that connects documents to LLMs for summarization and querying, with a simple GUI.
- * 🔴 [XrayGPT](https://github.com/mbzuai-oryx/xraygpt) - ⭐ 524 / XrayGPT: Chest Radiographs Summarization using Medical Vision-Language Models.
+ * 🔴 [XrayGPT](https://github.com/mbzuai-oryx/xraygpt) - ⭐ 526 / XrayGPT: Chest Radiographs Summarization using Medical Vision-Language Models.
  * 🔴 [Voyager](https://github.com/minedojo/voyager) - ⭐ 6.5k / An Open-Ended Embodied Agent with Large Language Models
  * 🟢 [gorilla](https://github.com/shishirpatil/gorilla) - ⭐ 13k / Gorilla: An API store for LLMs
  * 🟢 [sudolang-llm-support](https://github.com/paralleldrive/sudolang-llm-support) - ⭐ 1.3k / SudoLang LLM Support for VSCode
@@ -1156,48 +1154,48 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [infiniteGPT](https://github.com/emmethalm/infinitegpt) - ⭐ 742 / InfiniteGPT is a Python script that lets you input an unlimited size text into the OpenAI API. No more tedious copy & pasting. Long live multithreading!
  * 🟡 [ToolBench](https://github.com/openbmb/toolbench) - ⭐ 5.4k / An open platform for training, serving, and evaluating large language model for tool learning.
  * 🟡 [localGPT](https://github.com/promtengineer/localgpt) - ⭐ 22k / Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.
- * 🟡 [azure-search-openai-demo-csharp](https://github.com/azure-samples/azure-search-openai-demo-csharp) - ⭐ 816 / A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure Cognitive Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences.
- * 🟢 [llm](https://github.com/simonw/llm) - ⭐ 10k / Access large language models from the command-line
+ * 🟡 [azure-search-openai-demo-csharp](https://github.com/azure-samples/azure-search-openai-demo-csharp) - ⭐ 817 / A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure Cognitive Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences.
+ * 🟢 [llm](https://github.com/simonw/llm) - ⭐ 11k / Access large language models from the command-line
  * 🟡 [AutoGPTQ](https://github.com/panqiwei/autogptq) - ⭐ 5k / An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ algorithm.
- * 🔴 [pdf2md](https://github.com/eiaserinnys/pdf2md) - ⭐ 83 / This project, pdf2md, transforms academic paper PDF files into digestible text files. By analyzing the layout of the PDF file, the application restructures paragraphs and translates desired content. The final result is a conveniently exported text file.
- * 🟢 [ontogpt](https://github.com/monarch-initiative/ontogpt) - ⭐ 771 / GPT-based ontological extraction tools, including SPIRES
- * 🔴 [selefra](https://github.com/selefra/selefra) - ⭐ 544 / The open-source policy-as-code software that provides analysis for Multi-Cloud and SaaS environments, you can get insight with natural language (powered by OpenAI).
+ * 🔴 [pdf2md](https://github.com/eiaserinnys/pdf2md) - ⭐ 82 / This project, pdf2md, transforms academic paper PDF files into digestible text files. By analyzing the layout of the PDF file, the application restructures paragraphs and translates desired content. The final result is a conveniently exported text file.
+ * 🟢 [ontogpt](https://github.com/monarch-initiative/ontogpt) - ⭐ 777 / GPT-based ontological extraction tools, including SPIRES
+ * 🔴 [selefra](https://github.com/selefra/selefra) - ⭐ 542 / The open-source policy-as-code software that provides analysis for Multi-Cloud and SaaS environments, you can get insight with natural language (powered by OpenAI).
  * Haystack offers production-ready tools to quickly build complex question answering, semantic search, text generation applications, and more.
  * 🟡 [WizardLM](https://github.com/nlpxucan/wizardlm) - ⭐ 9.5k / Family of instruction-following LLMs powered by Evol-Instruct: WizardLM, WizardCoder
  * 🟢 [sparrow](https://github.com/katanaml/sparrow) - ⭐ 5.1k / Data extraction from documents with ML
  * 🔴 [gpt-migrate](https://github.com/0xpayne/gpt-migrate) - ⭐ 7k / Easily migrate your codebase from one framework or language to another.
  * 🔴 [openchat](https://github.com/imoneoi/openchat) - ⭐ 5.5k / OpenChat: Less is More for Open-source Models
  * 🟡 [WebGLM](https://github.com/thudm/webglm) - ⭐ 1.6k / WebGLM: An Efficient Web-enhanced Question Answering System (KDD 2023)
- * 🟢 [MetaGPT](https://github.com/geekan/metagpt) - ⭐ 60k / The Multi-Agent Meta Programming Framework: Given one line Requirement, return PRD, Design, Tasks, Repo | 多智能体元编程框架：给定老板需求，输出产品文档、架构设计、任务列表、代码
+ * 🟢 [MetaGPT](https://github.com/geekan/metagpt) - ⭐ 61k / The Multi-Agent Meta Programming Framework: Given one line Requirement, return PRD, Design, Tasks, Repo | 多智能体元编程框架：给定老板需求，输出产品文档、架构设计、任务列表、代码
  * Enabling developers to build, manage & run useful autonomous agents quickly and reliably.
- * 🟢 [OpenLLM](https://github.com/bentoml/openllm) - ⭐ 12k / Operating LLMs in production
+ * 🟡 [OpenLLM](https://github.com/bentoml/openllm) - ⭐ 12k / Operating LLMs in production
  * 🔴 [GPT-Bargaining](https://github.com/franxyao/gpt-bargaining) - ⭐ 208 / Code for Arxiv 2023: Improving Language Model Negociation with Self-Play and In-Context Learning from AI Feedback
  * 🔴 [dreamGPT](https://github.com/divergentai/dreamgpt) - ⭐ 591 / Leverage hallucinations from Large Language Models (LLMs) for novelty-driven explorations.
  * 🔴 [lnchat](https://github.com/litch/lnchat) - ⭐ 3 / So I built a thing - LNChat. You hook this app up to your node and then you can ask it plaintext questions like, "what is my newest channel", "show me a channel summary". ChatGPT bridges the gap. It's pretty fun, but not super useful. Yet.
- * 🟢 [ai00_rwkv_server](https://github.com/cgisky1980/ai00_rwkv_server) - ⭐ 590 / A localized open-source AI server that is better than ChatGPT.
+ * 🟢 [ai00_rwkv_server](https://github.com/cgisky1980/ai00_rwkv_server) - ⭐ 594 / A localized open-source AI server that is better than ChatGPT.
  * 🟢 [chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark) - ⭐ 5.3k / chatglm6b 等开源大模型，多维度能力评测。不仅提供能力评分排行榜，也提供所有模型的原始输出结果！
- * 🔴 [RankGPT](https://github.com/sunnweiwei/rankgpt) - ⭐ 644 / Is ChatGPT Good at Search? LLMs as Re-Ranking Agent
- * 🔴 [smile](https://github.com/qiuhuachuan/smile) - ⭐ 497 / SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support
- * 🔴 [C3SQL](https://github.com/bigbigwatermalon/c3sql) - ⭐ 158 / The code for the paper C3: Zero-shot Text-to-SQL with ChatGPT
+ * 🔴 [RankGPT](https://github.com/sunnweiwei/rankgpt) - ⭐ 645 / Is ChatGPT Good at Search? LLMs as Re-Ranking Agent
+ * 🔴 [smile](https://github.com/qiuhuachuan/smile) - ⭐ 505 / SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support
+ * 🔴 [C3SQL](https://github.com/bigbigwatermalon/c3sql) - ⭐ 159 / The code for the paper C3: Zero-shot Text-to-SQL with ChatGPT
  * 🔴 [CodeDroidAI](https://github.com/fmxexpress/codedroidai) - ⭐ 86 / Generate code and forms with AI for Delphi Object Pascal and C++Builder using LLMs like ChatGPT and Vicuna-13b.
  * 🟡 [ChatGPT-AutoHotkey-Utility](https://github.com/kdalanon/chatgpt-autohotkey-utility) - ⭐ 89 / An AutoHotkey script that uses ChatGPT API to process text.
  * 🟢 [jekyll-chatgpt-translate](https://github.com/yegor256/jekyll-chatgpt-translate) - ⭐ 17 / Automated translating of Jekyll pages via ChatGPT: all you need is just an OpenAI API key
  * 🔴 [autotranslate](https://github.com/lewangdev/autotranslate) - ⭐ 241 / Videos Transcription and Translation with Faster Whisper and ChatGPT
  * 🔴 [nextlint](https://github.com/sveltor/nextlint) - ⭐ 203 / A rich text editor,  notion like Editor, build with svelte + tiptap. Enhance writing experiences with ChatGPT
  * 🔴 [chatgpt-api-python-sales](https://github.com/boburmirzo/chatgpt-api-python-sales) - ⭐ 90 / Find real-time sales with AI-powered Python API using ChatGPT and LLM (Large Language Model) App.
- * 🟢 [AiNiee-chatgpt](https://github.com/nekoparapa/ainiee-chatgpt) - ⭐ 4.6k / 一款基于【mtool】或【Translator++】，chatgpt自动批量翻译工具，主要是用来翻译各种RPG游戏。
- * 🟡 [openai-forward](https://github.com/beidongjiedeguang/openai-forward) - ⭐ 973 / 🚀 一个专为大型语言模型设计的转发服务 ·  一键部署你的私人AI代理 · LLM Proxy · OpenAI API Reverse Proxy
+ * 🟢 [AiNiee-chatgpt](https://github.com/nekoparapa/ainiee-chatgpt) - ⭐ 4.8k / 一款基于【mtool】或【Translator++】，chatgpt自动批量翻译工具，主要是用来翻译各种RPG游戏。
+ * 🟡 [openai-forward](https://github.com/beidongjiedeguang/openai-forward) - ⭐ 975 / 🚀 一个专为大型语言模型设计的转发服务 ·  一键部署你的私人AI代理 · LLM Proxy · OpenAI API Reverse Proxy
  * 🔴 [gpt4-playground](https://github.com/nashex/gpt4-playground) - ⭐ 381 / Clone of OpenAI's ChatGPT and Playground environments to enable experimenting with API keys.
  * 🔴 [github-pr-summary](https://github.com/flows-network/github-pr-summary) - ⭐ 229 / Use ChatGPT to summarize & review GitHub Pull Requests
  * 🔴 [SiriGPT](https://github.com/nicolodiamante/sirigpt) - ⭐ 163 / Unleash the power of SiriGPT: the intersection of ChatGPT’s intelligence, DALL·E's creativity, and Whisper's precise audio transcription for your Apple devices with support of 20 languages.
  * 🔴 [chie](https://github.com/chieapp/chie) - ⭐ 181 / An extensive desktop app for ChatGPT and other LLMs.
- * 🟢 [chatnio](https://github.com/zmh-program/chatnio) - ⭐ 8.8k / 📚 document of Zh-Website project (using vitepress)
- * 🔴 [Selective_Context](https://github.com/liyucheng09/selective_context) - ⭐ 402 / Compress your input to ChatGPT or other LLMs, to let them process 2x more content and save 40% memory and GPU time.
+ * 🟢 [chatnio](https://github.com/zmh-program/chatnio) - ⭐ 8.9k / 📚 document of Zh-Website project (using vitepress)
+ * 🔴 [Selective_Context](https://github.com/liyucheng09/selective_context) - ⭐ 405 / Compress your input to ChatGPT or other LLMs, to let them process 2x more content and save 40% memory and GPU time.
  * 🟢 [GPT-RAG](https://github.com/azure/gpt-rag) - ⭐ 1.1k / Sharing the learning along the way we been gathering to enable Azure OpenAI at scale in a secure manner. GPT-RAG core is a Retrieval-Augmented Generation pattern running in Azure, using Azure Cognitive Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences.
  * 🔴 [LLMforDialogDataGenerate](https://github.com/threecolorfr/llmfordialogdatagenerate) - ⭐ 163 / Generate dialog data from documents using LLM like ChatGLM2 or ChatGPT;利用ChatGLM2,ChatGPT等大模型根据文档生成对话数据集
  * 🔴 [Auto-i18n](https://github.com/linyuxuanlin/auto-i18n) - ⭐ 377 / 使用 ChatGPT 自动将 Markdown 文件批量翻译为多语言 | Auto translate Markdown files to multi languages using ChatGPT
  * 🟢 [chat-with-your-data-solution-accelerator](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) - ⭐ 1.1k / A Solution Accelerator for the RAG pattern running in Azure, using Azure Cognitive Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences. This includes most common requirements and best practices.
- * 🟢 [RSS-GPT](https://github.com/yinan-c/rss-gpt) - ⭐ 348 / Using ChatGPT to summarize your personalized RSS feeds
+ * 🟡 [RSS-GPT](https://github.com/yinan-c/rss-gpt) - ⭐ 350 / Using ChatGPT to summarize your personalized RSS feeds
  * OpenAI key management & redistribution system, using a single API for all LLMs, and features an English UI.
  * 🔴 [Baichuan2](https://github.com/baichuan-inc/baichuan2) - ⭐ 4.1k / A series of large language models developed by Baichuan Intelligent Technology
  * 🟢 [marqo](https://github.com/marqo-ai/marqo) - ⭐ 5k / Vector search for humans. Also available on cloud - cloud.marqo.ai
@@ -1210,83 +1208,83 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [TavernAI](https://github.com/tavernai/tavernai) - ⭐ 2.6k / Atmospheric adventure chat for AI language models (KoboldAI, NovelAI, Pygmalion, OpenAI chatgpt, gpt-4)
  * 🟡 [lmql](https://github.com/eth-sri/lmql) - ⭐ 4.1k / A language for constraint-guided and efficient LLM programming.
  * 🟡 [chatarena](https://github.com/farama-foundation/chatarena) - ⭐ 1.5k / ChatArena (or Chat Arena) is a Multi-Agent Language Game Environments for LLMs. The goal is to develop communication and collaboration capabilities of AIs.
- * 🟢 [Data-Science-Roadmap](https://github.com/moataz-elmesmary/data-science-roadmap) - ⭐ 4k / Data Science Roadmap from A to Z
+ * 🟢 [Data-Science-Roadmap](https://github.com/moataz-elmesmary/data-science-roadmap) - ⭐ 4.1k / Data Science Roadmap from A to Z
  * 🟢 [deepeval](https://github.com/confident-ai/deepeval) - ⭐ 13k / The Evaluation Framework for LLMs
- * 🟢 [inference](https://github.com/xorbitsai/inference) - ⭐ 8.8k / Replace OpenAI GPT with another LLM in your app by changing a single line of code. Xinference gives you the freedom to use any LLM you need.
+ * 🟢 [inference](https://github.com/xorbitsai/inference) - ⭐ 8.9k / Replace OpenAI GPT with another LLM in your app by changing a single line of code. Xinference gives you the freedom to use any LLM you need.
  * 🔴 [chameleon-llm](https://github.com/lupantech/chameleon-llm) - ⭐ 1.1k / Codes for "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models".
- * 🟡 [HuatuoGPT](https://github.com/freedomintelligence/huatuogpt) - ⭐ 1.3k / HuatuoGPT, Towards Taming Language Models To Be a Doctor. (An Open Medical GPT)
+ * 🔴 [HuatuoGPT](https://github.com/freedomintelligence/huatuogpt) - ⭐ 1.3k / HuatuoGPT, Towards Taming Language Models To Be a Doctor. (An Open Medical GPT)
  * 🟡 [DB-GPT-Hub](https://github.com/eosphoros-ai/db-gpt-hub) - ⭐ 1.9k / A repository that contains models, datasets, and fine-tuning techniques for DB-GPT, with the purpose of enhancing model performance  in Text-to-SQL
  * 🟡 [aidea-server](https://github.com/mylxsw/aidea-server) - ⭐ 1.7k / AIdea 是一款支持 GPT  以及国产大语言模型通义千问、文心一言等，支持 Stable Diffusion 文生图、图生图、 SDXL1.0、超分辨率、图片上色的全能型 APP。
  * 🔴 [llm-viz](https://github.com/bbycroft/llm-viz) - ⭐ 5.2k / 3D Visualization of an GPT-style LLM
- * 🟡 [AppAgent](https://github.com/mnotgod96/appagent) - ⭐ 6.3k / AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps.
+ * 🟡 [AppAgent](https://github.com/mnotgod96/appagent) - ⭐ 6.4k / AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps.
  * 🟢 [AgentBench](https://github.com/thudm/agentbench) - ⭐ 3k / A Comprehensive Benchmark to Evaluate LLMs as Agents
  * 🔴 [NeumAI](https://github.com/neumtry/neumai) - ⭐ 864 / Neum AI is a best-in-class framework to manage the creation and synchronization of vector embeddings at large scale.
- * 🟢 [LLMs-from-scratch](https://github.com/rasbt/llms-from-scratch) - ⭐ 81k / Implementing a ChatGPT-like LLM from scratch, step by step
+ * 🟢 [LLMs-from-scratch](https://github.com/rasbt/llms-from-scratch) - ⭐ 82k / Implementing a ChatGPT-like LLM from scratch, step by step
  * 🟡 [TransformerLens](https://github.com/neelnanda-io/transformerlens) - ⭐ 2.9k / A library for mechanistic interpretability of GPT-style language models
  * 🔴 [KwaiAgents](https://github.com/kwaikeg/kwaiagents) - ⭐ 1.2k / A generalized information-seeking agent system with Large Language Models (LLMs).
  * 🟡 [MotionGPT](https://github.com/openmotionlab/motiongpt) - ⭐ 1.8k / [NeurIPS 2023] MotionGPT: Human Motion as a Foreign Language, a unified motion-language generation model using LLMs
  * 🔴 [chatgpt-tool-hub](https://github.com/goldfishh/chatgpt-tool-hub) - ⭐ 1.3k / An open-source chatgpt tool ecosystem where you can combine tools with chatgpt and use natural language to do anything.
  * 🟡 [LLMSurvey](https://github.com/rucaibox/llmsurvey) - ⭐ 12k / The official GitHub page for the survey paper "A Survey of Large Language Models".
- * 🔴 [talk2arxiv](https://github.com/evanhu1/talk2arxiv) - ⭐ 529 / Talk to any ArXiv paper using ChatGPT
+ * 🔴 [talk2arxiv](https://github.com/evanhu1/talk2arxiv) - ⭐ 528 / Talk to any ArXiv paper using ChatGPT
  * 🔴 [autopilot](https://github.com/fjrdomingues/autopilot) - ⭐ 619 / Code Autopilot, a tool that uses GPT to read a codebase, create context and solve tasks.
- * 🟡 [openai-forward](https://github.com/kenyony/openai-forward) - ⭐ 973 / 🚀  大语言模型高效转发服务  · An efficient forwarding service designed for LLMs. ·  OpenAI API Reverse Proxy
+ * 🟡 [openai-forward](https://github.com/kenyony/openai-forward) - ⭐ 975 / 🚀  大语言模型高效转发服务  · An efficient forwarding service designed for LLMs. ·  OpenAI API Reverse Proxy
  * 🔴 [FasterTransformer](https://github.com/nvidia/fastertransformer) - ⭐ 6.4k / Transformer related optimization, including BERT, GPT
- * 🟢 [hacker-news-digest](https://github.com/polyrabbit/hacker-news-digest) - ⭐ 737 / :newspaper: Let ChatGPT Summarize Hacker News for You
- * 🟡 [openai-translator](https://github.com/lancemoe/openai-translator) - ⭐ 405 / A translator that uses OpanAI.
+ * 🟡 [hacker-news-digest](https://github.com/polyrabbit/hacker-news-digest) - ⭐ 739 / :newspaper: Let ChatGPT Summarize Hacker News for You
+ * 🟢 [openai-translator](https://github.com/lancemoe/openai-translator) - ⭐ 405 / A translator that uses OpanAI.
  * 🔴 [llm-paper-daily](https://github.com/xianshang33/llm-paper-daily) - ⭐ 1.2k / Daily updated LLM papers. 每日更新 LLM 相关的论文，欢迎订阅 👏   喜欢的话动动你的小手 🌟 一个
- * 🟢 [Azure-OpenAI-demos](https://github.com/retkowsky/azure-openai-demos) - ⭐ 739 / Azure Open AI (demos, documentation, accelerators).
- * 🔴 [StreamRAG](https://github.com/video-db/streamrag) - ⭐ 497 / Video Search and Streaming Agent 🕵️‍♂️
+ * 🟢 [Azure-OpenAI-demos](https://github.com/retkowsky/azure-openai-demos) - ⭐ 741 / Azure Open AI (demos, documentation, accelerators).
+ * 🔴 [StreamRAG](https://github.com/video-db/streamrag) - ⭐ 499 / Video Search and Streaming Agent 🕵️‍♂️
  * 🟢 [gptscript](https://github.com/gptscript-ai/gptscript) - ⭐ 3.3k / Natural Language Programming
  * 🔴 [sgpt](https://github.com/muennighoff/sgpt) - ⭐ 872 / SGPT: GPT Sentence Embeddings for Semantic Search
  * 🔴 [visual-openllm](https://github.com/visual-openllm/visual-openllm) - ⭐ 1.2k / something like visual-chatgpt, 文心一言的开源版
  * 🔴 [GPT-Fathom](https://github.com/gpt-fathom/gpt-fathom) - ⭐ 346 / GPT-Fathom is an open-source and reproducible LLM evaluation suite, benchmarking 10+ leading open-source and closed-source LLMs as well as OpenAI's earlier models on 20+ curated benchmarks under aligned settings.
- * 🟡 [flutter_chatgpt](https://github.com/wewehao/flutter_chatgpt) - ⭐ 469 / Flutter ChatGPT APP. The chatgpt chat app implemented by flutter supports custom modes and contextual continuous dialogue. In addition, it supports admob advertisement configuration, accessing open screen advertisements, interstitial advertisements, Banner advertisements, etc.
- * 🟢 [ai00_server](https://github.com/ai00-x/ai00_server) - ⭐ 590 / A localized open-source AI server that is better than ChatGPT.
- * 🟢 [CipherChat](https://github.com/robustnlp/cipherchat) - ⭐ 620 / A framework to evaluate the generalization capability of safety alignment for LLMs
- * 🟡 [bonito](https://github.com/batsresearch/bonito) - ⭐ 812 / A lightweight library for generating synthetic instruction tuning datasets for your data without GPT.
+ * 🟡 [flutter_chatgpt](https://github.com/wewehao/flutter_chatgpt) - ⭐ 468 / Flutter ChatGPT APP. The chatgpt chat app implemented by flutter supports custom modes and contextual continuous dialogue. In addition, it supports admob advertisement configuration, accessing open screen advertisements, interstitial advertisements, Banner advertisements, etc.
+ * 🟢 [ai00_server](https://github.com/ai00-x/ai00_server) - ⭐ 594 / A localized open-source AI server that is better than ChatGPT.
+ * 🟢 [CipherChat](https://github.com/robustnlp/cipherchat) - ⭐ 622 / A framework to evaluate the generalization capability of safety alignment for LLMs
+ * 🟡 [bonito](https://github.com/batsresearch/bonito) - ⭐ 815 / A lightweight library for generating synthetic instruction tuning datasets for your data without GPT.
  * 🔴 [azure-open-ai-embeddings-qna](https://github.com/ruoccofabrizio/azure-open-ai-embeddings-qna) - ⭐ 853 / A simple web application for a OpenAI-enabled document search. This repo uses Azure OpenAI Service for creating embeddings vectors from documents.
  * 🟢 [open-interpreter](https://github.com/openinterpreter/open-interpreter) - ⭐ 61k / A natural language interface for computers
  * 🔴 [EvaluationPapers4ChatGPT](https://github.com/thu-keg/evaluationpapers4chatgpt) - ⭐ 456 / Resource, Evaluation and Detection Papers for ChatGPT
  * 🔴 [private-gpt](https://github.com/zylon-ai/private-gpt) - ⭐ 57k / Interact with your documents using the power of GPT, 100% privately, no data leaks
  * 🟡 [AIGenPipeline](https://github.com/stoerr/aigenpipeline) - ⭐ 4 / AI based code generation pipeline: command line tool and framework for systematic code generation using AI in a build process
- * 🟡 [agency](https://github.com/neurocult/agency) - ⭐ 498 / 🕵️‍♂️ Library designed for developers eager to explore the potential of Large Language Models (LLMs) and other generative AI through a clean, effective, and Go-idiomatic approach.
- * 🟢 [subtitle-translator-electron](https://github.com/gnehs/subtitle-translator-electron) - ⭐ 1.7k / ↔️ Translate subtitle using ChatGPT
- * 🔴 [obsidian-ava](https://github.com/different-ai/obsidian-ava) - ⭐ 654 / Quickly format your notes with ChatGPT in Obsidian
+ * 🔴 [agency](https://github.com/neurocult/agency) - ⭐ 498 / 🕵️‍♂️ Library designed for developers eager to explore the potential of Large Language Models (LLMs) and other generative AI through a clean, effective, and Go-idiomatic approach.
+ * 🟡 [subtitle-translator-electron](https://github.com/gnehs/subtitle-translator-electron) - ⭐ 1.7k / ↔️ Translate subtitle using ChatGPT
+ * 🔴 [obsidian-ava](https://github.com/different-ai/obsidian-ava) - ⭐ 653 / Quickly format your notes with ChatGPT in Obsidian
  * 🔴 [chatgpt-universe](https://github.com/cedrickchee/chatgpt-universe) - ⭐ 379 / ChatGPT Universe is fleeting notes on ChatGPT, GPT, and large language models (LLMs)
  * 接近GPT-4V表现的可商用开源模型
  * 🟢 [nixtla](https://github.com/nixtla/nixtla) - ⭐ 3.6k / TimeGPT-1: production ready pre-trained Time Series Foundation Model  for forecasting and anomaly detection. Generative pretrained transformer for time series trained on over 100B data points. It's capable of accurately predicting various domains such as retail, electricity, finance, and IoT with just a few lines of code 🚀.
  * 🟡 [TransformerLens](https://github.com/transformerlensorg/transformerlens) - ⭐ 2.9k / A library for mechanistic interpretability of GPT-style language models
- * 🟡 [BetterOCR](https://github.com/junhoyeo/betterocr) - ⭐ 595 / 🔍 Better text detection by combining multiple OCR engines (EasyOCR, Tesseract, and Pororo) with 🧠 LLM.
+ * 🟡 [BetterOCR](https://github.com/junhoyeo/betterocr) - ⭐ 597 / 🔍 Better text detection by combining multiple OCR engines (EasyOCR, Tesseract, and Pororo) with 🧠 LLM.
  * 🟡 [viz-gpt](https://github.com/observedobserver/viz-gpt) - ⭐ 626 / Make contextual data visualization with Chat Interface from tabular datasets. AI data visualization.
- * 🔴 [ChatIE](https://github.com/cocacola-lab/chatie) - ⭐ 830 / The online version is temporarily unavailable because we cannot afford the key. You can clone and run it locally. Note: we set defaul openai key. If keys exceed plan and are invalid, please tell us. The response speed depends on openai. ( sometimes, the official is too crowded and slow)
+ * 🔴 [ChatIE](https://github.com/cocacola-lab/chatie) - ⭐ 829 / The online version is temporarily unavailable because we cannot afford the key. You can clone and run it locally. Note: we set defaul openai key. If keys exceed plan and are invalid, please tell us. The response speed depends on openai. ( sometimes, the official is too crowded and slow)
  * 🔴 [ocular](https://github.com/ocularengineering/ocular) - ⭐ 452 / AI Powered Search and Chat for Orgs - Think ChatGpt meets Google Search but powered by your data.
- * 🔴 [AutoCoder](https://github.com/bin123apple/autocoder) - ⭐ 855 / We introduced a new model designed for the Code generation task.
+ * 🔴 [AutoCoder](https://github.com/bin123apple/autocoder) - ⭐ 853 / We introduced a new model designed for the Code generation task.
  * 🔴 [langui](https://github.com/langbaseinc/langui) - ⭐ 3.1k / UI for your AI. Open Source Tailwind components tailored for your GPT, generative AI, and LLM projects.
  * 🟡 [go-translate](https://github.com/lorniu/go-translate) - ⭐ 341 / Translator on Emacs. Supports multiple engines such as Google, Bing, deepL, ChatGPT, StarDict, Youdao and so on.
  * 🟢 [ChatTTS](https://github.com/2noise/chattts) - ⭐ 38k / A generative speech model for daily dialogue.
- * 🟡 [chatgpt-your-files](https://github.com/supabase-community/chatgpt-your-files) - ⭐ 502 / Production-ready MVP for securely chatting with your documents using pgvector
- * 🟢 [auto-novel](https://github.com/fishhawk/auto-novel) - ⭐ 852 / 轻小说机翻网站，支持网络小说/文库小说/本地小说
+ * 🟡 [chatgpt-your-files](https://github.com/supabase-community/chatgpt-your-files) - ⭐ 504 / Production-ready MVP for securely chatting with your documents using pgvector
+ * 🟢 [auto-novel](https://github.com/fishhawk/auto-novel) - ⭐ 869 / 轻小说机翻网站，支持网络小说/文库小说/本地小说
  * 🟡 [lowcode-vscode](https://github.com/lowcoding/lowcode-vscode) - ⭐ 284 / lowcode tool, support ChatGPT and other LLM
  * 🔴 [HuatuoGPT-II](https://github.com/freedomintelligence/huatuogpt-ii) - ⭐ 396 / HuatuoGPT2, One-stage Training for Medical Adaption of LLMs. (An Open Medical GPT)
  * 🔴 [AI-Vtuber](https://github.com/whoiswennie/ai-vtuber) - ⭐ 435 / 一个端到端的AI主播定制模块，当前支持对接b站直播间，支持本地chatglm3和智谱api语言模型，支持so-vits-svc、gpt-sovits和bert-vits2语音模型。
  * 🔴 [Recommendation-Systems-without-Explicit-ID-Features-A-Literature-Review](https://github.com/westlake-repl/recommendation-systems-without-explicit-id-features-a-literature-review) - ⭐ 366 / Paper List of Pre-trained Foundation Recommender Models
- * 🟢 [mem0](https://github.com/mem0ai/mem0) - ⭐ 44k / Long-term memory for LLMs
- * 🟢 [Github-Ranking-AI](https://github.com/yuxiaopeng/github-ranking-ai) - ⭐ 350 / A list of the most popular AI Topic repositories on GitHub based on the number of stars they have received.| AI相关主题Github仓库排名，每日自动更新。
- * 🔴 [searchGPT](https://github.com/michaelthwan/searchgpt) - ⭐ 705 / OpenAI API. It supports web search, file content search etc.
- * 🔴 [rag-gpt](https://github.com/gpt-open/rag-gpt) - ⭐ 479 / RAG-GPT, leveraging LLM and RAG technology, learns from user-customized knowledge bases to provide contextually relevant answers for a wide range of queries, ensuring rapid and accurate information retrieval.
- * 🟢 [embedJs](https://github.com/llm-tools/embedjs) - ⭐ 590 / A NodeJS RAG framework to easily work with LLMs and embeddings
+ * 🟢 [mem0](https://github.com/mem0ai/mem0) - ⭐ 45k / Long-term memory for LLMs
+ * 🟢 [Github-Ranking-AI](https://github.com/yuxiaopeng/github-ranking-ai) - ⭐ 354 / A list of the most popular AI Topic repositories on GitHub based on the number of stars they have received.| AI相关主题Github仓库排名，每日自动更新。
+ * 🔴 [searchGPT](https://github.com/michaelthwan/searchgpt) - ⭐ 707 / OpenAI API. It supports web search, file content search etc.
+ * 🔴 [rag-gpt](https://github.com/gpt-open/rag-gpt) - ⭐ 478 / RAG-GPT, leveraging LLM and RAG technology, learns from user-customized knowledge bases to provide contextually relevant answers for a wide range of queries, ensuring rapid and accurate information retrieval.
+ * 🟢 [embedJs](https://github.com/llm-tools/embedjs) - ⭐ 592 / A NodeJS RAG framework to easily work with LLMs and embeddings
  * 🟡 [AmadeusGPT](https://github.com/adaptivemotorcontrollab/amadeusgpt) - ⭐ 231 / [NeurIPS 2023] We turn natural language descriptions of behaviors into machine-executable code
- * 🟢 [fastapi](https://github.com/iimeta/fastapi) - ⭐ 270 / 智元 Fast API 是一站式API管理系统，将各类LLM API进行统一格式、统一规范、统一管理，使其在功能、性能和用户体验上达到极致。
- * 🔴 [gtt](https://github.com/eeexun/gtt) - ⭐ 285 / Google Translate TUI (Originally). Now support Apertium, Argos, Bing, ChatGPT, DeepL, DeepLX, Google, Reverso.
- * 🟢 [AlignBench](https://github.com/thudm/alignbench) - ⭐ 423 / 大模型多维度中文对齐评测基准 (ACL 2024)
- * 🔴 [factool](https://github.com/gair-nlp/factool) - ⭐ 898 / FacTool: Factuality Detection in Generative AI
- * 🔴 [tree-of-thought-puzzle-solver](https://github.com/jieyilong/tree-of-thought-puzzle-solver) - ⭐ 360 / The Tree of Thoughts (ToT) framework for solving complex reasoning tasks using LLMs
+ * 🟢 [fastapi](https://github.com/iimeta/fastapi) - ⭐ 271 / 智元 Fast API 是一站式API管理系统，将各类LLM API进行统一格式、统一规范、统一管理，使其在功能、性能和用户体验上达到极致。
+ * 🔴 [gtt](https://github.com/eeexun/gtt) - ⭐ 289 / Google Translate TUI (Originally). Now support Apertium, Argos, Bing, ChatGPT, DeepL, DeepLX, Google, Reverso.
+ * 🟢 [AlignBench](https://github.com/thudm/alignbench) - ⭐ 424 / 大模型多维度中文对齐评测基准 (ACL 2024)
+ * 🔴 [factool](https://github.com/gair-nlp/factool) - ⭐ 903 / FacTool: Factuality Detection in Generative AI
+ * 🔴 [tree-of-thought-puzzle-solver](https://github.com/jieyilong/tree-of-thought-puzzle-solver) - ⭐ 362 / The Tree of Thoughts (ToT) framework for solving complex reasoning tasks using LLMs
  * 🟢 [llmgraph](https://github.com/dylanhogg/llmgraph) - ⭐ 491 / Create knowledge graphs with LLMs
- * 🔴 [Sunsimiao](https://github.com/x-d-lab/sunsimiao) - ⭐ 468 / 🌿孙思邈中文医疗大模型(Sunsimiao)：提供安全、可靠、普惠的中文医疗大模型
- * 🟢 [HallusionBench](https://github.com/tianyi-lab/hallusionbench) - ⭐ 316 / [CVPR'24] HallusionBench: You See What You Think? Or You Think What You See?
+ * 🔴 [Sunsimiao](https://github.com/x-d-lab/sunsimiao) - ⭐ 467 / 🌿孙思邈中文医疗大模型(Sunsimiao)：提供安全、可靠、普惠的中文医疗大模型
+ * 🟢 [HallusionBench](https://github.com/tianyi-lab/hallusionbench) - ⭐ 321 / [CVPR'24] HallusionBench: You See What You Think? Or You Think What You See?
  * 🟡 [repo2txt](https://github.com/abinthomasonline/repo2txt) - ⭐ 1.6k / Web-based tool converts GitHub repository contents into a single formatted text file
- * 🟢 [bigcodebench](https://github.com/bigcode-project/bigcodebench) - ⭐ 457 / BigCodeBench: Benchmarking Code Generation Towards AGI
- * 🟢 [guardrails](https://github.com/guardrails-ai/guardrails) - ⭐ 6.1k / Adding guardrails to large language models.
+ * 🟢 [bigcodebench](https://github.com/bigcode-project/bigcodebench) - ⭐ 461 / BigCodeBench: Benchmarking Code Generation Towards AGI
+ * 🟢 [guardrails](https://github.com/guardrails-ai/guardrails) - ⭐ 6.2k / Adding guardrails to large language models.
  * 🟢 [MaxKB](https://github.com/1panel-dev/maxkb) - ⭐ 20k / 🚀 基于大语言模型和 RAG 的知识库问答系统。开箱即用、模型中立、灵活编排，支持快速嵌入到第三方业务系统。
  * 🟢 [SillyTavern](https://github.com/sillytavern/sillytavern) - ⭐ 21k / LLM Frontend for Power Users.
  * 🟢 [instructor](https://github.com/jxnl/instructor) - ⭐ 12k / structured outputs for llms
@@ -1294,106 +1292,106 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [buzz](https://github.com/chidiwilliams/buzz) - ⭐ 16k / Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.
  * 🟢 [ai](https://github.com/vercel/ai) - ⭐ 20k / Build AI-powered applications with React, Svelte, Vue, and Solid
  * 🟢 [rivet](https://github.com/ironclad/rivet) - ⭐ 4.4k / The open-source visual AI programming environment and TypeScript library
- * 🟢 [faster-whisper](https://github.com/systran/faster-whisper) - ⭐ 19k / Faster Whisper transcription with CTranslate2
- * 🟢 [tokencost](https://github.com/agentops-ai/tokencost) - ⭐ 1.9k / Easy token price estimates for 400+ LLMs. TokenOps.
- * 🟢 [TEN-Agent](https://github.com/ten-framework/ten-agent) - ⭐ 8.9k / TEN Agent is the world’s first real-time multimodal agent integrated with the OpenAI Realtime API, RTC, and features weather checks, web search, vision, and RAG capabilities.
+ * 🟢 [faster-whisper](https://github.com/systran/faster-whisper) - ⭐ 20k / Faster Whisper transcription with CTranslate2
+ * 🟡 [tokencost](https://github.com/agentops-ai/tokencost) - ⭐ 1.9k / Easy token price estimates for 400+ LLMs. TokenOps.
+ * 🟢 [TEN-Agent](https://github.com/ten-framework/ten-agent) - ⭐ 9.4k / TEN Agent is the world’s first real-time multimodal agent integrated with the OpenAI Realtime API, RTC, and features weather checks, web search, vision, and RAG capabilities.
  * 🟢 [refact](https://github.com/smallcloudai/refact) - ⭐ 3.4k / WebUI for Fine-Tuning and Self-hosting of Open-Source Large Language Models for Coding
  * 🟢 [ax](https://github.com/ax-llm/ax) - ⭐ 2.3k / The unofficial DSPy framework. Build LLM powered Agents and "Agentic workflows" based on the Stanford DSP paper.
  * 🟢 [code-interpreter](https://github.com/e2b-dev/code-interpreter) - ⭐ 2.1k / Python & JS/TS SDK for running AI-generated code/code interpreting in your AI app
  * Get fine-grained access control and monitoring per user, application, or environment.
- * 🟡 [OpenAdapt](https://github.com/openadaptai/openadapt) - ⭐ 1.4k / Visual Language (VLMs)) Models
+ * 🟢 [OpenAdapt](https://github.com/openadaptai/openadapt) - ⭐ 1.4k / Visual Language (VLMs)) Models
  * 🟢 [opik](https://github.com/comet-ml/opik/) - ⭐ 17k / Open-source end-to-end LLM Development Platform
  * 🟡 [PySpur](https://github.com/pyspur-dev/pyspur) - ⭐ 5.6k / Graph-Based Editor for LLM Workflows
  * 🟢 [ossinsight](https://github.com/pingcap/ossinsight) - ⭐ 2.3k / Analysis, Comparison, Trends, Rankings of Open Source Software, you can also get insight from more than 7 billion with natural language (powered by OpenAI). Follow us on Twitter: https://twitter.com/ossinsight
- * 🟢 [cdxgen](https://github.com/cyclonedx/cdxgen) - ⭐ 852 / Creates CycloneDX Bill of Materials (BOM) for your projects from source and container images. Supports many languages and package managers. Integrate in your CI/CD pipeline with automatic submission to Dependency Track server. GPT: https://chatgpt.com/g/g-673bfeb4037481919be8a2cd1bf868d2-cdxgen
- * 🟡 [AnkiAIUtils](https://github.com/thiswillbeyourgithub/ankiaiutils) - ⭐ 817 / AI-powered tools to enhance Anki flashcards with explanations, mnemonics, illustrations, and adaptive learning for medical school and beyond
+ * 🟢 [cdxgen](https://github.com/cyclonedx/cdxgen) - ⭐ 865 / Creates CycloneDX Bill of Materials (BOM) for your projects from source and container images. Supports many languages and package managers. Integrate in your CI/CD pipeline with automatic submission to Dependency Track server. GPT: https://chatgpt.com/g/g-673bfeb4037481919be8a2cd1bf868d2-cdxgen
+ * 🟢 [AnkiAIUtils](https://github.com/thiswillbeyourgithub/ankiaiutils) - ⭐ 822 / AI-powered tools to enhance Anki flashcards with explanations, mnemonics, illustrations, and adaptive learning for medical school and beyond
  * 🟡 [Director](https://github.com/video-db/director) - ⭐ 1.2k / AI video agents framework for next-gen video interactions and workflows.
  * 🟡 [Bob](https://github.com/ripperhe/bob) - ⭐ 9.5k / Bob 是一款 macOS 平台的翻译和 OCR 软件。
- * 🟢 [prism](https://github.com/echolabsdev/prism) - ⭐ 2.1k / A unified interface for working with LLMs in Laravel
+ * 🟢 [prism](https://github.com/echolabsdev/prism) - ⭐ 2.2k / A unified interface for working with LLMs in Laravel
  * 🟢 [CodeGen](https://github.com/salesforce/codegen) - ⭐ 5.2k / CodeGen is a family of open-source model for program synthesis. Trained on TPU-v4.
- * 🟢 [deep-searcher](https://github.com/zilliztech/deep-searcher) - ⭐ 7.2k / Deep Research Alternative to Reason on Private Data in Python
- * 🟡 [bailing](https://github.com/wwbin2017/bailing) - ⭐ 1.5k / 百聆 是一个类似GPT-4o的语音对话机器人，通过ASR+LLM+TTS实现，集成DeepSeek R1等优秀大模型，时延低至800ms，低配置也可运行，支持打断
- * 🟡 [brainrot.js](https://github.com/brainrotjs/brainrot.js) - ⭐ 939 / Text to video generator in the brainrot form. Learn about any topic from your favorite personalities 😼.
+ * 🟢 [deep-searcher](https://github.com/zilliztech/deep-searcher) - ⭐ 7.3k / Deep Research Alternative to Reason on Private Data in Python
+ * 🟡 [bailing](https://github.com/wwbin2017/bailing) - ⭐ 1.6k / 百聆 是一个类似GPT-4o的语音对话机器人，通过ASR+LLM+TTS实现，集成DeepSeek R1等优秀大模型，时延低至800ms，低配置也可运行，支持打断
+ * 🟡 [brainrot.js](https://github.com/brainrotjs/brainrot.js) - ⭐ 940 / Text to video generator in the brainrot form. Learn about any topic from your favorite personalities 😼.
  * 🟢 [AIaW](https://github.com/nitrorcr/aiaw) - ⭐ 1.6k / AI as Workspace - 精心设计的 AI (LLM) 客户端。 全功能，轻量级；支持多工作区、插件系统、跨平台、本地优先+实时云同步、Artifacts
  * 🟢 [uni-api](https://github.com/yym68686/uni-api) - ⭐ 1.1k / This is a project that unifies the management of LLM APIs. It can call multiple backend services through a unified API interface, convert them to the OpenAI format uniformly, and support load balancing.
- * 🟢 [paperless-gpt](https://github.com/icereed/paperless-gpt) - ⭐ 1.6k / Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI
+ * 🟢 [paperless-gpt](https://github.com/icereed/paperless-gpt) - ⭐ 1.7k / Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI
  * 🟡 [anon-kode](https://github.com/dnakov/anon-kode) - ⭐ invalid / koding with any LLMs
- * 🟢 [prism](https://github.com/prism-php/prism) - ⭐ 2.1k / A unified interface for working with LLMs in Laravel
- * 🟡 [AppAgent](https://github.com/tencentqqgylab/appagent) - ⭐ 6.3k / AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps.
+ * 🟢 [prism](https://github.com/prism-php/prism) - ⭐ 2.2k / A unified interface for working with LLMs in Laravel
+ * 🟡 [AppAgent](https://github.com/tencentqqgylab/appagent) - ⭐ 6.4k / AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps.
  * 🟢 [openai-agents-python](https://github.com/openai/openai-agents-python) - ⭐ 18k / A lightweight, powerful framework for multi-agent workflows
  * 🟢 [ruby_llm](https://github.com/crmne/ruby_llm) - ⭐ 3.3k / A delightful Ruby way to work with AI. No configuration madness, no complex callbacks, no handler hell – just beautiful, expressive Ruby code.
  * 🟢 [anyquery](https://github.com/julien040/anyquery) - ⭐ 1.6k / Query anything (CSV, GitHub, etc.) with SQL and let LLMs (ChatGPT, Claude) connect to these apps
  * 🟡 [openai-edge-tts](https://github.com/travisvn/openai-edge-tts) - ⭐ 1.5k / Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs
- * 🟢 [pearai-master](https://github.com/trypear/pearai-master) - ⭐ 703 / Master Repo For PearAI
- * 🟢 [scikit-llm](https://github.com/beastbyteai/scikit-llm) - ⭐ 3.5k / Seamlessly integrate LLMs into scikit-learn.
- * 🟢 [hcaptcha-challenger](https://github.com/qin2dim/hcaptcha-challenger) - ⭐ 2k / 🥂 Gracefully face hCaptcha challenge with multimodal large language model.
- * 🟢 [new-api](https://github.com/quantumnous/new-api) - ⭐ 13k / AI模型接口管理与分发系统，支持将多种大模型转为统一格式调用，支持OpenAI、Claude等格式，可供个人或者企业内部管理与分发渠道使用，本项目基于One API二次开发。🍥 The next-generation LLM gateway and AI asset management system supports multiple languages.
+ * 🟢 [pearai-master](https://github.com/trypear/pearai-master) - ⭐ 704 / Master Repo For PearAI
+ * 🟡 [scikit-llm](https://github.com/beastbyteai/scikit-llm) - ⭐ 3.5k / Seamlessly integrate LLMs into scikit-learn.
+ * 🟢 [hcaptcha-challenger](https://github.com/qin2dim/hcaptcha-challenger) - ⭐ 2.1k / 🥂 Gracefully face hCaptcha challenge with multimodal large language model.
+ * 🟢 [new-api](https://github.com/quantumnous/new-api) - ⭐ 14k / AI模型接口管理与分发系统，支持将多种大模型转为统一格式调用，支持OpenAI、Claude等格式，可供个人或者企业内部管理与分发渠道使用，本项目基于One API二次开发。🍥 The next-generation LLM gateway and AI asset management system supports multiple languages.
  * 🟢 [deep-research](https://github.com/u14app/deep-research) - ⭐ 4.3k / Use any LLMs (Large Language Models) for Deep Research.
- * 🟢 [EmbedAnything](https://github.com/starlightsearch/embedanything) - ⭐ 870 / Production-ready Inference, Ingestion and Indexing built in Rust 🦀
+ * 🟢 [EmbedAnything](https://github.com/starlightsearch/embedanything) - ⭐ 887 / Production-ready Inference, Ingestion and Indexing built in Rust 🦀
  * 🟡 [shandu](https://github.com/jolovicdev/shandu) - ⭐ repo not found / OpenAI DeepResearch alternative, An AI-driven research system that performs comprehensive, iterative research on any topic using multiple search engines and LLMs.
  * 🟢 [instructor](https://github.com/567-labs/instructor) - ⭐ 12k / structured outputs for llms
- * 🟢 [xyne](https://github.com/xynehq/xyne) - ⭐ 643 / AI-first Search & Answer Engine for work. Open-source alternative to Glean.
- * 🟢 [aidermacs](https://github.com/matthewzmd/aidermacs) - ⭐ 841 / AI Pair Programming in Emacs with Aider
+ * 🟢 [xyne](https://github.com/xynehq/xyne) - ⭐ 645 / AI-first Search & Answer Engine for work. Open-source alternative to Glean.
+ * 🟢 [aidermacs](https://github.com/matthewzmd/aidermacs) - ⭐ 847 / AI Pair Programming in Emacs with Aider
  * 🟢 [CodeWebChat](https://github.com/robertpiosik/codewebchat) - ⭐ 1.3k / Initialize any web chat with your code
- * 🟢 [rikkahub](https://github.com/rikkahub/rikkahub) - ⭐ 2.6k / RikkaHub is a Android APP that supports for multiple LLM providers.
+ * 🟢 [rikkahub](https://github.com/rikkahub/rikkahub) - ⭐ 2.7k / RikkaHub is a Android APP that supports for multiple LLM providers.
  * 🟢 [Rankify](https://github.com/datascienceuibk/rankify) - ⭐ 528 / 🔥 Rankify: A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation 🔥. Our toolkit integrates 40 pre-retrieved benchmark datasets and supports 7+ retrieval techniques, 24+ state-of-the-art Reranking models, and multiple RAG methods.
- * 🟢 [auto-novel](https://github.com/auto-novel/auto-novel) - ⭐ 852 / 轻小说机翻网站，支持网络小说/文库小说/本地小说
- * 🟢 [candle-vllm](https://github.com/ericlbuehler/candle-vllm) - ⭐ 544 / Efficent platform for inference and serving local LLMs including an OpenAI compatible API server.
- * 🟡 [gateway](https://github.com/centralmind/gateway) - ⭐ 503 / Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.
+ * 🟢 [auto-novel](https://github.com/auto-novel/auto-novel) - ⭐ 869 / 轻小说机翻网站，支持网络小说/文库小说/本地小说
+ * 🟢 [candle-vllm](https://github.com/ericlbuehler/candle-vllm) - ⭐ 552 / Efficent platform for inference and serving local LLMs including an OpenAI compatible API server.
+ * 🟡 [gateway](https://github.com/centralmind/gateway) - ⭐ 505 / Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.
  * 🟢 [AI-Codereview-Gitlab](https://github.com/sunmh207/ai-codereview-gitlab) - ⭐ 1.1k / 基于大模型(DeepSeek,OpenAI等)的 GitLab 自动代码审查工具；支持钉钉/企业微信/飞书推送消息和生成日报；支持Docker部署；可视化 Dashboard。
- * 🟢 [mLLMCelltype](https://github.com/cafferychen777/mllmcelltype) - ⭐ 568 / An iterative multi-LLM consensus framework for accurate cell type annotation in single-cell RNA-seq data
+ * 🟢 [mLLMCelltype](https://github.com/cafferychen777/mllmcelltype) - ⭐ 606 / An iterative multi-LLM consensus framework for accurate cell type annotation in single-cell RNA-seq data
  * 🟢 [api-docs](https://github.com/aimlapi/api-docs) - ⭐ 21 / AI/ML API Documentation Repo
- * 🟢 [ai-llm-comparison](https://github.com/ahmet-dedeler/ai-llm-comparison) - ⭐ 407 / A website where you can compare every AI Model ✨
- * 🟢 [supermemory-mcp](https://github.com/supermemoryai/supermemory-mcp) - ⭐ 1.6k / Your memories are in ChatGPT... But nowhere else. Universal Memory MCP makes your memories available to every single LLM. No logins or paywall. One command to set it up.
+ * 🟢 [ai-llm-comparison](https://github.com/ahmet-dedeler/ai-llm-comparison) - ⭐ 409 / A website where you can compare every AI Model ✨
+ * 🟡 [supermemory-mcp](https://github.com/supermemoryai/supermemory-mcp) - ⭐ 1.6k / Your memories are in ChatGPT... But nowhere else. Universal Memory MCP makes your memories available to every single LLM. No logins or paywall. One command to set it up.
  * 🟢 [FastDeploy](https://github.com/paddlepaddle/fastdeploy) - ⭐ 3.6k / High-performance Inference and Deployment Toolkit for LLMs and VLMs based on PaddlePaddle
- * 🟢 [llm.nvim](https://github.com/kurama622/llm.nvim) - ⭐ 424 / Free large language model (LLM) support for Neovim, provides commands to interact with LLM (like ChatGPT, ChatGLM, kimi, deepseek, openrouter and local llms). Support Github models.
- * 🟢 [2txt](https://github.com/ai-ng/2txt) - ⭐ 556 / Image to text, fast.
+ * 🟢 [llm.nvim](https://github.com/kurama622/llm.nvim) - ⭐ 426 / Free large language model (LLM) support for Neovim, provides commands to interact with LLM (like ChatGPT, ChatGLM, kimi, deepseek, openrouter and local llms). Support Github models.
+ * 🟢 [2txt](https://github.com/ai-ng/2txt) - ⭐ 555 / Image to text, fast.
  * 🟢 [gpt-oss](https://github.com/openai/gpt-oss) - ⭐ 19k / gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
- * 🟢 [dyad](https://github.com/dyad-sh/dyad) - ⭐ 18k / Bolt alternative 🌟 Star if you like it!
+ * 🟢 [dyad](https://github.com/dyad-sh/dyad) - ⭐ 19k / Bolt alternative 🌟 Star if you like it!
  * 🟢 [open-swe](https://github.com/langchain-ai/open-swe) - ⭐ 5.1k / An Open-Source Asynchronous Coding Agent
- * 🟢 [VideoPipe](https://github.com/sherlockchou86/videopipe) - ⭐ 1.9k / A cross-platform video structuring (video analysis) framework. If you find it helpful, please give it a star: )  跨平台的视频结构化（视频分析）框架，觉得有帮助的请给个星星 : )
+ * 🟢 [VideoPipe](https://github.com/sherlockchou86/videopipe) - ⭐ 2.2k / A cross-platform video structuring (video analysis) framework. If you find it helpful, please give it a star: )  跨平台的视频结构化（视频分析）框架，觉得有帮助的请给个星星 : )
  * 🟢 [superagent](https://github.com/superagent-ai/superagent) - ⭐ 6.3k / The runtime firewall for AI, blocks LLM vulnerabilities in real time.
- * 🟢 [UltraRAG](https://github.com/openbmb/ultrarag) - ⭐ 2.3k / #Less Code, #Lower Barrier, #Faster Deployment！MCP-based low-code RAG framework, enabling researchers to build complex pipelines to creative innovation.
- * 🟢 [memori](https://github.com/gibsonai/memori) - ⭐ 9.7k / Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
- * 🟢 [dingo](https://github.com/migoxlab/dingo) - ⭐ 583 / Dingo: A Comprehensive AI Data Quality Evaluation Tool
- * 🟢 [whisper-playground](https://github.com/saharmor/whisper-playground) - ⭐ 818 / Build real time speech2text web apps using OpenAI's Whisper https://openai.com/blog/whisper/
- * 🟢 [ghostwriter](https://github.com/awwaiid/ghostwriter) - ⭐ 485 / Use the reMarkable2 as an interface to vision-LLMs (ChatGPT, Claude, Gemini). Ghost in the machine!
- * 🟢 [llm-apps-java-spring-ai](https://github.com/thomasvitale/llm-apps-java-spring-ai) - ⭐ 684 / Samples showing how to build Java applications powered by Generative AI and LLMs using Spring AI and Spring Boot.
- * 🟢 [echo](https://github.com/merit-systems/echo) - ⭐ 516 / Echo is a billing in a box solution for all AI APIs
- * 🟢 [aigne-doc-smith](https://github.com/aigne-io/aigne-doc-smith) - ⭐ 210 / AIGNE DocSmith is a powerful, AI-driven documentation generation tool built on the AIGNE Framework. It automates the creation of detailed, structured, and multi-language documentation directly from your source code.
- * 🟡 [mcp-hub](https://github.com/ravitemer/mcp-hub) - ⭐ 394 / A centralized manager for Model Context Protocol (MCP) servers with dynamic server management and monitoring
- * 🟢 [MineContext](https://github.com/volcengine/minecontext) - ⭐ 4.5k / MineContext is your proactive context-aware AI partner（Context-Engineering+ChatGPT Pulse）
- * 🟢 [quick-start-guide-to-llms](https://github.com/sinanuozdemir/quick-start-guide-to-llms) - ⭐ 355 / The Official Repo for "Quick Start Guide to Large Language Models"
- * 🟢 [Webscout](https://github.com/pyscout/webscout) - ⭐ 301 / Webscout is the all-in-one search and AI toolkit you need. Discover insights with Yep.com, DuckDuckGo, and Phind; access cutting-edge AI models; transcribe YouTube videos; generate temporary emails and phone numbers; perform text-to-speech conversions; and much more!
- * 🟢 [unify](https://github.com/unifyai/unify) - ⭐ 311 / Notion for AI Observability 📊
- * 🟢 [llms-tools](https://github.com/petroivaniuk/llms-tools) - ⭐ 287 / A list of LLMs Tools & Projects
- * 🟢 [Azure-AIGEN-demos](https://github.com/retkowsky/azure-aigen-demos) - ⭐ 739 / Azure AI Foundry (demos, documentation, accelerators).
- * 🟢 [OpenMemory](https://github.com/caviraoss/openmemory) - ⭐ 2.5k / Add long-term memory to any AI in minutes. Self-hosted, open, and framework-free.
- * 🟢 [surf](https://github.com/deta/surf) - ⭐ 2.9k / Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).
- * 🟢 [pipelex](https://github.com/pipelex/pipelex) - ⭐ 596 / Pipelex: open-source language for AI Agents to create and run repeatable AI workflows
+ * 🟢 [UltraRAG](https://github.com/openbmb/ultrarag) - ⭐ 2.4k / #Less Code, #Lower Barrier, #Faster Deployment！MCP-based low-code RAG framework, enabling researchers to build complex pipelines to creative innovation.
+ * 🟢 [memori](https://github.com/gibsonai/memori) - ⭐ 11k / Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
+ * 🟢 [dingo](https://github.com/migoxlab/dingo) - ⭐ 601 / Dingo: A Comprehensive AI Data Quality Evaluation Tool
+ * 🟡 [whisper-playground](https://github.com/saharmor/whisper-playground) - ⭐ 819 / Build real time speech2text web apps using OpenAI's Whisper https://openai.com/blog/whisper/
+ * 🟡 [ghostwriter](https://github.com/awwaiid/ghostwriter) - ⭐ 487 / Use the reMarkable2 as an interface to vision-LLMs (ChatGPT, Claude, Gemini). Ghost in the machine!
+ * 🟢 [llm-apps-java-spring-ai](https://github.com/thomasvitale/llm-apps-java-spring-ai) - ⭐ 694 / Samples showing how to build Java applications powered by Generative AI and LLMs using Spring AI and Spring Boot.
+ * 🟢 [echo](https://github.com/merit-systems/echo) - ⭐ 519 / Echo is a billing in a box solution for all AI APIs
+ * 🟢 [aigne-doc-smith](https://github.com/aigne-io/aigne-doc-smith) - ⭐ 148 / AIGNE DocSmith is a powerful, AI-driven documentation generation tool built on the AIGNE Framework. It automates the creation of detailed, structured, and multi-language documentation directly from your source code.
+ * 🟡 [mcp-hub](https://github.com/ravitemer/mcp-hub) - ⭐ 403 / A centralized manager for Model Context Protocol (MCP) servers with dynamic server management and monitoring
+ * 🟢 [MineContext](https://github.com/volcengine/minecontext) - ⭐ 4.6k / MineContext is your proactive context-aware AI partner（Context-Engineering+ChatGPT Pulse）
+ * 🟢 [quick-start-guide-to-llms](https://github.com/sinanuozdemir/quick-start-guide-to-llms) - ⭐ 360 / The Official Repo for "Quick Start Guide to Large Language Models"
+ * 🟢 [Webscout](https://github.com/pyscout/webscout) - ⭐ 305 / Webscout is the all-in-one search and AI toolkit you need. Discover insights with Yep.com, DuckDuckGo, and Phind; access cutting-edge AI models; transcribe YouTube videos; generate temporary emails and phone numbers; perform text-to-speech conversions; and much more!
+ * 🟢 [unify](https://github.com/unifyai/unify) - ⭐ 313 / Notion for AI Observability 📊
+ * 🟢 [llms-tools](https://github.com/petroivaniuk/llms-tools) - ⭐ 291 / A list of LLMs Tools & Projects
+ * 🟢 [Azure-AIGEN-demos](https://github.com/retkowsky/azure-aigen-demos) - ⭐ 741 / Azure AI Foundry (demos, documentation, accelerators).
+ * 🟢 [OpenMemory](https://github.com/caviraoss/openmemory) - ⭐ 2.7k / Add long-term memory to any AI in minutes. Self-hosted, open, and framework-free.
+ * 🟢 [surf](https://github.com/deta/surf) - ⭐ 3k / Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).
+ * 🟢 [pipelex](https://github.com/pipelex/pipelex) - ⭐ 599 / Pipelex: open-source language for AI Agents to create and run repeatable AI workflows
  * 🟢 [rowboat](https://github.com/rowboatlabs/rowboat) - ⭐ 4.3k / AI-powered multi-agent builder
- * 🟢 [RAGLight](https://github.com/bessouat40/raglight) - ⭐ 613 / RAGLight is a modular framework for Retrieval-Augmented Generation (RAG). It makes it easy to plug in different LLMs, embeddings, and vector stores, and now includes seamless MCP integration to connect external tools and data sources.
- * 🟢 [deepwiki-rs](https://github.com/sopaco/deepwiki-rs) - ⭐ 546 / ​AI-Powered open-source deepwiki generator​ built with Rust – Transform your codebase into professional architecture documentation in minutes
- * 🟢 [oracle](https://github.com/steipete/oracle) - ⭐ 476 / Ask the oracle when you're stuck.
- * 🟢 [edsl](https://github.com/expectedparrot/edsl) - ⭐ 393 / Design, conduct and analyze results of AI-powered surveys and experiments.
- * 🟢 [Acontext](https://github.com/memodb-io/acontext) - ⭐ 1.7k / One Place for Agents to Store, Observe, and Learn. Context Data Platform for Self-learning Agents, designed to simplify context engineering and improve agent reliability and task success rates.
- * 🟢 [SQL-AI-samples](https://github.com/azure-samples/sql-ai-samples) - ⭐ 279 / Samples using AI and Azure SQL DB
- * 🟢 [openai-agents-go](https://github.com/nlpodyssey/openai-agents-go) - ⭐ 209 / A lightweight, powerful framework for multi-agent workflows in Go
- * [OpenArc](https://github.com/searchsavior/openarc) - Inference engine for Intel devices. Serve LLMs, VLMs, Whisper, Kokoro-TTS, Embedding and Rerank models over OpenAI endpoints.
- * [manga-translator-ui](https://github.com/hgmzhn/manga-translator-ui) - 一款开源的漫画翻译工具，基于 manga-image-translator 核心引擎开发。支持日漫、韩漫、美漫的自动翻译，提供 5 种翻译引擎（包括 OpenAI、Gemini 等 AI 翻译），内置可视化编辑器可自由调整文本框和样式。一键安装脚本支持自动配置环境和更新，打包版本开箱即用。如果这个项目对你有帮助，欢迎给个 ⭐ Star 支持！
+ * 🟢 [RAGLight](https://github.com/bessouat40/raglight) - ⭐ 615 / RAGLight is a modular framework for Retrieval-Augmented Generation (RAG). It makes it easy to plug in different LLMs, embeddings, and vector stores, and now includes seamless MCP integration to connect external tools and data sources.
+ * 🟢 [deepwiki-rs](https://github.com/sopaco/deepwiki-rs) - ⭐ 586 / ​AI-Powered open-source deepwiki generator​ built with Rust – Transform your codebase into professional architecture documentation in minutes
+ * 🟢 [oracle](https://github.com/steipete/oracle) - ⭐ 529 / Ask the oracle when you're stuck.
+ * 🟢 [edsl](https://github.com/expectedparrot/edsl) - ⭐ 400 / Design, conduct and analyze results of AI-powered surveys and experiments.
+ * 🟢 [Acontext](https://github.com/memodb-io/acontext) - ⭐ 2.1k / One Place for Agents to Store, Observe, and Learn. Context Data Platform for Self-learning Agents, designed to simplify context engineering and improve agent reliability and task success rates.
+ * 🟢 [SQL-AI-samples](https://github.com/azure-samples/sql-ai-samples) - ⭐ 283 / Samples using AI and Azure SQL DB
+ * 🟢 [openai-agents-go](https://github.com/nlpodyssey/openai-agents-go) - ⭐ 215 / A lightweight, powerful framework for multi-agent workflows in Go
+ * 🟢 [OpenArc](https://github.com/searchsavior/openarc) - ⭐ 265 / Inference engine for Intel devices. Serve LLMs, VLMs, Whisper, Kokoro-TTS, Embedding and Rerank models over OpenAI endpoints.
+ * 🟢 [manga-translator-ui](https://github.com/hgmzhn/manga-translator-ui) - ⭐ 346 / 一款开源的漫画翻译工具，基于 manga-image-translator 核心引擎开发。支持日漫、韩漫、美漫的自动翻译，提供 5 种翻译引擎（包括 OpenAI、Gemini 等 AI 翻译），内置可视化编辑器可自由调整文本框和样式。一键安装脚本支持自动配置环境和更新，打包版本开箱即用。如果这个项目对你有帮助，欢迎给个 ⭐ Star 支持！
  * The Best LLM Agent Experience is Here. OmO (Pronounced as Oh-Mo)
- * [octopus](https://github.com/bestruirui/octopus) - One Hub All LLMs For You | 为个人打造的 LLM API 聚合服务
+ * [spring-ai-summary](https://github.com/java-ai-tech/spring-ai-summary) - SpringAI，LLM，MCP，Embedding
 
 ## Langchain
 
- * 🟢 [langchain](https://github.com/hwchase17/langchain) - ⭐ 122k / ⚡ Building applications with LLMs through composability ⚡
+ * 🟢 [langchain](https://github.com/hwchase17/langchain) - ⭐ 123k / ⚡ Building applications with LLMs through composability ⚡
  * 🟢 [text-generation-webui](https://github.com/oobabooga/text-generation-webui) - ⭐ 46k / A gradio web UI for running Large Language Models like LLaMA, llama.cpp, GPT-J, OPT, and GALACTICA.
  * 🟢 [llama_index](https://github.com/jerryjliu/llama_index) - ⭐ 46k / LlamaIndex (GPT Index) is a project that provides a central interface to connect your LLM's with external data.
  * 🟡 [llama](https://github.com/facebookresearch/llama) - ⭐ 59k / Inference code for LLaMA models
  * 🔴 [GPTQ-for-LLaMa](https://github.com/qwopqwop200/gptq-for-llama) - ⭐ 3.1k / 4 bits quantization of LLaMA using GPTQ
  * 🔴 [gptuber-by-langchain](https://github.com/karakuri-ai/gptuber-by-langchain) - ⭐ 63 / GPTがYouTuberをやります
- * 🔴 [knowledge-gpt](https://github.com/geeks-of-data/knowledge-gpt) - ⭐ 287 / Extract knowledge from all information sources using gpt and other language models. Index and make Q&A session with information sources.
- * 🔴 [llama_index_starter_pack](https://github.com/logan-markewich/llama_index_starter_pack) - ⭐ 632 / This repository provides very basic flask, streamlit, and docker examples for the llama_index (fka gpt_index) package
+ * 🔴 [knowledge-gpt](https://github.com/geeks-of-data/knowledge-gpt) - ⭐ 288 / Extract knowledge from all information sources using gpt and other language models. Index and make Q&A session with information sources.
+ * 🔴 [llama_index_starter_pack](https://github.com/logan-markewich/llama_index_starter_pack) - ⭐ 633 / This repository provides very basic flask, streamlit, and docker examples for the llama_index (fka gpt_index) package
  * 🟢 [xturing](https://github.com/stochasticai/xturing) - ⭐ 2.7k / Build and control your own LLMs
  * 🔴 [llama-int8](https://github.com/tloen/llama-int8) - ⭐ 1k / Quantized inference code for LLaMA models
  * 🔴 [point-alpaca](https://github.com/pointnetwork/point-alpaca) - ⭐ 404 / we release our weights from recreated stanford alpaca 7b - llama finetuned on synthetic instruction dataset. it's surprisingly good:(keep in mind, the following results is just from the smallest 7b model; gpt-3 is 175b)
@@ -1402,83 +1400,83 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [basaran](https://github.com/hyperonym/basaran) - ⭐ 1.3k / Basaran is an open-source alternative to the OpenAI text completion API. It provides a compatible streaming API for your Hugging Face Transformers-based text generation models.
  * 🔴 [llama-lab](https://github.com/run-llama/llama-lab) - ⭐ 1.5k / if you build a space with @gpt_index, just fill out this form here!  credits for llama agi go to logan, who helped to pioneer this from scratch:
  * 🟡 [Ask-Anything](https://github.com/opengvlab/ask-anything) - ⭐ 3.3k / ChatGPT with video understanding! And many more supported LMs such as miniGPT4, StableLM, and MOSS.
- * 🟡 [VLog](https://github.com/showlab/vlog) - ⭐ 581 / Transform Video as a Document with ChatGPT, CLIP, BLIP2, GRIT, Whisper, LangChain.
+ * 🟡 [VLog](https://github.com/showlab/vlog) - ⭐ 582 / Transform Video as a Document with ChatGPT, CLIP, BLIP2, GRIT, Whisper, LangChain.
  * 🔴 [alpaca-lora](https://github.com/tloen/alpaca-lora) - ⭐ 19k / Instruct-tune LLaMA on consumer hardware
  * 🔴 [ClassGPT](https://github.com/benthecoder/classgpt) - ⭐ 210 / ChatGPT for lecture slides
  * 🔴 [KoAlpaca](https://github.com/beomi/koalpaca) - ⭐ 1.6k / KoAlpaca: Korean Alpaca Model based on Stanford Alpaca (feat. LLAMA and Polyglot-ko)
  * 🔴 [novice-ChatGPT](https://github.com/aiplaybookin/novice-chatgpt) - ⭐ 125 / ChatGPT API Usage using LangChain, LlamaIndex, Guardrails, AutoGPT and more
  * 🔴 [ai-playground](https://github.com/mklarqvist/ai-playground) - ⭐ 191 / i was playing around with perplexityai and wanted to figure out how it worked. so i wrote a simple open-source clone with @openai gpt-3.5turbo, @langchainai, @trychroma and with documentation.  check it out.
  * 🔴 [alpaca-electron](https://github.com/itspi3141/alpaca-electron) - ⭐ 1.3k / An even simpler way to run Alpaca
- * 🟢 [langflow](https://github.com/logspace-ai/langflow) - ⭐ 141k / ⛓️ LangFlow is a UI for LangChain, designed with react-flow to provide an effortless way to experiment and prototype flows.
+ * 🟢 [langflow](https://github.com/logspace-ai/langflow) - ⭐ 142k / ⛓️ LangFlow is a UI for LangChain, designed with react-flow to provide an effortless way to experiment and prototype flows.
  * 🔴 [gpt4all-ts](https://github.com/nomic-ai/gpt4all-ts) - ⭐ 398 / gpt4all and llama typescript bindings
  * 🔴 [pyllamacpp](https://github.com/nomic-ai/pyllamacpp) - ⭐ 1k / Official supported Python bindings for llama.cpp + gpt4all
- * 🟢 [llama.cpp](https://github.com/ggerganov/llama.cpp) - ⭐ 91k / Port of Facebook's LLaMA model in C/C++
+ * 🟢 [llama.cpp](https://github.com/ggerganov/llama.cpp) - ⭐ 92k / Port of Facebook's LLaMA model in C/C++
  * 🔴 [dalai](https://github.com/cocktailpeanut/dalai) - ⭐ 13k / The simplest way to run LLaMA on your local machine
  * 🔴 [GenAI_LLM_timeline](https://github.com/hollobit/genai_llm_timeline) - ⭐ 954 / ChatGPT, GenerativeAI and LLMs Timeline
  * 🔴 [open_llama](https://github.com/openlm-research/open_llama) - ⭐ 7.5k / OpenLLama - a permissively licensed open source reproduction of Meta AI's LLaMA. 🦙 „OpenLLaMA exhibits comparable performance to the original LLaMA and GPT-J across a majority of tasks, and outperforms them in some tasks.“ 👀
  * There was not even a single error in…
  * 🔴 [Multimodal-GPT](https://github.com/open-mmlab/multimodal-gpt) - ⭐ 1.5k / Multimodal-GPT
- * 🟡 [snowChat](https://github.com/kaarthik108/snowchat) - ⭐ 545 / Chat on you're snowflake database - Text to SQL
+ * 🟡 [snowChat](https://github.com/kaarthik108/snowchat) - ⭐ 547 / Chat on you're snowflake database - Text to SQL
  * 🟢 [DB-GPT](https://github.com/csunny/db-gpt) - ⭐ 18k / Interact your data and environment using the local GPT,  no data leaks, 100% privately, 100% security
  * 🔴 [LaWGPT](https://github.com/pengxiao-song/lawgpt) - ⭐ 6k / 🎉 Repo for LaWGPT, Chinese-Llama tuned with Chinese Legal knowledge. 基于中文法律知识的大语言模型
  * 🔴 [InternGPT](https://github.com/opengvlab/interngpt) - ⭐ 3.2k / InternGPT (iGPT) is an open source demo platform where you can easily showcase your AI models. Try it at igpt.opengvlab.com
  * 🟢 [chainlit](https://github.com/chainlit/chainlit) - ⭐ 11k / Build Python LLM apps in minutes ⚡️
- * 🟢 [Flowise](https://github.com/flowiseai/flowise) - ⭐ 47k / Drag & drop UI to build your customized LLM flow using LangchainJS
+ * 🟢 [Flowise](https://github.com/flowiseai/flowise) - ⭐ 48k / Drag & drop UI to build your customized LLM flow using LangchainJS
  * 🔴 [redpajama.cpp](https://github.com/togethercomputer/redpajama.cpp) - ⭐ 118 / Extend the original llama.cpp repo to support redpajama model.
  * 🟢 [OgbujiPT](https://github.com/uogbuji/ogbujipt) - ⭐ 113 / Toolkit for using self-hosted large language models, through langchain & other means
- * 🔴 [godot-dodo](https://github.com/minosvasilias/godot-dodo) - ⭐ 557 / Finetuning large language models for GDScript generation.
+ * 🔴 [godot-dodo](https://github.com/minosvasilias/godot-dodo) - ⭐ 558 / Finetuning large language models for GDScript generation.
  * 🔴 [eva](https://github.com/georgia-tech-db/eva) - ⭐ 2.7k / Database system for building simpler and faster AI-powered applications
- * 🔴 [LangChain-Tutorials](https://github.com/sugarforever/langchain-tutorials) - ⭐ 662 / 挺好奇ChatGPT那种流式输出，费了牛劲，堆砌出了基于Python LangChain的实现，涵盖控制台和Web3应用的异步流式输出。Python异步编程还需深入学习🧐代码👇视频分享👇bilibili:   #LangChain #ChatGPT #OpenAI
+ * 🔴 [LangChain-Tutorials](https://github.com/sugarforever/langchain-tutorials) - ⭐ 661 / 挺好奇ChatGPT那种流式输出，费了牛劲，堆砌出了基于Python LangChain的实现，涵盖控制台和Web3应用的异步流式输出。Python异步编程还需深入学习🧐代码👇视频分享👇bilibili:   #LangChain #ChatGPT #OpenAI
  * 🔴 [chat-efficient](https://github.com/coefficientsystems/chat-efficient) - ⭐ 34 / DIY ChatGPT using Streamlit, LangChain and open-source LLMs
  * 🔴 [gpt-producer](https://github.com/juankysoriano/gpt-producer) - ⭐ 32 / Introducing "GPT-Producer"Bring your Digital Piano, your @OpenAI API key, and your #GPU and become an artist! #musicgen #audiocraft #gpt  @LangChainAI @MetaAI for the tools that made this possible!
- * 🟡 [MedicalGPT](https://github.com/shibing624/medicalgpt) - ⭐ 4.4k / MedicalGPT: Training Your Own Medical GPT Model with ChatGPT Training Pipeline. 训练医疗大模型，实现包括二次预训练、有监督微调、奖励建模、强化学习训练。
+ * 🟡 [MedicalGPT](https://github.com/shibing624/medicalgpt) - ⭐ 4.5k / MedicalGPT: Training Your Own Medical GPT Model with ChatGPT Training Pipeline. 训练医疗大模型，实现包括二次预训练、有监督微调、奖励建模、强化学习训练。
  * 🔴 [rag-stack](https://github.com/psychic-api/rag-stack) - ⭐ 1.5k / 🤖 Deploy a private ChatGPT alternative hosted within your VPC. 🔮 Connect it to your organization's knowledge base and use it as a corporate oracle.
- * 🟢 [opencompass](https://github.com/internlm/opencompass) - ⭐ 6.4k / OpenCompass is an LLM evaluation platform, supporting a wide range of models (LLaMA, LLaMa2, ChatGLM2, ChatGPT, Claude, etc) over 50+ datasets.
+ * 🟢 [opencompass](https://github.com/internlm/opencompass) - ⭐ 6.5k / OpenCompass is an LLM evaluation platform, supporting a wide range of models (LLaMA, LLaMa2, ChatGLM2, ChatGPT, Claude, etc) over 50+ datasets.
  * 🔴 [dolphin](https://github.com/kaleido-lab/dolphin) - ⭐ 254 / General video interaction platform based on LLMs, including Video ChatGPT
  * 🔴 [api-for-open-llm](https://github.com/xusenlinzy/api-for-open-llm) - ⭐ 2.5k / openai style api for open large language models, using LLMs just as chatgpt! 开源大模型的统一后端接口
  * 🟡 [AtomGPT](https://github.com/atomecho/atomgpt) - ⭐ repo not found / 中英文预训练大模型，目标与ChatGPT的水平一致
  * Manages input/output translation
- * 🟡 [BayLing](https://github.com/ictnlp/bayling) - ⭐ 319 / “百聆”是一个基于LLaMA的语言对齐增强的英语/中文大语言模型，具有优越的英语/中文能力，在多语言和通用任务等多项测试中取得ChatGPT 90%的性能。BayLing is an English/Chinese LLM equipped with advanced language alignment, showing superior capability in English/Chinese generation, instruction following and multi-turn interaction.
- * 🔴 [Zhongjing](https://github.com/suprityoung/zhongjing) - ⭐ 385 / A Chinese medical ChatGPT based on LLaMa, training from large-scale pretrain corpus and multi-turn dialogue dataset.
- * 🟢 [opencompass](https://github.com/open-compass/opencompass) - ⭐ 6.4k / OpenCompass is an LLM evaluation platform, supporting a wide range of models (LLaMA, LLaMa2, ChatGLM2, ChatGPT, Claude, etc) over 50+ datasets.
+ * 🔴 [BayLing](https://github.com/ictnlp/bayling) - ⭐ 319 / “百聆”是一个基于LLaMA的语言对齐增强的英语/中文大语言模型，具有优越的英语/中文能力，在多语言和通用任务等多项测试中取得ChatGPT 90%的性能。BayLing is an English/Chinese LLM equipped with advanced language alignment, showing superior capability in English/Chinese generation, instruction following and multi-turn interaction.
+ * 🔴 [Zhongjing](https://github.com/suprityoung/zhongjing) - ⭐ 386 / A Chinese medical ChatGPT based on LLaMa, training from large-scale pretrain corpus and multi-turn dialogue dataset.
+ * 🟢 [opencompass](https://github.com/open-compass/opencompass) - ⭐ 6.5k / OpenCompass is an LLM evaluation platform, supporting a wide range of models (LLaMA, LLaMa2, ChatGLM2, ChatGPT, Claude, etc) over 50+ datasets.
  * 🔴 [gradioGPT](https://github.com/francescosaveriozuppichini/gradiogpt) - ⭐ 35 / Easy to hack template for your next chatGPT app with Gradio and Langchain
  * 🔴 [FindTheChatGPTer](https://github.com/chenking2020/findthechatgpter) - ⭐ 2k / ChatGPT爆火，开启了通往AGI的关键一步，本项目旨在汇总那些ChatGPT的开源平替们，包括文本大模型、多模态大模型等，为大家提供一些便利
- * 🟢 [gpt_academic](https://github.com/binary-husky/gpt_academic) - ⭐ 70k / 为ChatGPT/GLM提供实用化交互界面，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm2等本地模型。兼容文心一言, moss, llama2, rwkv, claude2, 通义千问, 书生, 讯飞星火等。
- * 🔴 [Real_time_fallacy_detection](https://github.com/latent-variable/real_time_fallacy_detection) - ⭐ 116 / Real-time Fallacy Detection using OpenAI whisper and ChatGPT/LLaMA/Mistral
+ * 🟡 [gpt_academic](https://github.com/binary-husky/gpt_academic) - ⭐ 70k / 为ChatGPT/GLM提供实用化交互界面，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm2等本地模型。兼容文心一言, moss, llama2, rwkv, claude2, 通义千问, 书生, 讯飞星火等。
+ * 🔴 [Real_time_fallacy_detection](https://github.com/latent-variable/real_time_fallacy_detection) - ⭐ 117 / Real-time Fallacy Detection using OpenAI whisper and ChatGPT/LLaMA/Mistral
  * 🔴 [evadb](https://github.com/georgia-tech-db/evadb) - ⭐ 2.7k / Database system for AI-powered apps
- * 🟢 [langchain4j](https://github.com/langchain4j/langchain4j) - ⭐ 9.9k / Java version of LangChain
+ * 🟢 [langchain4j](https://github.com/langchain4j/langchain4j) - ⭐ 10k / Java version of LangChain
  * 🔴 [llm-chain](https://github.com/sobelio/llm-chain) - ⭐ 1.6k / `llm-chain` is a powerful rust crate for building chains in large language models allowing you to summarise text and complete complex tasks
  * 🟢 [langroid](https://github.com/langroid/langroid) - ⭐ 3.8k / Harness LLMs with Multi-Agent Programming
  * 🟢 [EasyEdit](https://github.com/zjunlp/easyedit) - ⭐ 2.7k / An Easy-to-use Knowledge Editing Framework for LLMs.
  * 🟢 [llama_index](https://github.com/run-llama/llama_index) - ⭐ 46k / LlamaIndex (formerly GPT Index) is a data framework for your LLM applications
  * 🔴 [Alpaca-CoT](https://github.com/phoebussi/alpaca-cot) - ⭐ 2.8k / We unified the interfaces of instruction-tuning data (e.g., CoT data), multiple LLMs and parameter-efficient methods (e.g., lora, p-tuning) together for easy use. We welcome open-source enthusiasts to initiate any meaningful PR on this repo and integrate as many LLM related technologies as possible. 我们打造了方便研究人员上手和使用大模型等微调平台，我们欢迎开源爱好者发起任何有意义的pr！
  * 🔴 [azure-openai-proxy](https://github.com/stulzq/azure-openai-proxy) - ⭐ 1.4k / Azure OpenAI Service Proxy. Convert OpenAI official API request to Azure OpenAI API request. Adapter from OpenAI to Azure OpenAI.
- * 🔴 [GPTRouter](https://github.com/writesonic/gptrouter) - ⭐ 455 / Smoothly Manage Multiple LLMs (OpenAI, Azure) and Image Models (Dall-E, SDXL), Speed Up Responses, and Ensure Non-Stop Reliability.
+ * 🔴 [GPTRouter](https://github.com/writesonic/gptrouter) - ⭐ 456 / Smoothly Manage Multiple LLMs (OpenAI, Azure) and Image Models (Dall-E, SDXL), Speed Up Responses, and Ensure Non-Stop Reliability.
  * 🟢 [LLPhant](https://github.com/theodo-group/llphant) - ⭐ 1.4k / LLPhant - A comprehensive PHP Generative AI Framework using OpenAI GPT 4. Inspired by Langchain and LLamaIndex
  * 🔴 [Auto-Llama-cpp](https://github.com/rhohndorf/auto-llama-cpp) - ⭐ 386 / Uses Auto-GPT with Llama.cpp
- * 🟡 [entaoai](https://github.com/akshata29/entaoai) - ⭐ 868 / Chat and Ask on your own data. Accelerator to quickly upload your own enterprise data and use OpenAI services to chat to that uploaded data and ask questions
+ * 🟡 [entaoai](https://github.com/akshata29/entaoai) - ⭐ 869 / Chat and Ask on your own data. Accelerator to quickly upload your own enterprise data and use OpenAI services to chat to that uploaded data and ask questions
  * 🟢 [kani](https://github.com/zhudotexe/kani) - ⭐ 594 / kani (カニ) is a highly hackable microframework for chat-based language models with tool use/function calling. (NLP-OSS @ EMNLP 2023)
- * 🟡 [PIXIU](https://github.com/chancefocus/pixiu) - ⭐ 812 / This repository introduces PIXIU, an open-source resource featuring the first financial large language models (LLMs), instruction tuning data, and evaluation benchmarks to holistically assess financial LLMs. Our goal is to continually push forward the open-source development of financial artificial intelligence (AI).
- * 🟢 [open-webui](https://github.com/open-webui/open-webui) - ⭐ 117k / ChatGPT-Style WebUI for Ollama (Formerly Ollama WebUI)
- * 🔴 [CareGPT](https://github.com/wangrongsheng/caregpt) - ⭐ 993 / 🌞 CareGPT (关怀GPT)是一个医疗大语言模型，同时它集合了数十个公开可用的医疗微调数据集和开放可用的医疗大语言模型，包含LLM的训练、测评、部署等以促进医疗LLM快速发展。Medical LLM, Open Source Driven for a Healthy Future.
- * 🟡 [PIXIU](https://github.com/the-finai/pixiu) - ⭐ 812 / This repository introduces PIXIU, an open-source resource featuring the first financial large language models (LLMs), instruction tuning data, and evaluation benchmarks to holistically assess financial LLMs. Our goal is to continually push forward the open-source development of financial artificial intelligence (AI).
+ * 🟡 [PIXIU](https://github.com/chancefocus/pixiu) - ⭐ 817 / This repository introduces PIXIU, an open-source resource featuring the first financial large language models (LLMs), instruction tuning data, and evaluation benchmarks to holistically assess financial LLMs. Our goal is to continually push forward the open-source development of financial artificial intelligence (AI).
+ * 🟢 [open-webui](https://github.com/open-webui/open-webui) - ⭐ 119k / ChatGPT-Style WebUI for Ollama (Formerly Ollama WebUI)
+ * 🔴 [CareGPT](https://github.com/wangrongsheng/caregpt) - ⭐ 989 / 🌞 CareGPT (关怀GPT)是一个医疗大语言模型，同时它集合了数十个公开可用的医疗微调数据集和开放可用的医疗大语言模型，包含LLM的训练、测评、部署等以促进医疗LLM快速发展。Medical LLM, Open Source Driven for a Healthy Future.
+ * 🟡 [PIXIU](https://github.com/the-finai/pixiu) - ⭐ 817 / This repository introduces PIXIU, an open-source resource featuring the first financial large language models (LLMs), instruction tuning data, and evaluation benchmarks to holistically assess financial LLMs. Our goal is to continually push forward the open-source development of financial artificial intelligence (AI).
  * 🟢 [generative_ai_with_langchain](https://github.com/benman1/generative_ai_with_langchain) - ⭐ 1.2k / Build large language model (LLM) apps with Python, ChatGPT and other models. This is the companion repository for the book on generative AI with LangChain.
  * 🔴 [llm-books](https://github.com/morsoli/llm-books) - ⭐ 760 / 利用LLM构建应用实践笔记
- * 🟢 [langflow](https://github.com/langflow-ai/langflow) - ⭐ 141k / ⛓️ Langflow is a dynamic graph where each node is an executable unit. Its modular and interactive design fosters rapid experimentation and prototyping, pushing hard on the limits of creativity.
+ * 🟢 [langflow](https://github.com/langflow-ai/langflow) - ⭐ 142k / ⛓️ Langflow is a dynamic graph where each node is an executable unit. Its modular and interactive design fosters rapid experimentation and prototyping, pushing hard on the limits of creativity.
  * 🔴 [ChatLLM](https://github.com/yuanjie-ai/chatllm) - ⭐ 447 / 轻松玩转LLM兼容openai&langchain，支持文心一言、讯飞星火、腾讯混元、智谱ChatGLM等
- * 🟡 [LLamaTuner](https://github.com/jianzhnie/llamatuner) - ⭐ 619 / Easy and Efficient Finetuning  LLMs. (Supported LLama, LLama2, LLama3, Qwen,  Baichuan, GLM , Falcon) 大模型高效量化训练+部署.
- * 🔴 [langtorch](https://github.com/li2109/langtorch) - ⭐ 305 / 🔥 Building composable LLM applications & workflow with Java.
- * 🔴 [dialog](https://github.com/talkdai/dialog) - ⭐ 426 / RAG LLM Ops App for easy deployment and testing
+ * 🟡 [LLamaTuner](https://github.com/jianzhnie/llamatuner) - ⭐ 620 / Easy and Efficient Finetuning  LLMs. (Supported LLama, LLama2, LLama3, Qwen,  Baichuan, GLM , Falcon) 大模型高效量化训练+部署.
+ * 🔴 [langtorch](https://github.com/li2109/langtorch) - ⭐ 306 / 🔥 Building composable LLM applications & workflow with Java.
+ * 🔴 [dialog](https://github.com/talkdai/dialog) - ⭐ 427 / RAG LLM Ops App for easy deployment and testing
  * 🟢 [aikit](https://github.com/sozercan/aikit) - ⭐ 501 / 🏗️ Fine-tune, build, and deploy open-source LLMs easily!
  * 🟡 [llm-ui](https://github.com/llm-ui-kit/llm-ui) - ⭐ 1.7k / The React library for LLMs
  * 🟢 [search_with_ai](https://github.com/yokingma/search_with_ai) - ⭐ 1k / 🤖 Free Search with AI, 💡 Open-Source Perplexity, 📍 Support Ollama/SearXNG, Support Docker deployment. 让AI大模型和搜索引擎回答你的问题，支持本地大模型(Ollama)、聚合搜索引擎SearXNG，支持Docker一键部署。
  * 🔴 [GPT-Actions](https://github.com/anil-matcha/gpt-actions) - ⭐ 264 / GPT Auth provides a user-friendly solution to quickly setup oauth for your custom GPT and self-host it.
- * 🟢 [langchain-swift](https://github.com/buhe/langchain-swift) - ⭐ 422 / 🚀 LangChain for Swift. Optimized for iOS, macOS, watchOS (part) and visionOS.(beta)
- * 🟡 [RepoAgent](https://github.com/openbmb/repoagent) - ⭐ 852 / An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly.
- * 🟢 [obsidian-local-gpt](https://github.com/pfrankov/obsidian-local-gpt) - ⭐ 567 / Local Ollama and OpenAI-like GPT's assistance for maximum privacy and offline access
+ * 🟡 [langchain-swift](https://github.com/buhe/langchain-swift) - ⭐ 424 / 🚀 LangChain for Swift. Optimized for iOS, macOS, watchOS (part) and visionOS.(beta)
+ * 🔴 [RepoAgent](https://github.com/openbmb/repoagent) - ⭐ 863 / An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly.
+ * 🟢 [obsidian-local-gpt](https://github.com/pfrankov/obsidian-local-gpt) - ⭐ 574 / Local Ollama and OpenAI-like GPT's assistance for maximum privacy and offline access
  * 🟡 [LangChain-Chinese-Getting-Started-Guide](https://github.com/liaokongvfx/langchain-chinese-getting-started-guide) - ⭐ 8.7k / LangChain 的中文入门教程
- * 🔴 [QiZhenGPT](https://github.com/cmkrg/qizhengpt) - ⭐ 760 / QiZhenGPT: An Open Source Chinese Medical Large Language Model｜一个开源的中文医疗大语言模型
- * 🟢 [azure-search-openai-javascript](https://github.com/azure-samples/azure-search-openai-javascript) - ⭐ 316 / A TypeScript sample app for the Retrieval Augmented Generation pattern running on Azure, using Azure AI Search for retrieval and Azure OpenAI and LangChain large language models (LLMs) to power ChatGPT-style and Q&A experiences.
+ * 🔴 [QiZhenGPT](https://github.com/cmkrg/qizhengpt) - ⭐ 761 / QiZhenGPT: An Open Source Chinese Medical Large Language Model｜一个开源的中文医疗大语言模型
+ * 🟢 [azure-search-openai-javascript](https://github.com/azure-samples/azure-search-openai-javascript) - ⭐ 318 / A TypeScript sample app for the Retrieval Augmented Generation pattern running on Azure, using Azure AI Search for retrieval and Azure OpenAI and LangChain large language models (LLMs) to power ChatGPT-style and Q&A experiences.
  * 🟡 [text2text](https://github.com/artitw/text2text) - ⭐ 305 / Text2Text: Crosslingual NLP/G toolkit
  * 🔴 [llama.go](https://github.com/gotzmann/llama.go) - ⭐ 1.4k / llama.go is like llama.cpp in pure Golang!
  * 🟡 [autolabel](https://github.com/refuel-ai/autolabel) - ⭐ 2.3k / Label, clean and enrich text datasets with LLMs.
@@ -1487,11 +1485,11 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [sage](https://github.com/storia-ai/sage) - ⭐ 1.3k / Chat with any codebase in under two minutes | Fully local or via third-party APIs
  * 🟢 [rocketnotes](https://github.com/fynnfluegge/rocketnotes) - ⭐ 1.3k / AI-powered Markdown note taking app - Leverage vector embeddings and LLMs with your personal notes - 100% local or in the cloud
  * 🟡 [search2ai](https://github.com/fatwang2/search2ai) - ⭐ 1.3k / Help your LLMs online
- * 🟢 [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) - ⭐ 7.1k / A list of free LLM inference resources accessible via API.
+ * 🟢 [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) - ⭐ 7.4k / A list of free LLM inference resources accessible via API.
  * 🟢 [tensorzero](https://github.com/tensorzero/tensorzero) - ⭐ 11k / TensorZero creates a feedback loop for optimizing LLM applications — turning production data into smarter, faster, and cheaper models.
- * 🟡 [llama3.java](https://github.com/mukel/llama3.java) - ⭐ 785 / Practical Llama 3 inference in Java
- * 🟢 [vectordb-recipes](https://github.com/lancedb/vectordb-recipes) - ⭐ 883 / High quality resources & applications for LLMs, multi-modal models and VectorDBs
- * 🟢 [markitdown](https://github.com/microsoft/markitdown) - ⭐ 84k / Python tool for converting files and office documents to Markdown.
+ * 🔴 [llama3.java](https://github.com/mukel/llama3.java) - ⭐ 787 / Practical Llama 3 inference in Java
+ * 🟢 [vectordb-recipes](https://github.com/lancedb/vectordb-recipes) - ⭐ 891 / High quality resources & applications for LLMs, multi-modal models and VectorDBs
+ * 🟢 [markitdown](https://github.com/microsoft/markitdown) - ⭐ 85k / Python tool for converting files and office documents to Markdown.
  * 🟢 [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) - ⭐ 2k / Zotero chat PDF with GPT, ChatGPT, Claude, Gemini, DeepSeek
  * 🟢 [Jlama](https://github.com/tjake/jlama) - ⭐ 1.2k / Jlama is a modern LLM inference engine for Java
  * 🟢 [langchat](https://github.com/tycoding/langchat) - ⭐ 1.2k / Claude 等大模型), Java生态下AI大模型产品解决方案，快速构建企业级AI知识库、AI机器人应用
@@ -1499,45 +1497,45 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [Controllable-RAG-Agent](https://github.com/nirdiamant/controllable-rag-agent) - ⭐ 1.5k / This repository provides an advanced Retrieval-Augmented Generation (RAG) solution for complex question answering. It uses sophisticated graph based algorithm to handle the tasks.
  * 🟢 [LLPhant](https://github.com/llphant/llphant) - ⭐ 1.4k / LLPhant - A comprehensive PHP Generative AI Framework using OpenAI GPT 4. Inspired by Langchain
  * 🟡 [lsp-ai](https://github.com/silasmarvin/lsp-ai) - ⭐ 3.1k / LSP-AI is an open-source language server that serves as a backend for AI-powered functionality, designed to assist and empower software engineers, not replace them.
- * 🟢 [generative-ai](https://github.com/genieincodebottle/generative-ai) - ⭐ 1.6k / Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation.
- * 🟢 [paperless-ai](https://github.com/clusterzx/paperless-ai) - ⭐ 4.7k / An automated document analyzer for Paperless-ngx using OpenAI API and Ollama (Mistral, llama, phi 3, gemma 2) to automatically analyze and tag your documents.
+ * 🟢 [generative-ai](https://github.com/genieincodebottle/generative-ai) - ⭐ 1.7k / Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation.
+ * 🟢 [paperless-ai](https://github.com/clusterzx/paperless-ai) - ⭐ 4.8k / An automated document analyzer for Paperless-ngx using OpenAI API and Ollama (Mistral, llama, phi 3, gemma 2) to automatically analyze and tag your documents.
  * 🟡 [openai-quickstart](https://github.com/djangopeng/openai-quickstart) - ⭐ 1.7k / A comprehensive guide to understanding and implementing large language models with hands-on examples using LangChain for GenAI applications.
  * 🟢 [video-subtitle-master](https://github.com/buxuku/video-subtitle-master) - ⭐ 3.2k / 批量为视频或者音频生成字幕，并可批量将字幕翻译成其它语言。这是一个客户端工具, 跨平台支持 mac 和 windows 系统, 支持百度，火山，deeplx, openai, deepseek, ollama 等多个翻译服务
  * 🟡 [agentkit](https://github.com/bcg-x-official/agentkit) - ⭐ 1.9k / Starter-kit to build constrained agents with Nextjs, FastAPI and Langchain
  * 🟡 [reor](https://github.com/reorproject/reor) - ⭐ 8.4k / Private & local AI personal knowledge management app for high entropy people.
- * 🟢 [go-stock](https://github.com/arvinlovegood/go-stock) - ⭐ 3.4k / 🦄🦄🦄AI赋能股票分析：自选股行情获取，成本盈亏展示，涨跌报警推送，市场整体/个股情绪分析，K线技术指标分析等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。
- * 🟢 [Yuxi-Know](https://github.com/xerrors/yuxi-know) - ⭐ 2.6k / 基于大模型 RAG 知识库的知识图谱问答系统。Llamaindex + VueJS + Flask + Neo4j。大模型适配 OpenAI、国内主流大模型平台的模型调用、本地 vllm 部署。支持推理模型DeepSeek-R1、联网检索。
+ * 🟢 [go-stock](https://github.com/arvinlovegood/go-stock) - ⭐ 3.5k / 🦄🦄🦄AI赋能股票分析：自选股行情获取，成本盈亏展示，涨跌报警推送，市场整体/个股情绪分析，K线技术指标分析等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。
+ * 🟢 [Yuxi-Know](https://github.com/xerrors/yuxi-know) - ⭐ 3k / 基于大模型 RAG 知识库的知识图谱问答系统。Llamaindex + VueJS + Flask + Neo4j。大模型适配 OpenAI、国内主流大模型平台的模型调用、本地 vllm 部署。支持推理模型DeepSeek-R1、联网检索。
  * 🟢 [SmartSub](https://github.com/buxuku/smartsub) - ⭐ 3.2k / 「妙幕」是一款跨平台客户端工具，可以批量为视频或者音频生成字幕文件，并支持对字幕进行翻译，支持百度、火山、openai、ollama、deepseek 等多家翻译
- * 🟢 [minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim) - ⭐ 887 / 💃 Dance with Intelligence in Your Code. Minuet offers code completion as-you-type from popular LLMs including OpenAI, Gemini, Claude, Ollama, Llama.cpp, Codestral, and more.
- * 🟢 [llama-swap](https://github.com/mostlygeek/llama-swap) - ⭐ 2k / Model swapping for llama.cpp (or any local OpenAPI compatible server)
- * 🟢 [ai-gateway](https://github.com/langdb/ai-gateway) - ⭐ 715 / Govern, Secure, and Optimize your AI Traffic. AI Gateway provides unified interface to all LLMs using OpenAI API format with a focus on performance and reliability. Built in Rust.
- * 🟢 [gpustack](https://github.com/gpustack/gpustack) - ⭐ 4.2k / Manage GPU clusters for running AI models
- * 🟢 [company-research-agent](https://github.com/pogjester/company-research-agent) - ⭐ 1.5k / An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework.
- * 🟢 [helix](https://github.com/helixml/helix) - ⭐ 549 / ♾️ Helix is a private GenAI stack for building AI applications with declarative pipelines, knowledge (RAG), API bindings, and first-class testing.
- * 🟢 [openinference](https://github.com/arize-ai/openinference) - ⭐ 757 / OpenTelemetry Instrumentation for AI Observability
- * 🟢 [WorkflowAI](https://github.com/workflowai/workflowai) - ⭐ 455 / WorkflowAI is an open-source platform where product and engineering teams  collaborate to build and iterate on AI features.
- * 🟢 [company-research-agent](https://github.com/guy-hartstein/company-research-agent) - ⭐ 1.5k / An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework.
- * 🟢 [zen-mcp-server](https://github.com/beehiveinnovations/zen-mcp-server) - ⭐ 10k / All Of The Above] working as one.
+ * 🟢 [minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim) - ⭐ 904 / 💃 Dance with Intelligence in Your Code. Minuet offers code completion as-you-type from popular LLMs including OpenAI, Gemini, Claude, Ollama, Llama.cpp, Codestral, and more.
+ * 🟢 [llama-swap](https://github.com/mostlygeek/llama-swap) - ⭐ 2.1k / Model swapping for llama.cpp (or any local OpenAPI compatible server)
+ * 🟢 [ai-gateway](https://github.com/langdb/ai-gateway) - ⭐ 743 / Govern, Secure, and Optimize your AI Traffic. AI Gateway provides unified interface to all LLMs using OpenAI API format with a focus on performance and reliability. Built in Rust.
+ * 🟢 [gpustack](https://github.com/gpustack/gpustack) - ⭐ 4.3k / Manage GPU clusters for running AI models
+ * 🟢 [company-research-agent](https://github.com/pogjester/company-research-agent) - ⭐ 1.6k / An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework.
+ * 🟢 [helix](https://github.com/helixml/helix) - ⭐ 666 / ♾️ Helix is a private GenAI stack for building AI applications with declarative pipelines, knowledge (RAG), API bindings, and first-class testing.
+ * 🟢 [openinference](https://github.com/arize-ai/openinference) - ⭐ 776 / OpenTelemetry Instrumentation for AI Observability
+ * 🟢 [WorkflowAI](https://github.com/workflowai/workflowai) - ⭐ 460 / WorkflowAI is an open-source platform where product and engineering teams  collaborate to build and iterate on AI features.
+ * 🟢 [company-research-agent](https://github.com/guy-hartstein/company-research-agent) - ⭐ 1.6k / An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework.
+ * 🟢 [zen-mcp-server](https://github.com/beehiveinnovations/zen-mcp-server) - ⭐ 11k / All Of The Above] working as one.
  * 🟡 [llm-ui](https://github.com/richardgill/llm-ui) - ⭐ 1.7k / The React library for LLMs
- * 🟢 [boxcars](https://github.com/boxcarsai/boxcars) - ⭐ 457 / Building applications with composability using Boxcars with LLM's. Inspired by LangChain.
- * 🟢 [sglang](https://github.com/sgl-project/sglang) - ⭐ 21k / SGLang is a fast serving framework for large language models and vision language models.
- * 🟢 [ai-guide](https://github.com/liyupi/ai-guide) - ⭐ 869 / 程序员鱼皮的 AI 知识库，汇总热门的 AI 大模型和工具，比如 Deepseek 使用指南、提示词技巧、知识干货、应用场景、AI 变现、行业资讯、教程资源等一系列内容，帮助你快速掌握 AI 技术，走在时代前沿。涉及大模型 ChatGPT、Claude、Gemini、Deepseek、Deepseek-r1、QWEN、GROK 等；涉及技术 Spring AI、LangChain、RAG、MCP、A2A 等；涉及 Cursor 等工具。本项目为开源文档版本，网站已升级为编程导航 AI 板块
- * 🟢 [tools](https://github.com/strands-agents/tools) - ⭐ 835 / A set of tools that gives agents powerful capabilities.
- * 🟢 [langchain](https://github.com/langchain-ai/langchain) - ⭐ 122k / 🦜🔗 Build context-aware reasoning applications
- * 🟢 [ollama](https://github.com/ollama/ollama) - ⭐ 157k / Get up and running with OpenAI gpt-oss, DeepSeek-R1, Gemma 3 and other models.
+ * 🟢 [boxcars](https://github.com/boxcarsai/boxcars) - ⭐ 459 / Building applications with composability using Boxcars with LLM's. Inspired by LangChain.
+ * 🟢 [sglang](https://github.com/sgl-project/sglang) - ⭐ 22k / SGLang is a fast serving framework for large language models and vision language models.
+ * 🟢 [ai-guide](https://github.com/liyupi/ai-guide) - ⭐ 900 / 程序员鱼皮的 AI 知识库，汇总热门的 AI 大模型和工具，比如 Deepseek 使用指南、提示词技巧、知识干货、应用场景、AI 变现、行业资讯、教程资源等一系列内容，帮助你快速掌握 AI 技术，走在时代前沿。涉及大模型 ChatGPT、Claude、Gemini、Deepseek、Deepseek-r1、QWEN、GROK 等；涉及技术 Spring AI、LangChain、RAG、MCP、A2A 等；涉及 Cursor 等工具。本项目为开源文档版本，网站已升级为编程导航 AI 板块
+ * 🟢 [tools](https://github.com/strands-agents/tools) - ⭐ 855 / A set of tools that gives agents powerful capabilities.
+ * 🟢 [langchain](https://github.com/langchain-ai/langchain) - ⭐ 123k / 🦜🔗 Build context-aware reasoning applications
+ * 🟢 [ollama](https://github.com/ollama/ollama) - ⭐ 158k / Get up and running with OpenAI gpt-oss, DeepSeek-R1, Gemma 3 and other models.
  * 🟢 [aikit](https://github.com/kaito-project/aikit) - ⭐ 501 / 🏗️ Fine-tune, build, and deploy open-source LLMs easily!
  * 🟢 [kubewall](https://github.com/kubewall/kubewall) - ⭐ 1.7k / LMStudio)
- * 🟢 [restai](https://github.com/apocas/restai) - ⭐ 440 / RESTai is an AIaaS (AI as a Service) open-source platform. Built on top of LlamaIndex & Langchain. Supports any public LLM supported by LlamaIndex and any local LLM suported by Ollama/vLLM/etc. Precise embeddings usage and tuning. Built-in image generation (Dall-E, SD, Flux) and dynamic loading generators.
+ * 🟡 [restai](https://github.com/apocas/restai) - ⭐ 438 / RESTai is an AIaaS (AI as a Service) open-source platform. Built on top of LlamaIndex & Langchain. Supports any public LLM supported by LlamaIndex and any local LLM suported by Ollama/vLLM/etc. Precise embeddings usage and tuning. Built-in image generation (Dall-E, SD, Flux) and dynamic loading generators.
  * Supports local and cloud LLMs (Ollama, Google,...). Searches 10+ sources - arXiv, PubMed, web, and your private documents. Everything Local.
  * 🟢 [sre](https://github.com/smythos/sre) - ⭐ 1.2k / The Operating System for Agents
- * 🟢 [osaurus](https://github.com/dinoki-ai/osaurus) - ⭐ 1.6k / Native, Apple Silicon–only local LLM server. Similar to Ollama, but built on Apple's MLX for maximum performance on M‑series chips. SwiftUI app + SwiftNIO server with OpenAI‑compatible endpoints.
+ * 🟢 [osaurus](https://github.com/dinoki-ai/osaurus) - ⭐ 2.6k / Native, Apple Silicon–only local LLM server. Similar to Ollama, but built on Apple's MLX for maximum performance on M‑series chips. SwiftUI app + SwiftNIO server with OpenAI‑compatible endpoints.
  * 🟢 [shimmy](https://github.com/michael-a-kuykendall/shimmy) - ⭐ 3.5k / ⚡ Python-free Rust inference server — OpenAI-API compatible. GGUF + SafeTensors, hot model swap, auto-discovery, single binary. FREE now, FREE forever.
- * 🟢 [samples](https://github.com/strands-agents/samples) - ⭐ 550 / Agent samples built using the Strands Agents SDK.
- * 🟢 [nexa-sdk](https://github.com/nexaai/nexa-sdk) - ⭐ 6.2k / Run the latest LLMs and VLMs across GPU, NPU, and CPU with bindings for Python, Android Java, and iOS Swift, getting up and running quickly with OpenAI gpt-oss, Gemma 3, Qwen3, and more.
- * 🟢 [chats](https://github.com/sdcb/chats) - ⭐ 424 / User-friendly Enterprise Ready AI Interface (Supports Ollama, OpenAI API, DeepSeek...)
- * 🟢 [ai-agents](https://github.com/huangjia2019/ai-agents) - ⭐ 436 / 异步图书：《大模型应用开发 动手做AI Agent》 - 这是一些非常简单的入门示例，重在引导新手入门，目前LLM开发领域发展很快，本书只是一个提纲挈领。更多的示例和代码大家可以去OpenAI Cookbook, LangChain Example中去挖掘。
- * [llms-with-matlab](https://github.com/matlab-deep-learning/llms-with-matlab) - Connect MATLAB to LLM APIs, including OpenAI® Chat Completions, Azure® OpenAI Services, and Ollama™
- * [Automodel](https://github.com/nvidia-nemo/automodel) - Pytorch Distributed native training library for LLMs/VLMs with OOTB Hugging Face support
+ * 🟢 [samples](https://github.com/strands-agents/samples) - ⭐ 584 / Agent samples built using the Strands Agents SDK.
+ * 🟢 [nexa-sdk](https://github.com/nexaai/nexa-sdk) - ⭐ 7.1k / Run the latest LLMs and VLMs across GPU, NPU, and CPU with bindings for Python, Android Java, and iOS Swift, getting up and running quickly with OpenAI gpt-oss, Gemma 3, Qwen3, and more.
+ * 🟢 [chats](https://github.com/sdcb/chats) - ⭐ 436 / User-friendly Enterprise Ready AI Interface (Supports Ollama, OpenAI API, DeepSeek...)
+ * 🟢 [ai-agents](https://github.com/huangjia2019/ai-agents) - ⭐ 440 / 异步图书：《大模型应用开发 动手做AI Agent》 - 这是一些非常简单的入门示例，重在引导新手入门，目前LLM开发领域发展很快，本书只是一个提纲挈领。更多的示例和代码大家可以去OpenAI Cookbook, LangChain Example中去挖掘。
+ * 🟢 [llms-with-matlab](https://github.com/matlab-deep-learning/llms-with-matlab) - ⭐ 190 / Connect MATLAB to LLM APIs, including OpenAI® Chat Completions, Azure® OpenAI Services, and Ollama™
+ * 🟢 [Automodel](https://github.com/nvidia-nemo/automodel) - ⭐ 214 / Pytorch Distributed native training library for LLMs/VLMs with OOTB Hugging Face support
 
 ## Unity
 
@@ -1548,13 +1546,13 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [ChatGPT-API-unity](https://github.com/mochi-neko/chatgpt-api-unity) - ⭐ 121 / Binds ChatGPT chat completion API to pure C# on Unity.
  * 🔴 [UnityChatGPT](https://github.com/dilmerv/unitychatgpt) - ⭐ 153 / Few examples with Chat GPT In Unity
  * 🟡 [gptcache](https://github.com/zilliztech/gptcache) - ⭐ 7.9k / @ferret_db @ossinsight @milvusio we'd love to get a ferretdb backend for gptcache. we'll add it to the todo list.and on behalf of milvus developers and the broader community, thanks for the shout-out!
- * 🟡 [unity-AI-Chat-Toolkit](https://github.com/zhangliwei7758/unity-ai-chat-toolkit) - ⭐ 729 / 使用unity实现AI聊天相关功能。目前这个库包含了对chatgpt、chatglm等大语言模型的api调用的代码实现以及实现了微软Azure以及百度AI的语音服务功能，语音服务均采用web api实现，支持Windows/WebGL/Android等平台
+ * 🟡 [unity-AI-Chat-Toolkit](https://github.com/zhangliwei7758/unity-ai-chat-toolkit) - ⭐ 735 / 使用unity实现AI聊天相关功能。目前这个库包含了对chatgpt、chatglm等大语言模型的api调用的代码实现以及实现了微软Azure以及百度AI的语音服务功能，语音服务均采用web api实现，支持Windows/WebGL/Android等平台
  * (ChatGPT AI is supported)
  * 🟡 [betterscan-ce](https://github.com/marcinguy/betterscan-ce) - ⭐ repo not found / Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners + OpenAI GPT with One Report (Code, IaC) - Betterscan Community Edition (CE)
  * 🟢 [open-saas](https://github.com/wasp-lang/open-saas) - ⭐ 13k / A free, open-source SaaS app starter for React & Node.js with superpowers. Production-ready. Community-driven.
  * 🟡 [betterscan-ce](https://github.com/topcodersonline-solutions/betterscan-ce) - ⭐ repo not found / Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners + OpenAI GPT with One Report (Code, IaC) - Betterscan Community Edition (CE)
  * 🟡 [betterscan-ce](https://github.com/tcosolutions/betterscan-ce) - ⭐ repo not found / Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners + OpenAI GPT with One Report (Code, IaC) - Betterscan Community Edition (CE)
- * 🔴 [openai-kit](https://github.com/dylanshine/openai-kit) - ⭐ 733 / A community Swift package used to interact with the OpenAI API
+ * 🔴 [openai-kit](https://github.com/dylanshine/openai-kit) - ⭐ 734 / A community Swift package used to interact with the OpenAI API
  * 🟢 [OpenAI](https://github.com/macpaw/openai) - ⭐ 2.8k / Swift community driven package for OpenAI public API
 
 ## Openai
@@ -1578,7 +1576,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [disco-diffusion](https://github.com/alembics/disco-diffusion) - ⭐ 7.4k / openai开发的ai模型目前比较知名的有： #chatgpt、#midjourney、#stablediffusionchat 今天为大家更新5个好用的ai算法模型学习渠道1、神力中文ai算法市场:、disco-diffusion型:、百度文心 ernie-vilg:
  * 🔴 [chatgpt-mac](https://github.com/vincelwt/chatgpt-mac) - ⭐ 6.3k / ChatGPT for Mac, living in your menubar.
  * 🔴 [everything-chatgpt](https://github.com/terminalcommandnewsletter/everything-chatgpt) - ⭐ 591 / :mag: Explore what happens under the hood with the ChatGPT web app (chat.openai.com). And some speculation, of course.
- * 🟢 [userscripts](https://github.com/adamlui/userscripts) - ⭐ 319 / 🐵 MTurk, ChatGPT and other Greasemonkey userscripts.
+ * 🟢 [userscripts](https://github.com/adamlui/userscripts) - ⭐ 321 / 🐵 MTurk, ChatGPT and other Greasemonkey userscripts.
  * 🔴 [chatgpt-mirror](https://github.com/yuezk/chatgpt-mirror) - ⭐ 1.2k / A mirror of ChatGPT based on the gpt-3.5-turbo model.
  * 🔴 [ChatGPTCustomizer](https://github.com/soulhighwing/chatgptcustomizer) - ⭐ 58 / ChatGPTCustomizer helps you personalize your chat experience by using the power of the ChatGPT API
  * 🔴 [gptproxy](https://github.com/xicilion/gptproxy) - ⭐ 262 / use gitlab api key to proxy openai api.
@@ -1595,28 +1593,28 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [ChatGPT](https://github.com/lencx/chatgpt) - ⭐ 54k / 🔮 ChatGPT Desktop Application (Mac, Windows and Linux)
  * 🔴 [chat-ai-desktop](https://github.com/sonnylazuardi/chat-ai-desktop) - ⭐ 2k / Unofficial ChatGPT desktop app for Mac & Windows menubar using Tauri & Rust
  * 🟢 [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) - ⭐ 7.2k / Giving Kubernetes SRE superpowers to everyone
- * 🔴 [chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt) - ⭐ 922 / Use ChatGPT (or other backends) to generate PPT automatically, all in one single file.
+ * 🔴 [chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt) - ⭐ 923 / Use ChatGPT (or other backends) to generate PPT automatically, all in one single file.
  * 🔴 [CallGPT](https://github.com/dmingod/callgpt) - ⭐ 71 / A dead simple way to call the ChatGPT API from your machine
  * 🔴 [dev-gpt](https://github.com/sampink/dev-gpt) - ⭐ 201 / dev-gpt, an automated python developer
  * 🟡 [ruby-openai](https://github.com/alexrudall/ruby-openai) - ⭐ 3.2k / OpenAI API + Ruby! 🤖❤️ Now with ChatGPT and Whisper...
  * 🟡 [openai_pipe](https://github.com/aesthetikx/openai_pipe) - ⭐ 195 / A UNIX-ey interface to OpenAI
- * 🟡 [gptchatteR](https://github.com/isinaltinkaya/gptchatter) - ⭐ 129 / An experimental and unofficial wrapper for interacting with OpenAI GPT models in R.
+ * 🔴 [gptchatteR](https://github.com/isinaltinkaya/gptchatter) - ⭐ 128 / An experimental and unofficial wrapper for interacting with OpenAI GPT models in R.
  * 🔴 [askgpt](https://github.com/jbgruber/askgpt) - ⭐ 55 / A chat interface build on top of OpenAI's API endpoints
  * 🔴 [openai](https://github.com/samterfa/openai) - ⭐ 140 / This R package provides an SDK to the Open AI API
  * 🔴 [ChatGptNet](https://github.com/marcominerva/chatgptnet) - ⭐ 317 / A ChatGPT integration library for .NET
- * 🔴 [Simple-ChatGPT-API-Desktop](https://github.com/cranot/simple-chatgpt-api-desktop) - ⭐ 28 / Simple ChatGPT API for Desktop
+ * 🔴 [Simple-ChatGPT-API-Desktop](https://github.com/cranot/simple-chatgpt-api-desktop) - ⭐ 29 / Simple ChatGPT API for Desktop
  * 🔴 [openai-gpt-dev-notes-for-cn-developer](https://github.com/easychen/openai-gpt-dev-notes-for-cn-developer) - ⭐ 1.5k / 如何快速开发一个OpenAI/GPT应用：国内开发者笔记
  * 🔴 [cheetah](https://github.com/leetcode-mafia/cheetah) - ⭐ 4.3k / Whisper & GPT-based app for passing remote SWE interviews
- * 🟡 [ChatGPTSwift](https://github.com/alfianlosari/chatgptswift) - ⭐ 704 / Access ChatGPT API using Swift
+ * 🟡 [ChatGPTSwift](https://github.com/alfianlosari/chatgptswift) - ⭐ 705 / Access ChatGPT API using Swift
  * 🔴 [nitmgpt](https://github.com/deskbtm/nitmgpt) - ⭐ 96 / nitmgpt (Notification-in-the-middle GPT). Filter ads or spam notifications via ChatGPT.
- * 🔴 [iChatGPT](https://github.com/37ios/ichatgpt) - ⭐ 968 / OpenAI ChatGPT SwiftUI app for iOS, iPadOS, macOS
+ * 🔴 [iChatGPT](https://github.com/37ios/ichatgpt) - ⭐ 970 / OpenAI ChatGPT SwiftUI app for iOS, iPadOS, macOS
  * 🔴 [SwiftOpenAI](https://github.com/swiftbeta/swiftopenai) - ⭐ 243 / OpenAI API build with Swift ❤️
  * 🟡 [OpenAISwift](https://github.com/adamrushy/openaiswift) - ⭐ 1.7k / This is a wrapper library around the ChatGPT and OpenAI HTTP API
- * 🟢 [whetstone.chatgpt](https://github.com/johniwasz/whetstone.chatgpt) - ⭐ 95 / A simple light-weight library that wraps the Open AI API.
- * 🔴 [subvert](https://github.com/aschmelyun/subvert) - ⭐ 849 / Generate subtitles, summaries, and chapters from videos in seconds
+ * 🟢 [whetstone.chatgpt](https://github.com/johniwasz/whetstone.chatgpt) - ⭐ 96 / A simple light-weight library that wraps the Open AI API.
+ * 🔴 [subvert](https://github.com/aschmelyun/subvert) - ⭐ 851 / Generate subtitles, summaries, and chapters from videos in seconds
  * 🟢 [carrot](https://github.com/xx025/carrot) - ⭐ 17k / Free ChatGPT Site List 这儿为你准备了众多免费好用的ChatGPT镜像站点，当前100+站点
  * 🔴 [impressive-chatgpt](https://github.com/sw33tlie/impressive-chatgpt) - ⭐ 76 / A collection of impressive and useful results from OpenAI's chatgpt
- * 🟢 [bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt) - ⭐ 413 / bbfuzzing.txta unique vocabulary that is 70% generated with openai chatgpt.the remaining 30% is a compilation of dictionaries from bo0om, circuit and other bugbounters. #chatgpt
+ * 🟢 [bbFuzzing.txt](https://github.com/reewardius/bbfuzzing.txt) - ⭐ 416 / bbfuzzing.txta unique vocabulary that is 70% generated with openai chatgpt.the remaining 30% is a compilation of dictionaries from bo0om, circuit and other bugbounters. #chatgpt
  * 🔴 [chat-with-chatgpt](https://github.com/second-state/chat-with-chatgpt) - ⭐ 100 / Chat with ChatGPT via GitHub issue comments.
  * 🟢 [ChatGPT](https://github.com/hemulgm/chatgpt) - ⭐ 455 / ChatGPT Native Desktop Application (Windows, Mac, Android, iOS, and Linux)
  * [KeepChatGPT](https://github.com/xcanwin/keepchatgpt#%e5%ae%89%e8%a3%85%e6%b8%a0%e9%81%93) - ChatGPT畅聊插件。解决所有报错，让我们的AI体验无比顺畅、丝滑、高效。并且持续更新更多的增强功能，包括取消审计、克隆对话、净化首页等等。
@@ -1626,27 +1624,27 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [JetChatGPT](https://github.com/thekharche/jetchatgpt) - ⭐ 31 / ChatGPT in Jetpack Compose using OpenAI API
  * 🔴 [cosmosdb-chatgpt](https://github.com/azure-samples/cosmosdb-chatgpt) - ⭐ 267 / Sample application that combines Azure Cosmos DB with Azure OpenAI ChatGPT service
  * [KeepChatGPT](https://github.com/xcanwin/keepchatgpt#%e5%85%b3%e4%ba%8e-%e5%8f%96%e6%b6%88%e5%ae%a1%e8%ae%a1-%e5%8a%9f%e8%83%bd) - 这是一个ChatGPT的畅聊与增强插件。开源免费。不仅能解决所有报错不再刷新，还有保持活跃、取消审计、克隆对话、净化首页、展示大屏、展示全屏、言无不尽、拦截跟踪、日新月异等多个高级功能。让我们的AI体验无比顺畅、丝滑、高效、简洁。
- * 🟢 [polyglot](https://github.com/liou666/polyglot) - ⭐ 2.6k / 🤖️ 桌面端AI语言练习应用
- * 🟢 [k8sgpt-operator](https://github.com/k8sgpt-ai/k8sgpt-operator) - ⭐ 406 / Automatic SRE Superpowers within your Kubernetes cluster
- * 🟢 [obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) - ⭐ 4.3k / Chat with your notes in Obsidian! Plus, see what's most relevant in real-time! Interact and stay organized.
+ * 🟡 [polyglot](https://github.com/liou666/polyglot) - ⭐ 2.6k / 🤖️ 桌面端AI语言练习应用
+ * 🟢 [k8sgpt-operator](https://github.com/k8sgpt-ai/k8sgpt-operator) - ⭐ 408 / Automatic SRE Superpowers within your Kubernetes cluster
+ * 🟢 [obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) - ⭐ 4.4k / Chat with your notes in Obsidian! Plus, see what's most relevant in real-time! Interact and stay organized.
  * [nextjs-openai-doc-search](https://github.com/supabase-community/nextjs-openai-doc-search) - Template for building your own custom ChatGPT style doc search powered by Next.js, OpenAI, and Supabase.
- * 🔴 [reliableGPT](https://github.com/berriai/reliablegpt) - ⭐ 690 / Get 100% uptime, reliability from OpenAI. Handle Rate Limit, Timeout, API, Keys Errors
+ * 🔴 [reliableGPT](https://github.com/berriai/reliablegpt) - ⭐ 688 / Get 100% uptime, reliability from OpenAI. Handle Rate Limit, Timeout, API, Keys Errors
  * 🟡 [pva-aoai-integration-solution](https://github.com/city-of-kobe/pva-aoai-integration-solution) - ⭐ repo not found / 中身は大したことないが自治体の取り組みとして興味深い。Azure OpenAIーーーこのリポジトリは、神戸市役所でのChatGPTの試行利用に向けて作成したフロー等をソリューション化し公開するものです。
- * 🟢 [jp-azureopenai-samples](https://github.com/azure-samples/jp-azureopenai-samples) - ⭐ 279 / 日本マイクロソフトからGPTのリファレンスアーキテクチャを公開。日本語のシナリオがベースになったサンプル実装が目白押しです！このリポジトリ押さえておけば色々捗りますね。ログとか認証周りまであるの嬉しい。～サンプル一覧～1. コールセンター向けGPTアシスタント…
- * 🔴 [iChatGPT](https://github.com/37mobileteam/ichatgpt) - ⭐ 968 / OpenAI ChatGPT SwiftUI app for iOS, iPadOS, macOS
+ * 🟡 [jp-azureopenai-samples](https://github.com/azure-samples/jp-azureopenai-samples) - ⭐ 281 / 日本マイクロソフトからGPTのリファレンスアーキテクチャを公開。日本語のシナリオがベースになったサンプル実装が目白押しです！このリポジトリ押さえておけば色々捗りますね。ログとか認証周りまであるの嬉しい。～サンプル一覧～1. コールセンター向けGPTアシスタント…
+ * 🔴 [iChatGPT](https://github.com/37mobileteam/ichatgpt) - ⭐ 970 / OpenAI ChatGPT SwiftUI app for iOS, iPadOS, macOS
  * 🔴 [ai-beehive](https://github.com/hncboy/ai-beehive) - ⭐ 2.2k / AI 蜂巢，基于 Java 使用 Spring Boot 3 和 JDK 17，支持的功能有 ChatGPT、OpenAi Image、Midjourney、NewBing 等等
  * 🔴 [cloudflare-reverse-proxy](https://github.com/gaboolic/cloudflare-reverse-proxy) - ⭐ 909 / cloudflare反向代理|OpenAI/ChatGPT 免翻墙代理|github免翻墙代理|github下载加速|google代理|cloudflare万能代理
  * 🔴 [opengpt](https://github.com/gngpp/opengpt) - ⭐ 1.7k / A reverse engineered unofficial ChatGPT proxy
  * 🟢 [chatgpt-plus](https://github.com/yangjian102621/chatgpt-plus) - ⭐ 4.5k / 基于 OpenAI API 实现的 ChatGPT Web 应用，包括通用版和角色版。自带管理后台，采用 Go + Vue3 + element-plus 实现。
- * 🟡 [springboot-openai-chatgpt](https://github.com/274056675/springboot-openai-chatgpt) - ⭐ 982 / 超级AI大脑一个基于Spring Boot架构，支持web，Android，IOS，H5多端应用，使用了OpenAI的ChatGPT模型实现了智能聊天机器人。用户可以在界面上与聊天机器人进行对话，聊天机器人会根据用户的输入自动生成回复。同时也支持画图，用户输入文本，便可以自动制作文生文生图。未来会接入：文心一言、通义千问、MOSS等国产AI大模型，持续更新中，更多功能等着你来解锁
- * 🟢 [chatgpt-quickstart](https://github.com/azure-samples/chatgpt-quickstart) - ⭐ 239 / Build a chat application using Azure OpenAI with ChatGPT.
+ * 🟡 [springboot-openai-chatgpt](https://github.com/274056675/springboot-openai-chatgpt) - ⭐ 987 / 超级AI大脑一个基于Spring Boot架构，支持web，Android，IOS，H5多端应用，使用了OpenAI的ChatGPT模型实现了智能聊天机器人。用户可以在界面上与聊天机器人进行对话，聊天机器人会根据用户的输入自动生成回复。同时也支持画图，用户输入文本，便可以自动制作文生文生图。未来会接入：文心一言、通义千问、MOSS等国产AI大模型，持续更新中，更多功能等着你来解锁
+ * 🟡 [chatgpt-quickstart](https://github.com/azure-samples/chatgpt-quickstart) - ⭐ 240 / Build a chat application using Azure OpenAI with ChatGPT.
  * 🔴 [autoblogger](https://github.com/incomestreamsurfer/autoblogger) - ⭐ 188 / This is an autoblogger that uses the ChatGPT API and Stable Diffusion API to create fully optimized blog posts and post them automatically to wordpress
  * 🔴 [chatserver-api](https://github.com/wooveep/chatserver-api) - ⭐ 46 / 基于OPENAI的ChatGPT API开发的AI助手系统 Chatserver-web   支持本地数据向量话提问 基于Golang语言的后端API服务
  * 🔴 [laravel-synth](https://github.com/blinq-dev/laravel-synth) - ⭐ 280 / Generate Laravel code with ChatGPT
  * 🔴 [aks-openai](https://github.com/azure-samples/aks-openai) - ⭐ 32 / Azure Cosmos samples to leverage Bulk capabilities for Graph API accounts
  * 🔴 [function-gpt](https://github.com/atinylittleshell/function-gpt) - ⭐ 42 / This is a typescript library that helps handle function calling with OpenAI's ChatGPT API.
  * 🟡 [chef-gpt](https://github.com/giacomogaglione/chef-gpt) - ⭐ 139 / Customizable recipe generator powered by OpenAI and ChatGPT. Built with Next.Js Tailwind CSS Radix UI Supabase Clerk.
- * 🔴 [gpt4docstrings](https://github.com/michaelistrofficus/gpt4docstrings) - ⭐ 125 / Generating Python docstrings with OpenAI ChatGPT!!
+ * 🔴 [gpt4docstrings](https://github.com/michaelistrofficus/gpt4docstrings) - ⭐ 126 / Generating Python docstrings with OpenAI ChatGPT!!
  * 🔴 [power-chatgpt](https://github.com/youngle316/power-chatgpt) - ⭐ 49 / A Power Tool For ChatGPT
  * 🟢 [cg](https://github.com/25077667/cg) - ⭐ 12 / The commit GPT using OpenAI's chatGPT for free
  * 🔴 [ninja](https://github.com/gngpp/ninja) - ⭐ 1.7k / Reverse engineered ChatGPT proxy
@@ -1659,85 +1657,85 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [chat](https://github.com/libli/chat) - ⭐ 112 / 有用户管理功能的ChatGPT API透明代理后台
  * 🟡 [chatgpt-ui](https://github.com/dvcrn/chatgpt-ui) - ⭐ 100 / ChatGPT UI with auth, targeted towards business-ey usecases, written in Elixir + LiveView
  * 🟡 [chatgpt-ai-template](https://github.com/horizon-ui/chatgpt-ai-template) - ⭐ 621 / 🧠 Horizon AI Template - Trendiest Open-source ChatGPT UI AI Template & Starter Kit for React, NextJS & Chakra UI
- * 🔴 [chatgpt-history-export-to-md](https://github.com/mohamed-chs/chatgpt-history-export-to-md) - ⭐ 794 / A script to effortlessly extract your entire ChatGPT data export from JSON files to nicely-formatted markdown files.
+ * 🔴 [chatgpt-history-export-to-md](https://github.com/mohamed-chs/chatgpt-history-export-to-md) - ⭐ 797 / A script to effortlessly extract your entire ChatGPT data export from JSON files to nicely-formatted markdown files.
  * 🔴 [chatgpt-aoai](https://github.com/karleeov/chatgpt-aoai) - ⭐ 21 / create your own chatgpt portal using azure openai
  * 🟢 [siyuan](https://github.com/siyuan-note/siyuan) - ⭐ 40k / A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.
- * 🔴 [Free-ChatGPT-API](https://github.com/mufeng510/free-chatgpt-api) - ⭐ 134 / 基于pandora的ChatGPT API，实现了pool token的自动更新
- * 🟢 [QChatGPT](https://github.com/rockchinq/qchatgpt) - ⭐ 14k / 😎高稳定性、🧩支持插件、🌏实时联网的 ChatGPT QQ 机器人🤖 | 支持 ChatGPT、New Bing、Claude、Google Bard、gpt4free、One API 的 QQ 机器人平台
+ * 🔴 [Free-ChatGPT-API](https://github.com/mufeng510/free-chatgpt-api) - ⭐ 135 / 基于pandora的ChatGPT API，实现了pool token的自动更新
+ * 🟢 [QChatGPT](https://github.com/rockchinq/qchatgpt) - ⭐ 15k / 😎高稳定性、🧩支持插件、🌏实时联网的 ChatGPT QQ 机器人🤖 | 支持 ChatGPT、New Bing、Claude、Google Bard、gpt4free、One API 的 QQ 机器人平台
  * 🟡 [novel](https://github.com/steven-tey/novel) - ⭐ 16k / Notion-style WYSIWYG editor with AI-powered autocompletion.
  * 🟡 [chatgpt](https://github.com/dirk1983/chatgpt) - ⭐ 3.1k / 全网最易部署，响应速度最快的ChatGPT环境。PHP版调用OpenAI接口进行问答和画图，采用Stream流模式通信，一边生成一边输出。前端采用EventSource，支持Markdown格式解析，支持公式显示，代码有着色处理，支持画图。页面UI简洁，支持上下文连续会话。源码只有几个文件，没用任何框架，支持所有PHP版本，全部开源，极易二开。保姆级教程，全部周边资源，欢迎进群交流，一切全免费。
  * 🟡 [chatgpt-web](https://github.com/niek/chatgpt-web) - ⭐ 2k / ChatGPT web interface using the OpenAI API
  * 🟡 [ChatGPT_JCM](https://github.com/202252197/chatgpt_jcm) - ⭐ 3k / OpenAI管理界面，聚合了OpenAI的所有接口进行界面操作(所有模型、图片、音频、微调、文件)等，支持Markdown格式(公式、图表，表格)等，后期会一点一点的将OpenAI接口进行接入大家支持一下，右上角点个Star，我会一直更新下去，大家一起学习，一起加油，一起努力，一起成长。
  * 🔴 [aiac](https://github.com/gofireflyio/aiac) - ⭐ 3.8k / Artificial Intelligence Infrastructure-as-Code Generator.
- * 🟢 [openai](https://github.com/anasfik/openai) - ⭐ 650 / Dart/Flutter SDK for ChatGPT and all OpenAI APIs (GPT, Dall-e..)
+ * 🟢 [openai](https://github.com/anasfik/openai) - ⭐ 652 / Dart/Flutter SDK for ChatGPT and all OpenAI APIs (GPT, Dall-e..)
  * 🟢 [chat](https://github.com/swuecho/chat) - ⭐ 561 / chat web app for teams, sass with user management and ratelimit, support chatgpt(openai & azure), claude or custom model
- * 🔴 [VirtualWife](https://github.com/yakami129/virtualwife) - ⭐ 2.7k / VirtualWife是一个虚拟数字人项目，项目还处于孵化阶段，有很多需要优化的地方，作者想打造一个拥有自己“灵魂”的虚拟数字人，你可以像朋友一样和她相识，作者希望虚拟数字人融入人类生活，作为恋爱导师，心理咨询师，解决人类的情感需求。
- * 🔴 [PatrikZeros-ChatGPT-API-UI](https://github.com/patrikzudel/patrikzeros-chatgpt-api-ui) - ⭐ 507 / Static webpage that allows you to use your OpenAI API key for the same experience as you get with ChatGPT!
+ * 🔴 [VirtualWife](https://github.com/yakami129/virtualwife) - ⭐ 2.8k / VirtualWife是一个虚拟数字人项目，项目还处于孵化阶段，有很多需要优化的地方，作者想打造一个拥有自己“灵魂”的虚拟数字人，你可以像朋友一样和她相识，作者希望虚拟数字人融入人类生活，作为恋爱导师，心理咨询师，解决人类的情感需求。
+ * 🔴 [PatrikZeros-ChatGPT-API-UI](https://github.com/patrikzudel/patrikzeros-chatgpt-api-ui) - ⭐ 508 / Static webpage that allows you to use your OpenAI API key for the same experience as you get with ChatGPT!
  * 🔴 [NeuroGPT](https://github.com/neurogen-dev/neurogpt) - ⭐ 1.3k / ChatGPT API
  * 🟢 [ant-codeAI](https://github.com/sparrow-js/ant-codeai) - ⭐ 731 / AI generate code
  * 🟡 [BestGPTs](https://github.com/agentops-ai/bestgpts) - ⭐ 1k / Top ranked OpenAI GPTs
- * 🟢 [chat_gpt_sdk](https://github.com/redevrx/chat_gpt_sdk) - ⭐ 356 / Flutter ChatGPT
+ * 🟢 [chat_gpt_sdk](https://github.com/redevrx/chat_gpt_sdk) - ⭐ 355 / Flutter ChatGPT
  * 🟢 [chatgpt-web](https://github.com/chatgpt-web-dev/chatgpt-web) - ⭐ 1.9k / 用 Express 和  Vue3 搭建的 ChatGPT  此项目 Fork 自  Chanzhaoyu/chatgpt-web 新增了多租户管理以及云端消息同步功能  基于 MIT 协议，免费且作为开源学习使用
- * 🟢 [tiktoken-go](https://github.com/pkoukk/tiktoken-go) - ⭐ 844 / go version of tiktoken
- * 🔴 [openai-proxy](https://github.com/unickcheng/openai-proxy) - ⭐ 412 / openai-proxy is a solution provided for Chinese users to address the issue of being unable to make requests to the OpenAI API.
+ * 🟡 [tiktoken-go](https://github.com/pkoukk/tiktoken-go) - ⭐ 851 / go version of tiktoken
+ * 🔴 [openai-proxy](https://github.com/unickcheng/openai-proxy) - ⭐ 411 / openai-proxy is a solution provided for Chinese users to address the issue of being unable to make requests to the OpenAI API.
  * 🟡 [hello-ai](https://github.com/xxxily/hello-ai) - ⭐ 1.2k / 抢走你工作的不是AI，而是掌握使用AI工具的人。 降维打击最为致命：毁灭你，与你何干《三体》
  * 🔴 [ChatGPT-Paper-Reader](https://github.com/talkingwallace/chatgpt-paper-reader) - ⭐ 756 / This repo offers a simple interface that helps you to read&summerize research papers in pdf format. You can ask some questions after reading.
- * 🔴 [lux-admin-vuetify3](https://github.com/yangjiakai/lux-admin-vuetify3) - ⭐ 687 / Create the best admin based on Vue3.2, Vite4.1, TypeScript, Vuetify3, Chat GPT,Firebase etc.
+ * 🔴 [lux-admin-vuetify3](https://github.com/yangjiakai/lux-admin-vuetify3) - ⭐ 689 / Create the best admin based on Vue3.2, Vite4.1, TypeScript, Vuetify3, Chat GPT,Firebase etc.
  * Port of OpenAI's tiktoken with additional features.
- * 🟡 [tiktokenizer](https://github.com/dqbd/tiktokenizer) - ⭐ 1.4k / Online playground for OpenAPI tokenizers
+ * 🟡 [tiktokenizer](https://github.com/dqbd/tiktokenizer) - ⭐ 1.5k / Online playground for OpenAPI tokenizers
  * 🟢 [cognee](https://github.com/topoteretes/cognee) - ⭐ 10k / Memory management for the AI Applications and AI Agents
- * 🟢 [finance](https://github.com/saleem-hadad/finance) - ⭐ 407 / 💰 Free open-source personal finance tracking web application powered by ChatGPT.
+ * 🟢 [finance](https://github.com/saleem-hadad/finance) - ⭐ 410 / 💰 Free open-source personal finance tracking web application powered by ChatGPT.
  * 🟡 [chatgpt-web](https://github.com/xqdoo00o/chatgpt-web) - ⭐ 1k / Pure Javascript ChatGPT demo based on OpenAI API
  * 🟢 [one-api](https://github.com/martialbe/one-api) - ⭐ 2.5k / OpenAI 接口管理 & 分发系统，改自songquanpeng/one-api。支持更多模型，加入统计页面，完善非openai模型的函数调用。
- * 🔴 [lux-ui](https://github.com/yangjiakai/lux-ui) - ⭐ 687 / Create the best admin based on Vue3.x, Vite5.x, TypeScript, Vuetify3.x, Chat GPT
- * 🔴 [chatgpt-pro](https://github.com/eyucoder/chatgpt-pro) - ⭐ 490 / ChatGPT-Pro is an advanced application that combines the power of ChatGPT and DALL.E.
+ * 🔴 [lux-ui](https://github.com/yangjiakai/lux-ui) - ⭐ 689 / Create the best admin based on Vue3.x, Vite5.x, TypeScript, Vuetify3.x, Chat GPT
+ * 🔴 [chatgpt-pro](https://github.com/eyucoder/chatgpt-pro) - ⭐ 489 / ChatGPT-Pro is an advanced application that combines the power of ChatGPT and DALL.E.
  * 🔴 [AI-Functions](https://github.com/torantulino/ai-functions) - ⭐ 940 / AI-Powered Function Magic: Never code again with GPT models!
  * 🟡 [chat2api](https://github.com/lanqian528/chat2api) - ⭐ 3.3k / A service that can convert ChatGPT on the web to OpenAI API format.
- * 🔴 [ai-codereviewer](https://github.com/freeedcom/ai-codereviewer) - ⭐ 982 / AI Code Reviewer: Enhance your GitHub workflow with AI-powered code review!
+ * 🔴 [ai-codereviewer](https://github.com/freeedcom/ai-codereviewer) - ⭐ 983 / AI Code Reviewer: Enhance your GitHub workflow with AI-powered code review!
  * 🟢 [yomo](https://github.com/yomorun/yomo) - ⭐ 1.9k / 🦖 Stateful Serverless Framework for building Geo-distributed Edge AI Infra
  * 🔴 [ninja](https://github.com/0x676e67/ninja) - ⭐ 1.7k / Reverse engineered ChatGPT proxy
  * 🟡 [chatgpt-adapter](https://github.com/bincooo/chatgpt-adapter) - ⭐ 1.1k / 集成了openai-api、bing、gemini、coze、绘画 多款AI的聊天接口适配到 OpenAI API 标准接口服务端。
  * 🔴 [ChatGPT.Net](https://github.com/pawanosman/chatgpt.net) - ⭐ 385 / C# library for ChatGPT using official OpenAI API
- * 🟢 [hisabi](https://github.com/hisabi-app/hisabi) - ⭐ 407 / 💰 Free open-source personal finance tracking web application powered by ChatGPT.
- * 🟢 [generative-manim](https://github.com/360macky/generative-manim) - ⭐ 721 / 🎨 GPT for video generation ⚡️
- * 🟡 [celeris-web](https://github.com/kirklin/celeris-web) - ⭐ 489 / Celeris Web is a highly performant and customizable front-end development template built with Vue 3, Vite, and TypeScript. It features the latest syntax, components and APIs auto importing, state management, Chinese font presets, internationalization, and integration with OpenAI's ChatGPT API.
- * 🟡 [liboai](https://github.com/d7ead/liboai) - ⭐ 470 / A C++17 library to access the entire OpenAI API.
- * 🟢 [tiktoken-rs](https://github.com/zurawiki/tiktoken-rs) - ⭐ 353 / Ready-made tokenizer library for working with GPT and tiktoken
- * 🟢 [ai-commit](https://github.com/guanguans/ai-commit) - ⭐ 389 / Automagically generate conventional git commit messages with AI. - 使用 AI 自动生成约定式 git 提交信息。
- * 🔴 [MatGPT](https://github.com/toshiakit/matgpt) - ⭐ 232 / MATLAB app to access ChatGPT API from OpenAI
+ * 🟢 [hisabi](https://github.com/hisabi-app/hisabi) - ⭐ 410 / 💰 Free open-source personal finance tracking web application powered by ChatGPT.
+ * 🟢 [generative-manim](https://github.com/360macky/generative-manim) - ⭐ 737 / 🎨 GPT for video generation ⚡️
+ * 🟡 [celeris-web](https://github.com/kirklin/celeris-web) - ⭐ 491 / Celeris Web is a highly performant and customizable front-end development template built with Vue 3, Vite, and TypeScript. It features the latest syntax, components and APIs auto importing, state management, Chinese font presets, internationalization, and integration with OpenAI's ChatGPT API.
+ * 🟢 [liboai](https://github.com/d7ead/liboai) - ⭐ 478 / A C++17 library to access the entire OpenAI API.
+ * 🟢 [tiktoken-rs](https://github.com/zurawiki/tiktoken-rs) - ⭐ 356 / Ready-made tokenizer library for working with GPT and tiktoken
+ * 🟢 [ai-commit](https://github.com/guanguans/ai-commit) - ⭐ 393 / Automagically generate conventional git commit messages with AI. - 使用 AI 自动生成约定式 git 提交信息。
+ * 🔴 [MatGPT](https://github.com/toshiakit/matgpt) - ⭐ 233 / MATLAB app to access ChatGPT API from OpenAI
  * 🟢 [one-hub](https://github.com/martialbe/one-hub) - ⭐ 2.5k / OpenAI 接口管理 & 分发系统，改自songquanpeng/one-api。支持更多模型，加入统计页面，完善非openai模型的函数调用。
  * 🟢 [whodb](https://github.com/clidey/whodb) - ⭐ 4.4k / A lightweight next-gen data explorer - Postgres, MySQL, SQLite, MongoDB, Redis, MariaDB & Elastic Search with Chat interface
  * 🟡 [sum4all](https://github.com/fatwang2/sum4all) - ⭐ 353 / 网页、视频、图片大模型总结
- * 🟡 [Pet-GPT](https://github.com/hanzoe/pet-gpt) - ⭐ 379 / Pet-GPT 是一个使用 PyQt 编写的桌面宠物程序，支持调用 OpenAI 的 GPT 进行上下文对话，然后主动找你聊天！
- * 🟢 [PureChat](https://github.com/hyk260/purechat) - ⭐ 522 / PureChat 是一个集成 ChatGPT 的聊天应用，基于 Vue3 ，Vite5，Electron开发
+ * 🟡 [Pet-GPT](https://github.com/hanzoe/pet-gpt) - ⭐ 383 / Pet-GPT 是一个使用 PyQt 编写的桌面宠物程序，支持调用 OpenAI 的 GPT 进行上下文对话，然后主动找你聊天！
+ * 🟢 [PureChat](https://github.com/hyk260/purechat) - ⭐ 524 / PureChat 是一个集成 ChatGPT 的聊天应用，基于 Vue3 ，Vite5，Electron开发
  * 🔴 [OpenGPT-4o](https://github.com/kingnish24/opengpt-4o) - ⭐ 212 / OpenGPT 4o is a free alternative to OpenAI GPT 4o
- * 🟢 [aoai-realtime-audio-sdk](https://github.com/azure-samples/aoai-realtime-audio-sdk) - ⭐ 835 / Azure OpenAI code resources for using gpt-4o-realtime capabilities.
- * 🟢 [inbox-zero](https://github.com/elie222/inbox-zero) - ⭐ 9.5k / Open source email app to reach inbox zero fast.
+ * 🟡 [aoai-realtime-audio-sdk](https://github.com/azure-samples/aoai-realtime-audio-sdk) - ⭐ 836 / Azure OpenAI code resources for using gpt-4o-realtime capabilities.
+ * 🟢 [inbox-zero](https://github.com/elie222/inbox-zero) - ⭐ 9.6k / Open source email app to reach inbox zero fast.
  * 🟢 [ToolJet](https://github.com/tooljet/tooljet) - ⭐ 37k / Low-code platform for building business applications. Connect to databases, cloud storages, GraphQL, API endpoints, Airtable, Google sheets, OpenAI, etc and build apps using drag and drop application builder. Built using JavaScript/TypeScript. 🚀
  * 🟢 [AutoGPT](https://github.com/significant-gravitas/autogpt) - ⭐ 180k / AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
- * 🟢 [pr-agent](https://github.com/codium-ai/pr-agent) - ⭐ 9.6k / 🚀CodiumAI PR-Agent: An AI-Powered 🤖 Tool for Automated Pull Request Analysis, Feedback, Suggestions and More! 💻🔍
- * 🟢 [whisper-diarization](https://github.com/mahmoudashraf97/whisper-diarization) - ⭐ 5.2k / Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper
+ * 🟢 [pr-agent](https://github.com/codium-ai/pr-agent) - ⭐ 9.7k / 🚀CodiumAI PR-Agent: An AI-Powered 🤖 Tool for Automated Pull Request Analysis, Feedback, Suggestions and More! 💻🔍
+ * 🟢 [whisper-diarization](https://github.com/mahmoudashraf97/whisper-diarization) - ⭐ 5.3k / Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper
  * Managed by OpenAI Solution team.
- * 🟡 [DashPlayer](https://github.com/solidspoon/dashplayer) - ⭐ 3.5k / 为英语学习者量身打造的视频播放器，助你通过观看视频、沉浸真实语境，轻松提升英语水平。#美剧 #播放器 #听力
- * 🟢 [logfire](https://github.com/pydantic/logfire) - ⭐ 3.8k / Uncomplicated Observability for Python and beyond! 🪵🔥
- * 🟢 [new-api](https://github.com/calcium-ion/new-api) - ⭐ 13k / AI模型接口管理与分发系统，支持将多种大模型转为OpenAI格式调用、支持Midjourney Proxy、Suno、Rerank，兼容易支付协议，仅供个人或者企业内部管理与分发渠道使用，请勿用于商业用途，本项目基于One API二次开发。
- * 🟢 [STranslate](https://github.com/zggsong/stranslate) - ⭐ 4.6k / A ready-to-use, ready-to-go translation ocr tool developed by WPF/WPF 开发的一款即开即用、即用即走的翻译、OCR工具
+ * 🟡 [DashPlayer](https://github.com/solidspoon/dashplayer) - ⭐ 3.7k / 为英语学习者量身打造的视频播放器，助你通过观看视频、沉浸真实语境，轻松提升英语水平。#美剧 #播放器 #听力
+ * 🟢 [logfire](https://github.com/pydantic/logfire) - ⭐ 3.9k / Uncomplicated Observability for Python and beyond! 🪵🔥
+ * 🟢 [new-api](https://github.com/calcium-ion/new-api) - ⭐ 14k / AI模型接口管理与分发系统，支持将多种大模型转为OpenAI格式调用、支持Midjourney Proxy、Suno、Rerank，兼容易支付协议，仅供个人或者企业内部管理与分发渠道使用，请勿用于商业用途，本项目基于One API二次开发。
+ * 🟢 [STranslate](https://github.com/zggsong/stranslate) - ⭐ 4.7k / A ready-to-use, ready-to-go translation ocr tool developed by WPF/WPF 开发的一款即开即用、即用即走的翻译、OCR工具
  * 🟢 [fastembed](https://github.com/qdrant/fastembed) - ⭐ 2.6k / Fast, Accurate, Lightweight Python library to make State of the Art Embedding
  * 🟡 [openai-openapi](https://github.com/openai/openai-openapi) - ⭐ 2.3k / OpenAPI specification for the OpenAI API
- * 🟢 [openai-dotnet](https://github.com/openai/openai-dotnet) - ⭐ 2.4k / The official .NET library for the OpenAI API
+ * 🟢 [openai-dotnet](https://github.com/openai/openai-dotnet) - ⭐ 2.5k / The official .NET library for the OpenAI API
  * 🟢 [stable-ts](https://github.com/jianfch/stable-ts) - ⭐ 2.1k / Transcription, forced alignment, and audio indexing with OpenAI's Whisper
  * 🟢 [async-openai](https://github.com/64bit/async-openai) - ⭐ 1.7k / Rust library for OpenAI
- * 🟡 [o1-engineer](https://github.com/doriandarko/o1-engineer) - ⭐ 2.9k / o1-engineer is a command-line tool designed to assist developers in managing and interacting with their projects efficiently. Leveraging the power of OpenAI's API, this tool provides functionalities such as code generation, file editing, and project planning to streamline your development workflow.
+ * 🔴 [o1-engineer](https://github.com/doriandarko/o1-engineer) - ⭐ 2.9k / o1-engineer is a command-line tool designed to assist developers in managing and interacting with their projects efficiently. Leveraging the power of OpenAI's API, this tool provides functionalities such as code generation, file editing, and project planning to streamline your development workflow.
  * 🟡 [simple-one-api](https://github.com/fruitbars/simple-one-api) - ⭐ 2.3k / OpenAI 接口接入适配，支持千帆大模型平台、讯飞星火大模型、腾讯混元以及MiniMax、Deep-Seek，等兼容OpenAI接口，仅单可执行文件，配置超级简单，一键部署，开箱即用. Seamlessly integrate with OpenAI and compatible APIs using a single executable for quick setup and deployment.
- * 🟢 [WAAS](https://github.com/schibsted/waas) - ⭐ 2k / Whisper as a Service (GUI and API with queuing for OpenAI Whisper)
- * 🟢 [coai](https://github.com/coaidev/coai) - ⭐ 8.8k / 🚀 Next Generation AI One-Stop Internationalization Solution. 🚀 下一代 AI 一站式 B/C 端解决方案，支持 OpenAI，Midjourney，Claude，讯飞星火，Stable Diffusion，DALL·E，ChatGLM，通义千问，腾讯混元，360 智脑，百川 AI，火山方舟，新必应，Gemini，Moonshot 等模型，支持对话分享，自定义预设，云端同步，模型市场，支持弹性计费和订阅计划模式，支持图片解析，支持联网搜索，支持模型缓存，丰富美观的后台管理与仪表盘数据统计。
- * 🟢 [self-operating-computer](https://github.com/othersideai/self-operating-computer) - ⭐ 10k / A framework to enable multimodal models to operate a computer.
- * 🟢 [blinko](https://github.com/blinko-space/blinko) - ⭐ 7.5k / An open-source, self-hosted personal note tool prioritizing privacy, built using TypeScript .
+ * 🟡 [WAAS](https://github.com/schibsted/waas) - ⭐ 2k / Whisper as a Service (GUI and API with queuing for OpenAI Whisper)
+ * 🟢 [coai](https://github.com/coaidev/coai) - ⭐ 8.9k / 🚀 Next Generation AI One-Stop Internationalization Solution. 🚀 下一代 AI 一站式 B/C 端解决方案，支持 OpenAI，Midjourney，Claude，讯飞星火，Stable Diffusion，DALL·E，ChatGLM，通义千问，腾讯混元，360 智脑，百川 AI，火山方舟，新必应，Gemini，Moonshot 等模型，支持对话分享，自定义预设，云端同步，模型市场，支持弹性计费和订阅计划模式，支持图片解析，支持联网搜索，支持模型缓存，丰富美观的后台管理与仪表盘数据统计。
+ * 🟡 [self-operating-computer](https://github.com/othersideai/self-operating-computer) - ⭐ 10k / A framework to enable multimodal models to operate a computer.
+ * 🟢 [blinko](https://github.com/blinko-space/blinko) - ⭐ 7.7k / An open-source, self-hosted personal note tool prioritizing privacy, built using TypeScript .
  * 🟢 [vibe](https://github.com/thewh1teagle/vibe) - ⭐ 4.8k / Transcribe on your own!
- * 🟢 [auto-subs](https://github.com/tmoroney/auto-subs) - ⭐ 2.4k / Generate Subtitles & Diarize Speakers in Davinci Resolve using AI.
+ * 🟡 [auto-subs](https://github.com/tmoroney/auto-subs) - ⭐ 2.5k / Generate Subtitles & Diarize Speakers in Davinci Resolve using AI.
  * 🟢 [BaseAI](https://github.com/langbaseinc/baseai) - ⭐ 1.2k / BaseAI — The Web AI Framework. Start building local-first, agentic pipes, tools, and memory. Deploy serverless with one command.
- * 🟢 [vector-vein](https://github.com/andersonby/vector-vein) - ⭐ 937 / No-code AI workflow.
- * 🟡 [faster-whisper-GUI](https://github.com/cheshirecc/faster-whisper-gui) - ⭐ 2.8k / faster_whisper GUI with PySide6
+ * 🟢 [vector-vein](https://github.com/andersonby/vector-vein) - ⭐ 938 / No-code AI workflow.
+ * 🔴 [faster-whisper-GUI](https://github.com/cheshirecc/faster-whisper-gui) - ⭐ 2.8k / faster_whisper GUI with PySide6
  * 🟢 [APIPark](https://github.com/apiparklab/apipark) - ⭐ 1.5k / 🦄APIPark is the #1 open-source AI Gateway and Developer Portal, enabling you to easily manage, integrate, and deploy AI and API services. APIPark seamlessly connects with various large AI models and packages these AI capabilities into APIs for easy invocation.
  * 🟢 [subgen](https://github.com/mcclouds/subgen) - ⭐ 1.1k / Autogenerate subtitles using OpenAI Whisper Model via Jellyfin, Plex, Emby, Tautulli, or Bazarr
  * 🟡 [openai-realtime-console](https://github.com/openai/openai-realtime-console) - ⭐ 3.5k / React app for inspecting, building and debugging with the Realtime API
@@ -1746,81 +1744,81 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [openai-go](https://github.com/openai/openai-go) - ⭐ 2.8k / The official Go library for the OpenAI API
  * 🟡 [interview-coder](https://github.com/ibttf/interview-coder) - ⭐ 4.4k / An open-source invisible desktop application to help you pass your technical interviews.
  * 🔴 [denser-retriever](https://github.com/denser-org/denser-retriever) - ⭐ 292 / An enterprise-grade AI retriever designed to streamline AI integration into your applications, ensuring cutting-edge accuracy.
- * 🟡 [ShortGPT](https://github.com/rayventura/shortgpt) - ⭐ 6.9k / tiktok channel automation
- * 🟢 [pr-agent](https://github.com/qodo-ai/pr-agent) - ⭐ 9.6k / 🚀 PR-Agent (Qodo Merge open-source): An AI-Powered 🤖 Tool for Automated Pull Request Analysis, Feedback, Suggestions and More! 💻🔍
+ * 🟡 [ShortGPT](https://github.com/rayventura/shortgpt) - ⭐ 7k / tiktok channel automation
+ * 🟢 [pr-agent](https://github.com/qodo-ai/pr-agent) - ⭐ 9.7k / 🚀 PR-Agent (Qodo Merge open-source): An AI-Powered 🤖 Tool for Automated Pull Request Analysis, Feedback, Suggestions and More! 💻🔍
  * 🔴 [ChatChat](https://github.com/okisdev/chatchat) - ⭐ 1.3k / Chat Chat, your own unified chat and search to AI platform, with a simple and easy to use interface.
  * 🟡 [mindforger](https://github.com/dvorka/mindforger) - ⭐ 2.6k / Thinking notebook and Markdown editor.
  * 🟢 [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) - ⭐ 6.7k / This is a simple demonstration of more advanced, agentic patterns built on top of the Realtime API.
  * 🟢 [node-DeepResearch](https://github.com/jina-ai/node-deepresearch) - ⭐ 5k / Keep searching, reading webpages, reasoning until it finds the answer (or exceeding the token budget)
  * 🟢 [FinRL-Meta](https://github.com/ai4finance-foundation/finrl-meta) - ⭐ 1.7k / FinRL­-Meta: Dynamic datasets and market environments for FinRL.
  * 🟢 [note-gen](https://github.com/codexu/note-gen) - ⭐ 10k / 一款专注于记录和写作的跨端 AI 笔记
- * 🟢 [DeepClaude](https://github.com/erlichliu/deepclaude) - ⭐ 2.8k / DeepSeek r1 and Claude 3.5 Sonnet achieve the best combination, fully unleashing the power of the strongest models. Supports OpenAI streaming output and can run on your favorite ChatBox!
+ * 🟡 [DeepClaude](https://github.com/erlichliu/deepclaude) - ⭐ 2.8k / DeepSeek r1 and Claude 3.5 Sonnet achieve the best combination, fully unleashing the power of the strongest models. Supports OpenAI streaming output and can run on your favorite ChatBox!
  * 🟢 [openai](https://github.com/azure-samples/openai) - ⭐ 1.3k / The repository for all Azure OpenAI Samples complementing the OpenAI cookbook.
  * 🟢 [openai-java](https://github.com/openai/openai-java) - ⭐ 1.3k / The official Java library for the OpenAI API
- * 🟡 [deepseek4j](https://github.com/pig-mesh/deepseek4j) - ⭐ 751 / deepseek java sdk
- * 🟢 [stable-baselines3-contrib](https://github.com/stable-baselines-team/stable-baselines3-contrib) - ⭐ 679 / Contrib package for Stable-Baselines3 -  Experimental reinforcement learning (RL) code
+ * 🟢 [deepseek4j](https://github.com/pig-mesh/deepseek4j) - ⭐ 752 / deepseek java sdk
+ * 🟢 [stable-baselines3-contrib](https://github.com/stable-baselines-team/stable-baselines3-contrib) - ⭐ 682 / Contrib package for Stable-Baselines3 -  Experimental reinforcement learning (RL) code
  * 🟢 [hydra](https://github.com/ory/hydra) - ⭐ 17k / The only web-scale, fully customizable OpenID Certified™ OpenID Connect and OAuth2 Provider in the world. Become an OpenID Connect and OAuth2 Provider over night. Written in Go, cloud native, headless, API-first. Available as a service on Ory Network and for self-hosters. Relied upon by OpenAI and others for web-scale security.
  * 🟢 [Fay](https://github.com/xszyou/fay) - ⭐ 12k / fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的agent框架。
  * 🟢 [learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) - ⭐ 3.8k / Learn Agentic AI using OpenAI Agents SDK, Autogen, CrewAI, LangGraph, and Knowledge Graphs.
  * 🟢 [an-codeAI](https://github.com/sparrow-js/an-codeai) - ⭐ 731 / AI generate code
- * 🟡 [design2code](https://github.com/mostafasadeghi97/design2code) - ⭐ 662 / Convert any web design screenshot to clean HTML/CSS code
- * 🟢 [giselle](https://github.com/giselles-ai/giselle) - ⭐ 219 / Giselle: AI for Agentic Workflows. Human-AI Collaboration. Open Source.
- * 🟢 [ai-data-science-team](https://github.com/business-science/ai-data-science-team) - ⭐ 2.7k / An AI-powered data science team of agents to help you perform common data science tasks 10X faster.
+ * 🟢 [design2code](https://github.com/mostafasadeghi97/design2code) - ⭐ 663 / Convert any web design screenshot to clean HTML/CSS code
+ * 🟢 [giselle](https://github.com/giselles-ai/giselle) - ⭐ 224 / Giselle: AI for Agentic Workflows. Human-AI Collaboration. Open Source.
+ * 🟢 [ai-data-science-team](https://github.com/business-science/ai-data-science-team) - ⭐ 3.2k / An AI-powered data science team of agents to help you perform common data science tasks 10X faster.
  * 🟢 [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - ⭐ 45k / Port of OpenAI's Whisper model in C/C++
  * 🟡 [openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) - ⭐ 1.2k / Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments.
  * 🟡 [whisper_real_time](https://github.com/davabase/whisper_real_time) - ⭐ 2.9k / Real time transcription with OpenAI Whisper.
  * 🟢 [MCP-Bridge](https://github.com/secretiveshell/mcp-bridge) - ⭐ 883 / A middleware to provide an openAI compatible endpoint that can call MCP tools
  * 🟢 [LocalAGI](https://github.com/mudler/localagi) - ⭐ 1.4k / LocalAGI is a powerful, self-hostable AI Agent platform designed for maximum privacy and flexibility. A complete drop-in replacement for OpenAI's Responses APIs with advanced agentic capabilities. No clouds. No data leaks. Just pure local AI that works on consumer-grade hardware (CPU and GPU).
- * 🟢 [AI-Gateway](https://github.com/azure-samples/ai-gateway) - ⭐ 819 / APIM ❤️ AI - This repo contains experiments on Azure API Management's AI capabilities, integrating with Azure OpenAI, AI Foundry, and much more 🚀
+ * 🟢 [AI-Gateway](https://github.com/azure-samples/ai-gateway) - ⭐ 828 / APIM ❤️ AI - This repo contains experiments on Azure API Management's AI capabilities, integrating with Azure OpenAI, AI Foundry, and much more 🚀
  * 🟡 [chat-api](https://github.com/ai365vip/chat-api) - ⭐ 586 / OpenAI 接口聚合管理，我们致力于提供优质的API接入服务，让您可以轻松集成先进的AI模型至您的产品和服务。
  * 🟢 [shippie](https://github.com/mattzcarey/shippie) - ⭐ 2.3k / an extensible code review agent 🚢
  * 🟢 [zenfeed](https://github.com/glidea/zenfeed) - ⭐ 1.6k / Make RSS 📰 great again with AI 🧠✨!!
- * 🟡 [gitpodcast](https://github.com/bandarlabs/gitpodcast) - ⭐ 795 / Convert any git repository into an engaging podcast
- * 🟢 [blinko](https://github.com/blinkospace/blinko) - ⭐ 7.5k / An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
- * 🟢 [AIstudioProxyAPI](https://github.com/cjackhwang/aistudioproxyapi) - ⭐ 1.9k / 一个基于 Python + FastAPI + Playwright + Camoufox 的代理服务器，兼容 OpenAI API ，将请求转发到 Google AI Studio 网页版的对话，并同样按照标准格式返回输出的工具。课余时间有限，随缘更新。
- * 🟢 [VoAPI](https://github.com/voapi/voapi) - ⭐ 871 / 全新的高颜值/高性能的AI模型接口管理与分发系统，仅供个人学习使用，请勿用于任何商业用途，本项目基于NewAPI开发。A brand new high aesthetic/high-performance AI model interface management and distribution system is only for personal or internal management and distribution channels of enterprises. Please do not use it for commercial purposes.
- * 🟢 [OpenAIWorkshop](https://github.com/microsoft/openaiworkshop) - ⭐ 657 / workshop materials to build intelligent solutions on Open AI
+ * 🟡 [gitpodcast](https://github.com/bandarlabs/gitpodcast) - ⭐ 799 / Convert any git repository into an engaging podcast
+ * 🟢 [blinko](https://github.com/blinkospace/blinko) - ⭐ 7.7k / An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
+ * 🟢 [AIstudioProxyAPI](https://github.com/cjackhwang/aistudioproxyapi) - ⭐ 2k / 一个基于 Python + FastAPI + Playwright + Camoufox 的代理服务器，兼容 OpenAI API ，将请求转发到 Google AI Studio 网页版的对话，并同样按照标准格式返回输出的工具。课余时间有限，随缘更新。
+ * 🟢 [VoAPI](https://github.com/voapi/voapi) - ⭐ 878 / 全新的高颜值/高性能的AI模型接口管理与分发系统，仅供个人学习使用，请勿用于任何商业用途，本项目基于NewAPI开发。A brand new high aesthetic/high-performance AI model interface management and distribution system is only for personal or internal management and distribution channels of enterprises. Please do not use it for commercial purposes.
+ * 🟢 [OpenAIWorkshop](https://github.com/microsoft/openaiworkshop) - ⭐ 658 / workshop materials to build intelligent solutions on Open AI
  * 🟢 [deepwiki-open](https://github.com/asyncfuncai/deepwiki-open) - ⭐ 13k / Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme
  * 🟢 [scira](https://github.com/zaidmukaddam/scira) - ⭐ 11k / Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet and cites it too. Powered by Vercel AI SDK! Search with models like xAI's Grok 3.
  * 🟢 [AI-Media2Doc](https://github.com/hanshuaikang/ai-media2doc) - ⭐ 3k / 一键将视频和音频转化为小红书/公众号/知识笔记/思维导图等各种风格的文档。
- * 🟢 [bedrock-access-gateway](https://github.com/aws-samples/bedrock-access-gateway) - ⭐ 890 / OpenAI-Compatible RESTful APIs for Amazon Bedrock
- * 🟢 [preparedness](https://github.com/openai/preparedness) - ⭐ 958 / Releases from OpenAI Preparedness
+ * 🟢 [bedrock-access-gateway](https://github.com/aws-samples/bedrock-access-gateway) - ⭐ 900 / OpenAI-Compatible RESTful APIs for Amazon Bedrock
+ * 🟢 [preparedness](https://github.com/openai/preparedness) - ⭐ 967 / Releases from OpenAI Preparedness
  * 🟢 [SMRY](https://github.com/mrmps/smry) - ⭐ 1.1k / A tool to get summaries and get past paywalls
- * 🟢 [course-builder](https://github.com/badass-courses/course-builder) - ⭐ 588 / 🍄 platform for building Badass Courses
- * 🟢 [SwiftOpenAI](https://github.com/jamesrochabrun/swiftopenai) - ⭐ 616 / The most complete open-source Swift package for interacting with OpenAI's public API.
- * 🟡 [is-even-ai](https://github.com/calvin-ll/is-even-ai) - ⭐ 467 / Check if a number is even with the power of ✨AI✨
- * 🟢 [k8m](https://github.com/weibaohui/k8m) - ⭐ 724 / 一款轻量级、跨平台的 Mini Kubernetes AI Dashboard，支持大模型+智能体+MCP(支持设置操作权限)，集成多集群管理、智能分析、实时异常检测等功能，支持多架构并可单文件部署，助力高效集群管理与运维优化。
+ * 🟢 [course-builder](https://github.com/badass-courses/course-builder) - ⭐ 605 / 🍄 platform for building Badass Courses
+ * 🟢 [SwiftOpenAI](https://github.com/jamesrochabrun/swiftopenai) - ⭐ 624 / The most complete open-source Swift package for interacting with OpenAI's public API.
+ * 🟡 [is-even-ai](https://github.com/calvin-ll/is-even-ai) - ⭐ 468 / Check if a number is even with the power of ✨AI✨
+ * 🟢 [k8m](https://github.com/weibaohui/k8m) - ⭐ 743 / 一款轻量级、跨平台的 Mini Kubernetes AI Dashboard，支持大模型+智能体+MCP(支持设置操作权限)，集成多集群管理、智能分析、实时异常检测等功能，支持多架构并可单文件部署，助力高效集群管理与运维优化。
  * 🟢 [jax-triton](https://github.com/jax-ml/jax-triton) - ⭐ 436 / jax-triton contains integrations between JAX and OpenAI Triton
- * 🟢 [apple-on-device-openai](https://github.com/gety-ai/apple-on-device-openai) - ⭐ 742 / OpenAI-compatible API server for Apple on-device models
- * 🟢 [pentagi](https://github.com/vxcontrol/pentagi) - ⭐ 864 / ✨ Fully autonomous AI Agents system capable of performing complex penetration testing tasks
- * 🟢 [memorizz](https://github.com/richmondalake/memorizz) - ⭐ 661 / MemoRizz: A Python library serving as a memory layer for AI applications. Leverages popular databases and storage solutions to optimize memory usage. Provides utility classes and methods for efficient data management, including MongoDB integration and OpenAI embeddings for semantic search capabilities.
- * 🟢 [xsai](https://github.com/moeru-ai/xsai) - ⭐ 538 / 🤖💬 extra-small AI SDK.
+ * 🟢 [apple-on-device-openai](https://github.com/gety-ai/apple-on-device-openai) - ⭐ 748 / OpenAI-compatible API server for Apple on-device models
+ * 🟢 [pentagi](https://github.com/vxcontrol/pentagi) - ⭐ 886 / ✨ Fully autonomous AI Agents system capable of performing complex penetration testing tasks
+ * 🟢 [memorizz](https://github.com/richmondalake/memorizz) - ⭐ 676 / MemoRizz: A Python library serving as a memory layer for AI applications. Leverages popular databases and storage solutions to optimize memory usage. Provides utility classes and methods for efficient data management, including MongoDB integration and OpenAI embeddings for semantic search capabilities.
+ * 🟢 [xsai](https://github.com/moeru-ai/xsai) - ⭐ 543 / 🤖💬 extra-small AI SDK.
  * 🟢 [myosuite](https://github.com/myohub/myosuite) - ⭐ 1.1k / MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API.
- * 🟢 [NagaAgent](https://github.com/xxiii8322766509/nagaagent) - ⭐ 1.2k / 娜迦本地智能体，基于多智能体与多MCP兼容架构的通用型 AI 助手
+ * 🟢 [NagaAgent](https://github.com/xxiii8322766509/nagaagent) - ⭐ 1.3k / 娜迦本地智能体，基于多智能体与多MCP兼容架构的通用型 AI 助手
  * 🟡 [draw-a-ui](https://github.com/sawyerhood/draw-a-ui) - ⭐ 14k / Draw a mockup and generate html for it
- * 🟢 [claude-relay-service](https://github.com/wei-shaw/claude-relay-service) - ⭐ 6k / 自建Claude code镜像服务，支持多账户切换、自定义API密钥、Claude API、OPENAI兼容格式、能有效规避封号，OAuth集成可快捷添加账号池。
+ * 🟢 [claude-relay-service](https://github.com/wei-shaw/claude-relay-service) - ⭐ 6.4k / 自建Claude code镜像服务，支持多账户切换、自定义API密钥、Claude API、OPENAI兼容格式、能有效规避封号，OAuth集成可快捷添加账号池。
  * 🟢 [ai2apps](https://github.com/avdpro/ai2apps) - ⭐ 439 / Setup AI2Apps at local system so you can use your own OpenAI key or make more back-end features.
- * 🟢 [tersa](https://github.com/haydenbleasel/tersa) - ⭐ 693 / Tersa is an open source canvas for building AI workflows.
+ * 🟢 [tersa](https://github.com/haydenbleasel/tersa) - ⭐ 705 / Tersa is an open source canvas for building AI workflows.
  * 🟢 [ChatMock](https://github.com/raybytes/chatmock) - ⭐ 1.1k / Access OpenAI models programmatically through your ChatGPT subscription.
- * 🟢 [openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) - ⭐ 730 / Starter app to build with the OpenAI Responses API
+ * 🟢 [openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) - ⭐ 740 / Starter app to build with the OpenAI Responses API
  * 🟡 [LMArenaBridge](https://github.com/lianues/lmarenabridge) - ⭐ repo not found / LMArenaBridge 是一个强大的开源工具，它充当一座桥梁，让你能通过任何兼容 OpenAI API 的应用程序（例如各类AI聊天客户端、编程插件等）来使用 [LMArena.ai](https://lmarena.ai/) 网站上提供的海量先进测试大语言模型。
- * 🟢 [harvester](https://github.com/wzdnzd/harvester) - ⭐ 532 / Intelligent data acquisition framework for GitHub and web sources
- * 🟢 [multimodal-agents-course](https://github.com/multi-modal-ai/multimodal-agents-course) - ⭐ 507 / An MCP Multimodal AI Agent with eyes and ears!
- * 🟢 [openai-ruby](https://github.com/openai/openai-ruby) - ⭐ 385 / code for reproducing some of the diagrams in the paper "Multimodal Neurons in Artificial Neural Networks"
- * 🟡 [Local-NotebookLM](https://github.com/goekdeniz-guelmez/local-notebooklm) - ⭐ 653 / Googles NotebookLM but local
- * 🟢 [python-openai-demos](https://github.com/pamelafox/python-openai-demos) - ⭐ 408 / A series of short examples using the OpenAI SDK
- * 🟢 [forge](https://github.com/tensorblock/forge) - ⭐ 318 / Forge is a self-hosted middleware that unifies access to multiple AI model providers (like OpenAI) via a single API. It supports OpenAI-compatible interfaces, encrypted API key management, and easy integration into existing tools and frontends. Built for security, scalability, and extensibility.
+ * 🟢 [harvester](https://github.com/wzdnzd/harvester) - ⭐ 535 / Intelligent data acquisition framework for GitHub and web sources
+ * 🟢 [multimodal-agents-course](https://github.com/multi-modal-ai/multimodal-agents-course) - ⭐ 513 / An MCP Multimodal AI Agent with eyes and ears!
+ * 🟢 [openai-ruby](https://github.com/openai/openai-ruby) - ⭐ 388 / code for reproducing some of the diagrams in the paper "Multimodal Neurons in Artificial Neural Networks"
+ * 🟢 [Local-NotebookLM](https://github.com/goekdeniz-guelmez/local-notebooklm) - ⭐ 684 / Googles NotebookLM but local
+ * 🟢 [python-openai-demos](https://github.com/pamelafox/python-openai-demos) - ⭐ 407 / A series of short examples using the OpenAI SDK
+ * 🟢 [forge](https://github.com/tensorblock/forge) - ⭐ 319 / Forge is a self-hosted middleware that unifies access to multiple AI model providers (like OpenAI) via a single API. It supports OpenAI-compatible interfaces, encrypted API key management, and easy integration into existing tools and frontends. Built for security, scalability, and extensibility.
  * Updates every 3 hours.
- * 🟢 [archestra](https://github.com/archestra-ai/archestra) - ⭐ 333 / Secure platform for enterprise agents with MCP, guardrails, local agent, and more!
- * 🟢 [Rodel.Agent](https://github.com/richasy/rodel.agent) - ⭐ 374 / 支持主流在线 AI 服务的应用
- * 🟢 [openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app) - ⭐ 714 / Starter app to build with OpenAI ChatKit + Agent Builder
- * 🟢 [ChatGPT-API-Scanner](https://github.com/junyi-99/chatgpt-api-scanner) - ⭐ 705 / Scan GitHub for available OpenAI API Keys
- * 🟢 [openai-chatkit-advanced-samples](https://github.com/openai/openai-chatkit-advanced-samples) - ⭐ 508 / Starter app to build with OpenAI ChatKit SDK
- * 🟢 [openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) - ⭐ 1.8k / Example apps for the Apps SDK
+ * 🟢 [archestra](https://github.com/archestra-ai/archestra) - ⭐ 378 / Secure platform for enterprise agents with MCP, guardrails, local agent, and more!
+ * 🟢 [Rodel.Agent](https://github.com/richasy/rodel.agent) - ⭐ 377 / 支持主流在线 AI 服务的应用
+ * 🟢 [openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app) - ⭐ 726 / Starter app to build with OpenAI ChatKit + Agent Builder
+ * 🟢 [ChatGPT-API-Scanner](https://github.com/junyi-99/chatgpt-api-scanner) - ⭐ 721 / Scan GitHub for available OpenAI API Keys
+ * 🟢 [openai-chatkit-advanced-samples](https://github.com/openai/openai-chatkit-advanced-samples) - ⭐ 531 / Starter app to build with OpenAI ChatKit SDK
+ * 🟢 [openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) - ⭐ 1.9k / Example apps for the Apps SDK
  * An alternative to OpenAI AgentKit
- * 🟢 [aiproxy](https://github.com/labring/aiproxy) - ⭐ 307 / AI Proxy is a high-performance AI gateway using OpenAI's and Claude protocol as the entry point. It features intelligent error handling, multi-channel management, and comprehensive monitoring. With support for multiple models, rate limiting, and multi-tenant isolation.
- * [python-ai-agent-frameworks-demos](https://github.com/azure-samples/python-ai-agent-frameworks-demos) - A repository of examples using Python AI Agent frameworks that work with GitHub Models and Azure OpenAI.
- * [paperdebugger](https://github.com/paperdebugger/paperdebugger) - Paper Debugger is the best overleaf companion
+ * 🟢 [aiproxy](https://github.com/labring/aiproxy) - ⭐ 320 / AI Proxy is a high-performance AI gateway using OpenAI's and Claude protocol as the entry point. It features intelligent error handling, multi-channel management, and comprehensive monitoring. With support for multiple models, rate limiting, and multi-tenant isolation.
+ * 🟢 [python-ai-agent-frameworks-demos](https://github.com/azure-samples/python-ai-agent-frameworks-demos) - ⭐ 284 / A repository of examples using Python AI Agent frameworks that work with GitHub Models and Azure OpenAI.
+ * 🟢 [paperdebugger](https://github.com/paperdebugger/paperdebugger) - ⭐ 1.2k / Paper Debugger is the best overleaf companion
 
 ## Others
 
@@ -1828,25 +1826,25 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [nanoGPT](https://github.com/karpathy/nanogpt) - ⭐ 51k / The simplest, fastest repository for training/finetuning medium-sized GPTs.
  * 🟢 [gpt_index](https://github.com/jerryjliu/gpt_index) - ⭐ 46k / Tensors and Dynamic neural networks in Python  with strong GPU acceleration
  * 🔴 [nebullvm](https://github.com/nebuly-ai/nebullvm) - ⭐ 8.4k / Plug and play modules to optimize the performances of your AI systems 🚀
- * 🔴 [IATelligence](https://github.com/fr0gger/iatelligence) - ⭐ 370 / IATelligence is a Python script that will extract the IAT of a PE file and request GPT to get more information about the API and the ATT&CK matrix related
+ * 🔴 [IATelligence](https://github.com/fr0gger/iatelligence) - ⭐ 371 / IATelligence is a Python script that will extract the IAT of a PE file and request GPT to get more information about the API and the ATT&CK matrix related
  * 🟢 [ColossalAI](https://github.com/hpcaitech/colossalai) - ⭐ 41k / Making large AI models cheaper, faster and more accessible
  * 🔴 [EdgeGPT](https://github.com/acheong08/edgegpt) - ⭐ 8k / Reverse engineered API of Microsoft's Bing Chat AI
  * 🔴 [chatGPT-python-elm](https://github.com/vrescobar/chatgpt-python-elm) - ⭐ 120 / A repository fully generated by ChatGPT making it believed it checked out a this repository which I described like the first line of the README.
  * 🟡 [Sekiryu](https://github.com/20urc3/sekiryu) - ⭐ 362 / Automatic decompilation and analysis of binary files with your favorite decompiler and and ChatGPT
  * 🟢 [xiaogpt](https://github.com/yihong0618/xiaogpt) - ⭐ 6.7k / Play ChatGPT with xiaomi AI speaker
- * 🟢 [chatgpt_academic](https://github.com/binary-husky/chatgpt_academic) - ⭐ 70k / 科研工作专用ChatGPT拓展，特别优化学术Paper润色体验，支持自定义快捷按钮，支持markdown表格显示，Tex公式双显示，代码显示功能完善，新增本地Python工程剖析功能/自我剖析功能
- * 🔴 [chatgpt-api](https://github.com/taranjeet/chatgpt-api) - ⭐ 701 / This repository contains code to parse various site
+ * 🟡 [chatgpt_academic](https://github.com/binary-husky/chatgpt_academic) - ⭐ 70k / 科研工作专用ChatGPT拓展，特别优化学术Paper润色体验，支持自定义快捷按钮，支持markdown表格显示，Tex公式双显示，代码显示功能完善，新增本地Python工程剖析功能/自我剖析功能
+ * 🔴 [chatgpt-api](https://github.com/taranjeet/chatgpt-api) - ⭐ 700 / This repository contains code to parse various site
  * 🔴 [babyagi](https://github.com/yoheinakajima/babyagi) - ⭐ 22k / 3 cool projects to play around with autonomous agents:- auto-gpt:  babyagi:  camel:  one is your favorite?
  * 🔴 [metaseq](https://github.com/facebookresearch/metaseq) - ⭐ 6.5k / Repo for external large-scale work
  * 🔴 [ThreatResearch](https://github.com/securityjoes/threatresearch) - ⭐ 63 / during our latest incident response, @charleslomboni implemented #chatgpt into #ghidra.we've released the code so you could use it too: called it askjoe 🤠enjoy &amp; share
  * 🔴 [stable-diffusion-webui](https://github.com/automatic1111/stable-diffusion-webui) - ⭐ 159k / Stable Diffusion web UI
- * 🔴 [examples](https://github.com/mosaicml/examples) - ⭐ 463 / Fast and flexible reference benchmarks
- * 🟡 [ChatGDB](https://github.com/pgosar/chatgdb) - ⭐ 931 / Harness the power of ChatGPT inside the GDB or LLDB debugger!
+ * 🔴 [examples](https://github.com/mosaicml/examples) - ⭐ 464 / Fast and flexible reference benchmarks
+ * 🔴 [ChatGDB](https://github.com/pgosar/chatgdb) - ⭐ 930 / Harness the power of ChatGPT inside the GDB or LLDB debugger!
  * 🟡 [whisper](https://github.com/openai/whisper) - ⭐ 92k / Robust Speech Recognition via Large-Scale Weak Supervision
  * 🔴 [point-e](https://github.com/openai/point-e) - ⭐ 6.8k / Point cloud diffusion for 3D model synthesis
- * 🔴 [stable-diffusion-webui-chatgpt-utilities](https://github.com/hallatore/stable-diffusion-webui-chatgpt-utilities) - ⭐ 477 / Enables use of ChatGPT directly from the UI
+ * 🔴 [stable-diffusion-webui-chatgpt-utilities](https://github.com/hallatore/stable-diffusion-webui-chatgpt-utilities) - ⭐ 478 / Enables use of ChatGPT directly from the UI
  * 🟡 [reflexion](https://github.com/noahshinn024/reflexion) - ⭐ 3k / Reflexion: an autonomous agent with dynamic memory and self-reflection
- * 🟡 [stackexplain](https://github.com/shobrook/stackexplain) - ⭐ 1.4k / Explain your error message with ChatGPT
+ * 🔴 [stackexplain](https://github.com/shobrook/stackexplain) - ⭐ 1.4k / Explain your error message with ChatGPT
  * 🔴 [nanoChatGPT](https://github.com/sanjeevanahilan/nanochatgpt) - ⭐ 293 / A crude RLHF layer on top of nanoGPT with Gumbel-Softmax trick
  * 🟢 [flash-attention](https://github.com/hazyresearch/flash-attention) - ⭐ 21k / Fast and memory-efficient exact attention
  * 🔴 [cgpt_exceptions](https://github.com/fkhan0520/cgpt_exceptions) - ⭐ 36 / made a python package to automatically get help from chatgpt when an exception is thrown. check it out!
@@ -1861,11 +1859,11 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [scrapbox_chatgpt_connector](https://github.com/nishio/scrapbox_chatgpt_connector) - ⭐ 67 / ChatGPT reads Scrapbox
  * 🔴 [Partial-English-Subtitle-Translation](https://github.com/goldengrape/partial-english-subtitle-translation) - ⭐ 28 / 各位假门假事儿学英语的亲们，我又带学英语的工具来啦这次是只翻译字幕中的生词，自己选难度。本次 #抛砖 的重点是，通过gpt翻译出了单词在句中的含义。网页版：：
  * 🔴 [GilgaiDetection](https://github.com/geezacoleman/gilgaidetection) - ⭐ 12 / Simple colour thresholdhing for Gilgai detection
- * 🟡 [chatgpt_stock_report](https://github.com/ddobokki/chatgpt_stock_report) - ⭐ 191 / 그날의 증권사 리포트를 챗 gpt를 활용해 요약하는 레포
+ * 🟡 [chatgpt_stock_report](https://github.com/ddobokki/chatgpt_stock_report) - ⭐ 192 / 그날의 증권사 리포트를 챗 gpt를 활용해 요약하는 레포
  * 🟡 [DeeperSpeed](https://github.com/eleutherai/deeperspeed) - ⭐ 171 / DeepSpeed is a deep learning optimization library that makes distributed training easy, efficient, and effective.
- * 🔴 [MM-REACT](https://github.com/microsoft/mm-react) - ⭐ 962 / Official repo for MM-REACT
+ * 🔴 [MM-REACT](https://github.com/microsoft/mm-react) - ⭐ 964 / Official repo for MM-REACT
  * 🔴 [WavCaps](https://github.com/xinhaomei/wavcaps) - ⭐ 252 / This reporsitory contains metadata of WavCaps dataset and codes for downstream tasks.
- * 🟡 [Painter](https://github.com/baaivision/painter) - ⭐ 2.6k / Painter & SegGPT Series: Vision Foundation Models from BAAI
+ * 🔴 [Painter](https://github.com/baaivision/painter) - ⭐ 2.6k / Painter & SegGPT Series: Vision Foundation Models from BAAI
  * 🟢 [symbolicai](https://github.com/xpitfire/symbolicai) - ⭐ 1.6k / Compositional Differentiable Programming Library
  * 🔴 [MiniGPT-4](https://github.com/vision-cair/minigpt-4) - ⭐ 26k / @bentossell minigpt-4 does this in their demo.
  * 🟢 [DeepSpeed](https://github.com/microsoft/deepspeed) - ⭐ 41k / DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
@@ -1878,31 +1876,31 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [xai-gpt-agent-toolkit](https://github.com/xpressai/xai-gpt-agent-toolkit) - ⭐ 292 / Xircuits toolkit for creating and experimenting with BabyAGI/AutoGPT-style agents
  * 🔴 [celltypewriter](https://github.com/ntranoslab/celltypewriter) - ⭐ 13 / 👉update: you can now use #celltypewriter without a #gpt4 api-key. we've set up a #free version so you can try it out on your #data. ✨this will be active for a few days or until funds run out : ) have fun! github link:
  * 🔴 [AutoGPT-FR](https://github.com/mikiane/autogpt-fr) - ⭐ 17 / Version française d'Auto GPT
- * 🟢 [DeepSpeedExamples](https://github.com/microsoft/deepspeedexamples) - ⭐ 6.7k / Example models using DeepSpeed
+ * 🟢 [DeepSpeedExamples](https://github.com/microsoft/deepspeedexamples) - ⭐ 6.8k / Example models using DeepSpeed
  * 🔴 [Caption-Anything](https://github.com/ttengwang/caption-anything) - ⭐ 1.8k / Caption-Anything is a versatile tool combining image segmentation, visual captioning, and ChatGPT, generating tailored captions with diverse controls for user preferences.
  * 🔴 [AudioGPT](https://github.com/aigc-audio/audiogpt) - ⭐ 10k / AudioGPT: Understanding and Generating Speech, Music, Sound, and Talking Head
- * 🔴 [Machine-Learning-Goodness](https://github.com/aurimas13/machine-learning-goodness) - ⭐ 274 / The Machine Learning project including ML/DL projects, notebooks, cheat codes of ML/DL, useful information on AI/AGI and codes or snippets/scripts/tasks with tips.
+ * 🔴 [Machine-Learning-Goodness](https://github.com/aurimas13/machine-learning-goodness) - ⭐ 275 / The Machine Learning project including ML/DL projects, notebooks, cheat codes of ML/DL, useful information on AI/AGI and codes or snippets/scripts/tasks with tips.
  * 🔴 [data-winners](https://github.com/frontanalyticsinc/data-winners) - ⭐ 308 / A collection of FREE python and R scripts for website development, analysis, and optimization. Includes advanced resources for topical authority and semantic content optimization.
  * 🔴 [critique-apps](https://github.com/inspired-cognition/critique-apps) - ⭐ 57 / Apps built using Inspired Cognition's Critique.
- * 🟡 [deep-rl-class](https://github.com/huggingface/deep-rl-class) - ⭐ 4.6k / This repo contains the syllabus of the Hugging Face Deep Reinforcement Learning Course.
+ * 🟡 [deep-rl-class](https://github.com/huggingface/deep-rl-class) - ⭐ 4.7k / This repo contains the syllabus of the Hugging Face Deep Reinforcement Learning Course.
  * 🔴 [deep-RL-elements](https://github.com/amazingang/deep-rl-elements) - ⭐ 315 / Deep RL algorithm in pytorch
  * 🔴 [viper](https://github.com/cvlab-columbia/viper) - ⭐ 1.7k / Code for the paper "ViperGPT: Visual Inference via Python Execution for Reasoning"
  * 🔴 [ChatCaptioner](https://github.com/vision-cair/chatcaptioner) - ⭐ 467 / Official Repository of ChatCaptioner
  * 🔴 [galai](https://github.com/paperswithcode/galai) - ⭐ 2.7k / Model API for GALACTICA
- * 🔴 [gost-install.ipynb](https://github.com/lewangdev/gost-install.ipynb) - ⭐ 687 / 通过 Jupyter  Notebook 安装 GOST
+ * 🔴 [gost-install.ipynb](https://github.com/lewangdev/gost-install.ipynb) - ⭐ 686 / 通过 Jupyter  Notebook 安装 GOST
  * 🔴 [chatgpt-desktop](https://github.com/sonnylazuardi/chatgpt-desktop) - ⭐ 2k / Duel with your facebook friends in flappy bird game play
  * 🔴 [yobulkdev](https://github.com/yobulkdev/yobulkdev) - ⭐ 901 / 🔥 🔥 🔥Open Source & AI driven Data Onboarding Platform:Free flatfile.com alternative
- * 🔴 [WTF-JavaScript](https://github.com/wtfacademy/wtf-javascript) - ⭐ 284 / 我最近在重新学 JavaScript, 巩固一下细节, 也写一个“WTF JavaScript极简入门”，供新人学习。
- * 🔴 [chatgpt-action](https://github.com/kxxt/chatgpt-action) - ⭐ 567 / Let ChatGPT review PRs for you
+ * 🔴 [WTF-JavaScript](https://github.com/wtfacademy/wtf-javascript) - ⭐ 285 / 我最近在重新学 JavaScript, 巩固一下细节, 也写一个“WTF JavaScript极简入门”，供新人学习。
+ * 🔴 [chatgpt-action](https://github.com/kxxt/chatgpt-action) - ⭐ 568 / Let ChatGPT review PRs for you
  * 🟢 [scalene](https://github.com/plasma-umass/scalene) - ⭐ 13k / Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals
  * 🔴 [BingGPT](https://github.com/dice2o/binggpt) - ⭐ 9.1k / Desktop application of new Bing's AI-powered chat (Windows, macOS and Linux)
  * 🔴 [ChatGPT-Feishu](https://github.com/bestony/chatgpt-feishu) - ⭐ 1.2k / 给飞书准备的 ChatGPT 机器人
  * 🟡 [ARC](https://github.com/fchollet/arc) - ⭐ 4.7k / The Abstraction and Reasoning Corpus
- * 🟢 [pdf.js](https://github.com/mozilla/pdf.js) - ⭐ 52k / PDF Reader in JavaScript
+ * 🟢 [pdf.js](https://github.com/mozilla/pdf.js) - ⭐ 53k / PDF Reader in JavaScript
  * 🔴 [adrenaline](https://github.com/shobrook/adrenaline) - ⭐ 3.8k / Talk to your codebase
- * 🟢 [lorem-chatum-for-indesign](https://github.com/twardoch/lorem-chatum-for-indesign) - ⭐ 17 / Lorem Chatum script for Adobe InDesign that uses ChatGPT to produce better lorem ipsum
+ * 🟡 [lorem-chatum-for-indesign](https://github.com/twardoch/lorem-chatum-for-indesign) - ⭐ 17 / Lorem Chatum script for Adobe InDesign that uses ChatGPT to produce better lorem ipsum
  * 🔴 [monocle-rizz](https://github.com/acui51/monocle-rizz) - ⭐ 237 / rizzGPT
- * 🔴 [gptrpg](https://github.com/dzoba/gptrpg) - ⭐ 990 / A demo of an GPT-based agent existing in an RPG-like environment
+ * 🔴 [gptrpg](https://github.com/dzoba/gptrpg) - ⭐ 991 / A demo of an GPT-based agent existing in an RPG-like environment
  * 🔴 [ChattyCaty](https://github.com/cyberark/chattycaty) - ⭐ 31 / chattycaty - oss tool that creates polymorphic programs using gpt models.
  * 🟢 [appwrite](https://github.com/appwrite/appwrite) - ⭐ 54k / Secure Backend Server for Web, Mobile & Flutter Developers 🚀 AKA the 100% open-source Firebase alternative.
  * 🔴 [wechat-chatgpt](https://github.com/fuergaosi233/wechat-chatgpt) - ⭐ 13k / Use ChatGPT On Wechat via wechaty
@@ -1913,7 +1911,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [commitgpt](https://github.com/romanhotsiy/commitgpt) - ⭐ 1.6k / Automatically generate commit messages using ChatGPT
  * 🟢 [chatgpt-md](https://github.com/bramses/chatgpt-md) - ⭐ 1.2k / A (nearly) seamless integration of ChatGPT into Obsidian.
  * 🔴 [paul-graham-gpt](https://github.com/mckaywrigley/paul-graham-gpt) - ⭐ 2.7k / AI search & chat for all of Paul Graham’s essays.
- * 🔴 [colorGPT](https://github.com/sonnylazuardi/colorgpt) - ⭐ 580 / Generating color name captured from real-world using AI
+ * 🔴 [colorGPT](https://github.com/sonnylazuardi/colorgpt) - ⭐ 578 / Generating color name captured from real-world using AI
  * 🟢 [novu](https://github.com/novuhq/novu) - ⭐ 38k / The open-source notification infrastructure with fully functional embedded notification center
  * 🔴 [chatapi-single](https://github.com/bytemate/chatapi-single) - ⭐ 534 / Simple and powerful ChatGPT-API-Server
  * 🔴 [kindle-gpt](https://github.com/mckaywrigley/kindle-gpt) - ⭐ 262 / AI search & chat on your Kindle highlights.
@@ -1923,21 +1921,21 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [blindvisaidgpt](https://github.com/justanotherlad/blindvisaidgpt) - ⭐ 6 / An interactive aid for blind people using microsoft/visual-chatgpt
  * 🔴 [cformers](https://github.com/nolanoorg/cformers) - ⭐ 308 / SoTA Transformers with C-backend for fast inference on your CPU.
  * 🟢 [Pake](https://github.com/tw93/pake) - ⭐ 44k / 🤱🏻 Turn any webpage into a desktop app with Rust.  🤱🏻 很简单的用 Rust 打包网页生成很小的桌面 App
- * 🟢 [gpt-macro](https://github.com/retrage/gpt-macro) - ⭐ 662 / ChatGPT powered Rust proc macro that generates code at compile-time.
+ * 🟢 [gpt-macro](https://github.com/retrage/gpt-macro) - ⭐ 663 / ChatGPT powered Rust proc macro that generates code at compile-time.
  * 🔴 [nofwl](https://github.com/lencx/nofwl) - ⭐ 4.2k / NoFWL Desktop Application
  * 🔴 [whatsapp-gpt](https://github.com/danielgross/whatsapp-gpt) - ⭐ 3.1k / #8 chatgpt for whatsapp and telegramadd chatgpt to your groupchats:• whatsappgpt: • telegramgpt:
  * 🔴 [chatgpt-web](https://github.com/869413421/chatgpt-web) - ⭐ 3.2k / 基于ChatGPT3.5 API实现的私有化web程序
- * 🔴 [legitify](https://github.com/legit-labs/legitify) - ⭐ 823 / Detect and remediate misconfigurations and security risks across all your GitHub and GitLab assets
- * 🔴 [wechatgpt](https://github.com/houko/wechatgpt) - ⭐ 862 / wechatgpt golang版 chatgpt机器人(可docker部署)，目前支持wechat，telegram
+ * 🔴 [legitify](https://github.com/legit-labs/legitify) - ⭐ 825 / Detect and remediate misconfigurations and security risks across all your GitHub and GitLab assets
+ * 🔴 [wechatgpt](https://github.com/houko/wechatgpt) - ⭐ 861 / wechatgpt golang版 chatgpt机器人(可docker部署)，目前支持wechat，telegram
  * 🟡 [xiaogpt.git](https://github.com/yihong0618/xiaogpt.git) - ⭐ repo not found / bilibili后台源码
  * 🔴 [wechat-chatGPT](https://github.com/gtoxlili/wechat-chatgpt) - ⭐ 383 / 实现微信公众号被动返回接口的ChatGPT
  * 🟢 [dnscrypt-proxy](https://github.com/dnscrypt/dnscrypt-proxy) - ⭐ 13k / dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols.
  * 🔴 [review-gpt](https://github.com/vibovenkat123/review-gpt) - ⭐ 99 / An automatic code review tool that uses gpt-3, gpt-3.5, and gpt-4
- * 🟢 [kube-ovn](https://github.com/kubeovn/kube-ovn) - ⭐ 2.2k / A Bridge between SDN and Cloud Native (Project under CNCF)
+ * 🟢 [kube-ovn](https://github.com/kubeovn/kube-ovn) - ⭐ 2.3k / A Bridge between SDN and Cloud Native (Project under CNCF)
  * 🔴 [gpt-takes-the-bar-exam](https://github.com/mjbommar/gpt-takes-the-bar-exam) - ⭐ 142 / GPT Takes the Bar Exam
  * 🔴 [offensive-chatgpt](https://github.com/payloadartist/offensive-chatgpt) - ⭐ 76 / Offensive security use cases of ChatGPT
  * 🔴 [ChatGPT-Saver](https://github.com/billionshields/chatgpt-saver) - ⭐ 11 / Chat GPT ChatGPT Saver
- * 🔴 [ChatGPT-Simple](https://github.com/logankilpatrick/chatgpt-simple) - ⭐ 363 / Build a simple locally hosted version of ChatGPT in less than 100 lines of code
+ * 🔴 [ChatGPT-Simple](https://github.com/logankilpatrick/chatgpt-simple) - ⭐ 364 / Build a simple locally hosted version of ChatGPT in less than 100 lines of code
  * 🟡 [LongReadBenchmark](https://github.com/xueyidong/longreadbenchmark) - ⭐ 27 / Benchmarking long-read RNA-seq analysis tools
  * 🔴 [GptMedCode](https://github.com/rohit43/gptmedcode) - ⭐ 6 / @zakkohane @arjunmanrai from #ehr analytic perspective, was wondering if obtaining codes could be automated using #chatgpt backend. but the quality of codes returned was not that reliable. quality ~ icd &gt; loinc &gt; snomed
  * 🔴 [AISisterAIChan](https://github.com/manju-summoner/aisisteraichan) - ⭐ 26 / ChatGPT3.5を搭載した伺かゴースト「AI妹アイちゃん」です。利用には別途ChatGPTのAPIキーが必要です。
@@ -1946,12 +1944,12 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [OutlineStormingGPT](https://github.com/mayaenomoto/outlinestorminggpt) - ⭐ 1 / Just a tool to talk softly with GPT
  * 🟡 [Auto-GPT.git](https://github.com/torantulino/auto-gpt.git) - ⭐ repo not found / Advanced Games Engineering Project - Cubic Voxel Game Maker
  * 🟡 [ChatGPT-Bypass](https://github.com/grimoutlaw/chatgpt-bypass) - ⭐ repo not found / Simple scripts that allows you to bypass content filtering in ChatGPT through the API
- * 🔴 [robustlearn](https://github.com/microsoft/robustlearn) - ⭐ 504 / A respository for MDATP PowerBI Templates
+ * 🔴 [robustlearn](https://github.com/microsoft/robustlearn) - ⭐ 506 / A respository for MDATP PowerBI Templates
  * 🔴 [check](https://github.com/yeahwu/check) - ⭐ 454 / Streaming Media Unlock Test
  * 🔴 [haoel.github.io](https://github.com/haoel/haoel.github.io) - ⭐ 13k / 前两天看到耗子哥更新了上网的文档  也来说一下我是怎么解决 chatgpt和 new bing 就算挂了梯子还是无法登录或者使用问题的：gost + cloudflare warp，配置起来也比较简单  (1/n)
  * 🔴 [FlexGen](https://github.com/ying1123/flexgen) - ⭐ 9.4k / A game for landscape planing
  * 🔴 [chatgpt-web](https://github.com/chanzhaoyu/chatgpt-web) - ⭐ 32k / 用 Express 和  Vue3 搭建的 ChatGPT 演示网页
- * 🔴 [SPTH](https://github.com/spthvx/spth) - ⭐ 183 / Second Part To Hell's artworks: artificial (life/evolution/intelligence)
+ * 🔴 [SPTH](https://github.com/spthvx/spth) - ⭐ 184 / Second Part To Hell's artworks: artificial (life/evolution/intelligence)
  * 🟢 [whatsapp-chatgpt](https://github.com/navopw/whatsapp-chatgpt) - ⭐ 3.7k / Procedural noise-map generator :foggy:
  * 🔴 [MathGPT](https://github.com/meiyulee/mathgpt) - ⭐ 38 / 免費數字驅動的數學模型人工智能 | 為你的數字建立數學模型 |
  * 🔴 [ChatGPT.el](https://github.com/joshcho/chatgpt.el) - ⭐ 396 / ChatGPT in Emacs
@@ -1960,15 +1958,15 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [MaterialGPT](https://github.com/dylanakp/materialgpt) - ⭐ 7 / MaterialGPT is a clone of ChatGPT using API
  * 🟡 [chatwire](https://github.com/theokafadaris/chatwire) - ⭐ 159 / Self hosted ChatGPT clone using Laravel
  * 🔴 [ChatGPTForTelegram](https://github.com/kylelin1998/chatgptfortelegram) - ⭐ 196 / 目前机器人基于ChatGPT进行开发  使用机器人可以让你轻松进行对话， 后续机器人的更新升级一个命令即可搞定， 无需再上服务器进行升级机器人
- * 🟡 [GPTstudio](https://github.com/michelnivard/gptstudio) - ⭐ 970 / R and FORTRAN based optimizer specifically written to estimate genetic variance component models, in which fixed effects and moderation effects are allowed.
+ * 🟡 [GPTstudio](https://github.com/michelnivard/gptstudio) - ⭐ 973 / R and FORTRAN based optimizer specifically written to estimate genetic variance component models, in which fixed effects and moderation effects are allowed.
  * 🟡 [binary-dist](https://github.com/poslogithub/binary-dist) - ⭐ 3 / 実行可能バイナリ配布用
  * 🔴 [AI-Toolbox](https://github.com/enbifa/ai-toolbox) - ⭐ 60 / Building a comprehensive resource for AI enthusiasts and professionals
  * 🔴 [following-instructions-human-feedback](https://github.com/openai/following-instructions-human-feedback) - ⭐ 1.3k / @rachel_l_woods this is my go-to paper for instructing gpt to not hallucinate
  * 🟢 [Audits-Smart-Contracts](https://github.com/audit-ace/audits-smart-contracts) - ⭐ 21 / 🚀 announcing audit report congratulations chat gpt 🎉 audits dm -
- * 🟢 [Malware](https://github.com/objective-see/malware) - ⭐ 604 / macOS Malware Collection
- * 🟡 [inPars](https://github.com/zetaalphavector/inpars) - ⭐ 198 / VOSviewer Online is a tool for network visualization. It is a web-based version of VOSviewer, a popular tool for constructing and visualizing bibliometric networks.
+ * 🟡 [Malware](https://github.com/objective-see/malware) - ⭐ 611 / macOS Malware Collection
+ * 🟡 [inPars](https://github.com/zetaalphavector/inpars) - ⭐ 199 / VOSviewer Online is a tool for network visualization. It is a web-based version of VOSviewer, a popular tool for constructing and visualizing bibliometric networks.
  * 🔴 [ai-review.vim](https://github.com/yuki-yano/ai-review.vim) - ⭐ 29 / Count your code, quickly.
- * 🔴 [gayolGate](https://github.com/gayolgate/gayolgate) - ⭐ 304 / Information about my GitHub profile
+ * 🔴 [gayolGate](https://github.com/gayolgate/gayolgate) - ⭐ 305 / Information about my GitHub profile
  * 🔴 [minlora](https://github.com/cccntu/minlora) - ⭐ 489 / 🚀 exciting news! i just released my new repo, minlora 🎉 this powerful library lets you apply lora to *any* pytorch model in a few lines of code. from @huggingface's transformers, diffusers, to @karpathy's nanogpt. check it out now at
  * 🔴 [EOSIO-Vulnerability-Scanner](https://github.com/sentnl/eosio-vulnerability-scanner) - ⭐ 4 / Bug Bounty for P0 Network security issue on a layer 1 blockchain protocol
  * 🔴 [paytm-movies](https://github.com/hedcet/paytm-movies) - ⭐ 8 / #bimbisara #jan9mon collection 1,852₹, 77% occupancy (1,852/2,400), 5 shows, #testcinemaocl #waterland
@@ -1988,7 +1986,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [chat-ui](https://github.com/huggingface/chat-ui) - ⭐ 10k / Open source codebase powering the HuggingChat app
  * 🟡 [pandora](https://github.com/pengzhile/pandora) - ⭐ repo not found / 潘多拉，一个让你呼吸顺畅的ChatGPT。Pandora, a ChatGPT that helps you breathe smoothly.
  * 🔴 [ChatWaifu_Mobile](https://github.com/voine/chatwaifu_mobile) - ⭐ 1.4k / 移动版二次元 AI 老婆聊天器
- * 🟢 [ChatALL](https://github.com/sunner/chatall) - ⭐ 16k / Concurrently chat with ChatGPT, Bing Chat, bard, Alpaca, Vincuna, Claude, ChatGLM, MOSS, iFlytek Spark, ERNIE and more, discover the best answers
+ * 🟡 [ChatALL](https://github.com/sunner/chatall) - ⭐ 16k / Concurrently chat with ChatGPT, Bing Chat, bard, Alpaca, Vincuna, Claude, ChatGLM, MOSS, iFlytek Spark, ERNIE and more, discover the best answers
  * 🔴 [menubar](https://github.com/smol-ai/menubar) - ⭐ 4.3k / a menubar with Zero latency access to ChatGPT/Bard/Claude! A/B test them, or use them in the background. I use this 20 times a day.
  * 🟡 [quivr](https://github.com/stangirard/quivr) - ⭐ 39k / Dump all your files and thoughts into your GenerativeAI Second Brain and chat with it
  * 🔴 [GPTeam](https://github.com/101dotxyz/gpteam) - ⭐ 1.7k / GPTeam: An open-source multi-agent simulation
@@ -1996,12 +1994,12 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [GirlfriendGPT](https://github.com/eniascailliau/girlfriendgpt) - ⭐ 2.7k / Girlfriend GPT is a Python project to build your own AI girlfriend using ChatGPT4.0
  * 🔴 [Mr.trans](https://github.com/illumine-labs/mr.trans) - ⭐ 358 / Illuminate Minds, Transcend Learning
  * 🔴 [chat_gpt_error_handler](https://github.com/schwad/chat_gpt_error_handler) - ⭐ 54 / Try out my new gem "chat_gpt_error_handler" today!It pops a (hopefully) helpful ChatGPT snippet before your error stacktrace
- * 🔴 [PandaGPT](https://github.com/yxuansu/pandagpt) - ⭐ 834 / PandaGPT: One Model To Instruction-Follow Them All
+ * 🔴 [PandaGPT](https://github.com/yxuansu/pandagpt) - ⭐ 839 / PandaGPT: One Model To Instruction-Follow Them All
  * 🔴 [rinna_gpt-neox_ggml-lora](https://github.com/yukaryavka/rinna_gpt-neox_ggml-lora) - ⭐ 18 / The repository contains scripts and merge scripts that have been modified to adapt an Alpaca-Lora adapter for LoRA tuning when assuming the use of the "rinna/japanese-gpt-neox..." [gpt-neox] model converted to ggml.
  * 🔴 [gptlink](https://github.com/gptlink/gptlink) - ⭐ 2.6k / 10分钟搭建自己可免费商用的ChatGPT环境，搭建简单，包含用户，订单，任务，付费等功能
  * 🔴 [tell-me-a-story-ai](https://github.com/kiki-le-singe/tell-me-a-story-ai) - ⭐ 37 / "Tell me a story" is a small app that allows you to write a story using ChatGPT and React Native.
  * 🔴 [chatgpt-yaml-generator](https://github.com/robusta-dev/chatgpt-yaml-generator) - ⭐ 116 / Give ChatGPT full knowledge of Kubernetes schemas + validation capabilities
- * 🟢 [ComposeAI](https://github.com/ebfvince/composeai) - ⭐ 127 / An Android & iOS application ChatGPT like made with Compose Multiplatform
+ * 🟢 [ComposeAI](https://github.com/ebfvince/composeai) - ⭐ 128 / An Android & iOS application ChatGPT like made with Compose Multiplatform
  * 🔴 [GreatMaster](https://github.com/illumine-labs/greatmaster) - ⭐ 277 / Master, help us to awaken and enlighten. 大师，我悟了。
  * 🟡 [SAIL](https://github.com/luohongyin/sail) - ⭐ 158 / SAIL: Search Augmented Instruction Learning
  * 🔴 [PodcastCopilot](https://github.com/microsoft/podcastcopilot) - ⭐ 649 / Scalable, fast, and lightweight system for large-scale topic modeling
@@ -2010,11 +2008,11 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [go-proxy-bingai](https://github.com/adams549659584/go-proxy-bingai) - ⭐ 8.6k / 用 Vue3 和 Go 搭建的微软 New Bing 演示站点，拥有一致的 UI 体验，支持 ChatGPT 提示词，国内可用。
  * 🟢 [slack-knowledgebase-chatgpt-responder](https://github.com/nearform/slack-knowledgebase-chatgpt-responder) - ⭐ 10 / ChatGPT powered slack responder to the questions that are about NearForm knowledge base
  * 🔴 [simpleaichat](https://github.com/minimaxir/simpleaichat) - ⭐ 3.5k / Python package for easily interfacing with chat apps, with robust features and minimal code complexity.
- * 🔴 [instruction-tuned-sd](https://github.com/huggingface/instruction-tuned-sd) - ⭐ 246 / Code for instruction-tuning Stable Diffusion.
+ * 🔴 [instruction-tuned-sd](https://github.com/huggingface/instruction-tuned-sd) - ⭐ 247 / Code for instruction-tuning Stable Diffusion.
  * 🔴 [gpt-engineer](https://github.com/antonosika/gpt-engineer) - ⭐ 55k / Specify what you want it to build, the AI asks for clarification, and then builds it.
  * 🔴 [FalconStreaming](https://github.com/andrewgcodes/falconstreaming) - ⭐ 40 / Falcon40B and 7B (Instruct) with streaming, top-k, and beam search
  * Uses multithreading to process multiple chunks in parallel. Useful for tasks like Named Entity Recognition, information extraction on large books, datasets, etc.
- * 🟡 [bloop](https://github.com/bloopai/bloop) - ⭐ 9.5k / bloop is a fast code search engine written in Rust.
+ * 🔴 [bloop](https://github.com/bloopai/bloop) - ⭐ 9.5k / bloop is a fast code search engine written in Rust.
  * 🟢 [obsidian-copilot](https://github.com/logancyang/obsidian-copilot) - ⭐ 5.8k / A ChatGPT Copilot in Obsidian
  * 🔴 [thinkgpt](https://github.com/alaeddine-13/thinkgpt) - ⭐ 1.6k / Tunisair App REST API
  * 🔴 [babyagi-ui](https://github.com/miurla/babyagi-ui) - ⭐ 1.3k / BabyAGI UI is designed to make it easier to run and develop with babyagi in a web app, like a ChatGPT.
@@ -2022,34 +2020,34 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟡 [chatgpt-spring-boot-starter](https://github.com/linux-china/chatgpt-spring-boot-starter) - ⭐ 486 / Spring Boot ChatGPT Starter
  * 🔴 [nuclei_gpt](https://github.com/sf197/nuclei_gpt) - ⭐ 108 / Chat automates Nuclei template generation
  * 🟡 [sample-app-aoai-chatGPT](https://github.com/microsoft/sample-app-aoai-chatgpt) - ⭐ 1.9k / [PREVIEW] Sample code for a simple web chat experience targeting chatGPT through AOAI.
- * 🟡 [chatgpt-source-watch](https://github.com/0xdevalias/chatgpt-source-watch) - ⭐ 293 / Analyzing the evolution of ChatGPT's codebase through time with curated archives and scripts
+ * 🟡 [chatgpt-source-watch](https://github.com/0xdevalias/chatgpt-source-watch) - ⭐ 294 / Analyzing the evolution of ChatGPT's codebase through time with curated archives and scripts
  * 🟡 [PROFILEGPT](https://github.com/odiks/profilegpt) - ⭐ repo not found / PROFILEGPT is a tool for analyzing profiles and hashtags on Twitter. The application exploits various technologies and APIs to collect data and generate information for users.
- * 🟢 [chatgpt-auto-continue](https://github.com/adamlui/chatgpt-auto-continue) - ⭐ 171 / ⏩ Automatically continue generating multiple ChatGPT responses
+ * 🟢 [chatgpt-auto-continue](https://github.com/adamlui/chatgpt-auto-continue) - ⭐ 173 / ⏩ Automatically continue generating multiple ChatGPT responses
  * 🔴 [a1gpt](https://github.com/a1k0n/a1gpt) - ⭐ 141 / throwaway GPT inference
  * 🔴 [freegpt-webui](https://github.com/ramonvc/freegpt-webui) - ⭐ 5.7k / GPT 3.5/4 with a Chat Web UI. No API key required.
- * 🟢 [commavq](https://github.com/commaai/commavq) - ⭐ 338 / commaVQ is a dataset of compressed driving video
+ * 🟢 [commavq](https://github.com/commaai/commavq) - ⭐ 339 / commaVQ is a dataset of compressed driving video
  * 🔴 [chatgpt-localfiles](https://github.com/samrawal/chatgpt-localfiles) - ⭐ 56 / Make local files accessible to ChatGPT
  * 🔴 [SlashGPT](https://github.com/snakajima/slashgpt) - ⭐ 274 / @snakajima さんによるSlashGPTの解説後でコードを確認する。
  * 🔴 [nba-cba-ai-chat](https://github.com/mckaywrigley/nba-cba-ai-chat) - ⭐ 124 / Use AI to ask questions about the new 676-page NBA CBA.
  * 🔴 [Taqyim](https://github.com/arbml/taqyim) - ⭐ 19 / Python intefrace for evaluation on chatgpt models
  * 🔴 [gpt-code-search](https://github.com/wolfia-app/gpt-code-search) - ⭐ 208 / GitHub Action to upload your app for automating the distribution of your app.
  * 🔴 [Callisto](https://github.com/jetp1ane/callisto) - ⭐ 368 / Callisto - An Intelligent Binary Vulnerability Analysis Tool
- * 🔴 [OpenELM](https://github.com/carperai/openelm) - ⭐ 735 / Evolution Through Large Models
+ * 🔴 [OpenELM](https://github.com/carperai/openelm) - ⭐ 736 / Evolution Through Large Models
  * 🔴 [chatgpt-to-api](https://github.com/acheong08/chatgpt-to-api) - ⭐ 1.1k / Advanced HTTP Library
  * 🔴 [chatgpt-web-share](https://github.com/moeakwak/chatgpt-web-share) - ⭐ 4.3k / A fully-featured multi-user ChatGPT Web system, with Plus account or API as providers.
  * 🟡 [leetcode](https://github.com/azl397985856/leetcode) - ⭐ 56k / 推荐免费ChatGPT网站：www.lintcode.com/chat-gpt?utm_source=tf-github-lucifer  LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)
  * 🟡 [chatgpt-business](https://github.com/garyvalue/chatgpt-business) - ⭐ repo not found / 已汇总41个Chatgpt商业版及提供更多的变现方式,商业源码程序,账号API渠道,支付收款渠道,服务器渠道,课程配套服务,CHATGPT知识星球,开发定制外包
  * 🔴 [chapyter](https://github.com/chapyter/chapyter) - ⭐ 831 / Chapyter: ChatGPT Code Interpreter in Jupyter Notebooks
- * 🟡 [ChatGPT-Midjourney-Pro](https://github.com/licoy/chatgpt-midjourney-pro) - ⭐ 460 / 🤖️ 基于 Golang + Vue3 + NaiveUI 的全新 ChatGPT-Midjourney 的 AIGC 应用
+ * 🟡 [ChatGPT-Midjourney-Pro](https://github.com/licoy/chatgpt-midjourney-pro) - ⭐ 461 / 🤖️ 基于 Golang + Vue3 + NaiveUI 的全新 ChatGPT-Midjourney 的 AIGC 应用
  * 🔴 [timetask](https://github.com/haikerapples/timetask) - ⭐ 273 / 一款支持自定义定时任务的chatgpt-on-wechat插件
- * 🔴 [chatgpt-mirror-server-deploy](https://github.com/xyhelper/chatgpt-mirror-server-deploy) - ⭐ 257 / chatgpt-mirror-server快速部署库文件
+ * 🔴 [chatgpt-mirror-server-deploy](https://github.com/xyhelper/chatgpt-mirror-server-deploy) - ⭐ 256 / chatgpt-mirror-server快速部署库文件
  * 🔴 [gpt-react-designer](https://github.com/xd2sketch/gpt-react-designer) - ⭐ 156 / ⚡️ Generate and preview ⚛️ React components with 🤖 ChatGPT
  * 🔴 [personoids-lite](https://github.com/personoids/personoids-lite) - ⭐ 379 / "The Power of Autonomy in Every Chat." - Transform ChatGPT into a powerful autonomous agent that can independently accomplish complex tasks.
  * 🔴 [AIChatWeb](https://github.com/nanjiren01/aichatweb) - ⭐ 1.5k / 在ChatGPT-Next-Web的基础上，增加注册登录，额度限制，邀请，敏感词，支付，基于docker一键部署。提供后台管理系统，可配置标题、欢迎词、额度不足提醒、公告
- * 🟢 [gptAssist](https://github.com/woheller69/gptassist) - ⭐ 426 / gptAssist is a simple WebView wrapper for ChatGPT
- * 🟡 [personal_chatgpt](https://github.com/chunhuizhang/personal_chatgpt) - ⭐ 394 / personal chatgpt
+ * 🟢 [gptAssist](https://github.com/woheller69/gptassist) - ⭐ 427 / gptAssist is a simple WebView wrapper for ChatGPT
+ * 🔴 [personal_chatgpt](https://github.com/chunhuizhang/personal_chatgpt) - ⭐ 402 / personal chatgpt
  * 🔴 [explain-source-code-by-chatgpt](https://github.com/cuishuang/explain-source-code-by-chatgpt) - ⭐ 405 / 👂🏻 chatgpt讲解Go知名项目的源码
- * 🔴 [ChatGPT_principle_fine-tuning_code_paper](https://github.com/julycoding/chatgpt_principle_fine-tuning_code_paper) - ⭐ 218 / 本『ChatGPT资源库(原理/微调/代码/论文)』的初始版本来自July CSDN博客上阅读量高达50万的ChatGPT系列，联合发起人：七月ChatGPT原理课学员，6月初正式对外发布
+ * 🔴 [ChatGPT_principle_fine-tuning_code_paper](https://github.com/julycoding/chatgpt_principle_fine-tuning_code_paper) - ⭐ 220 / 本『ChatGPT资源库(原理/微调/代码/论文)』的初始版本来自July CSDN博客上阅读量高达50万的ChatGPT系列，联合发起人：七月ChatGPT原理课学员，6月初正式对外发布
  * 🔴 [spring-chatgpt-sample](https://github.com/azure-samples/spring-chatgpt-sample) - ⭐ 28 / Java Stack
  * 🟡 [azurechatgpt](https://github.com/microsoft/azurechatgpt) - ⭐ 1.4k / 🤖 Azure ChatGPT: Private & secure ChatGPT for internal enterprise use 💼
  * 🔴 [ChatGPT-Nine-Ai](https://github.com/dreamergrow/chatgpt-nine-ai) - ⭐ 171 / 使用 Nestjs 和 Vue3 搭建的 商业化ChatGPT网站
@@ -2057,32 +2055,32 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [ChatGPT-Virtual-Live](https://github.com/smallnew666/chatgpt-virtual-live) - ⭐ 294 / ChatGPT虚拟主播、支持B站、抖音、视频号
  * 🔴 [chatgpt-web-plus](https://github.com/chanzhaoyu/chatgpt-web-plus) - ⭐ 30 / chatgpt-web-plus
  * 🔴 [MindGeniusAI](https://github.com/xianjianlf2/mindgeniusai) - ⭐ 267 / Auto generate MindMap with ChatGPT
- * 🔴 [ExcelGPT](https://github.com/asterecho/excelgpt) - ⭐ 361 / chatgpt for Excel ，基于ExcelDNA开发
+ * 🔴 [ExcelGPT](https://github.com/asterecho/excelgpt) - ⭐ 360 / chatgpt for Excel ，基于ExcelDNA开发
  * 🔴 [OpenCopilot](https://github.com/newfyu/opencopilot) - ⭐ 52 / ChatGPT的跨平台桌面客户端，简洁的用户界面和随时唤起的体验。有构建本地知识库、网络检索、长文本阅读、执行本地代码等功能。
  * 🟡 [drugchat](https://github.com/ucsd-ai4h/drugchat) - ⭐ repo not found / DrugChat: Towards Enabling ChatGPT-Like Capabilities on Drug Molecule Graphs
  * 🔴 [ChatGPT-SDImg-Web](https://github.com/chengxs1994/chatgpt-sdimg-web) - ⭐ 165 / 基于ChatGPT-Next-Web，集成SD webui AI绘图，实现注册登录，次数限制，充值，分享等功能
- * 🔴 [ESP32-ChatGPT](https://github.com/techiesms/esp32-chatgpt) - ⭐ 177 / This Repo contains the code for using ChatGPT on ESP32 board along with Audio Response using i2s amplifier module
+ * 🔴 [ESP32-ChatGPT](https://github.com/techiesms/esp32-chatgpt) - ⭐ 178 / This Repo contains the code for using ChatGPT on ESP32 board along with Audio Response using i2s amplifier module
  * 🔴 [gihyo-ChatGPT](https://github.com/gamasenninn/gihyo-chatgpt) - ⭐ 40 / Gihyo ChatGPT Book
  * 🔴 [azurechatgpt](https://github.com/dandinu/azurechatgpt) - ⭐ 23 / 🤖 Azure ChatGPT: Private & secure ChatGPT for internal enterprise use 💼
  * 🔴 [OpenGPT-Business](https://github.com/black-fruit/opengpt-business) - ⭐ 42 / chatgpt商业应用！79E/ChatGpt-Web 的1.3.9最新！本人破解，无需授权！
  * 🔴 [ChatGPT-fine-tuning](https://github.com/iongpt/chatgpt-fine-tuning) - ⭐ 34 / Utility class for training fine tuning ChatGPT
- * 🟢 [ChatGPT-Next-Web-Pro](https://github.com/vual/chatgpt-next-web-pro) - ⭐ 765 / 基于chatgpt-next-web，增加了midjourney绘画功能。后续会接入stable-diffusion，注册登录，后台管理，接入知识库等。
+ * 🟢 [ChatGPT-Next-Web-Pro](https://github.com/vual/chatgpt-next-web-pro) - ⭐ 768 / 基于chatgpt-next-web，增加了midjourney绘画功能。后续会接入stable-diffusion，注册登录，后台管理，接入知识库等。
  * 🔴 [chirp](https://github.com/rogueocelot/chirp) - ⭐ 8 / Relay ChatGPT questions and answers from Discord
- * 🔴 [SQL-GPT](https://github.com/cl-lau/sql-gpt) - ⭐ 350 / Use ChatGPT to generate SQL and perform execution. Optimization and error correction of SQL is also possible.
+ * 🔴 [SQL-GPT](https://github.com/cl-lau/sql-gpt) - ⭐ 349 / Use ChatGPT to generate SQL and perform execution. Optimization and error correction of SQL is also possible.
  * 🔴 [ChatPaper2Xmind](https://github.com/masteryip/chatpaper2xmind) - ⭐ 587 / 论文XMind笔记生成工具，将论文pdf通过ChatGPT转换为带有图片和公式的简要XMind笔记，提高论文阅读效率。
- * 🔴 [TIME-SEA-chatgpt](https://github.com/dulaiduwang003/time-sea-chatgpt) - ⭐ 462 / 基于SpringBoot3开发的Ai平台 含双端 网页以及小程序 包含chatgpt newbing claude , 双端数据同步 支持自定义预设词,功能板块定义,各类绘图  web兼容手机展示
- * 🔴 [Chat-CodeReview](https://github.com/nangongchengfeng/chat-codereview) - ⭐ 224 / ChatGPT集成Gitlab，自动审计代码进行评论
+ * 🔴 [TIME-SEA-chatgpt](https://github.com/dulaiduwang003/time-sea-chatgpt) - ⭐ 461 / 基于SpringBoot3开发的Ai平台 含双端 网页以及小程序 包含chatgpt newbing claude , 双端数据同步 支持自定义预设词,功能板块定义,各类绘图  web兼容手机展示
+ * 🔴 [Chat-CodeReview](https://github.com/nangongchengfeng/chat-codereview) - ⭐ 225 / ChatGPT集成Gitlab，自动审计代码进行评论
  * 🔴 [NeuroGPT](https://github.com/em1tsan/neurogpt) - ⭐ 1.3k / ChatGPT 4
  * 🔴 [chatreview](https://github.com/specful-ai/chatreview) - ⭐ 31 / Code Review Mode for ChatGPT
  * 🔴 [pandora](https://github.com/dave1010/pandora) - ⭐ 113 / ChatGPT Coding Unleashed! Pandora gives ChatGPT the ability to read and write files and run commands on your machine.
  * 🔴 [feishu-chatgpt](https://github.com/1130600015/feishu-chatgpt) - ⭐ 2 / 一个集成ChatGPT的飞书应用
- * 🔴 [midjourney_turbo](https://github.com/chazzjimel/midjourney_turbo) - ⭐ 82 / chatgpt-on-wechat的mj画图插件，支持次数限制，GPT关键词润色，图片合成，以图生图
- * 🟡 [humanify](https://github.com/jehna/humanify) - ⭐ 3k / Un-minify Javascript code using ChatGPT
+ * 🔴 [midjourney_turbo](https://github.com/chazzjimel/midjourney_turbo) - ⭐ 83 / chatgpt-on-wechat的mj画图插件，支持次数限制，GPT关键词润色，图片合成，以图生图
+ * 🟡 [humanify](https://github.com/jehna/humanify) - ⭐ 3.1k / Un-minify Javascript code using ChatGPT
  * 🟡 [careerboost](https://github.com/dmswl98/careerboost) - ⭐ 25 / 📝 chatGPT 이력서 첨삭 서비스
  * 🔴 [livecodingthefuture-docker-terraform](https://github.com/digitalinnovationone/livecodingthefuture-docker-terraform) - ⭐ 15 / Projeto Criado para salvar os Exemplos da Live Conding The Future. Realizando deploy de uma aplicação web em cloud com Docker, Terraform, Bard e ChatGPT
  * 🔴 [chatgpt-jiezi](https://github.com/hncboy/chatgpt-jiezi) - ⭐ 217 / ChatGPT 管理端-解字
- * 🟢 [GPT-WEB-JAVA](https://github.com/a616567126/gpt-web-java) - ⭐ 773 / 基于JDK8 AI 聊天机器人！微信公众号 Midjourney画图、卡密兑换、web 支持ChatGPT、Midjourney画图、sd画图，卡密兑换，易支付，公众号引流，邮件注册🔥
- * 🔴 [ChatGPT-Python-Applications](https://github.com/xiaowuc2/chatgpt-python-applications) - ⭐ 185 / ChatGPT Python Applications integrated with third party libraries and modules
+ * 🟢 [GPT-WEB-JAVA](https://github.com/a616567126/gpt-web-java) - ⭐ 774 / 基于JDK8 AI 聊天机器人！微信公众号 Midjourney画图、卡密兑换、web 支持ChatGPT、Midjourney画图、sd画图，卡密兑换，易支付，公众号引流，邮件注册🔥
+ * 🔴 [ChatGPT-Python-Applications](https://github.com/xiaowuc2/chatgpt-python-applications) - ⭐ 184 / ChatGPT Python Applications integrated with third party libraries and modules
  * 🔴 [ChatLog](https://github.com/thu-keg/chatlog) - ⭐ 103 / ⏳ ChatLog: Recording and Analysing ChatGPT Across Time
  * 🟡 [chat-review](https://github.com/ikoofe/chat-review) - ⭐ 103 / ChatGPT Gitlab Code Review
  * 🔴 [ChatGPTBook](https://github.com/liucongg/chatgptbook) - ⭐ 369 / 《ChatGPT原理与实战：大型语言模型的算法、技术和私有化》
@@ -2093,7 +2091,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔴 [Using-ChatGPT-to-Learn-Programming](https://github.com/blackstar1453/using-chatgpt-to-learn-programming) - ⭐ 133 / "Learn how to use ChatGPT to enhance your learning of Programming
  * 🔴 [Apilot](https://github.com/6vision/apilot) - ⭐ 204 / 基于chatgpt_on_wechat项目的一个api调用插件
  * 🔴 [ChatGPT_Custom_Instructions](https://github.com/daveshap/chatgpt_custom_instructions) - ⭐ 1.4k / Repo of custom instructions that you can use for ChatGPT
- * 🟢 [chatnio](https://github.com/deeptrain-community/chatnio) - ⭐ 8.8k / 👋 轻量级 ChatGPT 聊天平台, 实现 ChatGPT 联网功能，多账户均衡负载，缓存，鉴权系统，支持 Stream 实时响应，图像生成，对话记忆功能 👋 Lightweight ChatGPT chat platform, implement ChatGPT online searching service, multi-account load balancing, cache, authentication system, supports stream real-time response, image generation and memory function
+ * 🟢 [chatnio](https://github.com/deeptrain-community/chatnio) - ⭐ 8.9k / 👋 轻量级 ChatGPT 聊天平台, 实现 ChatGPT 联网功能，多账户均衡负载，缓存，鉴权系统，支持 Stream 实时响应，图像生成，对话记忆功能 👋 Lightweight ChatGPT chat platform, implement ChatGPT online searching service, multi-account load balancing, cache, authentication system, supports stream real-time response, image generation and memory function
  * 🔴 [talk](https://github.com/proxoar/talk) - ⭐ 123 / Talking with ChatGPT is a breeze
  * 🔴 [brain-reply](https://github.com/caidukai/brain-reply) - ⭐ 68 / 更优雅的ChatGPT客户端
  * 🔴 [wechat_gpt_laf](https://github.com/husanr/wechat_gpt_laf) - ⭐ 61 / 使用Laf云平台，两步将ChatGPT接入微信公众号
@@ -2113,114 +2111,115 @@ The code that builds this repository was written with AI tools. No model output 
  * 🟢 [LMFlow](https://github.com/optimalscale/lmflow) - ⭐ 8.5k / An Extensible Toolkit for Finetuning and Inference of Large Foundation Models. Large Models for All.
  * 🔴 [reloadium](https://github.com/reloadware/reloadium) - ⭐ 3k / Hot Reloading, Profiling and AI debugging for Python
  * 🟡 [alldata](https://github.com/alldatacenter/alldata) - ⭐ 2.9k / 🔥🔥 AllData大数据产品是可定义数据中台，以数据平台为底座，以数据中台为桥梁，以机器学习平台，GPT平台为框架，提供全链路数字化解决方案。微信群：https://docs.qq.com/doc/DVHlkSEtvVXVCdEFo
- * 🟢 [SuperCLUE](https://github.com/cluebenchmark/superclue) - ⭐ 3.3k / SuperCLUE: 中文通用大模型综合性基准 | A Benchmark for Foundation Models in Chinese
+ * 🟡 [SuperCLUE](https://github.com/cluebenchmark/superclue) - ⭐ 3.3k / SuperCLUE: 中文通用大模型综合性基准 | A Benchmark for Foundation Models in Chinese
  * 🟢 [worktool](https://github.com/gallonyin/worktool) - ⭐ 2.9k / 【企业微信】企业微信机器人 聊天机器人、自动加好友、自动拉群、自动群发机器人 免Root零封号 集成ChatGPT
- * 🟡 [next-enterprise](https://github.com/blazity/next-enterprise) - ⭐ 7.3k / 💼 An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your development.
- * 🟢 [HydraLab](https://github.com/microsoft/hydralab) - ⭐ 1k / Intelligent cloud testing made easy.
- * 🟢 [vectordb](https://github.com/epsilla-cloud/vectordb) - ⭐ 868 / Epsilla is a high performance Vector Database Management System. Try out hosted Epsilla at https://cloud.epsilla.com/
+ * 🟢 [next-enterprise](https://github.com/blazity/next-enterprise) - ⭐ 7.3k / 💼 An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your development.
+ * 🟡 [HydraLab](https://github.com/microsoft/hydralab) - ⭐ 1k / Intelligent cloud testing made easy.
+ * 🟢 [vectordb](https://github.com/epsilla-cloud/vectordb) - ⭐ 869 / Epsilla is a high performance Vector Database Management System. Try out hosted Epsilla at https://cloud.epsilla.com/
  * 🟡 [WeChatMsg](https://github.com/lc044/wechatmsg) - ⭐ 40k / 提取微信聊天记录，将其导出成HTML、Word、CSV文档永久保存，对聊天记录进行分析生成年度聊天报告
  * 🟡 [gpts-works](https://github.com/all-in-aigc/gpts-works) - ⭐ 1.6k / A Third-party GPTs store
- * 🟢 [gpt-researcher](https://github.com/assafelovic/gpt-researcher) - ⭐ 24k / GPT based autonomous agent that does online comprehensive research on any given topic
- * 🟢 [ChatGPT-Next-Web](https://github.com/chatgptnextwebteam/chatgpt-next-web) - ⭐ 87k / MacOS). 一键拥有你自己的跨平台 ChatGPT 应用。
+ * 🟢 [gpt-researcher](https://github.com/assafelovic/gpt-researcher) - ⭐ 25k / GPT based autonomous agent that does online comprehensive research on any given topic
+ * 🟡 [ChatGPT-Next-Web](https://github.com/chatgptnextwebteam/chatgpt-next-web) - ⭐ 87k / MacOS). 一键拥有你自己的跨平台 ChatGPT 应用。
  * 🔴 [ChatGLM-Finetuning](https://github.com/liucongg/chatglm-finetuning) - ⭐ 2.8k / 基于ChatGLM-6B、ChatGLM2-6B、ChatGLM3-6B模型，进行下游具体任务微调，涉及Freeze、Lora、P-tuning、全参微调等
- * 🟢 [ChatGPT-Next-Web](https://github.com/chatgptnextweb/chatgpt-next-web) - ⭐ 87k / MacOS). 一键拥有你自己的跨平台 ChatGPT 应用。
+ * 🟡 [ChatGPT-Next-Web](https://github.com/chatgptnextweb/chatgpt-next-web) - ⭐ 87k / MacOS). 一键拥有你自己的跨平台 ChatGPT 应用。
  * 🟢 [modelscope-agent](https://github.com/modelscope/modelscope-agent) - ⭐ 3.7k / ModelScope-Agent(开源版GPTs): An agent framework connecting models in ModelScope with the world
  * 🟡 [chatgpt-wechat](https://github.com/whyiyhw/chatgpt-wechat) - ⭐ 1.1k / 企业微信/微信 安全使用的 ChatGPT 个人助手应用
  * 🟢 [jan](https://github.com/janhq/jan) - ⭐ 40k / Jan is an open source alternative to ChatGPT that runs 100% offline on your computer
  * 🔴 [gerev](https://github.com/gerevai/gerev) - ⭐ 2.8k / 🧠 AI-powered enterprise search engine 🔎
- * 🔴 [Replit-Xray](https://github.com/yonggekkk/replit-xray) - ⭐ 874 / Replit容器部署xray代理，支持自定义伪装网页，一键五协议共存，支持搭建vless、vmess、trojan、shadowsocks、socks，支持本地上传与replit平台fork两种模式部署
- * 🟡 [GPTSecurity](https://github.com/mo-xiaoxi/gptsecurity) - ⭐ 629 / 塑造未来的安全领域智能革命
+ * 🔴 [Replit-Xray](https://github.com/yonggekkk/replit-xray) - ⭐ 873 / Replit容器部署xray代理，支持自定义伪装网页，一键五协议共存，支持搭建vless、vmess、trojan、shadowsocks、socks，支持本地上传与replit平台fork两种模式部署
+ * 🟡 [GPTSecurity](https://github.com/mo-xiaoxi/gptsecurity) - ⭐ 630 / 塑造未来的安全领域智能革命
  * 🔴 [auto_job__find__chatgpt__rpa](https://github.com/frrrrrrrrank/auto_job__find__chatgpt__rpa) - ⭐ 1.6k / This is a tool used to automatically generate a cover letter using chatgpt based on your resume and job description and send messages to bosses in China.
  * 🟢 [hamulete](https://github.com/hoochanlon/hamulete) - ⭐ 9.3k / 🏔️国立台湾大学、新加坡国立大学、早稻田大学、东京大学，中央研究院（台湾）以及中国重点高校及科研机构，社科、经济、数学、博弈论、哲学、系统工程类学术论文等知识库。
  * 🔴 [Generative_Deep_Learning_2nd_Edition](https://github.com/davidadsp/generative_deep_learning_2nd_edition) - ⭐ 1.4k / The official code repository for the second edition of the O'Reilly book Generative Deep Learning: Teaching Machines to Paint, Write, Compose and Play.
- * 🔴 [smart-ide](https://github.com/airuikun/smart-ide) - ⭐ 730 / 在vscode插件中结合chatgpt能力，实现智能研发提效
+ * 🔴 [smart-ide](https://github.com/airuikun/smart-ide) - ⭐ 729 / 在vscode插件中结合chatgpt能力，实现智能研发提效
  * 🟡 [comfyui-mixlab-nodes](https://github.com/shadowcz007/comfyui-mixlab-nodes) - ⭐ 1.8k / Workflow-to-APP、ScreenShare&FloatingVideo、GPT & 3D、SpeechRecognition&TTS
  * 🟡 [smart-excel-ai](https://github.com/weijunext/smart-excel-ai) - ⭐ 1.6k / Generate the Excel formulas you need in seconds using ChatGPT.
  * 🟢 [zotero-gpt](https://github.com/muisedestiny/zotero-gpt) - ⭐ 6.8k / GPT Meet Zotero.
  * 🟡 [inke](https://github.com/yesmore/inke) - ⭐ repo not found / 📖 A WYSIWYG notebook with AI assisted writing and real-time collaboration. Support self hosting. 一个所见即所得的Markdown笔记本，支持AI辅助写作和多人协作，支持自部署，使用IndexedDB存储笔记。
- * 🔴 [ChatGPT-Proxy](https://github.com/dqzboy/chatgpt-proxy) - ⭐ 421 / ChatGPT Proxy
- * 🔴 [flutter_chat_box](https://github.com/bravekingzhang/flutter_chat_box) - ⭐ 661 / Flutter开发的和ChatGPT聊天的App，全平台支持
+ * 🔴 [ChatGPT-Proxy](https://github.com/dqzboy/chatgpt-proxy) - ⭐ 422 / ChatGPT Proxy
+ * 🔴 [flutter_chat_box](https://github.com/bravekingzhang/flutter_chat_box) - ⭐ 662 / Flutter开发的和ChatGPT聊天的App，全平台支持
  * 🟢 [composum-AI](https://github.com/ist-dresden/composum-ai) - ⭐ 5 / Artificial intelligence services for the Composum Pages CMS and Adobe AEM
- * 🟡 [council](https://github.com/chain-ml/council) - ⭐ 842 / Council is an open-source platform for the rapid development and robust deployment of customized generative AI applications
- * 🟡 [ChatGemini](https://github.com/bclswl0827/chatgemini) - ⭐ 930 / ✨ ChatGemini 是一个基于 Google Gemini 的网页客户端，对标 ChatGPT 3.5，操作逻辑同 ChatGPT 3.5 一致，同时支持在聊天中上传图片，应用会自动调用 Gemini-Pro-Vision 模型进行识图。
+ * 🟡 [council](https://github.com/chain-ml/council) - ⭐ 843 / Council is an open-source platform for the rapid development and robust deployment of customized generative AI applications
+ * 🟡 [ChatGemini](https://github.com/bclswl0827/chatgemini) - ⭐ 931 / ✨ ChatGemini 是一个基于 Google Gemini 的网页客户端，对标 ChatGPT 3.5，操作逻辑同 ChatGPT 3.5 一致，同时支持在聊天中上传图片，应用会自动调用 Gemini-Pro-Vision 模型进行识图。
  * 🔴 [yakGPT](https://github.com/yakgpt/yakgpt) - ⭐ 1.6k / Locally running, hands-free ChatGPT UI
  * 🟡 [MoneyPrinter](https://github.com/fujiwarachoki/moneyprinter) - ⭐ 12k / Automate Creation of YouTube Shorts using MoviePy.
- * 🟡 [ChatGPT-DeMod](https://github.com/4as/chatgpt-demod) - ⭐ 474 / Tampermonkey/Greasemonkey script that hides the moderation results when communicating with ChatGPT.
+ * 🟡 [ChatGPT-DeMod](https://github.com/4as/chatgpt-demod) - ⭐ 475 / Tampermonkey/Greasemonkey script that hides the moderation results when communicating with ChatGPT.
  * 🔴 [gpt-newspaper](https://github.com/rotemweiss57/gpt-newspaper) - ⭐ 1.4k / GPT based autonomous agent designed to create personalized newspapers tailored to user preferences.
  * 🟡 [CoGPT](https://github.com/geniucker/cogpt) - ⭐ invalid / Hmm Copilot or GPT? Who knows. Get access to gpt-4 via copilot.
- * 🔴 [rome](https://github.com/kmeng01/rome) - ⭐ 705 / Locating and editing factual associations in GPT (NeurIPS 2022)
- * 🟡 [chatgpt-next](https://github.com/xcatliu/chatgpt-next) - ⭐ 784 / 微信风格的 ChatGPT，使用 Next.js 构建，私有化部署的最佳选择！
+ * 🔴 [rome](https://github.com/kmeng01/rome) - ⭐ 712 / Locating and editing factual associations in GPT (NeurIPS 2022)
+ * 🟡 [chatgpt-next](https://github.com/xcatliu/chatgpt-next) - ⭐ 785 / 微信风格的 ChatGPT，使用 Next.js 构建，私有化部署的最佳选择！
  * 🟡 [wechatSDK](https://github.com/kawika-git/wechatsdk) - ⭐ repo not found / 微信机器人是一个创新的基于Python 3.11开发的项目，通过结合ChatGPT模型和微信原生API，为用户提供智能聊天、自动绘画、自动发朋友圈、自动发视频号等多样的API集成服务，旨在提升日常沟通效率和趣味性。
  * 🔴 [Bunny](https://github.com/baai-dcai/bunny) - ⭐ 1k / A family of lightweight multimodal models.
  * 🟡 [ChatGPT-API-Faucet](https://github.com/terobox/chatgpt-api-faucet) - ⭐ 1.2k / AI 圈的水龙头网站，每24小时可领取一个令牌用于开发测试 AI 产品
- * 🔴 [WELearnHelper](https://github.com/ssmjae/welearnhelper) - ⭐ 783 / 显示WE Learn随行课堂题目答案；支持班级测试；自动答题；刷时长；基于生成式AI(ChatGPT)的答案生成
- * 🟡 [devchat](https://github.com/devchat-ai/devchat) - ⭐ 383 / Automate your dev tasks with AI-powered scripts, from your IDE's chat panel.
- * 🔴 [ChatGPTSwiftUI](https://github.com/alfianlosari/chatgptswiftui) - ⭐ 685 / A ChatGPT native iOS, macOS, watchOS, tvOS SwiftUI Application
+ * 🔴 [WELearnHelper](https://github.com/ssmjae/welearnhelper) - ⭐ 795 / 显示WE Learn随行课堂题目答案；支持班级测试；自动答题；刷时长；基于生成式AI(ChatGPT)的答案生成
+ * 🟡 [devchat](https://github.com/devchat-ai/devchat) - ⭐ 380 / Automate your dev tasks with AI-powered scripts, from your IDE's chat panel.
+ * 🔴 [ChatGPTSwiftUI](https://github.com/alfianlosari/chatgptswiftui) - ⭐ 687 / A ChatGPT native iOS, macOS, watchOS, tvOS SwiftUI Application
  * 🔴 [qcg-installer](https://github.com/rockchinq/qcg-installer) - ⭐ 348 / ChatGPT QQ 机器人的自动安装器，自动化部署，适用于QChatGPT项目: https://github.com/RockChinQ/QChatGPT
  * 🟡 [wechatSDK](https://github.com/wechatapis/wechatsdk) - ⭐ repo not found / 微信机器人是一个创新的基于Python 3.11开发的项目，通过结合ChatGPT模型和微信原生API，为用户提供智能聊天、自动绘画、自动发朋友圈、自动发视频号等多样的API集成服务，旨在提升日常沟通效率和趣味性。
- * 🟢 [VAR](https://github.com/foundationvision/var) - ⭐ 8.5k / [GPT beats diffusion🔥] [scaling laws in visual generation📈] Official impl. of "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction"
- * 🔴 [ChatWaifu](https://github.com/cjyaddone/chatwaifu) - ⭐ 840 / Combined ChatGPT with Moegoe TTS to create a Chatting Waifu
- * 🟢 [AutoAgents](https://github.com/link-agi/autoagents) - ⭐ 1.4k / [IJCAI 2024] Generate different roles for GPTs to form a collaborative entity for complex tasks.
+ * 🟢 [VAR](https://github.com/foundationvision/var) - ⭐ 8.6k / [GPT beats diffusion🔥] [scaling laws in visual generation📈] Official impl. of "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction"
+ * 🔴 [ChatWaifu](https://github.com/cjyaddone/chatwaifu) - ⭐ 839 / Combined ChatGPT with Moegoe TTS to create a Chatting Waifu
+ * 🟡 [AutoAgents](https://github.com/link-agi/autoagents) - ⭐ 1.4k / [IJCAI 2024] Generate different roles for GPTs to form a collaborative entity for complex tasks.
  * 🟡 [suno-api](https://github.com/gcui-art/suno-api) - ⭐ 2.5k / Use API to call the music generation AI of suno.ai, and easily integrate it into agents like GPTs.
  * 🔴 [ChatGPT-miniprogram](https://github.com/leon-fong/chatgpt-miniprogram) - ⭐ 379 / 🤖 ChatGPT 小程序
- * 🟡 [99AI](https://github.com/vastxie/99ai) - ⭐ 980 / 99AI 稳定版：基于 NineAI 二开的可商业化 AI Web 应用（免授权，无后门，支持快速部署）。目标 ALL-IN-CHAT
+ * 🟡 [99AI](https://github.com/vastxie/99ai) - ⭐ 984 / 99AI 稳定版：基于 NineAI 二开的可商业化 AI Web 应用（免授权，无后门，支持快速部署）。目标 ALL-IN-CHAT
  * 🟢 [geekai](https://github.com/yangjian102621/geekai) - ⭐ 4.5k / AI 助手全套开源解决方案，自带运营管理后台，开箱即用。集成了 ChatGPT, Azure, ChatGLM,讯飞星火，文心一言等多个平台的大语言模型。支持 MJ AI 绘画，Stable Diffusion AI  绘画，微博热搜等插件工具。采用 Go + Vue3 + element-plus 实现。
- * 🔴 [ChatGPT-on-WeChat](https://github.com/kx-huang/chatgpt-on-wechat) - ⭐ 899 / 🤖️ Deploy ChatGPT on your WeChat within 2 steps! 两步在云端部署你的微信ChatGPT聊天机器人！🤖️
+ * 🔴 [ChatGPT-on-WeChat](https://github.com/kx-huang/chatgpt-on-wechat) - ⭐ 901 / 🤖️ Deploy ChatGPT on your WeChat within 2 steps! 两步在云端部署你的微信ChatGPT聊天机器人！🤖️
  * 🟡 [ai-to-pptx](https://github.com/chatbookai/ai-to-pptx) - ⭐ 1.3k / Ai-to-pptx是一个使用AI技术(ChatGpt和Gemini)制作PPTX的助手，支持在线修改和导出PPTX。 主要功能: 1 使用ChatGPT等大语言模型来生成大纲 2 生成的内容允许用户再次修改 3 生成PPTX的时候可以选择不同的模板 4 支持在线修改PPTX的文字内容，样式，图片等 5 支持导出PPTX，PDF，PNG等多种格式
- * 🟡 [auto-playwright](https://github.com/lucgagan/auto-playwright) - ⭐ 819 / Automating Playwright steps using ChatGPT.
- * 🟢 [mi-gpt](https://github.com/idootop/mi-gpt) - ⭐ 12k / 🏠 将小爱音箱接入 ChatGPT 和豆包，改造成你的专属语音助手。
- * 🟢 [hostedgpt](https://github.com/allyourbot/hostedgpt) - ⭐ 498 / An open version of ChatGPT you can host anywhere or run locally.
- * 🟢 [typingmind](https://github.com/typingmind/typingmind) - ⭐ 781 / The most advanced Web UI for AI chat
- * 🟢 [reflex-chat](https://github.com/reflex-dev/reflex-chat) - ⭐ 332 / A ChatGPT clone built in Reflex
+ * 🟡 [auto-playwright](https://github.com/lucgagan/auto-playwright) - ⭐ 821 / Automating Playwright steps using ChatGPT.
+ * 🟡 [mi-gpt](https://github.com/idootop/mi-gpt) - ⭐ 12k / 🏠 将小爱音箱接入 ChatGPT 和豆包，改造成你的专属语音助手。
+ * 🟢 [hostedgpt](https://github.com/allyourbot/hostedgpt) - ⭐ 502 / An open version of ChatGPT you can host anywhere or run locally.
+ * 🟢 [typingmind](https://github.com/typingmind/typingmind) - ⭐ 788 / The most advanced Web UI for AI chat
+ * 🟡 [reflex-chat](https://github.com/reflex-dev/reflex-chat) - ⭐ 333 / A ChatGPT clone built in Reflex
  * 🟡 [gptpdf](https://github.com/cosmosshadow/gptpdf) - ⭐ 3.6k / Using GPT to parse PDF
  * 🔴 [vectorhub](https://github.com/guangzhengli/vectorhub) - ⭐ 388 / Quickly and easily build AI website or application by using embeddings!
- * 🔴 [chatgpt-artifacts](https://github.com/ozgrozer/chatgpt-artifacts) - ⭐ 509 / Bring Claude's Artifacts feature to ChatGPT
- * 🟢 [Protofy](https://github.com/protofy-xyz/protofy) - ⭐ 292 / AI Supercharged LowCode Platform CMS and Framework 🚀🚀
- * 🟢 [go2coding.github.io](https://github.com/go2coding/go2coding.github.io) - ⭐ 333 / AI工具导航，免费chatgpt，chatgpt4，midjourney，notion ai，tome.app
+ * 🔴 [chatgpt-artifacts](https://github.com/ozgrozer/chatgpt-artifacts) - ⭐ 511 / Bring Claude's Artifacts feature to ChatGPT
+ * 🟢 [Protofy](https://github.com/protofy-xyz/protofy) - ⭐ 294 / AI Supercharged LowCode Platform CMS and Framework 🚀🚀
+ * 🟢 [go2coding.github.io](https://github.com/go2coding/go2coding.github.io) - ⭐ 336 / AI工具导航，免费chatgpt，chatgpt4，midjourney，notion ai，tome.app
  * 🔴 [chatgpt](https://github.com/putyy/chatgpt) - ⭐ 245 / uniapp、hyperf MineAdmin 实现的 chatgpt应用，支持小程序、h5、app！
- * 🔴 [Chatgpt-Makes-Money](https://github.com/xiaoming2028/chatgpt-makes-money) - ⭐ 279 / ChatGPT副业赚钱技巧必看, ChatGPT副业赚钱秘籍, ChatGPT从入门到精通
- * 🟢 [sendbird-uikit-react](https://github.com/sendbird/sendbird-uikit-react) - ⭐ 221 / Build chat in minutes with Sendbird UIKit open source code.
+ * 🔴 [Chatgpt-Makes-Money](https://github.com/xiaoming2028/chatgpt-makes-money) - ⭐ 283 / ChatGPT副业赚钱技巧必看, ChatGPT副业赚钱秘籍, ChatGPT从入门到精通
+ * 🟢 [sendbird-uikit-react](https://github.com/sendbird/sendbird-uikit-react) - ⭐ 222 / Build chat in minutes with Sendbird UIKit open source code.
  * 🔴 [sol-mate-eink](https://github.com/blixt/sol-mate-eink) - ⭐ 313 / The Sol Mate GPT but on your e-Paper display!
  * 🟢 [gptstore-data-backup](https://github.com/ainativelab/gptstore-data-backup) - ⭐ 269 / The daily archive of GPT Store's trending data
  * 🔴 [gpts](https://github.com/ruvnet/gpts) - ⭐ 284 / A collection of the GPTs created by rUv
  * 🟡 [zerox](https://github.com/getomni-ai/zerox) - ⭐ 12k / Zero shot pdf OCR with gpt-4o-mini
  * 🔴 [gpt-games](https://github.com/jimliu/gpt-games) - ⭐ 317 / Build games with GPT
- * 🔴 [DecodingTrust](https://github.com/ai-secure/decodingtrust) - ⭐ 311 / A Comprehensive Assessment of Trustworthiness in GPT Models
- * 🟡 [TalkingHeads](https://github.com/ugorsahin/talkingheads) - ⭐ 326 / A library to communicate with ChatGPT, Claude, Copilot, Gemini, HuggingChat, and Pi
+ * 🔴 [DecodingTrust](https://github.com/ai-secure/decodingtrust) - ⭐ 312 / A Comprehensive Assessment of Trustworthiness in GPT Models
+ * 🔴 [TalkingHeads](https://github.com/ugorsahin/talkingheads) - ⭐ 327 / A library to communicate with ChatGPT, Claude, Copilot, Gemini, HuggingChat, and Pi
  * 🟡 [ChatGPT-Mirror](https://github.com/dairoot/chatgpt-mirror) - ⭐ 1.3k / 🚀 一键部署自己的 ChatGPT 镜像站
- * 🔴 [WiNGPT2](https://github.com/winninghealth/wingpt2) - ⭐ 416 / WiNGPT是一个基于GPT的医疗垂直领域大模型，旨在将专业的医学知识、医疗信息、数据融会贯通，为医疗行业提供智能化的医疗问答、诊断支持和医学知识等信息服务，提高诊疗效率和医疗服务质量。
- * 🟢 [minimind](https://github.com/jingyaogong/minimind) - ⭐ 35k / 【大模型】3小时完全从0训练一个仅有26M的小参数GPT，最低仅需2G显卡即可推理训练！
+ * 🔴 [WiNGPT2](https://github.com/winninghealth/wingpt2) - ⭐ 415 / WiNGPT是一个基于GPT的医疗垂直领域大模型，旨在将专业的医学知识、医疗信息、数据融会贯通，为医疗行业提供智能化的医疗问答、诊断支持和医学知识等信息服务，提高诊疗效率和医疗服务质量。
+ * 🟢 [minimind](https://github.com/jingyaogong/minimind) - ⭐ 36k / 【大模型】3小时完全从0训练一个仅有26M的小参数GPT，最低仅需2G显卡即可推理训练！
  * 🟢 [miniperplx](https://github.com/zaidmukaddam/miniperplx) - ⭐ 11k / A minimalistic AI-powered search engine that helps you find information on the internet.
- * 🟡 [ai-commit](https://github.com/insulineru/ai-commit) - ⭐ 463 / ✨ Make commits easier with ChatGPT, Gitmoji and Conventional Commits 🚀
+ * 🟡 [ai-commit](https://github.com/insulineru/ai-commit) - ⭐ 466 / ✨ Make commits easier with ChatGPT, Gitmoji and Conventional Commits 🚀
  * 🟡 [show-me](https://github.com/marlaman/show-me) - ⭐ repo not found / A visual and transparent alternative to open-source ChatGPT O1
  * 🟡 [chatgpt-api-server](https://github.com/xyhelper/chatgpt-api-server) - ⭐ repo not found / 基于chatgpt官网账号转接对外实现API服务
- * 🟢 [ChatALL](https://github.com/ai-shifu/chatall) - ⭐ 16k / Concurrently chat with ChatGPT, Bing Chat, Bard, Alpaca, Vicuna, Claude, ChatGLM, MOSS, 讯飞星火, 文心一言 and more, discover the best answers
- * 🟡 [shadcn-nextjs-boilerplate](https://github.com/horizon-ui/shadcn-nextjs-boilerplate) - ⭐ 616 / Shadcn UI NextJS Boilerplate ⚡️ Free Open-source ChatGPT UI Admin Dashboard Template - Horizon AI Boilerplate
- * 🟢 [TaskWeaver](https://github.com/microsoft/taskweaver) - ⭐ 6k / CMake integration in Visual Studio Code
+ * 🟡 [ChatALL](https://github.com/ai-shifu/chatall) - ⭐ 16k / Concurrently chat with ChatGPT, Bing Chat, Bard, Alpaca, Vicuna, Claude, ChatGLM, MOSS, 讯飞星火, 文心一言 and more, discover the best answers
+ * 🟡 [shadcn-nextjs-boilerplate](https://github.com/horizon-ui/shadcn-nextjs-boilerplate) - ⭐ 619 / Shadcn UI NextJS Boilerplate ⚡️ Free Open-source ChatGPT UI Admin Dashboard Template - Horizon AI Boilerplate
+ * 🟢 [TaskWeaver](https://github.com/microsoft/taskweaver) - ⭐ 6.1k / CMake integration in Visual Studio Code
  * 🟢 [onyx](https://github.com/onyx-dot-app/onyx) - ⭐ 17k / Gen-AI Chat for Teams - Think ChatGPT if it had access to your team's unique knowledge.
- * 🟢 [minimind-v](https://github.com/jingyaogong/minimind-v) - ⭐ 5.6k / 🚀 「大模型」3小时从0训练27M参数的视觉多模态VLM！🌏 Train a 27M-parameter VLM from scratch in just 3 hours!
+ * 🟢 [minimind-v](https://github.com/jingyaogong/minimind-v) - ⭐ 5.8k / 🚀 「大模型」3小时从0训练27M参数的视觉多模态VLM！🌏 Train a 27M-parameter VLM from scratch in just 3 hours!
  * 🟡 [ai-to-pptx](https://github.com/smartschoolai/ai-to-pptx) - ⭐ 1.3k / 前端后端同时开源。 Ai-to-pptx是一个使用AI技术(DeepSeek)制作PPTX的助手，支持在线生成和导出PPTX。 主要功能: 1 使用DeepSeek等大语言模型来生成大纲 2 生成PPTX的时候可以选择不同的模板 3 支持导出PPTX
- * 🟢 [memobase](https://github.com/memodb-io/memobase) - ⭐ 2.4k / Profile-Based Long-Term Memory for AI Applications
+ * 🟢 [memobase](https://github.com/memodb-io/memobase) - ⭐ 2.5k / Profile-Based Long-Term Memory for AI Applications
  * 🟢 [jan](https://github.com/menloresearch/jan) - ⭐ 40k / Jan is an open source alternative to ChatGPT that runs 100% offline on your computer
  * 🟡 [agentheroes](https://github.com/agentheroes/agentheroes) - ⭐ 3.4k / Generate, animate and schedule your AI characters 🤖
- * 🟢 [chatgpt-tarot-divination](https://github.com/dreamhunter2333/chatgpt-tarot-divination) - ⭐ 647 / AI 算命，占卜，塔罗牌，姓名五格，周公解梦，生辰八字，梅花易数
- * 🟢 [OpenDeepWiki](https://github.com/aidotnet/opendeepwiki) - ⭐ 2.5k / OpenDeepWiki is the open-source version of the DeepWiki project, aiming to provide a powerful knowledge management and collaboration platform. The project is mainly developed using C# and TypeScript, supporting modular design, and is easy to expand and customize.
+ * 🟢 [chatgpt-tarot-divination](https://github.com/dreamhunter2333/chatgpt-tarot-divination) - ⭐ 652 / AI 算命，占卜，塔罗牌，姓名五格，周公解梦，生辰八字，梅花易数
+ * 🟢 [OpenDeepWiki](https://github.com/aidotnet/opendeepwiki) - ⭐ 2.6k / OpenDeepWiki is the open-source version of the DeepWiki project, aiming to provide a powerful knowledge management and collaboration platform. The project is mainly developed using C# and TypeScript, supporting modular design, and is easy to expand and customize.
  * 🟢 [zola](https://github.com/ibelick/zola) - ⭐ 1.3k / The open source ChatGPT alternative for developers. Fast, multi-model AI chat. Agents + MCP coming soon.
  * 🟡 [claude-chatgpt-mcp](https://github.com/syedazharmbnr1/claude-chatgpt-mcp) - ⭐ 759 / A Claude MCP tool to interact with the ChatGPT desktop app on macOS
  * 🟡 [pandora-helper-with-linux-do-oauth](https://github.com/kylsky/pandora-helper-with-linux-do-oauth) - ⭐ 533 / 支持Linux DO的ChatGPT/Claude/Midjourney/API/Grok 共享平台-后端项目
- * 🟢 [caddy-defender](https://github.com/jasonlovesdoggo/caddy-defender) - ⭐ 471 / Caddy module to block or manipulate requests originating from AIs or cloud services trying to train on your websites
+ * 🟢 [caddy-defender](https://github.com/jasonlovesdoggo/caddy-defender) - ⭐ 479 / Caddy module to block or manipulate requests originating from AIs or cloud services trying to train on your websites
  * 🟡 [comfyui-mixlab-nodes](https://github.com/mixlabpro/comfyui-mixlab-nodes) - ⭐ 1.8k / Workflow-to-APP、ScreenShare&FloatingVideo、GPT & 3D、SpeechRecognition&TTS
  * 🟢 [ChatGPT-Micro-Cap-Experiment](https://github.com/luckyone7777/chatgpt-micro-cap-experiment) - ⭐ 6.8k / This repo powers my blog experiment where ChatGPT manages a real-money micro-cap stock portfolio.
- * 🟡 [KeyboardGPT](https://github.com/mino260806/keyboardgpt) - ⭐ 660 / LSPosed Module to integrate Generative AI like ChatGPT in keyboard.
+ * 🟡 [KeyboardGPT](https://github.com/mino260806/keyboardgpt) - ⭐ 661 / LSPosed Module to integrate Generative AI like ChatGPT in keyboard.
  * 🟡 [airport-access](https://github.com/chatgpt-helper-tech/airport-access) - ⭐ repo not found / Netflix，含使用教程。
- * 🟢 [nanochat](https://github.com/karpathy/nanochat) - ⭐ 38k / The best ChatGPT that $100 can buy.
+ * 🟢 [nanochat](https://github.com/karpathy/nanochat) - ⭐ 39k / The best ChatGPT that $100 can buy.
  * 🟢 [cogni-comfyui-openrouter-chatgpt](https://github.com/dulaiduwang003/cogni-comfyui-openrouter-chatgpt) - ⭐ 741 / Applications developed based on the spring-cloud-alibaba microservice architecture (SpringBoot3)
- * 🟢 [frontier-evals](https://github.com/openai/frontier-evals) - ⭐ 958 / code for reproducing some of the diagrams in the paper "Multimodal Neurons in Artificial Neural Networks"
+ * 🟢 [frontier-evals](https://github.com/openai/frontier-evals) - ⭐ 967 / code for reproducing some of the diagrams in the paper "Multimodal Neurons in Artificial Neural Networks"
  * 🟢 [FastApps](https://github.com/fastappsorg/fastapps) - ⭐ 204 / ⚡ The fastest way to build Apps in ChatGPT
- * 🟢 [rustgpt](https://github.com/bitswired/rustgpt) - ⭐ 701 / RustGPT is a ChatGPT UI built with Rust + HTMX: the power of Rust coupled with the simplicity of HTMX 💚
- * 🟢 [consult-omni](https://github.com/armindarvish/consult-omni) - ⭐ 256 / A Powerful Versatile Omni Search inside Emacs
- * [mcp-use](https://github.com/mcp-use/mcp-use) - mcp-use is the easiest way to interact with mcp servers with custom agents
- * [inspector](https://github.com/mcpjam/inspector) - Test ChatGPT apps, MCP apps, and MCP servers.
- * [DriveBench](https://github.com/worldbench/drivebench) - [ICCV 2025] Are VLMs Ready for Autonomous Driving? An Empirical Study from the Reliability, Data, and Metric Perspectives
- * [oai-skills](https://github.com/eliasjudin/oai-skills) - The contents of /home/oai/skills in ChatGPT's code interpreter environment
+ * 🟢 [rustgpt](https://github.com/bitswired/rustgpt) - ⭐ 702 / RustGPT is a ChatGPT UI built with Rust + HTMX: the power of Rust coupled with the simplicity of HTMX 💚
+ * 🟢 [consult-omni](https://github.com/armindarvish/consult-omni) - ⭐ 257 / A Powerful Versatile Omni Search inside Emacs
+ * 🟢 [mcp-use](https://github.com/mcp-use/mcp-use) - ⭐ 8.8k / mcp-use is the easiest way to interact with mcp servers with custom agents
+ * 🟢 [inspector](https://github.com/mcpjam/inspector) - ⭐ 1.5k / Test ChatGPT apps, MCP apps, and MCP servers.
+ * 🟢 [DriveBench](https://github.com/worldbench/drivebench) - ⭐ 228 / [ICCV 2025] Are VLMs Ready for Autonomous Driving? An Empirical Study from the Reliability, Data, and Metric Perspectives
+ * 🟢 [oai-skills](https://github.com/eliasjudin/oai-skills) - ⭐ 412 / The contents of /home/oai/skills in ChatGPT's code interpreter environment
+ * [skybridge](https://github.com/alpic-ai/skybridge) - Skybridge is a framework for building ChatGPT apps
 
