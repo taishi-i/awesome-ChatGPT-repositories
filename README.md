@@ -15,20 +15,13 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [hive](https://github.com/adenhq/hive) - Outcome driven agent development framework that evolves
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
-
-**Browser-extensions**
-
-**CLIs**
- * [yarepl.nvim](https://github.com/milanglacier/yarepl.nvim) - Versatile REPL/CLI manager. Multiple sending modes with parallel sessions, buffer attachments, and cross-language support. Picker support, project-level configs, code cell text objects, and native dot-repeat.
+**Chatbots**
+ * [Wegent](https://github.com/wecode-ai/wegent) - An open-source AI-native operating system to define, organize, and run intelligent agent teams
 
 **NLP**
- * [llmgateway](https://github.com/theopenco/llmgateway) - Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.
+ * [XianTu](https://github.com/qianye60/xiantu) - "Immortal Path" AI-driven immersive cultivation text adventure game, based on Vue 3 + TypeScript + Fastapi, supports multiple AI models such as Gemini/Claude/OpenAI
 
-_Updated on January 26, 2026_ (A total of 2410 repositories listed.)
+_Updated on January 29, 2026_ (A total of 2413 repositories listed.)
 
 ## Table of contents
 
@@ -127,6 +120,8 @@ _Updated on January 26, 2026_ (A total of 2410 repositories listed.)
  * ⚠️ [awesome-chatgpt](https://github.com/korchasa/awesome-chatgpt) - ⭐ 313 / A curated list of awesome ChatGPT software.
  * 🔥 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) - ⭐ 186 / 🔴 VERY LARGE AI TOOL LIST! 🔴  Curated list of AI Tools  - Updated September 2025
  * [hive](https://github.com/adenhq/hive) - Outcome driven agent development framework that evolves
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 
@@ -612,6 +607,7 @@ _Updated on January 26, 2026_ (A total of 2410 repositories listed.)
  * 🔥 [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - ⭐ 749 / This MCP server allows Claude and other AI assistants to access your LinkedIn. Scrape LinkedIn profiles and companies, get your recommended jobs, and perform job searches.
  * Advanced memory system, function calling, MCP support, optional fully local use, and more.
  * ✅ [talking-avatar-with-ai](https://github.com/asanchezyali/talking-avatar-with-ai) - ⭐ 404 / This project is a digital human that can talk and listen to you.
+ * [Wegent](https://github.com/wecode-ai/wegent) - An open-source AI-native operating system to define, organize, and run intelligent agent teams
 
 ## Browser-extensions
 
@@ -999,6 +995,7 @@ _Updated on January 26, 2026_ (A total of 2410 repositories listed.)
  * 🔥 [solon-ai](https://github.com/opensolon/solon-ai) - ⭐ 285 / Java AI（智能体） 全场景应用开发框架（LLM，Function Call，RAG，Embedding，Reranking，Flow，MCP Server，Mcp Client，Mcp Proxy）。同时兼容 java8 ~ java25。也可嵌入到 SpringBoot2、jFinal、Vert.x 等框架中使用。。支持 MCP_2025_06_18（mcp streamable）
  * ✅ [PSAI](https://github.com/dfinke/psai) - ⭐ 241 / PowerShell AI module. Think ChatGPT meets PowerShell - Includes Autonomous Agents
  * ✅ [zeroshot](https://github.com/covibes/zeroshot) - ⭐ 1k / Your autonomous engineering team in a CLI. Point Zeroshot at a GitHub issue, walk away, and return to production-grade code.
+ * [yarepl.nvim](https://github.com/milanglacier/yarepl.nvim) - Versatile REPL/CLI manager. Multiple sending modes with parallel sessions, buffer attachments, and cross-language support. Picker support, project-level configs, code cell text objects, and native dot-repeat.
 
 ## Reimplementations
 
@@ -1399,6 +1396,7 @@ _Updated on January 26, 2026_ (A total of 2410 repositories listed.)
  * ✅ [open-computer-use](https://github.com/llmhub-dev/open-computer-use) - ⭐ 300 / The Open Framework for autonomous virtual computer agents at scale, fully open-source, safe, auditable, and production-ready.
  * 🔥 [pasteguard](https://github.com/sgasser/pasteguard) - ⭐ 461 / Privacy proxy for LLMs - masks PII and secrets before upstream or routes to local LLM. OpenAI API compatible.
  * [llmgateway](https://github.com/theopenco/llmgateway) - Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.
+ * [XianTu](https://github.com/qianye60/xiantu) - "Immortal Path" AI-driven immersive cultivation text adventure game, based on Vue 3 + TypeScript + Fastapi, supports multiple AI models such as Gemini/Claude/OpenAI
 
 ## Langchain
 
