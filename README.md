@@ -15,10 +15,10 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**NLP**
- * [ClawRouter](https://github.com/blockrunai/clawrouter) - Smart LLM router — save 78% on inference costs. 30+ models, one wallet, x402 micropayments.
+**Chatbots**
+ * [chatjs](https://github.com/franciscomoretti/chatjs) - Production-ready AI chat template. Start here and make it your own. Formerly Sparka AI
 
-_Updated on February 09, 2026_ (A total of 2424 repositories listed.)
+_Updated on February 12, 2026_ (A total of 2425 repositories listed.)
 
 ## Table of contents
 
@@ -608,6 +608,7 @@ The code that builds this repository was written with AI tools. No model output 
  * ✅ [talking-avatar-with-ai](https://github.com/asanchezyali/talking-avatar-with-ai) - ⭐ 412 / This project is a digital human that can talk and listen to you.
  * 🔥 [Wegent](https://github.com/wecode-ai/wegent) - ⭐ 387 / An open-source AI-native operating system to define, organize, and run intelligent agent teams
  * 🔥 [openwhispr](https://github.com/openwhispr/openwhispr) - ⭐ 1.1k / Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models. Privacy-first and available cross-platform.
+ * [chatjs](https://github.com/franciscomoretti/chatjs) - Production-ready AI chat template. Start here and make it your own. Formerly Sparka AI
 
 ## Browser-extensions
 
