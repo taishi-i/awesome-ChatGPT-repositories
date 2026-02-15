@@ -16,9 +16,25 @@ Your contributions are always welcome! Before contributing, please read [the gui
 ## The latest additions 🎉
 
 **Chatbots**
- * [chatjs](https://github.com/franciscomoretti/chatjs) - Production-ready AI chat template. Start here and make it your own. Formerly Sparka AI
+ * [NagaAgent](https://github.com/rtgs2017/nagaagent) - A simple yet powerful agent framework for personal assistants, designed to enable intelligent interaction, multi-agent collaboration, and seamless tool integration.
+ * [EasyApplyJobsBot](https://github.com/wodsuz/easyapplyjobsbot) - A python bot to automatically apply all Linkedin,Glassdoor, etc Easy Apply jobs based on your preferences.
 
-_Updated on February 12, 2026_ (A total of 2425 repositories listed.)
+**CLIs**
+ * [yutu](https://github.com/eat-pray-ai/yutu) - A fully functional MCP server and CLI for YouTube
+
+**NLP**
+ * [nodetool](https://github.com/nodetool-ai/nodetool) - Visual Builder for AI Workflows and Agents
+
+**Langchain**
+ * [honcho](https://github.com/plastic-labs/honcho) - Memory library for building stateful agents
+ * Run LLMs and vision-language models (Llama, Qwen-VL, LLaVA) with continuous batching, MCP tool calling, and multimodal support.
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
+
+**Others**
+ * [universal-db-mcp](https://github.com/anarkh-lee/universal-db-mcp) - 通用数据库 MCP 连接器：支持 MySQL、PostgreSQL、Oracle、MongoDB 等 17 种数据库，支持 Claude Desktop、Cursor、Windsurf、VS Code、ChatGPT 等 50+ 平台，用自然语言查询和分析数据
+
+_Updated on February 16, 2026_ (A total of 2432 repositories listed.)
 
 ## Table of contents
 
@@ -118,8 +134,6 @@ _Updated on February 12, 2026_ (A total of 2425 repositories listed.)
  * 🔥 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) - ⭐ 189 / 🔴 VERY LARGE AI TOOL LIST! 🔴  Curated list of AI Tools  - Updated September 2025
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 6.3k / Outcome driven agent development framework that evolves
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 145k / a.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 
@@ -609,6 +623,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔥 [Wegent](https://github.com/wecode-ai/wegent) - ⭐ 387 / An open-source AI-native operating system to define, organize, and run intelligent agent teams
  * 🔥 [openwhispr](https://github.com/openwhispr/openwhispr) - ⭐ 1.1k / Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models. Privacy-first and available cross-platform.
  * [chatjs](https://github.com/franciscomoretti/chatjs) - Production-ready AI chat template. Start here and make it your own. Formerly Sparka AI
+ * [NagaAgent](https://github.com/rtgs2017/nagaagent) - A simple yet powerful agent framework for personal assistants, designed to enable intelligent interaction, multi-agent collaboration, and seamless tool integration.
 
 ## Browser-extensions
 
@@ -997,6 +1012,7 @@ The code that builds this repository was written with AI tools. No model output 
  * ✅ [PSAI](https://github.com/dfinke/psai) - ⭐ 242 / PowerShell AI module. Think ChatGPT meets PowerShell - Includes Autonomous Agents
  * ✅ [zeroshot](https://github.com/covibes/zeroshot) - ⭐ 1.1k / Your autonomous engineering team in a CLI. Point Zeroshot at a GitHub issue, walk away, and return to production-grade code.
  * 🔥 [yarepl.nvim](https://github.com/milanglacier/yarepl.nvim) - ⭐ 245 / Versatile REPL/CLI manager. Multiple sending modes with parallel sessions, buffer attachments, and cross-language support. Picker support, project-level configs, code cell text objects, and native dot-repeat.
+ * [yutu](https://github.com/eat-pray-ai/yutu) - A fully functional MCP server and CLI for YouTube
 
 ## Reimplementations
 
@@ -1401,6 +1417,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔥 [convoviz](https://github.com/mohamed-chs/convoviz) - ⭐ 823 / Convert your ChatGPT export (ZIP) into clean Markdown text files with inline media, and generate data visualizations like word clouds and usage graphs.
  * [Dayflow](https://github.com/jerryzliu/dayflow) - Generate a timeline of your day, automatically
  * [ClawRouter](https://github.com/blockrunai/clawrouter) - Smart LLM router — save 78% on inference costs. 30+ models, one wallet, x402 micropayments.
+ * [nodetool](https://github.com/nodetool-ai/nodetool) - Visual Builder for AI Workflows and Agents
 
 ## Langchain
 
@@ -1559,6 +1576,7 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔥 [deep-eye](https://github.com/zakirkun/deep-eye) - ⭐ 620 / An advanced AI-driven vulnerability scanner and penetration testing tool that integrates multiple AI providers (OpenAI, Grok, OLLAMA, Claude) with comprehensive security testing modules for automated bug hunting, intelligent payload generation, and professional reporting.
  * 🔥 [TranslateBookWithLLM](https://github.com/hydropix/translatebookwithllm) - ⭐ 488 / A python script designed to translate large amounts of text with an LLM, Ollama, OpenAI, Gemini and OpenRouter API
  * [TranslateBooksWithLLMs](https://github.com/hydropix/translatebookswithllms) - Translate full-length books and documents with Ollama, OpenAI (comptabible), Gemini, Mistral, Poe or OpenRouter. Preserves formatting. Resumes where you left off. No file size limits.
+ * [honcho](https://github.com/plastic-labs/honcho) - Memory library for building stateful agents
 
 ## Unity
 
@@ -2255,4 +2273,5 @@ The code that builds this repository was written with AI tools. No model output 
  * 🔥 [skybridge](https://github.com/alpic-ai/skybridge) - ⭐ 542 / Skybridge is a framework for building ChatGPT apps
  * 🔥 [manifest](https://github.com/mnfst/manifest) - ⭐ 3.3k / Shadcn/ui components library for building ChatGPT Apps
  * 🔥 [chatgpt-team-helper](https://github.com/kylsky/chatgpt-team-helper) - ⭐ 488 / 一站式Team账号管理
+ * [universal-db-mcp](https://github.com/anarkh-lee/universal-db-mcp) - 通用数据库 MCP 连接器：支持 MySQL、PostgreSQL、Oracle、MongoDB 等 17 种数据库，支持 Claude Desktop、Cursor、Windsurf、VS Code、ChatGPT 等 50+ 平台，用自然语言查询和分析数据
 
