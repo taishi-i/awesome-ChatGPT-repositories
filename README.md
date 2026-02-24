@@ -129,6 +129,7 @@ _Updated on February 23, 2026_ (A total of 2447 repositories listed.)
  * 🔥 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) - ⭐ 192 / 🔴 VERY LARGE AI TOOL LIST! 🔴  Curated list of AI Tools  - Updated September 2025
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 8.1k / Outcome driven agent development framework that evolves
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 147k / a.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+ * 🔥 [awesome-ai-writing-tools](https://github.com/marc-loomys/awesome-ai-writing-tools) - A curated list of free AI writing, detection, humanization, and text analysis tools for students, writers, and developers.
 
 ## Prompts
 
