@@ -15,15 +15,28 @@
 
 ## The latest additions 🎉
 
+**Prompts**
+ * [Athena-Public](https://github.com/winstonkoh87/athena-public) - 為AI代理人設計的Linux操作系統-對於任何LLM來說，具有持久記憶、自主性和時間感知。擁有狀態。租用智能。
+
+**Chatbots**
+ * [goclaw](https://github.com/nextlevelbuilder/goclaw) - 多代理人AI閘道，具有團隊、委派和協調功能。單一Go二進制文件，11個以上的LLM提供者，5個通道。
+
+**Browser-extensions**
+
+**CLIs**
+ * [neurolink](https://github.com/juspay/neurolink) - 具有MCP服务器集成、多供应商支持和专业CLI的通用AI开发平台。使用多个AI提供商构建、测试和部署AI应用程序。
+
 **NLP**
  * [SuggestArr](https://github.com/giuseppe99barchetta/suggestarr) - 輕鬆地根據您最近在Jellyfin、Plex或Emby上觀看的內容，向Jellyseer/Overseer請求推薦的電影、電視節目和動畫片 - 讓SuggestArr自動處理一切，讓您的媒體庫始終保持新鮮和令人興奮的內容！
+ * [open-computer-use](https://github.com/coasty-ai/open-computer-use) - 開放框架，用於大規模自主虛擬計算機代理，完全開源，安全，可審計，並且已準備就緒。
+ * [ClaraVerse](https://github.com/claraverse-space/claraverse) - Claraverse 是一個開源的隱私導向生態系統，可用來取代 ChatGPT、Claude、N8N、ImageGen，並使用您自己託管的 llm、金鑰和計算。支援桌面應用程式、iOS 和 Android 應用程式。
  * [MetaScreener](https://github.com/chaokunhong/metascreener) - 人工智慧驅動的工具，用於系統性回顧中高效的摘要和PDF篩選。
  * [osaurus](https://github.com/osaurus-ai/osaurus) - AI 邊緣基礎設施適用於 macOS。運行本地或雲端模型，通過 MCP 在應用程序之間共享工具，並使用本地、始終運行的運行時來支持 AI 工作流程。
 
 **Openai**
  * [generative-manim](https://github.com/marcelo-earth/generative-manim) - 🎨 影片生成的 GPT ⚡️
 
-_Updated on February 26, 2026_ (A total of 2451 repositories listed.)
+_Updated on March 02, 2026_ (A total of 2457 repositories listed.)
 
 ## Table of contents
 
@@ -301,6 +314,7 @@ _Updated on February 26, 2026_ (A total of 2451 repositories listed.)
  * ✅ [chat-gpt-prompts-from-aiprm](https://github.com/gabriel-kaam/chat-gpt-prompts-from-aiprm) - ⭐ 238 / AIPRM中ChatGPT提示的編譯
  * ✅ [gollm](https://github.com/teilomillet/gollm) - ⭐ 636 / 統一的Go介面，用於語言模型（LLM）提供者。 簡化LLM與靈活提示管理和常見任務功能的整合。
  * [taskade](https://github.com/taskade/taskade) - AI原生工作空間平台。從一個提示建立應用程式，部署代理，自動化工作流程。
+ * [Athena-Public](https://github.com/winstonkoh87/athena-public) - 為AI代理人設計的Linux操作系統-對於任何LLM來說，具有持久記憶、自主性和時間感知。擁有狀態。租用智能。
 
 ## Chatbots
 
@@ -642,6 +656,7 @@ _Updated on February 26, 2026_ (A total of 2451 repositories listed.)
  * 🔥 [NagaAgent](https://github.com/rtgs2017/nagaagent) - ⭐ 1.4k / 一個簡單但功能強大的個人助理代理框架，旨在實現智能互動、多代理協作和無縫工具集成。
  * ✅ [EasyApplyJobsBot](https://github.com/wodsuz/easyapplyjobsbot) - ⭐ 723 / 一個Python機器人，可以根據您的偏好自動申請所有Linkedin、Glassdoor等Easy Apply工作。自動登錄，自動填寫額外問題，自動申請！
  * 🔥 [chat.js](https://github.com/franciscomoretti/chat.js) - ⭐ 1.1k / 生產就緒的人工智慧聊天。從這裡開始，讓它成為你自己的。原名Sparka AI
+ * [goclaw](https://github.com/nextlevelbuilder/goclaw) - 多代理人AI閘道，具有團隊、委派和協調功能。單一Go二進制文件，11個以上的LLM提供者，5個通道。
 
 ## Browser-extensions
 
@@ -1053,6 +1068,7 @@ _Updated on February 26, 2026_ (A total of 2451 repositories listed.)
  * 🔥 [solon-ai](https://github.com/opensolon/solon-ai) - ⭐ 302 / Java AI（智能體）全場景應用開發框架（LLM，Function Call，RAG，Embedding，Reranking，Flow，MCP Server，Mcp Client，Mcp Proxy）。同時兼容 java8 ~ java25。也可嵌入到 SpringBoot2、jFinal、Vert.x 等框架中使用。支持 MCP_2025_06_18（mcp streamable）
  * ⚠️ [PSAI](https://github.com/dfinke/psai) - ⭐ 245 / PowerShell人工智慧模組。想像ChatGPT與PowerShell的結合-包括自主代理。
  * 🔥 [yutu](https://github.com/eat-pray-ai/yutu) - ⭐ 382 / 一個完全功能的MCP伺服器和YouTube的CLI
+ * [neurolink](https://github.com/juspay/neurolink) - 具有MCP服务器集成、多供应商支持和专业CLI的通用AI开发平台。使用多个AI提供商构建、测试和部署AI应用程序。
 
 ## Reimplementations
 
@@ -1490,6 +1506,8 @@ _Updated on February 26, 2026_ (A total of 2451 repositories listed.)
  * [LightAgent](https://github.com/wanxingai/lightagent) - 輕量級AI代理框架LightAgent，具有記憶、工具和思維樹。支持多代理協作、自主學習和主要LLMs（OpenAI/DeepSeek/Qwen）。開源並集成MCP/SSE協議。
  * [OmniRoute](https://github.com/diegosouzapw/omniroute) - OmniRoute是多供應商LLM的AI閘道：一個兼容OpenAI的端點，具有智能路由、負載平衡、重試和備用功能。添加策略、速率限制、緩存和可觀察性，以進行可靠、成本意識的推斷。
  * [SuggestArr](https://github.com/giuseppe99barchetta/suggestarr) - 輕鬆地根據您最近在Jellyfin、Plex或Emby上觀看的內容，向Jellyseer/Overseer請求推薦的電影、電視節目和動畫片 - 讓SuggestArr自動處理一切，讓您的媒體庫始終保持新鮮和令人興奮的內容！
+ * [open-computer-use](https://github.com/coasty-ai/open-computer-use) - 開放框架，用於大規模自主虛擬計算機代理，完全開源，安全，可審計，並且已準備就緒。
+ * [ClaraVerse](https://github.com/claraverse-space/claraverse) - Claraverse 是一個開源的隱私導向生態系統，可用來取代 ChatGPT、Claude、N8N、ImageGen，並使用您自己託管的 llm、金鑰和計算。支援桌面應用程式、iOS 和 Android 應用程式。
  * [MetaScreener](https://github.com/chaokunhong/metascreener) - 人工智慧驅動的工具，用於系統性回顧中高效的摘要和PDF篩選。
  * [osaurus](https://github.com/osaurus-ai/osaurus) - AI 邊緣基礎設施適用於 macOS。運行本地或雲端模型，通過 MCP 在應用程序之間共享工具，並使用本地、始終運行的運行時來支持 AI 工作流程。
 
