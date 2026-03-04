@@ -15,15 +15,10 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Prompts**
- * [Athena-Public](https://github.com/winstonkoh87/athena-public) - The Linux OS for AI Agents — Persistent memory, autonomy, and time-awareness for any LLM. Own the state. Rent the intelligence.
-
 **Chatbots**
  * [chat-js](https://github.com/franciscomoretti/chat-js) - Production-ready AI chat. Start here and make it your own. Formerly Sparka AI
- * Single Go binary, 11+ LLM providers, 5 channels.
 
 **Browser-extensions**
- * Native macOS app.
  * [agentsys](https://github.com/agent-sh/agentsys) - AI writes code.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
@@ -31,17 +26,6 @@ The code that builds this repository was written with AI tools. No model output 
 **CLIs**
  * [nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - NextCRM — Open-source CRM built with Next.js 16, React 19, PostgreSQL, Prisma 7, and shadcn/ui. CRM, projects, invoicing, documents, email client & AI features.
  * [codemap](https://github.com/jordancoin/codemap) - a project brain for your AI. Give LLMs instant architectural context without burning tokens
- * [neurolink](https://github.com/juspay/neurolink) - Universal AI Development Platform with MCP server integration, multi-provider support, and professional CLI. Build, test, and deploy AI applications with multiple ai providers.
-
-**NLP**
- * [SuggestArr](https://github.com/giuseppe99barchetta/suggestarr) - Effortlessly request recommended movies, TV shows and anime to Jellyseer/Overseer based on your recently watched content on Jellyfin, Plex or Emby—let SuggestArr handle it all automatically, keeping your library fresh with new and exciting content!
- * [open-computer-use](https://github.com/coasty-ai/open-computer-use) - The Open Framework for autonomous virtual computer agents at scale, fully open-source, safe, auditable, and production-ready.
- * [ClaraVerse](https://github.com/claraverse-space/claraverse) - Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. With desktop, IOS, Android Apps.
- * [MetaScreener](https://github.com/chaokunhong/metascreener) - AI-powered tool for efficient abstract and PDF screening in systematic reviews.
- * [osaurus](https://github.com/osaurus-ai/osaurus) - AI edge infrastructure for macOS. Run local or cloud models, share tools across apps via MCP, and power AI workflows with a native, always-on runtime.
-
-**Openai**
- * [generative-manim](https://github.com/marcelo-earth/generative-manim) - 🎨 GPT for video generation ⚡️
 
 _Updated on March 05, 2026_ (A total of 2461 repositories listed.)
 
@@ -637,6 +621,7 @@ _Updated on March 05, 2026_ (A total of 2461 repositories listed.)
  * 🔥 [NagaAgent](https://github.com/rtgs2017/nagaagent) - ⭐ 1.4k / A simple yet powerful agent framework for personal assistants, designed to enable intelligent interaction, multi-agent collaboration, and seamless tool integration.
  * ✅ [EasyApplyJobsBot](https://github.com/wodsuz/easyapplyjobsbot) - ⭐ 723 / A python bot to automatically apply all Linkedin,Glassdoor, etc Easy Apply jobs based on your preferences.
  * 🔥 [chat.js](https://github.com/franciscomoretti/chat.js) - ⭐ 1.1k / Production-ready AI chat. Start here and make it your own. Formerly Sparka AI
+ * Single Go binary, 11+ LLM providers, 5 channels.
  * [chat-js](https://github.com/franciscomoretti/chat-js) - Production-ready AI chat. Start here and make it your own. Formerly Sparka AI
 
 ## Browser-extensions
@@ -857,6 +842,7 @@ _Updated on March 05, 2026_ (A total of 2461 repositories listed.)
  * ⚠️ [zotero-mcp](https://github.com/cookjohn/zotero-mcp) - ⭐ 366 / Zotero MCP Plugin 是一个 Zotero 插件，通过 MCP协议实现 AI 助手与 Zotero深度集成。插件支持文献检索、元   数据管理、全文分析和智能问答等功能，让 Claude、ChatGPT 等 AI 工具能够直接访问和操作您的文献库。 Zotero MCP Plugin enables integration between AI assistants and Zotero through MCP.
  * 🔥 [ophel](https://github.com/urzeye/ophel) - ⭐ 240 / Turn AI conversations into organized, reusable workflows — across major AI platforms. | 把 AI 对话转化为可组织、可复用的工作流，适用于主流 AI 平台
  * 🔥 [agentsys](https://github.com/avifenesh/agentsys) - ⭐ 472 / AI writes code.
+ * Native macOS app.
 
 ## CLIs
 
@@ -1030,9 +1016,9 @@ _Updated on March 05, 2026_ (A total of 2461 repositories listed.)
  * ✅ [yarepl.nvim](https://github.com/milanglacier/yarepl.nvim) - ⭐ 247 / Versatile REPL/CLI manager. Multiple sending modes with parallel sessions, buffer attachments, and cross-language support. Picker support, project-level configs, code cell text objects, and native dot-repeat.
  * 🔥 [yutu](https://github.com/eat-pray-ai/yutu) - ⭐ 382 / A fully functional MCP server and CLI for YouTube
  * Not 30 hours. Self-hosted, open-source personal AI with desktop installer, multi-agent Command Center(Deep Work), and 7-layer security.
+ * [neurolink](https://github.com/juspay/neurolink) - Universal AI Development Platform with MCP server integration, multi-provider support, and professional CLI. Build, test, and deploy AI applications with multiple ai providers.
  * [nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - NextCRM — Open-source CRM built with Next.js 16, React 19, PostgreSQL, Prisma 7, and shadcn/ui. CRM, projects, invoicing, documents, email client & AI features.
  * [codemap](https://github.com/jordancoin/codemap) - a project brain for your AI. Give LLMs instant architectural context without burning tokens
- * [neurolink](https://github.com/juspay/neurolink) - Universal AI Development Platform with MCP server integration, multi-provider support, and professional CLI. Build, test, and deploy AI applications with multiple ai providers.
 
 ## Reimplementations
 
