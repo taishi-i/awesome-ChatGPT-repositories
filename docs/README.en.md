@@ -15,16 +15,8 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [chat-js](https://github.com/franciscomoretti/chat-js) - Production-ready AI chat. Start here and make it your own. Formerly Sparka AI
-
 **Browser-extensions**
  * Install via /plugin marketplace.
- * [agentsys](https://github.com/agent-sh/agentsys) - AI writes code.
-
-**CLIs**
- * [nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - NextCRM — Open-source CRM built with Next.js 16, React 19, PostgreSQL, Prisma 7, and shadcn/ui. CRM, projects, invoicing, documents, email client & AI features.
- * [codemap](https://github.com/jordancoin/codemap) - a project brain for your AI. Give LLMs instant architectural context without burning tokens
 
 **NLP**
  * [DeepCamera](https://github.com/sharpai/deepcamera) - Open-Source AI Camera Skills Platform, AI NVR & CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, SmolVLM, LLaVA, MiniMax. LLM-powered agentic security camera agent — watches, understands, remembers & guards your home via Telegram, Discord o
@@ -849,6 +841,7 @@ _Updated on March 08, 2026_ (A total of 2465 repositories listed.)
  * 🔥 [ophel](https://github.com/urzeye/ophel) - ⭐ 295 / Turn AI conversations into organized, reusable workflows — across major AI platforms. | 把 AI 对话转化为可组织、可复用的工作流，适用于主流 AI 平台
  * 🔥 [agentsys](https://github.com/avifenesh/agentsys) - ⭐ 539 / AI writes code.
  * Native
+ * [agentsys](https://github.com/agent-sh/agentsys) - AI writes code.
 
 ## CLIs
 

@@ -15,14 +15,7 @@
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [chat-js](https://github.com/franciscomoretti/chat-js) - 生產就緒的人工智慧聊天。從這裡開始，讓它成為你自己的。原名Sparka AI
-
 **Browser-extensions**
-
-**CLIs**
- * [nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - NextCRM — 使用Next.js 16、React 19、PostgreSQL、Prisma 7和shadcn/ui構建的開源CRM。CRM、項目、發票、文件、郵件客戶端和人工智能功能。
- * [codemap](https://github.com/jordancoin/codemap) - 為您的人工智慧項目提供一個專案大腦。給予LLMs即時的建築背景，而不會消耗代幣。
 
 **NLP**
  * [DeepCamera](https://github.com/sharpai/deepcamera) - 開源AI攝像頭技能平台，AI NVR和CCTV監控。本地VLM視頻分析與Qwen，DeepSeek，SmolVLM，LLaVA，MiniMax。由LLM驅動的代理安全攝像頭代理人-通過Telegram，Discord觀看，理解，記住和保護您的家。
