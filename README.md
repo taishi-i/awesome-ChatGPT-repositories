@@ -17,6 +17,7 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 **Browser-extensions**
  * Install via /plugin marketplace.
+ * [Lumen](https://github.com/omxyz/lumen) - A vision-first browser agent with self-healing deterministic replay over CDP. Screenshot → model → action loop with multi-provider support (Google).
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
