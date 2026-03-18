@@ -15,14 +15,14 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Browser-extensions**
- * [GhidrAssist](https://github.com/symgraph/ghidrassist) - An LLM extension for Ghidra to enable AI assistance in RE.
+**CLIs**
+ * [parllama](https://github.com/paulrobello/parllama) - TUI for Ollama and other LLM providers
+ * Daily Chinese digests via GitHub Actions.
 
-**NLP**
- * [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/auto-claude-code-research-in-sleep) - ARIS ⚔️ (Auto-Research-In-Sleep) — Claude Code skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation via Codex MCP
- * [hermes-agent](https://github.com/nousresearch/hermes-agent) - The agent that grows with you
+**Openai**
+ * Lightweight background daemon (<50MB RAM), SQLite storage, Material Design 3 dashboard. Zero telemetry.
 
-_Updated on March 16, 2026_ (A total of 2477 repositories listed.)
+_Updated on March 19, 2026_ (A total of 2481 repositories listed.)
 
 ## Table of contents
 
@@ -1019,6 +1019,7 @@ _Updated on March 16, 2026_ (A total of 2477 repositories listed.)
  * 🔥 [nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - ⭐ 550 / NextCRM — Open-source CRM built with Next.js 16, React 19, PostgreSQL, Prisma 7, and shadcn/ui. CRM, projects, invoicing, documents, email client & AI features.
  * 🔥 [codemap](https://github.com/jordancoin/codemap) - ⭐ 474 / a project brain for your AI. Give LLMs instant architectural context without burning tokens
  * ⚠️ [burnrate](https://github.com/burnrate-dev/burnrate) - ⭐ repo not found / Homebrew tap for BurnRate — AI usage analytics CLI
+ * [parllama](https://github.com/paulrobello/parllama) - TUI for Ollama and other LLM providers
 
 ## Reimplementations
 

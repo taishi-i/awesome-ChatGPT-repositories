@@ -15,14 +15,12 @@
 
 ## The latest additions 🎉
 
-**Browser-extensions**
- * [GhidrAssist](https://github.com/symgraph/ghidrassist) - 一个用于Ghidra的LLM扩展，以实现在逆向工程中使用人工智能辅助。
+**CLIs**
+ * [parllama](https://github.com/paulrobello/parllama) - 奥拉玛和其他LLM提供商的TUI
 
-**NLP**
- * [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/auto-claude-code-research-in-sleep) - ARIS ⚔️（自动研究睡眠）- 克劳德代码技能用于自主ML研究：通过Codex MCP进行跨模型审查循环，创意发现和实验自动化。
- * [hermes-agent](https://github.com/nousresearch/hermes-agent) - 随着你成长的代理商
+**Openai**
 
-_Updated on March 16, 2026_ (A total of 2477 repositories listed.)
+_Updated on March 19, 2026_ (A total of 2481 repositories listed.)
 
 ## Table of contents
 
@@ -1069,6 +1067,7 @@ _Updated on March 16, 2026_ (A total of 2477 repositories listed.)
  * 🔥 [nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - ⭐ 550 / NextCRM — 使用Next.js 16、React 19、PostgreSQL、Prisma 7和shadcn/ui构建的开源CRM。CRM、项目、发票、文档、电子邮件客户端和人工智能功能。
  * 🔥 [codemap](https://github.com/jordancoin/codemap) - ⭐ 474 / 为您的AI提供一个项目大脑。为LLMs提供即时的架构背景，而不会消耗代币。
  * ⚠️ [burnrate](https://github.com/burnrate-dev/burnrate) - ⭐ repo not found / Homebrew tap for BurnRate — AI使用分析CLI
+ * [parllama](https://github.com/paulrobello/parllama) - 奥拉玛和其他LLM提供商的TUI
 
 ## Reimplementations
 
