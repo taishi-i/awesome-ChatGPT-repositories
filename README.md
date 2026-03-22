@@ -15,16 +15,17 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**CLIs**
- * [parllama](https://github.com/paulrobello/parllama) - TUI for Ollama and other LLM providers
- * Daily Chinese digests via GitHub Actions.
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
+**Unity**
+ * [Unity-Skills](https://github.com/besty0728/unity-skills) - AI automation skills specifically designed for Unity
 
 **Openai**
- * Lightweight background daemon (<50MB RAM), SQLite storage, Material Design 3 dashboard. Zero telemetry.
+ * [PersonalStyleAI-Framework-](https://github.com/whyzhow/personalstyleai-framework-) - Let AI think and express like you. This framework provides a complete assembly line: from the noise processing of original chat records, to the seamless switching of multi-model adaptation layers, to local lightweight fine-tuning (LoRA).
+ * [AntiHub-ALL](https://github.com/zhongruan0522/antihub-all) - 基于AntiHub二开的2API综合性平台，全代码开源，让 Claude、Openai 、Gemini、AWS(Kiro)的订阅套餐发挥最大价值，原生工具无缝使用。
 
-_Updated on March 19, 2026_ (A total of 2481 repositories listed.)
+**Others**
+ * [ai-job](https://github.com/yangfeng20/ai-job) - 找工作，用AI工作猎手！让AI帮您找工作！【DeepSeek+ChatGpt】赋能，ai助理作为您的求职者分身7*24小时在线找工作，并结合您的简历信息定制化回复。批量投递，自动发送简历，交换联系方式。hr拒绝挽留。高意向邮件通知，让您不错过每一份工作机会。BOSS直聘
+
+_Updated on March 23, 2026_ (A total of 2485 repositories listed.)
 
 ## Table of contents
 
@@ -124,6 +125,8 @@ _Updated on March 19, 2026_ (A total of 2481 repositories listed.)
  * 🔥 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) - ⭐ 201 / 🔴 VERY LARGE AI TOOL LIST! 🔴  Curated list of AI Tools  - Updated September 2025
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 9.4k / Outcome driven agent development framework that evolves
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 153k / a.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 ## Prompts
 
@@ -1025,6 +1028,7 @@ _Updated on March 19, 2026_ (A total of 2481 repositories listed.)
  * 🔥 [codemap](https://github.com/jordancoin/codemap) - ⭐ 474 / a project brain for your AI. Give LLMs instant architectural context without burning tokens
  * ⚠️ [burnrate](https://github.com/burnrate-dev/burnrate) - ⭐ repo not found / Homebrew tap for BurnRate — AI usage analytics CLI
  * [parllama](https://github.com/paulrobello/parllama) - TUI for Ollama and other LLM providers
+ * Daily Chinese digests via GitHub Actions.
 
 ## Reimplementations
 
@@ -1621,6 +1625,7 @@ _Updated on March 19, 2026_ (A total of 2481 repositories listed.)
  * ⚠️ [betterscan-ce](https://github.com/tcosolutions/betterscan-ce) - ⭐ repo not found / Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners + OpenAI GPT with One Report (Code, IaC) - Betterscan Community Edition (CE)
  * 💤 [openai-kit](https://github.com/dylanshine/openai-kit) - ⭐ 734 / A community Swift package used to interact with the OpenAI API
  * ⚠️ [OpenAI](https://github.com/macpaw/openai) - ⭐ 2.9k / Swift community driven package for OpenAI public API
+ * [Unity-Skills](https://github.com/besty0728/unity-skills) - AI automation skills specifically designed for Unity
 
 ## Openai
 
@@ -1899,6 +1904,9 @@ _Updated on March 19, 2026_ (A total of 2481 repositories listed.)
  * 🔥 [generative-manim](https://github.com/marcelo-earth/generative-manim) - ⭐ 807 / 🎨 GPT for video generation ⚡️
  * 🔥 [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - ⭐ 40k / omo; the best agent harness - previously oh-my-opencode
  * 🔥 [MiroFlow](https://github.com/miromindai/miroflow) - ⭐ 2.8k / 🏆 Top-1 on 5+ benchmarks | Web UI | Supports MiroThinker, Claude, Kimi, OpenAI
+ * Lightweight background daemon (<50MB RAM), SQLite storage, Material Design 3 dashboard. Zero telemetry.
+ * [PersonalStyleAI-Framework-](https://github.com/whyzhow/personalstyleai-framework-) - Let AI think and express like you. This framework provides a complete assembly line: from the noise processing of original chat records, to the seamless switching of multi-model adaptation layers, to local lightweight fine-tuning (LoRA).
+ * [AntiHub-ALL](https://github.com/zhongruan0522/antihub-all) - 基于AntiHub二开的2API综合性平台，全代码开源，让 Claude、Openai 、Gemini、AWS(Kiro)的订阅套餐发挥最大价值，原生工具无缝使用。
 
 ## Others
 
@@ -2305,4 +2313,5 @@ _Updated on March 19, 2026_ (A total of 2481 repositories listed.)
  * 🔥 [manifest](https://github.com/mnfst/manifest) - ⭐ 3.8k / Shadcn/ui components library for building ChatGPT Apps
  * 🔥 [chatgpt-team-helper](https://github.com/kylsky/chatgpt-team-helper) - ⭐ 882 / 一站式Team账号管理
  * 🔥 [universal-db-mcp](https://github.com/anarkh-lee/universal-db-mcp) - ⭐ 631 / 通用数据库 MCP 连接器：支持 MySQL、PostgreSQL、Oracle、MongoDB 等 17 种数据库，支持 Claude Desktop、Cursor、Windsurf、VS Code、ChatGPT 等 50+ 平台，用自然语言查询和分析数据
+ * [ai-job](https://github.com/yangfeng20/ai-job) - 找工作，用AI工作猎手！让AI帮您找工作！【DeepSeek+ChatGpt】赋能，ai助理作为您的求职者分身7*24小时在线找工作，并结合您的简历信息定制化回复。批量投递，自动发送简历，交换联系方式。hr拒绝挽留。高意向邮件通知，让您不错过每一份工作机会。BOSS直聘
 
