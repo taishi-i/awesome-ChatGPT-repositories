@@ -1910,7 +1910,7 @@ The code that builds this repository was written with AI tools. No model output 
  * [AntiHub-ALL](https://github.com/zhongruan0522/antihub-all) - 基于AntiHub二开的2API综合性平台，全代码开源，让 Claude、Openai 、Gemini、AWS(Kiro)的订阅套餐发挥最大价值，原生工具无缝使用。
 
 ## Others
-
+ * [rewind-for-ai-chats](https://github.com/PME26Elvis/rewind-for-ai-chats) - Local-first archive and yearly recap for AI chats across ChatGPT, Grok, Gemini, and Claude.
  * 💤 [visual-chatgpt](https://github.com/microsoft/visual-chatgpt) - ⭐ 34k / Official repo for the paper: Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models
  * ⚠️ [nanoGPT](https://github.com/karpathy/nanogpt) - ⭐ 55k / The simplest, fastest repository for training/finetuning medium-sized GPTs.
  * 🔥 [gpt_index](https://github.com/jerryjliu/gpt_index) - ⭐ 48k / Tensors and Dynamic neural networks in Python  with strong GPU acceleration
