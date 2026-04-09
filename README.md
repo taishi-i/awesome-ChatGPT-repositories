@@ -15,17 +15,19 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
+**Awesome-lists**
+ * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - ChatGPT调教指南|咒语指南|聊天提示词指南|学习指南
+
 **CLIs**
- * Build once with @Agent — deliver over WebSocket, SSE, gRPC, MCP, A2A, AG-UI, or any transport.
+ * [llm-wiki-agent](https://github.com/samuraigpt/llm-wiki-agent) - A personal knowledge base that builds and maintains itself. No API key needed.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-**NLP**
- * [open-multi-agent](https://github.com/jackchen-me/open-multi-agent) - TypeScript multi-agent framework — one runTeam() call from goal to result. Auto task decomposition, parallel execution. 3 dependencies, deploys anywhere Node.js runs.
+**Openai**
+ * [ArcReel](https://github.com/arcreel/arcreel) - AI Agent 驱动的开源视频生成工作台 — 小说→角色/场景/道具设计→剧本→分镜图→视频，跨镜头角色与场景一致 | Open-source AI video workspace powered by AI Agents, Nano Banana 2 & Veo 3.1 / Grok / Seedance / OpenAI
+ * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
 
-**Others**
-
-_Updated on April 06, 2026_ (A total of 2498 repositories listed.)
+_Updated on April 09, 2026_ (A total of 2502 repositories listed.)
 
 ## Table of contents
 
@@ -125,6 +127,7 @@ _Updated on April 06, 2026_ (A total of 2498 repositories listed.)
  * 🔥 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) - ⭐ 213 / 🔴 VERY LARGE AI TOOL LIST! 🔴  Curated list of AI Tools  - Updated September 2025
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 10k / Outcome driven agent development framework that evolves
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 158k / a.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+ * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - ChatGPT调教指南|咒语指南|聊天提示词指南|学习指南
 
 ## Prompts
 
@@ -1032,6 +1035,7 @@ _Updated on April 06, 2026_ (A total of 2498 repositories listed.)
  * Daily Chinese digests via GitHub Actions.
  * 🔥 [nexu](https://github.com/nexu-io/nexu) - ⭐ 2.2k / The simplest desktop client for OpenClaw 🦞 — bridge your Agent to WeChat, Feishu, Slack & Discord in one click. BYOK, Oauth, local-first, chat from your phone 24/7.
  * 🔥 [forgecode](https://github.com/antinomyhq/forgecode) - ⭐ 5.9k / AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
+ * Build once with @Agent — deliver over WebSocket, SSE, gRPC, MCP, A2A, AG-UI, or any transport.
 
 ## Reimplementations
 
@@ -1912,6 +1916,8 @@ _Updated on April 06, 2026_ (A total of 2498 repositories listed.)
  * Lightweight background daemon (<50MB RAM), SQLite storage, Material Design 3 dashboard. Zero telemetry.
  * ✅ [PersonalStyleAI-Framework-](https://github.com/whyzhow/personalstyleai-framework-) - ⭐ 365 / Let AI think and express like you. This framework provides a complete assembly line: from the noise processing of original chat records, to the seamless switching of multi-model adaptation layers, to local lightweight fine-tuning (LoRA).
  * ✅ [AntiHub-ALL](https://github.com/zhongruan0522/antihub-all) - ⭐ 418 / 基于AntiHub二开的2API综合性平台，全代码开源，让 Claude、Openai 、Gemini、AWS(Kiro)的订阅套餐发挥最大价值，原生工具无缝使用。
+ * [ArcReel](https://github.com/arcreel/arcreel) - OpenAI
+ * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
 
 ## Others
 

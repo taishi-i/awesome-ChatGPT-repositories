@@ -15,16 +15,16 @@
 
 ## The latest additions 🎉
 
+**Awesome-lists**
+ * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - ChatGPT調教指南|咒語指南|聊天提示詞指南|學習指南
+
 **CLIs**
- * [atmosphere](https://github.com/atmosphere/atmosphere) - Java AI代理的即時傳輸層。使用@Agent一次建立-通過WebSocket、SSE、gRPC、MCP、A2A、AG-UI或任何傳輸方式交付。與Spring AI、LangChain4j、Google ADK、Embabel、Koog或內置的OpenAI兼容客戶端一起使用。
 
-**NLP**
- * [open-multi-agent](https://github.com/jackchen-me/open-multi-agent) - TypeScript 多代理框架 - 從目標到結果只需一個 runTeam() 調用。自動任務分解，並行執行。3個依賴項，可部署在任何運行Node.js的地方。
+**Openai**
+ * [ArcReel](https://github.com/arcreel/arcreel) - AI代理驅動的開源視頻生成工作台 — 小說→角色/場景/道具設計→劇本→分鏡圖→視頻，跨鏡頭角色與場景一致 | 由AI代理Nano Banana 2 & Veo 3.1 / Grok / Seedance / OpenAI 驅動的開源視頻工作空間
+ * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基於 Playwright 和 AI 實現的閒魚多任務實時/定時監控與智能分析系統，配備了功能完善的後台管理 UI。幫助用戶從閒魚海量商品中，找到心儀產品。
 
-**Others**
- * [operant-mcp](https://github.com/operantlabs/operant-mcp) - 將您的AI代理轉變為駭客，只需插入這個MCP
-
-_Updated on April 06, 2026_ (A total of 2498 repositories listed.)
+_Updated on April 09, 2026_ (A total of 2502 repositories listed.)
 
 ## Table of contents
 
@@ -129,6 +129,7 @@ _Updated on April 06, 2026_ (A total of 2498 repositories listed.)
  * 🔥 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) - ⭐ 213 / 🔴非常龐大的人工智慧工具清單！🔴 精選的人工智慧工具清單 - 更新於2025年9月
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 10k / 以結果為導向的代理人發展框架不斷演進
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 158k / 又名令人敬畏的ChatGPT提示。與社區分享、發現和收集提示。免費且開源-為您的組織自行託管，完全保護隱私。
+ * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - ChatGPT調教指南|咒語指南|聊天提示詞指南|學習指南
 
 ## Prompts
 
@@ -1991,6 +1992,8 @@ _Updated on April 06, 2026_ (A total of 2498 repositories listed.)
  * ✅ [MiroFlow](https://github.com/miromindai/miroflow) - ⭐ 2.9k / 🏆 在5個以上的基準上排名第一 | Web UI | 支持MiroThinker、Claude、Kimi、OpenAI
  * ✅ [PersonalStyleAI-Framework-](https://github.com/whyzhow/personalstyleai-framework-) - ⭐ 365 / 讓人工智慧像您一樣思考和表達。這個框架提供了一個完整的組裝線：從原始聊天記錄的噪音處理，到多模型適應層的無縫切換，再到本地輕量級微調（LoRA）。
  * ✅ [AntiHub-ALL](https://github.com/zhongruan0522/antihub-all) - ⭐ 418 / 基於AntiHub二開的2API綜合性平臺，全代碼開源，讓 Claude、Openai 、Gemini、AWS(Kiro)的訂閱套餐發揮最大價值，原生工具無縫使用。
+ * [ArcReel](https://github.com/arcreel/arcreel) - OpenAI 驅動的開源視頻工作空間
+ * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基於 Playwright 和 AI 實現的閒魚多任務實時/定時監控與智能分析系統，配備了功能完善的後台管理 UI。幫助用戶從閒魚海量商品中，找到心儀產品。
 
 ## Others
 
