@@ -15,27 +15,19 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [Proma](https://github.com/erlichliu/proma) - Bring the smoothest universal Agent experience into your workflow, the future product designed for 100x professional users is realizing the proactive Agent stage. Based on the complete open-source practice of Claude Agent SDK, it natively supports Feishu group chat calls and flexible access to any large model supplier - allowing top Agent capabilities to truly run where you use them every day.
+**Awesome-lists**
+ * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - Curated GPT-Image-2 prompts for the OpenAI API — portraits, posters, UI mockups, game screenshots, character sheets, and more. Ready-to-use prompts for gpt-image-2.
 
-**Browser-extensions**
- * [openai-cpa](https://github.com/wenfxl/openai-cpa) - Distributed Automation Platform with Dual-Engine (High-speed Protocol + Anti-detection Browser) for high-scale registration. Orchestrates cluster workers, mail engines, and CPA/Sub2API warehouses.
- * MCP server, REST API, full-text search. 8,000+ indexed sites.
+**Prompts**
+ * [open-codesign](https://github.com/opencoworkai/open-codesign) - Open-source Claude Design alternative. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.
 
 **CLIs**
- * [openrelay](https://github.com/romgx/openrelay) - 几百个免费 AI 模型配额，一键接入本地项目。| Hundreds of free AI model quotas, one-click access to local projects.
-
-**NLP**
+ * [snow-cli](https://github.com/mayday-wpf/snow-cli) - Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.
 
 **Langchain**
- * [kronk](https://github.com/ardanlabs/kronk) - Your personal engine for running open source models locally. Use Go for hardware accelerated local inference with llama.cpp directly integrated into your Go applications via the yzma module. Kronk provides a high-level API that feels similar to using an Op
+ * A private, BYOK alternative to Claude Code, Claude for Work, and OpenAI Codex with 20+ tools, 100+ models via OpenRouter, MCP, and Ollama. Free, MIT-licensed, no telemetry.
 
-**Openai**
- * Please read README.md completely before use!
-
-**Others**
-
-_Updated on April 20, 2026_ (A total of 2521 repositories listed.)
+_Updated on April 23, 2026_ (A total of 2525 repositories listed.)
 
 ## Table of contents
 
@@ -136,6 +128,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 10k / Outcome driven agent development framework that evolves
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 158k / a.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
  * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - Input: ChatGPT Training Guide | Spell Guide | Chatting Tips Guide | Learning GuideOutput: ChatGPT Training Guide | Spell Guide | Chatting Tips Guide | Learning Guide
+ * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - Curated GPT-Image-2 prompts for the OpenAI API — portraits, posters, UI mockups, game screenshots, character sheets, and more. Ready-to-use prompts for gpt-image-2.
 
 ## Prompts
 
@@ -311,6 +304,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * 🔥 [chatgpt-scraper](https://github.com/oxylabs/chatgpt-scraper) - ⭐ 2.8k / Easily collect responses from ChatGPT scraper by providing a prompt along with valid Web Scraper API credentials.
  * [Prompt-Engineering-Guide-zh-CN](https://github.com/yunwei37/prompt-engineering-guide-zh-cn) - 🐙 Comprehensive guide, papers, lectures, notebooks, and resources on prompt engineering (prompt) (automatically updated)
  * [Prompt_Engineering](https://github.com/nirdiamant/prompt_engineering) - 22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to advanced strategies for leveraging LLMs.
+ * [open-codesign](https://github.com/opencoworkai/open-codesign) - PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.
 
 ## Chatbots
 
@@ -864,6 +858,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * 🔥 [GhidrAssist](https://github.com/symgraph/ghidrassist) - ⭐ 598 / An LLM extension for Ghidra to enable AI assistance in RE.
  * 🔥 [chatgpt-Long-conversation-optimization](https://github.com/bujue3709/chatgpt-long-conversation-optimization) - ⭐ 680 / A useful plugin for the ChatGPT web platform, focusing on long conversation browsing, exporting, searching, prompt management, and timeline navigation. 🚀||优化ChatGPT长会话卡顿，聊天记录一键导出，消息搜索跳转，会话管理，prompt管理和时间线导航
  * [openai-cpa](https://github.com/wenfxl/openai-cpa) - Distributed Automation Platform with Dual-Engine (High-speed Protocol + Anti-detection Browser) for high-scale registration. Orchestrates cluster workers, mail engines, and CPA/Sub2API warehouses.
+ * MCP server, REST API, full-text search. 8,000+ indexed sites.
 
 ## CLIs
 
@@ -1049,6 +1044,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * [openagent](https://github.com/haohao-end/openagent) - AI Agent Development Platform - Supports multiple models (OpenAI/DeepSeek/Wenxin/Tongyi), knowledge base management, workflow automation, and enterprise-grade security. Built with Flask + Vue3 + LangChain, featuring one-click Docker deployment.
  * [forgecode](https://github.com/tailcallhq/forgecode) - AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
  * [openrelay](https://github.com/romgx/openrelay) - 几百个免费 AI 模型配额，一键接入本地项目。| Hundreds of free AI model quotas, one-click access to local projects.
+ * [snow-cli](https://github.com/mayday-wpf/snow-cli) - Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.
 
 ## Reimplementations
 
@@ -1930,6 +1926,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * [ArcReel](https://github.com/arcreel/arcreel) - AI Agent 驱动的开源视频生成工作台 — 小说→角色/场景/道具设计→剧本→分镜图→视频，跨镜头角色与场景一致 | Open-source AI video workspace powered by AI Agents, Nano Banana 2 & Veo 3.1 / Grok / Seedance / OpenAI
  * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - A real-time/timed monitoring and intelligent analysis system for multiple tasks on Xianyu based on Playwright and AI, equipped with a comprehensive backend management UI. Help users find their favorite products from the massive amount of goods on Xianyu.
  * Fast tree, outline, symbol, search, read, edit, deps, snapshot, and remote GitHub repo queries.
+ * Please read README.md completely before use!
 
 ## Others
 

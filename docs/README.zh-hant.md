@@ -15,27 +15,17 @@
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [Proma](https://github.com/erlichliu/proma) - 將最絲滑的通用 Agent 體驗帶進你的工作流，為 100x 專業用戶而生的未來產品，正在實現 proactive Agent 階段。基於 Claude Agent SDK 的完整開源實踐，原生支持飛書群聊調用、靈活接入任意大模型供應商 —— 讓頂級 Agent 能力真正跑在你每天用的地方。
+**Awesome-lists**
+ * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - 為OpenAI API精心挑選的GPT-Image-2提示 - 肖像、海報、UI模擬、遊戲截圖、角色表等等。GPT-Image-2的即用提示。
 
-**Browser-extensions**
- * [openai-cpa](https://github.com/wenfxl/openai-cpa) - 具有雙引擎（高速協議+反檢測瀏覽器）的分佈式自動化平台，用於高規模註冊。協調集群工作人員、郵件引擎和CPA/Sub2API倉庫。
- * [nothumansearch](https://github.com/unitedideas/nothumansearch) - 人工智慧代理搜尋引擎 - 依代理準備度排名網站（llms.txt，OpenAPI，MCP，ai-plugin）。MCP伺服器，REST API，全文檢索。已索引超過8,000個網站。
+**Prompts**
 
 **CLIs**
- * [ccpocket](https://github.com/k9i-0/ccpocket) - Codex和Claude的手機客戶端-通過WebSocket橋接從您的手機控制編碼代理
- * [openrelay](https://github.com/romgx/openrelay) - 數百個免費 AI 模型配額，一鍵接入本地項目。
-
-**NLP**
+ * [snow-cli](https://github.com/mayday-wpf/snow-cli) - 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
 
 **Langchain**
- * [kronk](https://github.com/ardanlabs/kronk) - 您的個人引擎，用於在本地運行開源模型。使用Go進行硬件加速的本地推理，直接通過yzma模塊將llama.cpp集成到您的Go應用程序中。Kronk提供了一個高級API，感覺類似於使用Op。
 
-**Openai**
-
-**Others**
-
-_Updated on April 20, 2026_ (A total of 2521 repositories listed.)
+_Updated on April 23, 2026_ (A total of 2525 repositories listed.)
 
 ## Table of contents
 
@@ -141,6 +131,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 10k / 以結果為導向的代理人發展框架不斷演進
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 158k / 又名令人敬畏的ChatGPT提示。與社區分享、發現和收集提示。免費且開源-為您的組織自行託管，完全保護隱私。
  * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - ChatGPT調教指南|咒語指南|聊天提示詞指南|學習指南
+ * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - 為OpenAI API精心挑選的GPT-Image-2提示 - 肖像、海報、UI模擬、遊戲截圖、角色表等等。GPT-Image-2的即用提示。
 
 ## Prompts
 
@@ -318,6 +309,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * 🔥 [chatgpt-scraper](https://github.com/oxylabs/chatgpt-scraper) - ⭐ 2.8k / 通過提供提示以及有效的Web Scraper API憑證，輕鬆從ChatGPT刮取器中收集回應。
  * [Prompt-Engineering-Guide-zh-CN](https://github.com/yunwei37/prompt-engineering-guide-zh-cn) - 🐙 關於提示詞工程（prompt）的指南、論文、講座、筆記本和資源大全（自動持續更新）
  * [Prompt_Engineering](https://github.com/nirdiamant/prompt_engineering) - 22個快速的工程技術，附有實踐Jupyter Notebook教程，從基本概念到利用LLMs的高級策略。
+ * [open-codesign](https://github.com/opencoworkai/open-codesign) - PDF。多模型（克勞德、GPT、Gemini、Kimi、GLM、Ollama）。BYOK、本地優先、MIT。
 
 ## Chatbots
 
@@ -1094,6 +1086,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * [forgecode](https://github.com/tailcallhq/forgecode) - AI啟用的對程式師，適用於Claude、GPT、O Series、Grok、Deepseek、Gemini和300多個模型。
  * [ccpocket](https://github.com/k9i-0/ccpocket) - Codex和Claude的手機客戶端-通過WebSocket橋接從您的手機控制編碼代理
  * [openrelay](https://github.com/romgx/openrelay) - 數百個免費 AI 模型配額，一鍵接入本地項目。
+ * [snow-cli](https://github.com/mayday-wpf/snow-cli) - 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
 
 ## Reimplementations
 

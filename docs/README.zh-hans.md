@@ -15,28 +15,17 @@
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [Proma](https://github.com/erlichliu/proma) - 将最丝滑的通用 Agent 体验带入您的工作流程，为100倍专业用户而生的未来产品，正在实现 proactive Agent 阶段。基于 Claude Agent SDK 的完整开源实践，原生支持飞书群聊调用，灵活接入任意大模型供应商 —— 让顶级 Agent 能力真正运行在您每天使用的地方。
+**Awesome-lists**
+ * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - 为OpenAI API精心策划的GPT-Image-2提示 - 肖像、海报、UI模型、游戏截图、角色表等等。GPT-Image-2的即用提示。
 
-**Browser-extensions**
- * [openai-cpa](https://github.com/wenfxl/openai-cpa) - 具有双引擎（高速协议+反检测浏览器）的分布式自动化平台，用于高规模注册。协调集群工作人员、邮件引擎和CPA/Sub2API仓库。
- * [nothumansearch](https://github.com/unitedideas/nothumansearch) - 人工智能代理搜索引擎 - 按代理准备情况对站点进行排名（llms.txt，OpenAPI，MCP，ai-plugin）。MCP服务器，REST API，全文搜索。索引超过8,000个站点。
+**Prompts**
 
 **CLIs**
- * [ccpocket](https://github.com/k9i-0/ccpocket) - 移动客户端适用于Codex和Claude-通过WebSocket桥从手机控制编码代理
- * [openrelay](https://github.com/romgx/openrelay) - 几百个免费AI模型配额，一键接入本地项目。
-
-**NLP**
+ * [snow-cli](https://github.com/mayday-wpf/snow-cli) - 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
 
 **Langchain**
- * [kronk](https://github.com/ardanlabs/kronk) - 您的个人引擎，用于在本地运行开源模型。使用Go进行硬件加速的本地推理，直接通过yzma模块将llama.cpp集成到您的Go应用程序中。Kronk提供了一个高级API，感觉类似于使用Op。
 
-**Openai**
-
-**Others**
- * [AutoTeam](https://github.com/cnitlrt/autoteam) - ChatGPT团队账号自动轮转管理 - Codex额度监控、自动换号、CPA认证同步
-
-_Updated on April 20, 2026_ (A total of 2521 repositories listed.)
+_Updated on April 23, 2026_ (A total of 2525 repositories listed.)
 
 ## Table of contents
 
@@ -142,6 +131,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * 🔥 [hive](https://github.com/adenhq/hive) - ⭐ 10k / 以结果为导向的代理开发框架不断演进
  * 🔥 [prompts.chat](https://github.com/f/prompts.chat) - ⭐ 158k / 又名令人惊叹的ChatGPT提示。与社区分享、发现和收集提示。免费且开源-为您的组织自行托管，完全保护隐私。
  * [Awesome-ChatGPT-Prompts-CN](https://github.com/wikieden/awesome-chatgpt-prompts-cn) - ChatGPT调教指南|咒语指南|聊天提示词指南|学习指南ChatGPT 调教指南|咒语指南|聊天提示词指南|学习指南
+ * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - 为OpenAI API精心策划的GPT-Image-2提示 - 肖像、海报、UI模型、游戏截图、角色表等等。GPT-Image-2的即用提示。
 
 ## Prompts
 
@@ -1100,6 +1090,7 @@ _Updated on April 20, 2026_ (A total of 2521 repositories listed.)
  * [forgecode](https://github.com/tailcallhq/forgecode) - AI启用的配对程序员，适用于Claude、GPT、O Series、Grok、Deepseek、Gemini和300多个模型。
  * [ccpocket](https://github.com/k9i-0/ccpocket) - 移动客户端适用于Codex和Claude-通过WebSocket桥从手机控制编码代理
  * [openrelay](https://github.com/romgx/openrelay) - 几百个免费AI模型配额，一键接入本地项目。
+ * [snow-cli](https://github.com/mayday-wpf/snow-cli) - 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
 
 ## Reimplementations
 
