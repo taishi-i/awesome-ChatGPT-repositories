@@ -1938,6 +1938,7 @@ _Updated on April 23, 2026_ (A total of 2525 repositories listed.)
  * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
  * Fast tree, outline, symbol, search, read, edit, deps, snapshot, and remote GitHub repo queries.
  * Please read README.md completely before use!
+ * [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - OpenAI GPT Action spec for querying real-time internet censorship data. Import the openapi.yaml into GPT Builder to give a custom GPT access to 126+ countries and 5,700+ citable incidents.
 
 ## Others
 
