@@ -15,17 +15,16 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - 為OpenAI API精心挑選的GPT-Image-2提示 - 肖像、海報、UI模擬、遊戲截圖、角色表等等。GPT-Image-2的即用提示。
+**NLP**
+ * [SwiftLM](https://github.com/sharpai/swiftlm) - ⚡原生MLX Swift LLM 推論伺服器適用於蘋果矽片。兼容OpenAI API，支持100B+ MoE模型的SSD串流，TurboQuant KV快取壓縮，MACOS + iOS iPhone應用程式。
 
-**Prompts**
+**Openai**
+ * [WindsurfAPI](https://github.com/dwgx/windsurfapi) - 風帆-OpenAI兼容的API代理
+ * [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - OpenAI GPT用於查詢實時審查數據-126個國家，5,700多起事件
 
-**CLIs**
- * [snow-cli](https://github.com/mayday-wpf/snow-cli) - 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
+**Others**
 
-**Langchain**
-
-_Updated on April 23, 2026_ (A total of 2525 repositories listed.)
+_Updated on April 27, 2026_ (A total of 2529 repositories listed.)
 
 ## Table of contents
 
@@ -309,7 +308,6 @@ _Updated on April 23, 2026_ (A total of 2525 repositories listed.)
  * 🔥 [chatgpt-scraper](https://github.com/oxylabs/chatgpt-scraper) - ⭐ 2.8k / 通過提供提示以及有效的Web Scraper API憑證，輕鬆從ChatGPT刮取器中收集回應。
  * [Prompt-Engineering-Guide-zh-CN](https://github.com/yunwei37/prompt-engineering-guide-zh-cn) - 🐙 關於提示詞工程（prompt）的指南、論文、講座、筆記本和資源大全（自動持續更新）
  * [Prompt_Engineering](https://github.com/nirdiamant/prompt_engineering) - 22個快速的工程技術，附有實踐Jupyter Notebook教程，從基本概念到利用LLMs的高級策略。
- * [open-codesign](https://github.com/opencoworkai/open-codesign) - PDF。多模型（克勞德、GPT、Gemini、Kimi、GLM、Ollama）。BYOK、本地優先、MIT。
 
 ## Chatbots
 
@@ -1534,6 +1532,7 @@ _Updated on April 23, 2026_ (A total of 2525 repositories listed.)
  * 🔥 [hermes-agent](https://github.com/nousresearch/hermes-agent) - ⭐ 26k / 與您一同成長的代理商
  * [open-multi-agent](https://github.com/jackchen-me/open-multi-agent) - TypeScript 多代理框架 - 從目標到結果只需一個 runTeam() 調用。自動任務分解，並行執行。3個依賴項，可部署在任何運行Node.js的地方。
  * [CowAgent](https://github.com/zhayujie/cowagent) - CowAgent（chatgpt-on-wechat）是基於大模型的超級AI助理，能主動思考和任務規劃、訪問操作系統和外部資源、創造和執行Skills、通過長期記憶和知識庫不斷成長，比OpenClaw更輕量和便捷。同時支持微信、飛書、釘釘、企微、QQ、公眾號、網頁等接入，可選擇OpenAI/Claude/Gemini/DeepSeek/Qwen/GLM/Kimi/LinkAI，能處理文本、語音、圖片和文件，可快速搭建個人AI助理和企業數字員工。
+ * [SwiftLM](https://github.com/sharpai/swiftlm) - ⚡原生MLX Swift LLM 推論伺服器適用於蘋果矽片。兼容OpenAI API，支持100B+ MoE模型的SSD串流，TurboQuant KV快取壓縮，MACOS + iOS iPhone應用程式。
 
 ## Langchain
 
@@ -2012,6 +2011,8 @@ _Updated on April 23, 2026_ (A total of 2525 repositories listed.)
  * [ArcReel](https://github.com/arcreel/arcreel) - AI代理驅動的開源視頻生成工作台 — 小說→角色/場景/道具設計→劇本→分鏡圖→視頻，跨鏡頭角色與場景一致 | 由AI代理Nano Banana 2 & Veo 3.1 / Grok / Seedance / OpenAI 驅動的開源視頻工作空間
  * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基於 Playwright 和 AI 實現的閒魚多任務實時/定時監控與智能分析系統，配備了功能完善的後台管理 UI。幫助用戶從閒魚海量商品中，找到心儀產品。
  * [codedb](https://github.com/justrach/codedb) - Zig代碼智能伺服器和MCP工具組用於AI代理。快速樹、大綱、符號、搜索、閱讀、編輯、依賴、快照和遠程GitHub存儲庫查詢。
+ * [WindsurfAPI](https://github.com/dwgx/windsurfapi) - 風帆-OpenAI兼容的API代理
+ * [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - OpenAI GPT用於查詢實時審查數據-126個國家，5,700多起事件
 
 ## Others
 

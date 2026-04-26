@@ -15,17 +15,16 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - 为OpenAI API精心策划的GPT-Image-2提示 - 肖像、海报、UI模型、游戏截图、角色表等等。GPT-Image-2的即用提示。
+**NLP**
+ * [SwiftLM](https://github.com/sharpai/swiftlm) - ⚡ 为苹果芯片提供的本地MLX Swift LLM推理服务器。兼容OpenAI API，支持100亿+ MoE模型的SSD流式传输，TurboQuant KV缓存压缩，MACOS + iOS iPhone应用程序。
 
-**Prompts**
+**Openai**
+ * [WindsurfAPI](https://github.com/dwgx/windsurfapi) - 风帆冲浪-OpenAI兼容的API代理
+ * [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - OpenAI GPT动作用于查询实时审查数据-覆盖126个国家，5700多起事件。
 
-**CLIs**
- * [snow-cli](https://github.com/mayday-wpf/snow-cli) - 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
+**Others**
 
-**Langchain**
-
-_Updated on April 23, 2026_ (A total of 2525 repositories listed.)
+_Updated on April 27, 2026_ (A total of 2529 repositories listed.)
 
 ## Table of contents
 
@@ -1548,6 +1547,7 @@ _Updated on April 23, 2026_ (A total of 2525 repositories listed.)
  * 🔥 [hermes-agent](https://github.com/nousresearch/hermes-agent) - ⭐ 26k / 随着你成长的代理商
  * [open-multi-agent](https://github.com/jackchen-me/open-multi-agent) - TypeScript多代理框架 - 从目标到结果只需一个runTeam()调用。自动任务分解，并行执行。3个依赖项，可部署在Node.js运行的任何地方。
  * [CowAgent](https://github.com/zhayujie/cowagent) - CowAgent（chatgpt-on-wechat）是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、通过长期记忆和知识库不断成长，比OpenClaw更轻量和便捷。同时支持微信、飞书、钉钉、企微、QQ、公众号、网页等接入，可选择OpenAI/Claude/Gemini/DeepSeek/ Qwen/GLM/Kimi/LinkAI，能处理文本、语音、图片和文件，可快速搭建个人AI助理和企业数字员工。
+ * [SwiftLM](https://github.com/sharpai/swiftlm) - ⚡ 为苹果芯片提供的本地MLX Swift LLM推理服务器。兼容OpenAI API，支持100亿+ MoE模型的SSD流式传输，TurboQuant KV缓存压缩，MACOS + iOS iPhone应用程序。
 
 ## Langchain
 
@@ -2029,6 +2029,8 @@ _Updated on April 23, 2026_ (A total of 2525 repositories listed.)
  * [ArcReel](https://github.com/arcreel/arcreel) - 由AI代理驱动的开源视频工作空间 - 小说→角色/场景/道具设计→剧本→分镜图→视频，跨镜头角色与场景一致 | 由AI代理驱动的开源视频工作空间，使用Nano Banana 2、Veo 3.1、Grok、Seedance和OpenAI。
  * [ai-goofish-monitor](https://github.com/usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI 实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
  * [codedb](https://github.com/justrach/codedb) - Zig代码智能服务器和MCP工具集用于AI代理。快速树、大纲、符号、搜索、阅读、编辑、依赖、快照和远程GitHub存储库查询。
+ * [WindsurfAPI](https://github.com/dwgx/windsurfapi) - 风帆冲浪-OpenAI兼容的API代理
+ * [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - OpenAI GPT动作用于查询实时审查数据-覆盖126个国家，5700多起事件。
 
 ## Others
 
