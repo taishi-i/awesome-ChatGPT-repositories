@@ -15,17 +15,18 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [awesome-gpt-image-2-prompts](https://github.com/evolinkai/awesome-gpt-image-2-prompts) - Openai API的策展GPT-Image-2提示：跨肖像、海报、UI模型、角色表和社区实验的图像示例。
+**Browser-extensions**
+ * [plugins](https://github.com/openai/plugins) - OpenAI插件
 
-**Chatbots**
- * [openagent](https://github.com/the-open-agent/openagent) - ⚡️AI 云操作系统：开源企业级人工智能知识库和MCP（模型-上下文-协议）/A2A（代理-代理）管理平台，具有管理员界面、用户管理和单点登录⚡️，支持ChatGPT、Claude、Llama、Ollama、HuggingFace等，聊天机器人
- * [AgentOS](https://github.com/spharxteam/agentos) - Airymax AgentOS：200K+上下文和10M内存，1000小时任务准确率达到99.1%，80%令牌减少，5倍行业效率。与OpenClaw、openJiuwen、LangChain、Claude和OpenAI API原生兼容；更多代理协议即将推出。
+**CLIs**
+ * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - 我的代理技能库
+ * [superset](https://github.com/superset-sh/superset) - AI代理时代的代码编辑器-在您的计算机上运行一支由克劳德代码、Codex等组成的军队。
+ * [bernstein](https://github.com/sipyourdrink-ltd/bernstein) - 30个以上CLI AI编码代理的确定性编排器。Git工作树隔离，HMAC审计跟踪，MCP服务器模式。
+ * [paseo](https://github.com/getpaseo/paseo) - 通过手机、台式电脑和CLI远程编排编码代理
 
-**Openai**
- * [chatgpt2api](https://github.com/basketikun/chatgpt2api) - ChatGPT官网接口纯协议的逆向实现，支持注册机维持号池额度，支持GPT-Image-2模型、文本模型，兼容多OpenAI接口协议，在线批量生成图像，号池管理，支持导入CPA、sub2api号池，支持接入Cherry Studio、New Api等软件。
+**NLP**
 
-_Updated on April 30, 2026_ (A total of 2533 repositories listed.)
+_Updated on May 04, 2026_ (A total of 2543 repositories listed.)
 
 ## Table of contents
 
@@ -896,6 +897,7 @@ _Updated on April 30, 2026_ (A total of 2533 repositories listed.)
  * 🔥 [chatgpt-Long-conversation-optimization](https://github.com/bujue3709/chatgpt-long-conversation-optimization) - ⭐ 809 / 一个针对ChatGPT网络平台的实用插件，专注于长对话浏览，导出，搜索，提示管理和时间线导航。🚀||优化ChatGPT长会话卡顿，聊天记录一键导出，消息搜索跳转，会话管理，prompt管理和时间线导航
  * ✅ [openai-cpa](https://github.com/wenfxl/openai-cpa) - ⭐ 1k / 具有双引擎（高速协议+反检测浏览器）的分布式自动化平台，用于高规模注册。协调集群工作人员、邮件引擎和CPA/Sub2API仓库。
  * 🔥 [nothumansearch](https://github.com/unitedideas/nothumansearch) - ⭐ 0 / 人工智能代理搜索引擎 - 按代理准备情况对站点进行排名（llms.txt，OpenAPI，MCP，ai-plugin）。MCP服务器，REST API，全文搜索。索引超过8,000个站点。
+ * [plugins](https://github.com/openai/plugins) - OpenAI插件
 
 ## CLIs
 
@@ -1094,6 +1096,10 @@ _Updated on April 30, 2026_ (A total of 2533 repositories listed.)
  * 🔥 [ccpocket](https://github.com/k9i-0/ccpocket) - ⭐ 650 / 移动客户端适用于Codex和Claude-通过WebSocket桥从手机控制编码代理
  * 🔥 [openrelay](https://github.com/romgx/openrelay) - ⭐ 1.6k / 几百个免费AI模型配额，一键接入本地项目。
  * 🔥 [snow-cli](https://github.com/mayday-wpf/snow-cli) - ⭐ 574 / 在您的终端中输入代理编码，同时兼容OpenAI、Gemini和Claude。
+ * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - 我的代理技能库
+ * [superset](https://github.com/superset-sh/superset) - AI代理时代的代码编辑器-在您的计算机上运行一支由克劳德代码、Codex等组成的军队。
+ * [bernstein](https://github.com/sipyourdrink-ltd/bernstein) - 30个以上CLI AI编码代理的确定性编排器。Git工作树隔离，HMAC审计跟踪，MCP服务器模式。
+ * [paseo](https://github.com/getpaseo/paseo) - 通过手机、台式电脑和CLI远程编排编码代理
 
 ## Reimplementations
 
