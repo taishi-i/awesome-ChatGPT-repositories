@@ -11,6 +11,40 @@ A tool for searching these repositories is [available](https://huggingface.co/sp
 
 Your contributions are always welcome! Before contributing, please read [the guidelines](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/contributing.md).
 
+## Claude Code / Codex Skill
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
+
+```
+/plugin marketplace add taishi-i/awesome-ChatGPT-repositories
+/plugin install awesome-chatgpt@awesome-chatgpt-repositories
+```
+
+Then invoke the skill as:
+```
+/awesome-chatgpt:search RAG retrieval
+/awesome-chatgpt:search category:CLIs agent
+/awesome-chatgpt:search language:Python langchain
+/awesome-chatgpt:search list categories
+```
+
+**Or clone and use locally (unnamespaced command):**
+```bash
+git clone https://github.com/taishi-i/awesome-ChatGPT-repositories
+cd awesome-ChatGPT-repositories
+```
+```
+/awesome-chatgpt RAG retrieval
+/awesome-chatgpt category:CLIs agent
+```
+
+**Standalone CLI:**
+```bash
+python3 skills/search/scripts/search.py "fine-tuning" --limit 10
+python3 skills/search/scripts/search.py --category NLP --language Python
+python3 skills/search/scripts/search.py --list-categories
+```
+
 [English](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.en.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hans.md)
 
 ## The latest additions 🎉
@@ -22,8 +56,6 @@ Your contributions are always welcome! Before contributing, please read [the gui
  * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - my curated agent skills library
  * Git worktree isolation, HMAC audit trail, MCP server mode.
  * Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph.
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 **NLP**
  * [wuphf](https://github.com/nex-crm/wuphf) - WUPHF is a collaborative office of AI employees who build and maintain their own knowledge base to never lose context for the tasks you give them.
