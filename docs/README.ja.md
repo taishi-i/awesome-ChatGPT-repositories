@@ -15,17 +15,25 @@
 
 ## The latest additions 🎉
 
+**Chatbots**
+ * [ruflo](https://github.com/ruvnet/ruflo) - 🌊 クロード向けの先進的なエージェントオーケストレーションプラットフォーム。インテリジェントなマルチエージェントスワームを展開し、自律型ワークフローを調整し、会話型AIシステムを構築します。企業向けのアーキテクチャ、自己学習型スワームインテリジェンス、RAG統合を特徴としています。
+ * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution APIはオープンソースのWhatsApp統合APIです。
+
 **Browser-extensions**
- * [plugins](https://github.com/openai/plugins) - OpenAIプラグイン
+ * [compound-engineering-plugin](https://github.com/everyinc/compound-engineering-plugin) - クロードコード、コーデックス、カーソルなどの公式コンパウンドエンジニアリングプラグイン
 
 **CLIs**
- * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - 私のキュレーションされたエージェントスキルライブラリ
- * [bernstein](https://github.com/sipyourdrink-ltd/bernstein) - 30以上のCLI AIコーディングエージェント用の決定論的オーケストレーター。 Gitワークツリーの分離、HMAC監査トレイル、MCPサーバーモード。
- * [paseo](https://github.com/getpaseo/paseo) - 電話、デスクトップ、CLIからリモートでコーディングエージェントを組織化します。
+ * [cmux](https://github.com/manaflow-ai/cmux) - 垂直タブと通知を備えたGhosttyベースのmacOSターミナル、AIコーディングエージェント向けGhosttyベースのmacOSターミナル、AIコーディングエージェント向けの垂直タブと通知
+ * [worktrunk](https://github.com/max-sixty/worktrunk) - Worktrunkは、並列AIエージェントワークフロー向けに設計されたGitワークツリー管理用のCLIです。
 
-**NLP**
+**Others**
+ * [skills](https://github.com/openai/skills) - コーデックスのスキルカタログ
+ * [gh-aw](https://github.com/github/gh-aw) - GitHubエージェントワークフロー
+ * [remodex](https://github.com/emanuele-web04/remodex) - コーデックス用リモコン
+ * [ruler](https://github.com/intellectronica/ruler) - ルーラー - すべてのコーディングエージェントに同じルールを適用します。
+ * [serena](https://github.com/oraios/serena) - コーディング用の強力なMCPツールキットで、意味論的な検索と編集機能を提供します - あなたのエージェントのためのIDE
 
-_Updated on May 04, 2026_ (A total of 2543 repositories listed.)
+_Updated on May 07, 2026_ (A total of 2554 repositories listed.)
 
 ## Table of contents
 
@@ -652,6 +660,8 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * 🔥 [Proma](https://github.com/erlichliu/proma) - ⭐ 601 / 最も滑らかな一般エージェントの体験をあなたのワークフローに持ち込み、100倍のプロユーザー向けの未来の製品を実現する proactive Agent の段階にいます。Claude Agent SDKに基づく完全なオープンソースの実践に基づき、飛書グループチャットの呼び出しをネイティブサポートし、任意の大規模モデルサプライヤーを柔軟に接続できます。トップクラスのエージェント機能が本当に毎日使う場所で実行されるようにします。
  * [openagent](https://github.com/the-open-agent/openagent) - ⚡️AIクラウドOS：オープンソースのエンタープライズレベルのAI知識ベースおよびMCP（モデルコンテキストプロトコル）/A2A（エージェント間）管理プラットフォーム、管理者UI、ユーザー管理、シングルサインオンをサポート⚡️、ChatGPT、Claude、Llama、Ollama、HuggingFaceなどをサポート、チャットボット
  * [AgentOS](https://github.com/spharxteam/agentos) - Airymax AgentOS：200K以上のコンテキスト＆10Mのメモリ、99.1％の精度で1000時間のタスク、80％のトークン削減、5倍の業界効率。OpenClaw、openJiuwen、LangChain、Claude＆OpenAI APIとネイティブ互換性があります。より多くのエージェントプロトコルが近日公開予定です。
+ * [ruflo](https://github.com/ruvnet/ruflo) - 🌊 クロード向けの先進的なエージェントオーケストレーションプラットフォーム。インテリジェントなマルチエージェントスワームを展開し、自律型ワークフローを調整し、会話型AIシステムを構築します。企業向けのアーキテクチャ、自己学習型スワームインテリジェンス、RAG統合を特徴としています。
+ * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution APIはオープンソースのWhatsApp統合APIです。
 
 ## Browser-extensions
 
@@ -881,6 +891,7 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * ✅ [openai-cpa](https://github.com/wenfxl/openai-cpa) - ⭐ 1k / デュアルエンジン（高速プロトコル+検出防止ブラウザ）を備えた分散自動化プラットフォームは、大規模登録に適しています。クラスターワーカー、メールエンジン、CPA/Sub2API倉庫を統括します。
  * 🔥 [nothumansearch](https://github.com/unitedideas/nothumansearch) - ⭐ 0 / AIエージェント用の検索エンジン-サイトをエージェントの準備状況でランク付けします（llms.txt、OpenAPI、MCP、ai-plugin）。MCPサーバー、REST API、フルテキスト検索。8,000以上のインデックスされたサイト。
  * [plugins](https://github.com/openai/plugins) - OpenAIプラグイン
+ * [compound-engineering-plugin](https://github.com/everyinc/compound-engineering-plugin) - クロードコード、コーデックス、カーソルなどの公式コンパウンドエンジニアリングプラグイン
 
 ## CLIs
 
@@ -1083,6 +1094,8 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - 私のキュレーションされたエージェントスキルライブラリ
  * [bernstein](https://github.com/sipyourdrink-ltd/bernstein) - 30以上のCLI AIコーディングエージェント用の決定論的オーケストレーター。 Gitワークツリーの分離、HMAC監査トレイル、MCPサーバーモード。
  * [paseo](https://github.com/getpaseo/paseo) - 電話、デスクトップ、CLIからリモートでコーディングエージェントを組織化します。
+ * [cmux](https://github.com/manaflow-ai/cmux) - 垂直タブと通知を備えたGhosttyベースのmacOSターミナル、AIコーディングエージェント向けGhosttyベースのmacOSターミナル、AIコーディングエージェント向けの垂直タブと通知
+ * [worktrunk](https://github.com/max-sixty/worktrunk) - Worktrunkは、並列AIエージェントワークフロー向けに設計されたGitワークツリー管理用のCLIです。
 
 ## Reimplementations
 
@@ -2424,4 +2437,9 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * ⚠️ [rewind-for-ai-chats](https://github.com/pme26elvis/rewind-for-ai-chats) - ⭐ 2 / JSONのインポート、アナリティクス、共有可能なリキャップカードを備えています。
  * ✅ [operant-mcp](https://github.com/operantlabs/operant-mcp) - ⭐ 7 / このMCPを差し込むことで、あなたのAIエージェントをハッカーに変える
  * ⚠️ [cchub](https://github.com/moresl/cchub) - ⭐ repo not found / CCHub - クロードコード生態管理プラットフォーム | クロードコードエコシステム管理プラットフォーム（MCP、スキル、フック、設定）
+ * [skills](https://github.com/openai/skills) - コーデックスのスキルカタログ
+ * [gh-aw](https://github.com/github/gh-aw) - GitHubエージェントワークフロー
+ * [remodex](https://github.com/emanuele-web04/remodex) - コーデックス用リモコン
+ * [ruler](https://github.com/intellectronica/ruler) - ルーラー - すべてのコーディングエージェントに同じルールを適用します。
+ * [serena](https://github.com/oraios/serena) - コーディング用の強力なMCPツールキットで、意味論的な検索と編集機能を提供します - あなたのエージェントのためのIDE
 

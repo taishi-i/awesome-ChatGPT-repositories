@@ -17,10 +17,10 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-- **Find tools by topic** — ask for RAG frameworks, agent libraries, chatbot UIs, CLI tools, and more
-- **Filter by category or language** — narrow results to a specific category (e.g. `CLIs`, `NLP`) or programming language
-- **Multilingual queries** — search in Japanese, Chinese, Korean, or any language
-- **Scored results** — each result is ranked by relevance and project quality
+ **Find tools by topic** — ask for RAG frameworks, agent libraries, chatbot UIs, CLI tools, and more
+ **Filter by category or language** — narrow results to a specific category (e.g. `CLIs`, `NLP`) or programming language
+ **Multilingual queries** — search in Japanese, Chinese, Korean, or any language
+ **Scored results** — each result is ranked by relevance and project quality
 
 **Install as a plugin:**
 ```
@@ -39,18 +39,20 @@ Then invoke the skill as:
 
 ## The latest additions 🎉
 
+**Chatbots**
+ * Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems.
+ * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution API is an open-source WhatsApp integration API
+
 **Browser-extensions**
- * [plugins](https://github.com/openai/plugins) - OpenAI Plugins
 
 **CLIs**
- * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - my curated agent skills library
- * Git worktree isolation, HMAC audit trail, MCP server mode.
- * Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph.
+ * [codeburn](https://github.com/getagentseal/codeburn) - See where your AI coding tokens go.
 
-**NLP**
- * [wuphf](https://github.com/nex-crm/wuphf) - WUPHF is a collaborative office of AI employees who build and maintain their own knowledge base to never lose context for the tasks you give them.
+**Others**
+ * [gh-aw](https://github.com/github/gh-aw) - GitHub Agentic Workflows
+ * [serena](https://github.com/oraios/serena) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
 
-_Updated on May 04, 2026_ (A total of 2543 repositories listed.)
+_Updated on May 07, 2026_ (A total of 2554 repositories listed.)
 
 ## Table of contents
 
@@ -660,6 +662,7 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * 🔥 [Proma](https://github.com/erlichliu/proma) - ⭐ 601 / 把最丝滑的通用 Agent 体验带进你的工作流，为 100x 专业用户而生的未来产品，正在实现 proactive Agent 阶段。基于 Claude Agent SDK 的完整开源实践，原生支持飞书群聊调用、灵活接入任意大模型供应商 —— 让顶级 Agent 能力真正跑在你每天用的地方。
  * Demo: https://demo.openagentai.org
  * [AgentOS](https://github.com/spharxteam/agentos) - Airymax AgentOS: 200K+ context & 10M memory, 1000h tasks at 99.1% accuracy, 80% token reduction, 5× industry efficiency. Natively compatible with OpenClaw, openJiuwen, LangChain, Claude & OpenAI APIs; more agent protocols coming.
+ * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution API is an open-source WhatsApp integration API
 
 ## Browser-extensions
 
@@ -1076,6 +1079,8 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * 🔥 [openrelay](https://github.com/romgx/openrelay) - ⭐ 1.6k / 几百个免费 AI 模型配额，一键接入本地项目。| Hundreds of free AI model quotas, one-click access to local projects.
  * 🔥 [snow-cli](https://github.com/mayday-wpf/snow-cli) - ⭐ 574 / Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.
  * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - my curated agent skills library
+ * Git worktree isolation, HMAC audit trail, MCP server mode.
+ * Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph.
  * [open-design](https://github.com/nexu-io/open-design) - Kimi CLI.
 
 ## Reimplementations
@@ -1498,6 +1503,7 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * 🔥 [open-multi-agent](https://github.com/jackchen-me/open-multi-agent) - ⭐ 6k / TypeScript multi-agent framework — one runTeam() call from goal to result. Auto task decomposition, parallel execution. 3 dependencies, deploys anywhere Node.js runs.
  * 🔥 [CowAgent](https://github.com/zhayujie/cowagent) - ⭐ 44k / CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、通过长期记忆和知识库不断成长，比OpenClaw更轻量和便捷。同时支持微信、飞书、钉钉、企微、QQ、公众号、网页等接入，可选择OpenAI/Claude/Gemini/DeepSeek/ Qwen/GLM/Kimi/LinkAI，能处理文本、语音、图片和文件，可快速搭建个人AI助理和企业数字员工。
  * [SwiftLM](https://github.com/sharpai/swiftlm) - ⚡ Native MLX Swift LLM inference server for Apple Silicon. OpenAI-compatible API, SSD streaming for 100B+ MoE models, TurboQuant KV cache compression, MACOS + iOS iPhone app.
+ * [wuphf](https://github.com/nex-crm/wuphf) - WUPHF is a collaborative office of AI employees who build and maintain their own knowledge base to never lose context for the tasks you give them.
 
 ## Langchain
 
@@ -2380,4 +2386,6 @@ _Updated on May 04, 2026_ (A total of 2543 repositories listed.)
  * ⚠️ [rewind-for-ai-chats](https://github.com/pme26elvis/rewind-for-ai-chats) - ⭐ 2 / JSON import, analytics, and shareable recap cards.
  * ⚠️ [cchub](https://github.com/moresl/cchub) - ⭐ repo not found / CCHub - Claude Code 生态管理平台 | Claude Code Ecosystem Management Platform (MCP, Skills, Hooks, Config)
  * [skill.color-expert](https://github.com/meodai/skill.color-expert) - Agent skill for color science expertise. Many references covering color spaces, accessibility (APCA, WCAG), palette   generation, pigment mixing, and historical color theory.
+ * [gh-aw](https://github.com/github/gh-aw) - GitHub Agentic Workflows
+ * [serena](https://github.com/oraios/serena) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
 
