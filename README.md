@@ -25,7 +25,7 @@ The code that builds this repository was written with AI tools. No model output 
 **Install as a plugin:**
 ```
 /plugin marketplace add taishi-i/awesome-ChatGPT-repositories
-/plugin install awesome-chatgpt-search@awesome-chatgpt-search
+/plugin install awesome-chatgpt-search@awesome-chatgpt-repositories
 ```
 
 Then invoke the skill as:
