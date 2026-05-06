@@ -17,6 +17,11 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
+- **Find tools by topic** — ask for RAG frameworks, agent libraries, chatbot UIs, CLI tools, and more
+- **Filter by category or language** — narrow results to a specific category (e.g. `CLIs`, `NLP`) or programming language
+- **Multilingual queries** — search in Japanese, Chinese, Korean, or any language
+- **Scored results** — each result is ranked by relevance and project quality
+
 **Install as a plugin:**
 ```
 /plugin marketplace add taishi-i/awesome-ChatGPT-repositories
@@ -31,8 +36,6 @@ Then invoke the skill as:
 /awesome-chatgpt-search:search fine-tuning
 /awesome-chatgpt-search:search list categories
 ```
-
-Queries in any language are supported (Japanese, Chinese, Korean, etc.).
 
 ## The latest additions 🎉
 
