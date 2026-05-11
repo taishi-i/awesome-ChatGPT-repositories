@@ -675,6 +675,7 @@ _Updated on May 11, 2026_ (A total of 2565 repositories listed.)
  * Demo: https://demo.openagentai.org
  * 🔥 [AgentOS](https://github.com/spharxteam/agentos) - ⭐ 1.1k / Airymax AgentOS: 200K+ context & 10M memory, 1000h tasks at 99.1% accuracy, 80% token reduction, 5× industry efficiency. Natively compatible with OpenClaw, openJiuwen, LangChain, Claude & OpenAI APIs; more agent protocols coming.
  * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution API is an open-source WhatsApp integration API
+ * [openclaw-easy-desktop](https://github.com/openclaw-easy/openclaw-easy-desktop) - One-click signed desktop installer (macOS + Windows) for OpenClaw — connects WhatsApp, Telegram, Slack, Discord, Feishu and Line to ChatGPT, Claude, Gemini, DeepSeek, OpenRouter or local Ollama models with 100% local execution.
 
 ## Browser-extensions
 
