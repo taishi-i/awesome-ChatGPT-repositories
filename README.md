@@ -42,18 +42,22 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## The latest additions 🎉
 
-**Prompts**
- * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills is an all-in-one AI skills package.
+**Awesome-lists**
+ * [ai-models](https://github.com/i-need-token/ai-models) - Structured YAML catalog of 4,587 AI models across 95 providers — pricing, context windows, modalities, capabilities. First-party data with TypeScript types and Zod validation.
+
+**Chatbots**
 
 **CLIs**
- * [claurst](https://github.com/kuberwastaken/claurst) - Agentic Coding for Builders who Ship
+ * [Understand-Anything](https://github.com/lum1104/understand-anything) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about.
+ * [muxy](https://github.com/muxy-app/muxy) - Lightweight and Memory efficient terminal for Mac built with SwiftUI and libghostty
+ * Desktop app, self-hosted server, or Docker.
 
-**NLP**
- * [ECC](https://github.com/affaan-m/ecc) - The agent harness performance optimization system.
+**Openai**
 
 **Others**
+ * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
 
-_Updated on May 20, 2026_ (A total of 2582 repositories listed.)
+_Updated on May 26, 2026_ (A total of 2592 repositories listed.)
 
 ## Table of contents
 
@@ -157,8 +161,8 @@ _Updated on May 20, 2026_ (A total of 2582 repositories listed.)
  * ✅ [Awesome-GPT-Image-2-API-Prompts](https://github.com/anil-matcha/awesome-gpt-image-2-api-prompts) - ⭐ 1.9k / Curated GPT-Image-2 prompts for the OpenAI API — portraits, posters, UI mockups, game screenshots, character sheets, and more. Ready-to-use prompts for gpt-image-2.
  * 🔥 [awesome-gpt-image-2-prompts](https://github.com/evolinkai/awesome-gpt-image-2-prompts) - ⭐ 14k / Curated GPT-Image-2 prompts fot the Openai API：image examples across portraits, posters, UI mockups, character sheets, and community experiments.
  * [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) - A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.
+ * [ai-models](https://github.com/i-need-token/ai-models) - Structured YAML catalog of 4,587 AI models across 95 providers — pricing, context windows, modalities, capabilities. First-party data with TypeScript types and Zod validation.
 
- * 🔥 [AI-Models-Catalog](https://github.com/i-need-token/ai-models) - ⭐ 0 / Structured YAML catalog of 4,587+ AI models across 95 providers with pricing, context windows, and capabilities. Interactive catalog at https://i-need-token.github.io/ai-models/
 ## Prompts
 
  * 💤 [gpt-repository-loader](https://github.com/mpoon/gpt-repository-loader) - ⭐ 3k / Convert code repos into an LLM prompt-friendly format.
@@ -336,6 +340,7 @@ _Updated on May 20, 2026_ (A total of 2582 repositories listed.)
  * ✅ [Prompt_Engineering](https://github.com/nirdiamant/prompt_engineering) - ⭐ 7.5k / 22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to advanced strategies for leveraging LLMs.
  * 🔥 [open-codesign](https://github.com/opencoworkai/open-codesign) - ⭐ 5.4k / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.
  * [openpencil](https://github.com/zseven-w/openpencil) - The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.
+ * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills is an all-in-one AI skills package.
 
 ## Chatbots
 
@@ -1095,6 +1100,7 @@ _Updated on May 20, 2026_ (A total of 2582 repositories listed.)
  * [opencove](https://github.com/deadwavewave/opencove) - Your infinite canvas workspace for agents, tasks, knowledge, and research.
  * [openclaw-easy-desktop](https://github.com/openclaw-easy/openclaw-easy-desktop) - OpenClaw Desktop App — No Terminal, No Coding. One-click installer for macOS & Windows.
  * [claurst](https://github.com/kuberwastaken/claurst) - Agentic Coding for Builders who Ship
+ * [muxy](https://github.com/muxy-app/muxy) - Lightweight and Memory efficient terminal for Mac built with SwiftUI and libghostty
 
 ## Reimplementations
 
@@ -1522,6 +1528,7 @@ _Updated on May 20, 2026_ (A total of 2582 repositories listed.)
  * [everything-claude-code](https://github.com/affaan-m/everything-claude-code) - The agent harness performance optimization system.
  * Works with Claude, Cursor, Windsurf.
  * [agent-teams-ai](https://github.com/777genius/agent-teams-ai) - You're the CTO, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch the kanban board and give high-level commands. Build your AI company.
+ * [ECC](https://github.com/affaan-m/ecc) - The agent harness performance optimization system.
 
 ## Langchain
 
@@ -2409,4 +2416,6 @@ _Updated on May 20, 2026_ (A total of 2582 repositories listed.)
  * [open-mercato](https://github.com/open-mercato/open-mercato) - AI-Engineering Foundation Framework built with AI and designed for AI. Ship production grade with AI Agents.
  * [suppr-skills](https://github.com/wilddatax/suppr-skills) - 超能文献（Suppr）AI 文档翻译与学术文献检索技能集
  * Also: 100x faster replacement for ccusage!
+ * [ccx](https://github.com/benedictking/ccx) - Gemini API Proxy - CCX
+ * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
 
