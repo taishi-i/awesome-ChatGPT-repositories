@@ -36,24 +36,16 @@
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [ai-models](https://github.com/i-need-token/ai-models) - 包含4,587個AI模型在95個供應商之間的結構化YAML目錄 - 定價、上下文窗口、模態、功能。具有TypeScript類型和Zod驗證的第一方數據。
-
-**Chatbots**
- * [CrustAI](https://github.com/davesimoes/crustai) - 私人、本地優先的AI助手，支援Telegram、Discord、WhatsApp和Slack
+**Prompts**
 
 **CLIs**
- * [muxy](https://github.com/muxy-app/muxy) - 使用SwiftUI和libghostty構建的輕量級和內存高效的Mac終端使用SwiftUI和libghostty構建的輕量級和內存高效的Mac終端
+ * [jcode](https://github.com/1jehuang/jcode) - 編碼代理器束縛
+ * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - 快速、每日更新的技能和CLI，用於arXiv、PubMed、PMC和政策檢索
 
 **Openai**
- * [codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) - 在Linux上運行OpenAI Codex桌面版-自動安裝程式
+ * [Friday](https://github.com/thesongzhu/friday) - AI個人操作平台，用於監督、證據支持的自動化。
 
-**Others**
- * [takt](https://github.com/nrslib/takt) - TAKT代理協調拓撲 - 定義AI代理如何協調，人類如何介入，以及什麼被記錄 - 在YAML中
- * [ccx](https://github.com/benedictking/ccx) - 克勞德 / 密碼 / 雙子座 API 代理 - CCX
- * [helmor](https://github.com/dohooo/helmor) - 開源本地工作臺，用於多智能體軟件開發。
-
-_Updated on May 26, 2026_ (A total of 2592 repositories listed.)
+_Updated on May 31, 2026_ (A total of 2598 repositories listed.)
 
 ## Table of contents
 
@@ -1142,6 +1134,8 @@ _Updated on May 26, 2026_ (A total of 2592 repositories listed.)
  * [claurst](https://github.com/kuberwastaken/claurst) - 具有出貨能力的建造者的代碼
  * [agent-deck](https://github.com/asheshgoplani/agent-deck) - 用於AI編碼代理的終端會話管理器。Claude、Gemini、OpenCode、Codex等等的一個TUI。
  * [muxy](https://github.com/muxy-app/muxy) - 使用SwiftUI和libghostty構建的輕量級和內存高效的Mac終端使用SwiftUI和libghostty構建的輕量級和內存高效的Mac終端
+ * [jcode](https://github.com/1jehuang/jcode) - 編碼代理器束縛
+ * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - 快速、每日更新的技能和CLI，用於arXiv、PubMed、PMC和政策檢索
 
 ## Reimplementations
 
@@ -2077,6 +2071,7 @@ _Updated on May 26, 2026_ (A total of 2592 repositories listed.)
  * ⚠️ [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - ⭐ 0 / OpenAI GPT用於查詢實時審查數據-126個國家，5,700多起事件
  * 🔥 [chatgpt2api](https://github.com/basketikun/chatgpt2api) - ⭐ 2.2k / ChatGPT官網接口純協議的逆向實現，支持註冊機維持號池額度，支持GPT-Image-2模型、文本模型，兼容多OpenAI接口協議，在線批量生成圖像，號池管理，支持導入CPA、sub2api號池，支持接入Cherry Studio、New Api等軟件。
  * [codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) - 在Linux上運行OpenAI Codex桌面版-自動安裝程式
+ * [Friday](https://github.com/thesongzhu/friday) - AI個人操作平台，用於監督、證據支持的自動化。
 
 ## Others
 
@@ -2521,6 +2516,6 @@ _Updated on May 26, 2026_ (A total of 2592 repositories listed.)
  * [agentmemory](https://github.com/rohitg00/agentmemory) - #1 基於真實世界基準的AI編碼代理持久記憶
  * [suppr-skills](https://github.com/wilddatax/suppr-skills) - 超能文獻（Suppr）AI 文件翻譯與學術文獻檢索技能集
  * [takt](https://github.com/nrslib/takt) - TAKT代理協調拓撲 - 定義AI代理如何協調，人類如何介入，以及什麼被記錄 - 在YAML中
- * [ccx](https://github.com/benedictking/ccx) - 雙子座 API 代理 - CCX
+ * [ccx](https://github.com/benedictking/ccx) - 克勞德 / 密碼 / 雙子座 API 代理 - CCX
  * [helmor](https://github.com/dohooo/helmor) - 開源本地工作臺，用於多智能體軟件開發。
 
