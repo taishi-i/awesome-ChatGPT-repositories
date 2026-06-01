@@ -2418,4 +2418,5 @@ _Updated on May 31, 2026_ (A total of 2598 repositories listed.)
  * Also: 100x faster replacement for ccusage!
  * [ccx](https://github.com/benedictking/ccx) - Gemini API Proxy - CCX
  * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
+ * Bash + jq, MIT.
 
