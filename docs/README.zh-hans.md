@@ -36,16 +36,18 @@
 
 ## The latest additions 🎉
 
+**Awesome-lists**
+ * [awesome-gpt-image-2](https://github.com/youmind-openlab/awesome-gpt-image-2) - 🚀 世界上最大的GPT图像2提示库，每天更新 - 2000多个精选提示与预览图像，支持16种语言。OpenAI的下一代图像模型具有像素完美的文本渲染，跨图像一致性和商业级插图。免费并开放。
+
 **Prompts**
+ * [eval-harness](https://github.com/nano-step/eval-harness) - LLM代理的行为回归测试。4类属性，6字段失败模式，成本门控，易变检测。Bash + jq。今天与opencode一起使用，可插拔的运行器。
 
 **CLIs**
- * [jcode](https://github.com/1jehuang/jcode) - 编码代理工具
- * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - 快速、每日更新的 arXiv、PubMed、PMC 和政策检索技能和命令行界面
 
-**Openai**
- * [Friday](https://github.com/thesongzhu/friday) - AI个人运营平台，监督、有证据支持的自动化。
+**NLP**
+ * [MemOS](https://github.com/memtensor/memos) - 自我进化的记忆操作系统，用于LLM和AI代理：超持久的记忆，混合检索，跨任务技能重复利用，节省35.24%的令牌
 
-_Updated on May 31, 2026_ (A total of 2598 repositories listed.)
+_Updated on June 05, 2026_ (A total of 2602 repositories listed.)
 
 ## Table of contents
 
@@ -155,6 +157,7 @@ _Updated on May 31, 2026_ (A total of 2598 repositories listed.)
  * 🔥 [awesome-gpt-image-2-prompts](https://github.com/evolinkai/awesome-gpt-image-2-prompts) - ⭐ 14k / Openai API的策展GPT-Image-2提示：跨肖像、海报、UI模型、角色表和社区实验的图像示例。
  * [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) - 一个由独立建立的人工智能初创公司组成的策划清单 - 仅包括自助、前种子和天使投资的产品。
  * [ai-models](https://github.com/i-need-token/ai-models) - 包含4,587个AI模型的结构化YAML目录，涵盖95个提供商 - 定价、上下文窗口、模态、能力。具有TypeScript类型和Zod验证的第一方数据。输出：包含4,587个AI模型的结构化YAML目录，涵盖95个提供商 - 定价、上下文窗口、模态、能力。具有TypeScript类型和Zod验证的第一方数据。
+ * [awesome-gpt-image-2](https://github.com/youmind-openlab/awesome-gpt-image-2) - 🚀 世界上最大的GPT图像2提示库，每天更新 - 2000多个精选提示与预览图像，支持16种语言。OpenAI的下一代图像模型具有像素完美的文本渲染，跨图像一致性和商业级插图。免费并开放。
 
 ## Prompts
 
@@ -334,6 +337,7 @@ _Updated on May 31, 2026_ (A total of 2598 repositories listed.)
  * ✅ [Prompt_Engineering](https://github.com/nirdiamant/prompt_engineering) - ⭐ 7.5k / 22个快速的工程技术，配有实践Jupyter Notebook教程，从基本概念到利用LLMs的高级策略。
  * [openpencil](https://github.com/zseven-w/openpencil) - 世界上第一个开源AI原生矢量设计工具，也是第一个具有并发代理团队功能的工具。设计即代码。将提示直接转换为UI在实时画布上。是铅笔的现代替代品。
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills是一款全能的AI技能包。它无缝地将专家级能力和上下文管理集成到一个通用技能包中，使任何AI代理能够立即升级其功能，消除了碎片化的摩擦。
+ * [eval-harness](https://github.com/nano-step/eval-harness) - LLM代理的行为回归测试。4类属性，6字段失败模式，成本门控，易变检测。Bash + jq。今天与opencode一起使用，可插拔的运行器。
 
 ## Chatbots
 
@@ -1603,6 +1607,7 @@ _Updated on May 31, 2026_ (A total of 2598 repositories listed.)
  * [datachain](https://github.com/datachain-ai/datachain) - 数据内存：AI代理的操作数据上下文层 - 图像、视频、文档和表格的输入，版本化数据集
  * [everything-claude-code](https://github.com/affaan-m/everything-claude-code) - 代理商利用性能优化系统。为克劳德代码、密码、开放代码、光标等进行技能、直觉、记忆、安全和研究优先的开发。
  * [dakera-mcp](https://github.com/dakera-ai/dakera-mcp) - 自托管的MCP服务器用于AI代理记忆 - 83个工具，87.8%的LoCoMo。与Claude，Cursor，Windsurf配合使用。
+ * [MemOS](https://github.com/memtensor/memos) - 自我进化的记忆操作系统，用于LLM和AI代理：超持久的记忆，混合检索，跨任务技能重复利用，节省35.24%的令牌
 
 ## Langchain
 
