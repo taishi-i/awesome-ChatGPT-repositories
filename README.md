@@ -42,19 +42,13 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## The latest additions 🎉
 
-**Awesome-lists**
- * [awesome-gpt-image-2](https://github.com/youmind-openlab/awesome-gpt-image-2) - 🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.
+**Browser-extensions**
+ * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH
 
-**Prompts**
- * Bash + jq. Works with opencode today, build script-pluggable.
+**Langchain**
+ * [GoModel](https://github.com/enterpilot/gomodel) - AI gateway written in Go. LiteLLM alternative with observability, guardrails, streaming, costs and usage tracking.
 
-**CLIs**
- * Multi-agent knowledge engine, grounded Q&A with file paths and line numbers. Works in any AI IDE.
-
-**NLP**
- * [MemOS](https://github.com/memtensor/memos) - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings
-
-_Updated on June 05, 2026_ (A total of 2602 repositories listed.)
+_Updated on June 09, 2026_ (A total of 2605 repositories listed.)
 
 ## Table of contents
 
@@ -339,6 +333,7 @@ _Updated on June 05, 2026_ (A total of 2602 repositories listed.)
  * 🔥 [open-codesign](https://github.com/opencoworkai/open-codesign) - ⭐ 5.4k / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.
  * [openpencil](https://github.com/zseven-w/openpencil) - The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills is an all-in-one AI skills package.
+ * Bash + jq. Works with opencode today, build script-pluggable.
 
 ## Chatbots
 
@@ -900,6 +895,7 @@ _Updated on June 05, 2026_ (A total of 2602 repositories listed.)
  * ✅ [openai-cpa](https://github.com/wenfxl/openai-cpa) - ⭐ 1.1k / Distributed Automation Platform with Dual-Engine (High-speed Protocol + Anti-detection Browser) for high-scale registration. Orchestrates cluster workers, mail engines, and CPA/Sub2API warehouses.
  * MCP server, REST API, full-text search. 8,000+ indexed sites.
  * 🔥 [plugins](https://github.com/openai/plugins) - ⭐ 1.1k / OpenAI Plugins
+ * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH
 
 ## CLIs
 
@@ -1104,6 +1100,7 @@ _Updated on June 05, 2026_ (A total of 2602 repositories listed.)
  * [jcode](https://github.com/1jehuang/jcode) - Coding Agent Harness
  * Only official website: ccswitch.io
  * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - Fast, daily-updated skill and CLI for arXiv, PubMed, PMC, and policy retrieval
+ * Multi-agent knowledge engine, grounded Q&A with file paths and line numbers. Works in any AI IDE.
 
 ## Reimplementations
 
