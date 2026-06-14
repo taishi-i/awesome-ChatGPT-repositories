@@ -40,13 +40,23 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
+**Prompts**
+ * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
+
 **Browser-extensions**
- * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH
+ * Multi-provider, MCP, skills, plugins, agent teams.
 
-**Langchain**
- * [GoModel](https://github.com/enterpilot/gomodel) - AI gateway written in Go. LiteLLM alternative with observability, guardrails, streaming, costs and usage tracking.
+**CLIs**
+ * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
+ * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
 
-_Updated on June 09, 2026_ (A total of 2605 repositories listed.)
+**Openai**
+ * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - Image generation and editing tool based on OpenAI gpt-image-2 API
+
+**Others**
+ * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
+
+_Updated on June 15, 2026_ (A total of 2614 repositories listed.)
 
 ## Table of contents
 
@@ -331,6 +341,7 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * [openpencil](https://github.com/zseven-w/openpencil) - The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills is an all-in-one AI skills package.
  * Bash + jq. Works with opencode today, build script-pluggable.
+ * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
 
 ## Chatbots
 
@@ -1096,6 +1107,8 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * Only official website: ccswitch.io
  * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - Fast, daily-updated skill and CLI for arXiv, PubMed, PMC, and policy retrieval
  * Multi-agent knowledge engine, grounded Q&A with file paths and line numbers. Works in any AI IDE.
+ * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
+ * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
 
 ## Reimplementations
 
@@ -1686,6 +1699,7 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * 🔥 [swarmclaw](https://github.com/swarmclawai/swarmclaw) - ⭐ 473 / Self-hosted multi-agent AI runtime with MCP server support.
  * 🔥 [kronk](https://github.com/ardanlabs/kronk) - ⭐ 612 / Your personal engine for running open source models locally. Use Go for hardware accelerated local inference with llama.cpp directly integrated into your Go applications via the yzma module. Kronk provides a high-level API that feels similar to using an Op
  * A private, BYOK alternative to Claude Code, Claude for Work, and OpenAI Codex with 20+ tools, 100+ models via OpenRouter, MCP, and Ollama. Free, MIT-licensed, no telemetry.
+ * [GoModel](https://github.com/enterpilot/gomodel) - AI gateway written in Go. LiteLLM alternative with observability, guardrails, streaming, costs and usage tracking.
 
 ## Unity
 
@@ -1992,6 +2006,7 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * ⚠️ [chatgpt-action](https://github.com/voidly-ai/chatgpt-action) - ⭐ 0 / OpenAI GPT Action for querying real-time censorship data — 126+ countries, 5,700+ incidents
  * 🔥 [chatgpt2api](https://github.com/basketikun/chatgpt2api) - ⭐ 2.2k / Reverse implementation of the ChatGPT official website interface protocol, supporting registration machine to maintain number pool quota, supporting GPT-Image-2 model, text model, compatible with multiple OpenAI interface protocols, online batch generation of images, number pool management, supporting import of CPA, sub2api number pool, supporting integration with Cherry Studio, New Api and other software.
  * [Friday](https://github.com/thesongzhu/friday) - AI personal operations platform for supervised, evidence-backed automation.
+ * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - Image generation and editing tool based on OpenAI gpt-image-2 API
 
 ## Others
 

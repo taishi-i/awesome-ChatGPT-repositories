@@ -36,13 +36,23 @@
 
 ## The latest additions 🎉
 
+**Prompts**
+ * [ccline](https://github.com/jianshuo/ccline) - 在您的zsh提示符處輸入一個想法，獲得一個答案 - 並運行它建議的命令。
+
 **Browser-extensions**
- * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - 滑鼠懸停翻譯任何語言一次 - Chrome 擴充功能：PDF 翻譯器，電子書，EPUB，OCR，TTS，NETFLIX，YOUTUBE 雙字幕，GOOGLE DOCS，AI，檢視器，GMAIL，寫作，圖片，雙字幕，漫畫，懸停，字典，WEBTOON，EDGE，日文，英文
+ * [thClaws](https://github.com/thclaws/thclaws) - 開源AI代理程式，使用原生Rust語言 — GUI、CLI、無頭模式和Web應用程式皆可從單一二進制檔案中操作。支援多個供應商、MCP、技能、插件和代理團隊。
 
-**Langchain**
- * [harness-sdk](https://github.com/strands-agents/harness-sdk) - 一種以模型驅動的方法，在僅需幾行代碼中建立AI代理。
+**CLIs**
+ * [herdr](https://github.com/ogulcancelik/herdr) - 存在於您終端機中的代理多路復用器。存在於您終端機中的代理多路復用器。
+ * [Observal](https://github.com/blazeup-ai/observal) - Observal是一個統一的代理註冊和分析平台。
 
-_Updated on June 09, 2026_ (A total of 2605 repositories listed.)
+**Openai**
+ * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - 基於 OpenAI gpt-image-2 API 的圖片生成與編輯工具
+
+**Others**
+ * [evo](https://github.com/evo-hq/evo) - 將您的代碼庫轉換為自動研究循環-發現要測量的內容，儀器化基準測試，然後運行具有平行子代理的樹搜索。
+
+_Updated on June 15, 2026_ (A total of 2614 repositories listed.)
 
 ## Table of contents
 
@@ -334,6 +344,7 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * [openpencil](https://github.com/zseven-w/openpencil) - 世界上第一個開源AI原生矢量設計工具，也是第一個具有同時代理團隊功能的工具。設計即代碼。將提示直接轉換為UI在實時畫布上。是鉛筆的現代替代品。
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills 是一個全方位的 AI 技能套件。它無縫地將專家級能力和上下文管理整合到一個通用技能套件中，使任何 AI 代理能夠立即升級其功能，消除了碎片化的摩擦。
  * [eval-harness](https://github.com/nano-step/eval-harness) - LLM代理的行為回歸測試。4類歸因，6字段失敗模式，成本閘控，不穩定檢測。Bash + jq。今天與opencode一起工作，可插拔運行。
+ * [ccline](https://github.com/jianshuo/ccline) - 在您的zsh提示符處輸入一個想法，獲得一個答案 - 並運行它建議的命令。
 
 ## Chatbots
 
@@ -924,6 +935,7 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * 🔥 [nothumansearch](https://github.com/unitedideas/nothumansearch) - ⭐ 0 / 人工智慧代理搜尋引擎 - 依代理準備度排名網站（llms.txt，OpenAPI，MCP，ai-plugin）。MCP伺服器，REST API，全文檢索。已索引超過8,000個網站。
  * 🔥 [plugins](https://github.com/openai/plugins) - ⭐ 1.1k / OpenAI 插件
  * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - 滑鼠懸停翻譯任何語言一次 - Chrome 擴充功能：PDF 翻譯器，電子書，EPUB，OCR，TTS，NETFLIX，YOUTUBE 雙字幕，GOOGLE DOCS，AI，檢視器，GMAIL，寫作，圖片，雙字幕，漫畫，懸停，字典，WEBTOON，EDGE，日文，英文
+ * [thClaws](https://github.com/thclaws/thclaws) - 開源AI代理程式，使用原生Rust語言 — GUI、CLI、無頭模式和Web應用程式皆可從單一二進制檔案中操作。支援多個供應商、MCP、技能、插件和代理團隊。
 
 ## CLIs
 
@@ -1136,6 +1148,8 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * [muxy](https://github.com/muxy-app/muxy) - 使用SwiftUI和libghostty構建的輕量級和內存高效的Mac終端使用SwiftUI和libghostty構建的輕量級和內存高效的Mac終端
  * [jcode](https://github.com/1jehuang/jcode) - 編碼代理器束縛
  * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - 快速、每日更新的技能和CLI，用於arXiv、PubMed、PMC和政策檢索
+ * [herdr](https://github.com/ogulcancelik/herdr) - 存在於您終端機中的代理多路復用器。存在於您終端機中的代理多路復用器。
+ * [Observal](https://github.com/blazeup-ai/observal) - Observal是一個統一的代理註冊和分析平台。
 
 ## Reimplementations
 
@@ -2074,6 +2088,7 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * 🔥 [chatgpt2api](https://github.com/basketikun/chatgpt2api) - ⭐ 2.2k / ChatGPT官網接口純協議的逆向實現，支持註冊機維持號池額度，支持GPT-Image-2模型、文本模型，兼容多OpenAI接口協議，在線批量生成圖像，號池管理，支持導入CPA、sub2api號池，支持接入Cherry Studio、New Api等軟件。
  * [codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) - 在Linux上運行OpenAI Codex桌面版-自動安裝程式
  * [Friday](https://github.com/thesongzhu/friday) - AI個人操作平台，用於監督、證據支持的自動化。
+ * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - 基於 OpenAI gpt-image-2 API 的圖片生成與編輯工具
 
 ## Others
 
@@ -2520,4 +2535,5 @@ _Updated on June 09, 2026_ (A total of 2605 repositories listed.)
  * [takt](https://github.com/nrslib/takt) - TAKT代理協調拓撲 - 定義AI代理如何協調，人類如何介入，以及什麼被記錄 - 在YAML中
  * [ccx](https://github.com/benedictking/ccx) - 克勞德 / 密碼 / 雙子座 API 代理 - CCX
  * [helmor](https://github.com/dohooo/helmor) - 開源本地工作臺，用於多智能體軟件開發。
+ * [evo](https://github.com/evo-hq/evo) - 將您的代碼庫轉換為自動研究循環-發現要測量的內容，儀器化基準測試，然後運行具有平行子代理的樹搜索。
 
