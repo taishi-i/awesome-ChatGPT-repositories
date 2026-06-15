@@ -50,6 +50,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 **CLIs**
  * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
+ * [SuperCLI](https://github.com/javimosch/supercli) - Universal CLI router with 7,000+ plugins.
  * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
 
 **Openai**
