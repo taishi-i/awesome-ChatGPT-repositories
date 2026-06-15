@@ -58,6 +58,9 @@ The code that builds this repository was written with AI tools. No model output 
 **Others**
  * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
 
+**API Gateways**
+ * [AI Relay](https://github.com/MoyuFamily/ai-relay) - Serverless AI API gateway. Supports OpenAI, Claude, DeepSeek, custom providers with multi-provider routing and API key rotation. No server/Docker needed.
+
 _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
 
 ## Table of contents
