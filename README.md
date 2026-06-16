@@ -2439,5 +2439,6 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * Also: 100x faster replacement for ccusage!
  * [ccx](https://github.com/benedictking/ccx) - Gemini API Proxy - CCX
  * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
+ * Agents remember, collaborate, and use tools from day one with persistent memory, multi-agent collaboration (PM/dev/deployment/research), and MCP-style tool integrations.
 
  * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - Runnable Python examples for the Superhighway web search API using the OpenAI API — a news briefing agent, a web search CLI, and a scrape-and-analyze tool.
