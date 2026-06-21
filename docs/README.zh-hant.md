@@ -37,22 +37,24 @@
 ## The latest additions 🎉
 
 **Prompts**
- * [ccline](https://github.com/jianshuo/ccline) - 在您的zsh提示符處輸入一個想法，獲得一個答案 - 並運行它建議的命令。
+ * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免費演示幻燈片設計.md，您可以將其粘貼到ChatGPT、Claude或您的任何AI工具中。
 
-**Browser-extensions**
- * [thClaws](https://github.com/thclaws/thclaws) - 開源AI代理程式，使用原生Rust語言 — GUI、CLI、無頭模式和Web應用程式皆可從單一二進制檔案中操作。支援多個供應商、MCP、技能、插件和代理團隊。
+**Chatbots**
+ * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - 一個易於設置的人工智能助手，全天候為您工作，了解您的喜好並隨著時間變得更好。
 
 **CLIs**
- * [herdr](https://github.com/ogulcancelik/herdr) - 存在於您終端機中的代理多路復用器。存在於您終端機中的代理多路復用器。
- * [Observal](https://github.com/blazeup-ai/observal) - Observal是一個統一的代理註冊和分析平台。
+ * [supercli](https://github.com/javimosch/supercli) - 7,000多種工具。一個CLI。零配置。
 
-**Openai**
- * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - 基於 OpenAI gpt-image-2 API 的圖片生成與編輯工具
+**NLP**
+ * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM理事會計劃它。拉爾夫完美地循環它。OpenCode工作樹運輸它。
+ * [SWE-AF](https://github.com/agent-field/swe-af) - 在AgentField上，用於生產級PR的自主軟件工程小組由AI代理組成：計劃、編碼、測試和發布。
+ * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - Superhighway網絡搜索API的可運行示例 - 搜索、新聞、圖片、刮擦、為AI代理進行研究
 
 **Others**
- * [evo](https://github.com/evo-hq/evo) - 將您的代碼庫轉換為自動研究循環-發現要測量的內容，儀器化基準測試，然後運行具有平行子代理的樹搜索。
+ * [NotFair](https://github.com/nowork-studio/notfair) - 開源Claude代碼技能用於SEO、GEO、Google廣告、Meta廣告
+ * [NarraNexus](https://github.com/netmindai-open/narranexus) - 一個建立代理人聯繫點的框架——智能是從互動中而非孤立中產生的。
 
-_Updated on June 15, 2026_ (A total of 2614 repositories listed.)
+_Updated on June 22, 2026_ (A total of 2626 repositories listed.)
 
 ## Table of contents
 
@@ -345,6 +347,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills 是一個全方位的 AI 技能套件。它無縫地將專家級能力和上下文管理整合到一個通用技能套件中，使任何 AI 代理能夠立即升級其功能，消除了碎片化的摩擦。
  * [eval-harness](https://github.com/nano-step/eval-harness) - LLM代理的行為回歸測試。4類歸因，6字段失敗模式，成本閘控，不穩定檢測。Bash + jq。今天與opencode一起工作，可插拔運行。
  * [ccline](https://github.com/jianshuo/ccline) - 在您的zsh提示符處輸入一個想法，獲得一個答案 - 並運行它建議的命令。
+ * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免費演示幻燈片設計.md，您可以將其粘貼到ChatGPT、Claude或您的任何AI工具中。
 
 ## Chatbots
 
@@ -701,6 +704,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [agor](https://github.com/preset-io/agor) - 在多人畫布上組織克勞德代碼、代碼和雙子會話。管理git工作樹，追踪人工智能對話，並即時可視化您團隊的代理工作。
  * [Hexabot](https://github.com/hexabot-ai/hexabot) - Hexabot v3 是一個人工智慧自動化平台，將工作流程、動作、代理人和對話通道結合在一個運行時中。
  * [CrustAI](https://github.com/davesimoes/crustai) - 私人、本地優先的AI助手，支援Telegram、Discord、WhatsApp和Slack
+ * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - 一個易於設置的人工智能助手，全天候為您工作，了解您的喜好並隨著時間變得更好。
 
 ## Browser-extensions
 
@@ -1150,6 +1154,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [II-Commons-Skills](https://github.com/intelligent-internet/ii-commons-skills) - 快速、每日更新的技能和CLI，用於arXiv、PubMed、PMC和政策檢索
  * [herdr](https://github.com/ogulcancelik/herdr) - 存在於您終端機中的代理多路復用器。存在於您終端機中的代理多路復用器。
  * [Observal](https://github.com/blazeup-ai/observal) - Observal是一個統一的代理註冊和分析平台。
+ * [supercli](https://github.com/javimosch/supercli) - 7,000多種工具。一個CLI。零配置。
 
 ## Reimplementations
 
@@ -1604,6 +1609,9 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [everything-claude-code](https://github.com/affaan-m/everything-claude-code) - 代理商利用性能优化系统。为克劳德代码、密码、开放代码、光标等进行技能、直觉、记忆、安全和研究优先的开发。
  * [dakera-mcp](https://github.com/dakera-ai/dakera-mcp) - 自託管的MCP伺服器用於AI代理記憶 - 83個工具，87.8%的LoCoMo。與Claude、Cursor、Windsurf一起使用。
  * [MemOS](https://github.com/memtensor/memos) - 自我演化記憶體作業系統，適用於LLM和AI代理人：超持久記憶體，混合檢索，跨任務技能重複使用，節省35.24%的令牌。
+ * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM理事會計劃它。拉爾夫完美地循環它。OpenCode工作樹運輸它。
+ * [SWE-AF](https://github.com/agent-field/swe-af) - 在AgentField上，用於生產級PR的自主軟件工程小組由AI代理組成：計劃、編碼、測試和發布。
+ * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - Superhighway網絡搜索API的可運行示例 - 搜索、新聞、圖片、刮擦、為AI代理進行研究
 
 ## Langchain
 
@@ -2536,4 +2544,6 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [ccx](https://github.com/benedictking/ccx) - 克勞德 / 密碼 / 雙子座 API 代理 - CCX
  * [helmor](https://github.com/dohooo/helmor) - 開源本地工作臺，用於多智能體軟件開發。
  * [evo](https://github.com/evo-hq/evo) - 將您的代碼庫轉換為自動研究循環-發現要測量的內容，儀器化基準測試，然後運行具有平行子代理的樹搜索。
+ * [NotFair](https://github.com/nowork-studio/notfair) - 開源Claude代碼技能用於SEO、GEO、Google廣告、Meta廣告
+ * [NarraNexus](https://github.com/netmindai-open/narranexus) - 一個建立代理人聯繫點的框架——智能是從互動中而非孤立中產生的。
 

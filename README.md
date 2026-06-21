@@ -43,26 +43,20 @@ The code that builds this repository was written with AI tools. No model output 
 ## The latest additions 🎉
 
 **Prompts**
- * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
 
-**Browser-extensions**
- * Multi-provider, MCP, skills, plugins, agent teams.
+**Chatbots**
+ * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 
 **CLIs**
- * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
- * [SuperCLI](https://github.com/javimosch/supercli) - Universal CLI router with 7,000+ plugins.
- * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
+ * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
 
-**Openai**
- * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - 基于 OpenAI gpt-image-2 API 的图片生成与编辑工具
+**NLP**
+ * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
 
 **Others**
- * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
+ * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
 
-**API Gateways**
- * [AI Relay](https://github.com/MoyuFamily/ai-relay) - Serverless AI API gateway. Supports OpenAI, Claude, DeepSeek, custom providers with multi-provider routing and API key rotation. No server/Docker needed.
-
-_Updated on June 15, 2026_ (A total of 2614 repositories listed.)
+_Updated on June 22, 2026_ (A total of 2626 repositories listed.)
 
 ## Table of contents
 
@@ -349,7 +343,6 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills is an all-in-one AI skills package.
  * Bash + jq. Works with opencode today, build script-pluggable.
  * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
- * [presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts) - 56 free slide-design prompts for ChatGPT and Claude, each a full deck theme with a pinned color palette, fonts, and layout rules.
 
 ## Chatbots
 
@@ -683,6 +676,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution API is an open-source WhatsApp integration API
  * Manage git worktrees, track AI conversations, and visualize your team's agentic work in real-time.
  * [Hexabot](https://github.com/hexabot-ai/hexabot) - Hexabot v3 is an AI automation platform, combining workflows, actions, agents, and conversational channels in one runtime.
+ * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 
 ## Browser-extensions
 
@@ -912,6 +906,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * MCP server, REST API, full-text search. 8,000+ indexed sites.
  * 🔥 [plugins](https://github.com/openai/plugins) - ⭐ 1.1k / OpenAI Plugins
  * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH
+ * Multi-provider, MCP, skills, plugins, agent teams.
 
 ## CLIs
 
@@ -1119,6 +1114,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * Multi-agent knowledge engine, grounded Q&A with file paths and line numbers. Works in any AI IDE.
  * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
  * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
+ * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
 
 ## Reimplementations
 
@@ -1548,6 +1544,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [agent-teams-ai](https://github.com/777genius/agent-teams-ai) - You're the CTO, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch the kanban board and give high-level commands. Build your AI company.
  * [ECC](https://github.com/affaan-m/ecc) - The agent harness performance optimization system.
  * [MemOS](https://github.com/memtensor/memos) - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings
+ * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
 
 ## Langchain
 
@@ -2440,8 +2437,6 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * Also: 100x faster replacement for ccusage!
  * [ccx](https://github.com/benedictking/ccx) - Gemini API Proxy - CCX
  * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
- * Agents remember, collaborate, and use tools from day one with persistent memory, multi-agent collaboration (PM/dev/deployment/research), and MCP-style tool integrations.
+ * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
+ * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
 
- * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - Runnable Python examples for the Superhighway web search API using the OpenAI API — a news briefing agent, a web search CLI, and a scrape-and-analyze tool.
- * Connects to live data through Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
- * Built on OpenCode.

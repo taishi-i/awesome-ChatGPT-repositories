@@ -41,22 +41,20 @@ Your contributions are always welcome! Before contributing, please read [the gui
 ## The latest additions 🎉
 
 **Prompts**
- * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
 
-**Browser-extensions**
- * Multi-provider, MCP, skills, plugins, agent teams.
+**Chatbots**
+ * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 
 **CLIs**
- * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
- * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
+ * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
 
-**Openai**
- * [gpt_image_playground](https://github.com/cooksleep/gpt_image_playground) - Image generation and editing tool based on OpenAI gpt-image-2 API
+**NLP**
+ * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
 
 **Others**
- * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
+ * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
 
-_Updated on June 15, 2026_ (A total of 2614 repositories listed.)
+_Updated on June 22, 2026_ (A total of 2626 repositories listed.)
 
 ## Table of contents
 
@@ -676,6 +674,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution API is an open-source WhatsApp integration API
  * Manage git worktrees, track AI conversations, and visualize your team's agentic work in real-time.
  * [Hexabot](https://github.com/hexabot-ai/hexabot) - Hexabot v3 is an AI automation platform, combining workflows, actions, agents, and conversational channels in one runtime.
+ * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 
 ## Browser-extensions
 
@@ -904,6 +903,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * MCP server, REST API, full-text search. 8,000+ indexed sites.
  * 🔥 [plugins](https://github.com/openai/plugins) - ⭐ 1.1k / OpenAI Plugins
  * [MouseTooltipTranslator](https://github.com/ttop32/mousetooltiptranslator) - Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH
+ * Multi-provider, MCP, skills, plugins, agent teams.
 
 ## CLIs
 
@@ -1109,6 +1109,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * Multi-agent knowledge engine, grounded Q&A with file paths and line numbers. Works in any AI IDE.
  * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
  * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
+ * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
 
 ## Reimplementations
 
@@ -1535,6 +1536,7 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [agent-teams-ai](https://github.com/777genius/agent-teams-ai) - You're the CTO, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch the kanban board and give high-level commands. Build your AI company.
  * [ECC](https://github.com/affaan-m/ecc) - The agent harness performance optimization system.
  * [MemOS](https://github.com/memtensor/memos) - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings
+ * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
 
 ## Langchain
 
@@ -2420,4 +2422,6 @@ _Updated on June 15, 2026_ (A total of 2614 repositories listed.)
  * [suppr-skills](https://github.com/wilddatax/suppr-skills) - Superpower Literature (Suppr) AI Document Translation and Academic Literature Retrieval Skills Collection
  * Also: 100x faster replacement for ccusage!
  * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
+ * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
+ * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
 
