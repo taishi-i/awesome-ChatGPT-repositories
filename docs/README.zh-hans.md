@@ -36,25 +36,17 @@
 
 ## The latest additions 🎉
 
-**Prompts**
- * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免费演示幻灯片设计.md，您可以粘贴到ChatGPT、Claude或您的任何AI工具中。
-
-**Chatbots**
- * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - 一个易于设置的AI助手，全天候为您工作，了解您的偏好，并随着时间的推移变得更加智能。
-
 **CLIs**
- * [supercli](https://github.com/javimosch/supercli) - 7000多种工具。一个CLI。零配置。
+ * [plannotator](https://github.com/backnotprop/plannotator) - 标注和审查编码代理计划和代码差异，可视化地与团队分享，一键向代理发送反馈。
 
 **NLP**
- * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM理事会计划。拉尔夫完美地循环。OpenCode工作树发货。
- * [SWE-AF](https://github.com/agent-field/swe-af) - AgentField上的自主软件工程团队由AI代理组成，用于生产级PR：计划、编码、测试和发布。
- * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - 超级高速公路网络搜索API的可运行示例-搜索、新闻、图片、抓取、为AI代理进行研究
 
 **Others**
- * [NotFair](https://github.com/nowork-studio/notfair) - 开源克劳德代码技能用于SEO、GEO、Google广告、Meta广告
- * [NarraNexus](https://github.com/netmindai-open/narranexus) - 一个用于构建代理人网络的框架——智能是由互动而非孤立产生的。
+ * [Memoh](https://github.com/memohai/memoh) - ✨ 这是一个开源的多代理平台。每个代理都有自己的计算机、桌面、网络和长期记忆。您可以自带密钥，或者像克劳德代码、Codex等一样托管您的编码代理。
+ * [Trellis](https://github.com/mindfold-ai/trellis) - 最好的代理利用。
+ * [nezha](https://github.com/hanshuaikang/nezha) - AI代理时代的代码编辑器。在您的计算机上运行多个克劳德代码和Codex代理，跨项目运行。
 
-_Updated on June 22, 2026_ (A total of 2626 repositories listed.)
+_Updated on June 25, 2026_ (A total of 2634 repositories listed.)
 
 ## Table of contents
 
@@ -1159,6 +1151,7 @@ _Updated on June 22, 2026_ (A total of 2626 repositories listed.)
  * [herdr](https://github.com/ogulcancelik/herdr) - 生活在您终端的代理复用器。输出：生活在您终端的代理复用器。
  * [Observal](https://github.com/blazeup-ai/observal) - Observal是一个统一的代理注册和分析平台。
  * [supercli](https://github.com/javimosch/supercli) - 7000多种工具。一个CLI。零配置。
+ * [plannotator](https://github.com/backnotprop/plannotator) - 标注和审查编码代理计划和代码差异，可视化地与团队分享，一键向代理发送反馈。
 
 ## Reimplementations
 
@@ -1624,7 +1617,6 @@ _Updated on June 22, 2026_ (A total of 2626 repositories listed.)
  * [dakera-mcp](https://github.com/dakera-ai/dakera-mcp) - 自托管的MCP服务器用于AI代理记忆 - 83个工具，87.8%的LoCoMo。与Claude，Cursor，Windsurf配合使用。
  * [MemOS](https://github.com/memtensor/memos) - 自我进化的记忆操作系统，用于LLM和AI代理：超持久的记忆，混合检索，跨任务技能重复利用，节省35.24%的令牌
  * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM理事会计划。拉尔夫完美地循环。OpenCode工作树发货。
- * [ai-relay](https://github.com/moyufamily/ai-relay) - OpenAI 兼容
  * [SWE-AF](https://github.com/agent-field/swe-af) - AgentField上的自主软件工程团队由AI代理组成，用于生产级PR：计划、编码、测试和发布。
  * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - 超级高速公路网络搜索API的可运行示例-搜索、新闻、图片、抓取、为AI代理进行研究
 
@@ -2569,4 +2561,7 @@ _Updated on June 22, 2026_ (A total of 2626 repositories listed.)
  * [evo](https://github.com/evo-hq/evo) - 将您的代码库转变为自动研究循环——发现要测量的内容，为基准测试添加仪器，然后使用并行子代运行树搜索。
  * [NotFair](https://github.com/nowork-studio/notfair) - 开源克劳德代码技能用于SEO、GEO、Google广告、Meta广告
  * [NarraNexus](https://github.com/netmindai-open/narranexus) - 一个用于构建代理人网络的框架——智能是由互动而非孤立产生的。
+ * [Memoh](https://github.com/memohai/memoh) - ✨ 这是一个开源的多代理平台。每个代理都有自己的计算机、桌面、网络和长期记忆。您可以自带密钥，或者像克劳德代码、Codex等一样托管您的编码代理。
+ * [Trellis](https://github.com/mindfold-ai/trellis) - 最好的代理利用。
+ * [nezha](https://github.com/hanshuaikang/nezha) - AI代理时代的代码编辑器。在您的计算机上运行多个克劳德代码和Codex代理，跨项目运行。
 

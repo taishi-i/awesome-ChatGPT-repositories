@@ -42,21 +42,17 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## The latest additions 🎉
 
-**Prompts**
-
-**Chatbots**
- * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
-
 **CLIs**
- * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
 
 **NLP**
- * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
+ * [EverOS](https://github.com/evermind-ai/everos) - Self-evolving memory across Agent and platform.
 
 **Others**
- * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
+ * [Memoh](https://github.com/memohai/memoh) - ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.
+ * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
+ * [nezha](https://github.com/hanshuaikang/nezha) - Code Editor for the AI Agents Era.
 
-_Updated on June 22, 2026_ (A total of 2626 repositories listed.)
+_Updated on June 25, 2026_ (A total of 2634 repositories listed.)
 
 ## Table of contents
 
@@ -2439,4 +2435,5 @@ _Updated on June 22, 2026_ (A total of 2626 repositories listed.)
  * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
  * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
  * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
+ * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
 

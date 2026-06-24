@@ -36,25 +36,16 @@
 
 ## The latest additions 🎉
 
-**Prompts**
- * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免費演示幻燈片設計.md，您可以將其粘貼到ChatGPT、Claude或您的任何AI工具中。
-
-**Chatbots**
- * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - 一個易於設置的人工智能助手，全天候為您工作，了解您的喜好並隨著時間變得更好。
-
 **CLIs**
- * [supercli](https://github.com/javimosch/supercli) - 7,000多種工具。一個CLI。零配置。
+ * [plannotator](https://github.com/backnotprop/plannotator) - 註釋並審查編碼代理計劃和代碼差異，以視覺方式分享給您的團隊，並通過一鍵方式向代理發送反饋。
 
 **NLP**
- * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM理事會計劃它。拉爾夫完美地循環它。OpenCode工作樹運輸它。
- * [SWE-AF](https://github.com/agent-field/swe-af) - 在AgentField上，用於生產級PR的自主軟件工程小組由AI代理組成：計劃、編碼、測試和發布。
- * [superhighway-examples](https://github.com/patwalls/superhighway-examples) - Superhighway網絡搜索API的可運行示例 - 搜索、新聞、圖片、刮擦、為AI代理進行研究
 
 **Others**
- * [NotFair](https://github.com/nowork-studio/notfair) - 開源Claude代碼技能用於SEO、GEO、Google廣告、Meta廣告
- * [NarraNexus](https://github.com/netmindai-open/narranexus) - 一個建立代理人聯繫點的框架——智能是從互動中而非孤立中產生的。
+ * [Memoh](https://github.com/memohai/memoh) - ✨ 這是一個開源的多智能體平台。每個智能體都有自己的電腦、桌面、網絡和長期記憶。您可以自己帶來密鑰，或者像克勞德代碼、Codex等等一樣來托管您的編碼智能體。
+ * [Trellis](https://github.com/mindfold-ai/trellis) - 最好的代理帶。
 
-_Updated on June 22, 2026_ (A total of 2626 repositories listed.)
+_Updated on June 25, 2026_ (A total of 2634 repositories listed.)
 
 ## Table of contents
 
@@ -1155,6 +1146,7 @@ _Updated on June 22, 2026_ (A total of 2626 repositories listed.)
  * [herdr](https://github.com/ogulcancelik/herdr) - 存在於您終端機中的代理多路復用器。存在於您終端機中的代理多路復用器。
  * [Observal](https://github.com/blazeup-ai/observal) - Observal是一個統一的代理註冊和分析平台。
  * [supercli](https://github.com/javimosch/supercli) - 7,000多種工具。一個CLI。零配置。
+ * [plannotator](https://github.com/backnotprop/plannotator) - 註釋並審查編碼代理計劃和代碼差異，以視覺方式分享給您的團隊，並通過一鍵方式向代理發送反饋。
 
 ## Reimplementations
 
@@ -2546,4 +2538,6 @@ _Updated on June 22, 2026_ (A total of 2626 repositories listed.)
  * [evo](https://github.com/evo-hq/evo) - 將您的代碼庫轉換為自動研究循環-發現要測量的內容，儀器化基準測試，然後運行具有平行子代理的樹搜索。
  * [NotFair](https://github.com/nowork-studio/notfair) - 開源Claude代碼技能用於SEO、GEO、Google廣告、Meta廣告
  * [NarraNexus](https://github.com/netmindai-open/narranexus) - 一個建立代理人聯繫點的框架——智能是從互動中而非孤立中產生的。
+ * [Memoh](https://github.com/memohai/memoh) - ✨ 這是一個開源的多智能體平台。每個智能體都有自己的電腦、桌面、網絡和長期記憶。您可以自己帶來密鑰，或者像克勞德代碼、Codex等等一樣來托管您的編碼智能體。
+ * [Trellis](https://github.com/mindfold-ai/trellis) - 最好的代理帶。
 
