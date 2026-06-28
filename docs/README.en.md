@@ -40,17 +40,15 @@ Your contributions are always welcome! Before contributing, please read [the gui
 
 ## The latest additions 🎉
 
-**CLIs**
+**Chatbots**
+ * [hope-agent](https://github.com/shiwenwen/hope-agent) - 🦭跨端交接、越用越懂你的桌面 AI 助手——也能服务化常驻、跑在云上 | Desktop AI that hands off across your devices and gets to know you better — also runs headless on a NAS or in the cloud
 
-**NLP**
- * [EverOS](https://github.com/evermind-ai/everos) - Self-evolving memory across Agent and platform.
+**CLIs**
+ * Chat with your AI dev assistant from anywhere — no public IP required for most platforms.
 
 **Others**
- * [Memoh](https://github.com/memohai/memoh) - ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.
- * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
- * [nezha](https://github.com/hanshuaikang/nezha) - Code Editor for the AI Agents Era.
 
-_Updated on June 25, 2026_ (A total of 2634 repositories listed.)
+_Updated on June 28, 2026_ (A total of 2640 repositories listed.)
 
 ## Table of contents
 
@@ -671,6 +669,7 @@ _Updated on June 25, 2026_ (A total of 2634 repositories listed.)
  * Manage git worktrees, track AI conversations, and visualize your team's agentic work in real-time.
  * [Hexabot](https://github.com/hexabot-ai/hexabot) - Hexabot v3 is an AI automation platform, combining workflows, actions, agents, and conversational channels in one runtime.
  * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
+ * [hope-agent](https://github.com/shiwenwen/hope-agent) - 🦭跨端交接、越用越懂你的桌面 AI 助手——也能服务化常驻、跑在云上 | Desktop AI that hands off across your devices and gets to know you better — also runs headless on a NAS or in the cloud
 
 ## Browser-extensions
 
@@ -1533,6 +1532,7 @@ _Updated on June 25, 2026_ (A total of 2634 repositories listed.)
  * [ECC](https://github.com/affaan-m/ecc) - The agent harness performance optimization system.
  * [MemOS](https://github.com/memtensor/memos) - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings
  * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
+ * [EverOS](https://github.com/evermind-ai/everos) - Self-evolving memory across Agent and platform.
 
 ## Langchain
 
@@ -2420,5 +2420,7 @@ _Updated on June 25, 2026_ (A total of 2634 repositories listed.)
  * [helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
  * [evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark.
  * [NarraNexus](https://github.com/netmindai-open/narranexus) - A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.
+ * [Memoh](https://github.com/memohai/memoh) - ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.
  * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
+ * [nezha](https://github.com/hanshuaikang/nezha) - Code Editor for the AI Agents Era.
 

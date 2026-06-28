@@ -36,17 +36,18 @@
 
 ## The latest additions 🎉
 
-**CLIs**
- * [plannotator](https://github.com/backnotprop/plannotator) - 标注和审查编码代理计划和代码差异，可视化地与团队分享，一键向代理发送反馈。
+**Chatbots**
+ * [hope-agent](https://github.com/shiwenwen/hope-agent) - 🦭跨设备传递、更了解你的桌面 AI 助手——也可在NAS或云端无头运行
 
-**NLP**
+**CLIs**
 
 **Others**
- * [Memoh](https://github.com/memohai/memoh) - ✨ 这是一个开源的多代理平台。每个代理都有自己的计算机、桌面、网络和长期记忆。您可以自带密钥，或者像克劳德代码、Codex等一样托管您的编码代理。
- * [Trellis](https://github.com/mindfold-ai/trellis) - 最好的代理利用。
- * [nezha](https://github.com/hanshuaikang/nezha) - AI代理时代的代码编辑器。在您的计算机上运行多个克劳德代码和Codex代理，跨项目运行。
+ * [codexpro](https://github.com/rebel0789/codexpro) - 使用ChatGPT开发者模式作为本地编码代理通过MCP管理您的存储库。
+ * [devspace](https://github.com/waishnav/devspace) - 将ChatGPT转变为Codex！
+ * [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - 一个像素桌面宠物，观看克劳德代码、密码、光标和其他人工智能编码代理，让您无需亲自操作。
+ * [ping-island](https://github.com/erha19/ping-island) - 一个动态的岛屿风格指挥中心，用于管理macOS上所有的AI编码代理。
 
-_Updated on June 25, 2026_ (A total of 2634 repositories listed.)
+_Updated on June 28, 2026_ (A total of 2640 repositories listed.)
 
 ## Table of contents
 
@@ -698,6 +699,7 @@ _Updated on June 25, 2026_ (A total of 2634 repositories listed.)
  * [Hexabot](https://github.com/hexabot-ai/hexabot) - Hexabot v3是一个AI自动化平台，将工作流程、动作、代理和对话渠道结合在一个运行时中。
  * [CrustAI](https://github.com/davesimoes/crustai) - 私人、本地优先的AI助手，支持Telegram、Discord、WhatsApp和Slack。
  * [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - 一个易于设置的AI助手，全天候为您工作，了解您的偏好，并随着时间的推移变得更加智能。
+ * [hope-agent](https://github.com/shiwenwen/hope-agent) - 🦭跨设备传递、更了解你的桌面 AI 助手——也可在NAS或云端无头运行
 
 ## Browser-extensions
 
@@ -2564,4 +2566,8 @@ _Updated on June 25, 2026_ (A total of 2634 repositories listed.)
  * [Memoh](https://github.com/memohai/memoh) - ✨ 这是一个开源的多代理平台。每个代理都有自己的计算机、桌面、网络和长期记忆。您可以自带密钥，或者像克劳德代码、Codex等一样托管您的编码代理。
  * [Trellis](https://github.com/mindfold-ai/trellis) - 最好的代理利用。
  * [nezha](https://github.com/hanshuaikang/nezha) - AI代理时代的代码编辑器。在您的计算机上运行多个克劳德代码和Codex代理，跨项目运行。
+ * [codexpro](https://github.com/rebel0789/codexpro) - 使用ChatGPT开发者模式作为本地编码代理通过MCP管理您的存储库。
+ * [devspace](https://github.com/waishnav/devspace) - 将ChatGPT转变为Codex！
+ * [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - 一个像素桌面宠物，观看克劳德代码、密码、光标和其他人工智能编码代理，让您无需亲自操作。
+ * [ping-island](https://github.com/erha19/ping-island) - 一个动态的岛屿风格指挥中心，用于管理macOS上所有的AI编码代理。
 
