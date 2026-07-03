@@ -2003,6 +2003,7 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * 🔥 [generative-manim](https://github.com/marcelo-earth/generative-manim) - ⭐ 830 / 🎨 GPT for video generation ⚡️
  * 🔥 [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - ⭐ 57k / omo; the best agent harness - previously oh-my-opencode
  * ✅ [MiroFlow](https://github.com/miromindai/miroflow) - ⭐ 3k / 🏆 Top-1 on 5+ benchmarks | Web UI | Supports MiroThinker, Claude, Kimi, OpenAI
+ * 🔥 [agent-qa](https://github.com/vostride/agent-qa) - ⭐ 152 / Self-improving QA agent for web and mobile apps; write natural-language tests, retain run memory, and catch regressions before shipping.
  * Lightweight background daemon (<50MB RAM), SQLite storage, Material Design 3 dashboard. Zero telemetry.
  * ⚠️ [PersonalStyleAI-Framework-](https://github.com/whyzhow/personalstyleai-framework-) - ⭐ 361 / Let AI think and express like you. This framework provides a complete assembly line: from the noise processing of original chat records, to the seamless switching of multi-model adaptation layers, to local lightweight fine-tuning (LoRA).
  * ⚠️ [AntiHub-ALL](https://github.com/zhongruan0522/antihub-all) - ⭐ 418 / 基于AntiHub二开的2API综合性平台，全代码开源，让 Claude、Openai 、Gemini、AWS(Kiro)的订阅套餐发挥最大价值，原生工具无缝使用。
