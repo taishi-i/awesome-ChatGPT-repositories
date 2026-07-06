@@ -36,18 +36,18 @@
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [hope-agent](https://github.com/shiwenwen/hope-agent) - 🦭跨设备传递、更了解你的桌面 AI 助手——也可在NAS或云端无头运行
+**Prompts**
+ * [headroom](https://github.com/headroomlabs-ai/headroom) - 在输出到LLM之前，压缩工具会压缩输出、日志、文件和RAG块。减少60-95%的令牌数量，但答案保持不变。包括图书馆、代理和MCP服务器。
 
 **CLIs**
+ * [gptme](https://github.com/erikbjare/gptme) - 与配备本地工具的LLMs聊天：执行Python和Bash，编辑本地文件，浏览网页。
+
+**NLP**
 
 **Others**
- * [codexpro](https://github.com/rebel0789/codexpro) - 使用ChatGPT开发者模式作为本地编码代理通过MCP管理您的存储库。
- * [devspace](https://github.com/waishnav/devspace) - 将ChatGPT转变为Codex！
- * [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - 一个像素桌面宠物，观看克劳德代码、密码、光标和其他人工智能编码代理，让您无需亲自操作。
- * [ping-island](https://github.com/erha19/ping-island) - 一个动态的岛屿风格指挥中心，用于管理macOS上所有的AI编码代理。
+ * [PriceAI](https://github.com/dimthink/priceai) - AI订阅卡网渠道比价工具：汇集100多个卡网渠道，包括ChatGPT、Claude、Gemini、Grok等多个渠道的报价，展示有货的最低价、库存状态和原站购买链接。
 
-_Updated on June 28, 2026_ (A total of 2640 repositories listed.)
+_Updated on July 06, 2026_ (A total of 2645 repositories listed.)
 
 ## Table of contents
 
@@ -340,6 +340,7 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * [eval-harness](https://github.com/nano-step/eval-harness) - LLM代理的行为回归测试。4类属性，6字段失败模式，成本门控，易变检测。Bash + jq。今天与opencode一起使用，可插拔的运行器。
  * [ccline](https://github.com/jianshuo/ccline) - 在您的zsh提示符处输入一个想法，得到一个答案 - 并运行它建议的命令。
  * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免费演示幻灯片设计.md，您可以粘贴到ChatGPT、Claude或您的任何AI工具中。
+ * [headroom](https://github.com/headroomlabs-ai/headroom) - 在输出到LLM之前，压缩工具会压缩输出、日志、文件和RAG块。减少60-95%的令牌数量，但答案保持不变。包括图书馆、代理和MCP服务器。
 
 ## Chatbots
 
@@ -1048,7 +1049,6 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * 💤 [ChatGPTCLIBot](https://github.com/lagpixellol/chatgptclibot) - ⭐ 339 / 使用嵌入技术支持的长期记忆功能，在CLI中与ChatGPT Bot交流。
  * 💤 [openai4j](https://github.com/lambdua/openai4j) - ⭐ 385 / Java客户端库用于OpenAI API。完全支持所有OpenAI API模型，包括Completions，Chat，Edits，Embeddings，Audio，Files，Assistants-v2，Images，Moderations，Batch和Fine-tuning。
  * 💤 [json-translator](https://github.com/mololab/json-translator) - ⭐ 609 / Argos
- * 🔥 [gptme](https://github.com/erikbjare/gptme) - ⭐ 4.3k / 与配备本地工具的LLMs聊天：执行Python和Bash，编辑本地文件，浏览网页。
  * ⚠️ [Apt](https://github.com/rnchg/apt) - ⭐ 775 / AI生产力工具-免费开源，提高用户生产力同时确保隐私和数据安全。它提供高效便捷的AI解决方案，包括但不限于：内置独家ChatGPT，一键批量智能处理。
  * 🔥 [chatgpt-subtitle-translator](https://github.com/cerlancism/chatgpt-subtitle-translator) - ⭐ 379 / 基于ChatGPT API的高效翻译工具
  * 🔥 [tenere](https://github.com/pythops/tenere) - ⭐ 662 / 🔥 用Rust编写的LLMs的TUI界面
@@ -1154,6 +1154,7 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * [Observal](https://github.com/blazeup-ai/observal) - Observal是一个统一的代理注册和分析平台。
  * [supercli](https://github.com/javimosch/supercli) - 7000多种工具。一个CLI。零配置。
  * [plannotator](https://github.com/backnotprop/plannotator) - 标注和审查编码代理计划和代码差异，可视化地与团队分享，一键向代理发送反馈。
+ * [gptme](https://github.com/erikbjare/gptme) - 与配备本地工具的LLMs聊天：执行Python和Bash，编辑本地文件，浏览网页。
 
 ## Reimplementations
 
@@ -2570,4 +2571,5 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * [devspace](https://github.com/waishnav/devspace) - 将ChatGPT转变为Codex！
  * [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - 一个像素桌面宠物，观看克劳德代码、密码、光标和其他人工智能编码代理，让您无需亲自操作。
  * [ping-island](https://github.com/erha19/ping-island) - 一个动态的岛屿风格指挥中心，用于管理macOS上所有的AI编码代理。
+ * [PriceAI](https://github.com/dimthink/priceai) - AI订阅卡网渠道比价工具：汇集100多个卡网渠道，包括ChatGPT、Claude、Gemini、Grok等多个渠道的报价，展示有货的最低价、库存状态和原站购买链接。
 

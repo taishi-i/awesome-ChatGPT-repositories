@@ -42,15 +42,19 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [hope-agent](https://github.com/shiwenwen/hope-agent) - 🦭跨端交接、越用越懂你的桌面 AI 助手——也能服务化常驻、跑在云上 | Desktop AI that hands off across your devices and gets to know you better — also runs headless on a NAS or in the cloud
+**Prompts**
+ * [headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server.
 
 **CLIs**
- * Chat with your AI dev assistant from anywhere — no public IP required for most platforms.
+ * [gptme](https://github.com/erikbjare/gptme) - Chat with LLMs equipped with local tools: executes python and bash, edits local files, browses the web.
+
+**NLP**
+ * Built on the agency-agents role library (216+ experts), zero-code YAML, web Studio + desktop app, 10 LLM providers (7 free). 基于 agency-agents 专家库，一句话调度多个 AI 专家自动协作，几分钟交付完整方案。
 
 **Others**
+ * [PriceAI](https://github.com/dimthink/priceai) - AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。
 
-_Updated on June 28, 2026_ (A total of 2640 repositories listed.)
+_Updated on July 06, 2026_ (A total of 2645 repositories listed.)
 
 ## Table of contents
 
@@ -337,6 +341,7 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * [Vibe-Skills](https://github.com/foryourhealth111-pixel/vibe-skills) - Vibe-Skills is an all-in-one AI skills package.
  * Bash + jq. Works with opencode today, build script-pluggable.
  * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
+ * [headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server.
 
 ## Chatbots
 
@@ -1109,6 +1114,8 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
  * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
  * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
+ * Chat with your AI dev assistant from anywhere — no public IP required for most platforms.
+ * [gptme](https://github.com/erikbjare/gptme) - Chat with LLMs equipped with local tools: executes python and bash, edits local files, browses the web.
 
 ## Reimplementations
 
@@ -2437,4 +2444,5 @@ _Updated on June 28, 2026_ (A total of 2640 repositories listed.)
  * [Memoh](https://github.com/memohai/memoh) - ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.
  * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
  * [nezha](https://github.com/hanshuaikang/nezha) - Code Editor for the AI Agents Era.
+ * [PriceAI](https://github.com/dimthink/priceai) - AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。
 
