@@ -1547,6 +1547,7 @@ _Updated on July 06, 2026_ (A total of 2645 repositories listed.)
  * [ECC](https://github.com/affaan-m/ecc) - The agent harness performance optimization system.
  * [MemOS](https://github.com/memtensor/memos) - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings
  * [LoopTroop](https://github.com/looptroop-ai/looptroop) - LLM councils plan it. Ralph loops perfect it. OpenCode worktrees ship it.
+ * [nika](https://github.com/supernovae-st/nika) - Open-source (Rust, AGPL) workflow engine for AI: .nika.yaml DAGs statically checked before execution (schema/permissions/cost), tamper-evident traces after, local-first (Ollama/llama.cpp/vLLM), MCP client and server.
  * [EverOS](https://github.com/evermind-ai/everos) - Self-evolving memory across Agent and platform.
 
 ## Langchain
