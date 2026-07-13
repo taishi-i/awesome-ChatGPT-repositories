@@ -1118,6 +1118,7 @@ _Updated on July 06, 2026_ (A total of 2645 repositories listed.)
  * [codex-profiles](https://github.com/Ducksss/codex-profiles) - Named CODEX_HOME profiles and, on macOS, ChatGPT Desktop windows with separate local state, without copying tokens.
  * Chat with your AI dev assistant from anywhere — no public IP required for most platforms.
  * [gptme](https://github.com/erikbjare/gptme) - Chat with LLMs equipped with local tools: executes python and bash, edits local files, browses the web.
+ * [GoodMemory](https://github.com/hjqcan/GoodMemory) - Local-first, auditable memory for Codex and Claude Code, with one-command setup, scoped SQLite recall, read-only MCP, and reversible governed writeback.
 
 ## Reimplementations
 
