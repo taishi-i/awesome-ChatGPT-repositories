@@ -1115,6 +1115,7 @@ _Updated on July 06, 2026_ (A total of 2645 repositories listed.)
  * [herdr](https://github.com/ogulcancelik/herdr) - agent multiplexer that lives in your terminal.
  * [Observal](https://github.com/blazeup-ai/observal) - Observal is a unified agent registry and analytics platform.
  * [supercli](https://github.com/javimosch/supercli) - 7,000+ tools. One CLI. Zero configuration
+ * [codex-profiles](https://github.com/Ducksss/codex-profiles) - Named CODEX_HOME profiles and, on macOS, ChatGPT Desktop windows with separate local state, without copying tokens.
  * Chat with your AI dev assistant from anywhere — no public IP required for most platforms.
  * [gptme](https://github.com/erikbjare/gptme) - Chat with LLMs equipped with local tools: executes python and bash, edits local files, browses the web.
 
@@ -2448,4 +2449,3 @@ _Updated on July 06, 2026_ (A total of 2645 repositories listed.)
  * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
  * [nezha](https://github.com/hanshuaikang/nezha) - Code Editor for the AI Agents Era.
  * [PriceAI](https://github.com/dimthink/priceai) - AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。
-
