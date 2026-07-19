@@ -2450,3 +2450,4 @@ _Updated on July 06, 2026_ (A total of 2645 repositories listed.)
  * [Trellis](https://github.com/mindfold-ai/trellis) - The best agent harness.
  * [nezha](https://github.com/hanshuaikang/nezha) - Code Editor for the AI Agents Era.
  * [PriceAI](https://github.com/dimthink/priceai) - AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。
+ * [markstream-vue](https://github.com/Simon-He95/markstream-vue) - Multi-framework streaming Markdown renderer for AI chat interfaces, with Mermaid, KaTeX, code highlighting, safe HTML, and SSR.
