@@ -1101,7 +1101,7 @@ _Updated on August 31, 2026_ (A total of 2680 repositories listed.)
  * [openrelay](https://github.com/romgx/openrelay) - 几百个免费 AI 模型配额，一键接入本地项目。| Hundreds of free AI model quotas, one-click access to local projects.
  * [snow-cli](https://github.com/mayday-wpf/snow-cli) - Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.
  * [Ai-Agent-Skills](https://github.com/moizibnyousaf/ai-agent-skills) - my curated agent skills library
- * Git worktree isolation, HMAC audit trail, MCP server mode.
+ * Deterministic scheduling, git worktree isolation, HMAC audit trail, MCP server mode.
  * Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph.
  * [open-design](https://github.com/nexu-io/open-design) - Kimi CLI.
  * [codeburn](https://github.com/getagentseal/codeburn) - See where your AI coding tokens go.
