@@ -41,21 +41,20 @@
 ## The latest additions 🎉
 
 **Prompts**
- * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - 使用技能审计和重写内容，以消除AI写作模式。与您喜爱的代理一起使用，包括克劳德代码、OpenClaw、Codex和Hermes。
+ * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南
+
+**Browser-extensions**
 
 **CLIs**
- * [herdr](https://github.com/herdrdev/herdr) - 您的编码代理程序运行的时间输出：您的编码代理程序运行的时间
- * [ainovel-cli](https://github.com/voocel/ainovel-cli) - ✨多代理实现全自动AI小说生成
- * [tokscale](https://github.com/junhoyeo/tokscale) - 🛰️ 从您的终端跟踪AI编码代理的令牌使用情况。🏅 全球排行榜，跟踪了数万亿个令牌。
+ * [future-os](https://github.com/futuregene/future-os) - 一个AI代理，无论你在哪里工作——终端、桌面、移动设备和聊天应用程序。Rust核心。
 
 **NLP**
- * [codebase-memory-mcp](https://github.com/deusdata/codebase-memory-mcp) - 高性能代码智能MCP服务器。将代码库索引到持久知识图中 - 平均存储库在毫秒内。支持158种语言，子毫秒查询，减少99%的令牌。单一静态二进制文件，零依赖。
 
 **Others**
- * [atlas](https://github.com/pacifio/atlas) - 代理商的源代码控制。使用多个编码代理，跟踪他们的更改并在一个地方查询它们。
- * [Maestro](https://github.com/runmaestro/maestro) - 代理编排命令中心
+ * [bb](https://github.com/get-bb/bb) - 构建自身的代理IDE
+ * [Ivy-Tendril](https://github.com/ivy-interactive/ivy-tendril) - AI代理现在可以编写99%的代码。这改变了开发者的含义。我们的角色转变为知道“好的代码是什么样的”。为了做到这一点，我们需要全新的开发者工具。Tendril是在代理时代取代您的IDE的工具。
 
-_Updated on September 07, 2026_ (A total of 2689 repositories listed.)
+_Updated on September 14, 2026_ (A total of 2695 repositories listed.)
 
 ## Table of contents
 
@@ -351,6 +350,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免费演示幻灯片设计.md，您可以粘贴到ChatGPT、Claude或您的任何AI工具中。
  * [headroom](https://github.com/headroomlabs-ai/headroom) - 在输出到LLM之前，压缩工具会压缩输出、日志、文件和RAG块。减少60-95%的令牌数量，但答案保持不变。包括图书馆、代理和MCP服务器。
  * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - 使用技能审计和重写内容，以消除AI写作模式。与您喜爱的代理一起使用，包括克劳德代码、OpenClaw、Codex和Hermes。
+ * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南
 
 ## Chatbots
 
@@ -1182,6 +1182,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [herdr](https://github.com/herdrdev/herdr) - 您的编码代理程序运行的时间输出：您的编码代理程序运行的时间
  * [ainovel-cli](https://github.com/voocel/ainovel-cli) - ✨多代理实现全自动AI小说生成
  * [tokscale](https://github.com/junhoyeo/tokscale) - 🛰️ 从您的终端跟踪AI编码代理的令牌使用情况。🏅 全球排行榜，跟踪了数万亿个令牌。
+ * [future-os](https://github.com/futuregene/future-os) - 一个AI代理，无论你在哪里工作——终端、桌面、移动设备和聊天应用程序。Rust核心。
 
 ## Reimplementations
 
@@ -2617,4 +2618,6 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [codex-with-chatgpt](https://github.com/xiaoduoya/codex-with-chatgpt) - ChatGPT思考。Codex工作。在保留Codex控制的同时，使用ChatGPT作为规划大脑。
  * [atlas](https://github.com/pacifio/atlas) - 代理商的源代码控制。使用多个编码代理，跟踪他们的更改并在一个地方查询它们。
  * [Maestro](https://github.com/runmaestro/maestro) - 代理编排命令中心
+ * [bb](https://github.com/get-bb/bb) - 构建自身的代理IDE
+ * [Ivy-Tendril](https://github.com/ivy-interactive/ivy-tendril) - AI代理现在可以编写99%的代码。这改变了开发者的含义。我们的角色转变为知道“好的代码是什么样的”。为了做到这一点，我们需要全新的开发者工具。Tendril是在代理时代取代您的IDE的工具。
 

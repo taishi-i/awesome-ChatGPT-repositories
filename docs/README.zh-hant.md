@@ -41,21 +41,21 @@
 ## The latest additions 🎉
 
 **Prompts**
- * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - 使用技能來審核和重寫內容，以消除人工智慧寫作模式。與您喜歡的代理人一起使用，包括克勞德代碼、OpenClaw、Codex和Hermes。
+ * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 從入門到精通教程｜AI 結對編程工作流｜Prompt、Skill、Workflow、上下文管理、codex實戰指南
+
+**Browser-extensions**
 
 **CLIs**
- * [herdr](https://github.com/herdrdev/herdr) - 您的编码代理程序运行时间
- * [ainovel-cli](https://github.com/voocel/ainovel-cli) - ✨多agent實現全自動AI小說生成
- * [tokscale](https://github.com/junhoyeo/tokscale) - 🛰️ 從您的終端機追蹤AI編碼代理的令牌使用情況。🏅 全球排行榜，追踪數以萬計的令牌。
+ * [future-os](https://github.com/futuregene/future-os) - 一個人工智慧代理，無論您在哪裡工作 - 終端、桌面、手機和您的聊天應用程式。Rust核心。
 
 **NLP**
- * [codebase-memory-mcp](https://github.com/deusdata/codebase-memory-mcp) - 高性能代碼智能MCP服務器。將代碼庫索引到持久知識圖中 - 平均庫在毫秒內。支持158種語言，子毫秒查詢，減少99%的令牌。單一靜態二進制文件，零依賴性。
+ * [gentle-ai](https://github.com/gentleman-programming/gentle-ai) - Gentle-AI 配置您已使用的 AI 編碼代理：Claude Code、Cursor、OpenCode、Codex、Pi 等等。選擇持久記憶、基於規範的開發、精心挑選的技能、MCP 伺服器、角色、以及可選的有限審查。開放原始碼，無代理鎖。
 
 **Others**
- * [atlas](https://github.com/pacifio/atlas) - 代理商的源代碼控制。使用多個編碼代理商，跟踪他們的更改並在一個地方查詢它們。
- * [Maestro](https://github.com/runmaestro/maestro) - 代理人编排指挥中心
+ * [bb](https://github.com/get-bb/bb) - 自我构建的代理IDE
+ * [Ivy-Tendril](https://github.com/ivy-interactive/ivy-tendril) - AI代理現在可以撰寫99%的程式碼。這改變了開發者的定義。我們的角色轉變為知道"好的程式碼是什麼"。為了做到這一點，我們需要全新的開發者工具。Tendril是在代理時代取代您的IDE的工具。
 
-_Updated on September 07, 2026_ (A total of 2689 repositories listed.)
+_Updated on September 14, 2026_ (A total of 2695 repositories listed.)
 
 ## Table of contents
 
@@ -352,6 +352,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [presentation-design-prompts](https://github.com/slidespeak/presentation-design-prompts) - 免費演示幻燈片設計.md，您可以將其粘貼到ChatGPT、Claude或您的任何AI工具中。
  * [headroom](https://github.com/headroomlabs-ai/headroom) - 在這些資料到達LLM之前，將壓縮工具輸出、日誌、檔案和RAG塊。減少60-95%的令牌，但結果相同。圖書館、代理、MCP伺服器。
  * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - 使用技能來審核和重寫內容，以消除人工智慧寫作模式。與您喜歡的代理人一起使用，包括克勞德代碼、OpenClaw、Codex和Hermes。
+ * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 從入門到精通教程｜AI 結對編程工作流｜Prompt、Skill、Workflow、上下文管理、codex實戰指南
 
 ## Chatbots
 
@@ -1178,6 +1179,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [herdr](https://github.com/herdrdev/herdr) - 您的编码代理程序运行时间
  * [ainovel-cli](https://github.com/voocel/ainovel-cli) - ✨多agent實現全自動AI小說生成
  * [tokscale](https://github.com/junhoyeo/tokscale) - 🛰️ 從您的終端機追蹤AI編碼代理的令牌使用情況。🏅 全球排行榜，追踪數以萬計的令牌。
+ * [future-os](https://github.com/futuregene/future-os) - 一個人工智慧代理，無論您在哪裡工作 - 終端、桌面、手機和您的聊天應用程式。Rust核心。
 
 ## Reimplementations
 
@@ -1644,6 +1646,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [any-llm](https://github.com/mozilla-ai/any-llm) - 使用單一界面與LLM提供者溝通
  * [Atomic-Chat](https://github.com/atomicbot-ai/atomic-chat) - 本地AI應用程式和推論引擎，適用於代理商。在您的計算機上本地運行開放權重LLMs — 私人、100%離線。加入我們的Discord：https://discord.com/invite/8wGSsvmg4V
  * [codebase-memory-mcp](https://github.com/deusdata/codebase-memory-mcp) - 高性能代碼智能MCP服務器。將代碼庫索引到持久知識圖中 - 平均庫在毫秒內。支持158種語言，子毫秒查詢，減少99%的令牌。單一靜態二進制文件，零依賴性。
+ * [gentle-ai](https://github.com/gentleman-programming/gentle-ai) - Gentle-AI 配置您已使用的 AI 編碼代理：Claude Code、Cursor、OpenCode、Codex、Pi 等等。選擇持久記憶、基於規範的開發、精心挑選的技能、MCP 伺服器、角色、以及可選的有限審查。開放原始碼，無代理鎖。
 
 ## Langchain
 
@@ -2593,4 +2596,6 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [cccc](https://github.com/chesterra/cccc) - 將您的編碼代理協調得像一個群組聊天 - 閱讀回执、交付跟踪和遠程操作都可以從您的手機上進行。只需一個pip安裝，零基礎設施。一個針對生產的24/7工作流程設計的協調器。
  * [atlas](https://github.com/pacifio/atlas) - 代理商的源代碼控制。使用多個編碼代理商，跟踪他們的更改並在一個地方查詢它們。
  * [Maestro](https://github.com/runmaestro/maestro) - 代理人编排指挥中心
+ * [bb](https://github.com/get-bb/bb) - 自我构建的代理IDE
+ * [Ivy-Tendril](https://github.com/ivy-interactive/ivy-tendril) - AI代理現在可以撰寫99%的程式碼。這改變了開發者的定義。我們的角色轉變為知道"好的程式碼是什麼"。為了做到這一點，我們需要全新的開發者工具。Tendril是在代理時代取代您的IDE的工具。
 

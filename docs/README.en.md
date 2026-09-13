@@ -45,19 +45,21 @@ Your contributions are always welcome! Before contributing, please read [the gui
 ## The latest additions 🎉
 
 **Prompts**
- * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - Skill that audits and rewrites content to remove AI writing patterns.
+
+**Browser-extensions**
 
 **CLIs**
- * [ainovel-cli](https://github.com/voocel/ainovel-cli) - ✨Multiple agents achieve fully automatic AI novel generation
+ * Rust core.
 
 **NLP**
- * [codebase-memory-mcp](https://github.com/deusdata/codebase-memory-mcp) - High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.
+ * Choose persistent memory, Spec-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock
 
 **Others**
- * [atlas](https://github.com/pacifio/atlas) - Source control for agents.
- * [Maestro](https://github.com/runmaestro/maestro) - Agent Orchestration Command Center
+ * Any harness (Claude code, codex, +25 more). Desktop, web, mobile, and cloud agents.
+ * [bb](https://github.com/get-bb/bb) - The agent IDE that builds itself
+ * This changes what it means to be a developer. Our role shifts to knowing "what good looks like". To do that, we need completely new developer tools. Tendril is what replaces your IDE in an agentic era.
 
-_Updated on September 07, 2026_ (A total of 2689 repositories listed.)
+_Updated on September 14, 2026_ (A total of 2695 repositories listed.)
 
 ## Table of contents
 
@@ -345,6 +347,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [ccline](https://github.com/jianshuo/ccline) - Type a thought at your zsh prompt, get an answer — and run the command it suggests
  * [headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server.
  * [Rapid-MLX](https://github.com/raullenchai/rapid-mlx) - The fastest local AI engine for Apple Silicon. 4.2x faster than Ollama, 0.08s cached TTFT, 100% tool calling. 17 tool parsers, prompt cache, reasoning separation, cloud routing. Drop-in OpenAI replacement.
+ * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - Skill that audits and rewrites content to remove AI writing patterns.
 
 ## Chatbots
 
@@ -2461,5 +2464,7 @@ _Updated on September 07, 2026_ (A total of 2689 repositories listed.)
  * [PriceAI](https://github.com/dimthink/priceai) - AI Subscription Card Network Channel Price Comparison Tool: Aggregates 100+ card network channels including ChatGPT, Claude, Gemini, Grok, and more to display the lowest price with available stock status and original site purchase link.
  * One pip install, zero infrastructure.
  * [codex-with-chatgpt](https://github.com/xiaoduoya/codex-with-chatgpt) - ChatGPT thinks.
+ * [atlas](https://github.com/pacifio/atlas) - Source control for agents.
  * [Maestro](https://github.com/runmaestro/maestro) - Agent Orchestration Command Center
+ * [bb](https://github.com/get-bb/bb) - The agent IDE that builds itself
 
