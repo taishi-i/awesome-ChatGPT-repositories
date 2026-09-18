@@ -15,7 +15,9 @@ A tool for searching these repositories is [available](https://huggingface.co/sp
 
 Your contributions are always welcome! Before contributing, please read [the guidelines](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/contributing.md).
 
-## Claude Code Skill
+## Claude Code & Codex Skill
+
+Both tools use the same skill and the same bundled data.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
@@ -24,7 +26,7 @@ The code that builds this repository was written with AI tools. No model output 
 - **Multilingual queries** — search in Japanese, Chinese, Korean, or any language
 - **Scored results** — ranked by relevance, star count, and project quality
 
-### Install
+### Claude Code
 
 ```
 /plugin marketplace add taishi-i/awesome-ChatGPT-repositories
@@ -32,7 +34,7 @@ The code that builds this repository was written with AI tools. No model output 
 /reload-plugins
 ```
 
-### Usage
+Usage:
 
 ```
 /awesome-chatgpt-search:search RAG retrieval
@@ -40,6 +42,21 @@ The code that builds this repository was written with AI tools. No model output 
 /awesome-chatgpt-search:search language:Python langchain
 /awesome-chatgpt-search:search fine-tuning lora peft
 /awesome-chatgpt-search:search list categories
+```
+
+### Codex
+
+```
+codex plugin marketplace add taishi-i/awesome-ChatGPT-repositories
+codex plugin add awesome-chatgpt-search@awesome-chatgpt-repositories
+```
+
+```
+$awesome-chatgpt-search:search RAG retrieval
+$awesome-chatgpt-search:search category:CLIs agent
+$awesome-chatgpt-search:search language:Python langchain
+$awesome-chatgpt-search:search fine-tuning lora peft
+$awesome-chatgpt-search:search list categories
 ```
 
 [English](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.en.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hans.md)
