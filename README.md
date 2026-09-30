@@ -1781,6 +1781,7 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
 
 ## Openai
 
+ * [thursday](https://github.com/cgoinglove/thursday) - Open-source voice agent that runs on a ChatGPT sign-in or an OpenAI key; you talk on GPT-Live 1 while background bots work in a real browser, a shell and your files.
  * [evals](https://github.com/openai/evals) - Evals is a framework for evaluating OpenAI models and an open-source registry of benchmarks.
  * [VulChatGPT](https://github.com/ke0z/vulchatgpt) - Use IDA PRO HexRays decompiler with OpenAI(ChatGPT) to find possible vulnerabilities in binaries
  * [OpenChatKit](https://github.com/togethercomputer/openchatkit) - #openchatkit is the first #opensource alternative to #chatgpt! 🤯it's a 20b param. model built by ex-@openai folks (@togethercompute) and fine-tuned using @aieleuther's gpt-neox-20b!🔗 demo: 🐙 gh: 📽️ video: @itakgol ↓
