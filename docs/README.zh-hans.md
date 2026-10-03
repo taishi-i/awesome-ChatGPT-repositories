@@ -15,19 +15,19 @@
 
 您的贡献始终是受欢迎的! 在捐款之前,请阅读[指南](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/contributing.md).
 
-## Claude Code 技能
+## Claude Code 与 Codex 技能
 - **按主题查找工具** — RAG 框架、智能体库、聊天机器人 UI、CLI 工具等
 - **按类别或语言筛选** — 缩小至特定类别（例如 `CLIs`、`NLP`）或编程语言
 - **多语言查询** — 支持以日语、中文、韩语或任何语言搜索
 - **评分结果** — 按相关性、星标数及项目质量排序
 
-### 安装
+### Claude Code
 ```
 /plugin marketplace add taishi-i/awesome-ChatGPT-repositories
 /plugin install awesome-chatgpt-search@awesome-chatgpt-repositories
 /reload-plugins
 ```
-### 使用方法
+使用方法：
 ```
 /awesome-chatgpt-search:search RAG retrieval
 /awesome-chatgpt-search:search category:CLIs agent
@@ -36,20 +36,49 @@
 /awesome-chatgpt-search:search list categories
 ```
 
+### Codex
+```
+codex plugin marketplace add taishi-i/awesome-ChatGPT-repositories
+codex plugin add awesome-chatgpt-search@awesome-chatgpt-repositories
+```
+```
+$awesome-chatgpt-search:search RAG retrieval
+$awesome-chatgpt-search:search category:CLIs agent
+$awesome-chatgpt-search:search language:Python langchain
+$awesome-chatgpt-search:search fine-tuning lora peft
+$awesome-chatgpt-search:search list categories
+```
+
 [English](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.en.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-ChatGPT-repositories/blob/main/docs/README.zh-hans.md)
 
 ## The latest additions 🎉
 
+**Prompts**
+ * [agent-manager](https://github.com/yoanwai/agent-manager) - 为每个AI编码代理提供最快的开发工作流程。通过一个tmux TUI实时状态、快速提示、工作树和差异审查。
+
 **Browser-extensions**
- * [mulmoterminal](https://github.com/receptron/mulmoterminal) - 同时运行多个克劳德代码和密码本会话 - 一个浏览器终端网格显示哪个代理需要您。本地，tmux支持，麻省理工学院。
+ * [thursday](https://github.com/cgoinglove/thursday) - 下一个用于网络浏览器的开源文件上传器🐶
+ * [chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) - 跨平台本地MCP功能，与Chrome集成，目标，紧凑和恢复，以及耐用的多代理工作流程。
+ * [jev-social](https://github.com/socai-io/jev-social) - 开源、本地优先的社交媒体研究代理，适用于Instagram、TikTok和LinkedIn。Jev路由只读步骤；socai CLI捕获引用的浏览器证据。
 
 **CLIs**
- * [Graft](https://github.com/trailhq/graft) - 涡轮克劳德代码，光标，密码本，双子座和每个编码代理：更快，更便宜，具有针对您代码库的上下文理解。
+ * [CPA-Manager-Plus](https://github.com/seakee/cpa-manager-plus) - 一个自托管的CPA / CLIProxyAPI管理面板和AI网关可观察性仪表板，用于请求、使用情况、成本、配额、故障和账户健康。
+ * [skillshare](https://github.com/runkids/skillshare) - 📚 您的AI编码设置，无处不在。在一个地方管理技能、代理、规则、MCP连接和钩子，并通过桌面应用程序或CLI简化团队共享。
 
 **NLP**
- * [open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) - 使用自托管的TypeScript代理运行时，具有持久的批准和可验证的运行记录。拥有它，批准它，审计它。
+ * [Auto-Company](https://github.com/maxmiksa/auto-company) - 一个汽车公司在您自己的PC上24/7工作- Windows/Linux/macOS。
+ * [cindy](https://github.com/makecindy/cindy) - 想到，就能做到。开源、开箱即用的 AI 代理。
+ * [cortex](https://github.com/cortex-docs/cortex) - Cortex - 从OpenAPI、AsyncAPI、GraphQL、gRPC、OpenRPC和Markdown生成交互式API文档、类型化SDK和MCP服务器。
+ * [jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) - 装在手机上的对话副驾：在 QQ / X / 飞书里读懂对方、给出候选回复、一键填入输入框，发不发由你。非侵入，只读屏幕，不 hook 不改包。
 
-_Updated on September 18, 2026_ (A total of 2700 repositories listed.)
+**Openai**
+ * [AIQuotaBar](https://github.com/yagcioglutoprak/aiquotabar) - 在您的 macOS 菜单栏中，Claude、ChatGPT、Cursor 和 Copilot 的使用限制：重置倒计时、节奏警告、零设置
+
+**Others**
+ * [one-switch](https://github.com/yinxulai/one-switch) - TRON区块链的Solidity智能合约 https://tron.network
+ * [openusage](https://github.com/robinebers/openusage) - 您的订阅速度太快了吗？支付您从未使用过的东西？停止猜测。OpenUsage是免费且开源的。
+
+_Updated on October 03, 2026_ (A total of 2719 repositories listed.)
 
 ## Table of contents
 
@@ -346,6 +375,7 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
  * [headroom](https://github.com/headroomlabs-ai/headroom) - 在输出到LLM之前，压缩工具会压缩输出、日志、文件和RAG块。减少60-95%的令牌数量，但答案保持不变。包括图书馆、代理和MCP服务器。
  * [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - 使用技能审计和重写内容，以消除AI写作模式。与您喜爱的代理一起使用，包括克劳德代码、OpenClaw、Codex和Hermes。
  * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南
+ * [agent-manager](https://github.com/yoanwai/agent-manager) - 为每个AI编码代理提供最快的开发工作流程。通过一个tmux TUI实时状态、快速提示、工作树和差异审查。
 
 ## Chatbots
 
@@ -948,6 +978,9 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
  * [explyt](https://github.com/explyt/explyt) - JetBrains IDE的AI代理：通过IDE进行调试器、重构和符号导航——更少的标记，更精确。
  * [voyager](https://github.com/nagi-ovo/voyager) - Voyager - 一个面向AI Studio、Gemini、Claude和ChatGPT的全能增强套件：时间轴、文件夹、提示、使用跟踪、聊天导出、插件等功能。
  * [mulmoterminal](https://github.com/receptron/mulmoterminal) - 同时运行多个克劳德代码和密码本会话 - 一个浏览器终端网格显示哪个代理需要您。本地，tmux支持，麻省理工学院。
+ * [thursday](https://github.com/cgoinglove/thursday) - 下一个用于网络浏览器的开源文件上传器🐶
+ * [chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) - 跨平台本地MCP功能，与Chrome集成，目标，紧凑和恢复，以及耐用的多代理工作流程。
+ * [jev-social](https://github.com/socai-io/jev-social) - 开源、本地优先的社交媒体研究代理，适用于Instagram、TikTok和LinkedIn。Jev路由只读步骤；socai CLI捕获引用的浏览器证据。
 
 ## CLIs
 
@@ -1180,6 +1213,8 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
  * [tokscale](https://github.com/junhoyeo/tokscale) - 🛰️ 从您的终端跟踪AI编码代理的令牌使用情况。🏅 全球排行榜，跟踪了数万亿个令牌。
  * [future-os](https://github.com/futuregene/future-os) - 一个AI代理，无论你在哪里工作——终端、桌面、移动设备和聊天应用程序。Rust核心。
  * [Graft](https://github.com/trailhq/graft) - 涡轮克劳德代码，光标，密码本，双子座和每个编码代理：更快，更便宜，具有针对您代码库的上下文理解。
+ * [CPA-Manager-Plus](https://github.com/seakee/cpa-manager-plus) - CLIProxyAPI管理面板和AI网关可观察性仪表板，用于请求、使用情况、成本、配额、故障和账户健康。
+ * [skillshare](https://github.com/runkids/skillshare) - 📚 您的AI编码设置，无处不在。在一个地方管理技能、代理、规则、MCP连接和钩子，并通过桌面应用程序或CLI简化团队共享。
 
 ## Reimplementations
 
@@ -1657,6 +1692,10 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
  * [Atomic-Chat](https://github.com/atomicbot-ai/atomic-chat) - 本地AI应用程序和推理引擎，用于代理商。在您的计算机上本地运行开放权重LLMs — 私人，100%离线。加入我们的Discord：https://discord.com/invite/8wGSsvmg4V
  * [codebase-memory-mcp](https://github.com/deusdata/codebase-memory-mcp) - 高性能代码智能MCP服务器。将代码库索引到持久知识图中 - 平均存储库在毫秒内。支持158种语言，子毫秒查询，减少99%的令牌。单一静态二进制文件，零依赖。
  * [open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) - 使用自托管的TypeScript代理运行时，具有持久的批准和可验证的运行记录。拥有它，批准它，审计它。
+ * [Auto-Company](https://github.com/maxmiksa/auto-company) - 一个汽车公司在您自己的PC上24/7工作- Windows/Linux/macOS。
+ * [cindy](https://github.com/makecindy/cindy) - 想到，就能做到。开源、开箱即用的 AI 代理。
+ * [cortex](https://github.com/cortex-docs/cortex) - Cortex - 从OpenAPI、AsyncAPI、GraphQL、gRPC、OpenRPC和Markdown生成交互式API文档、类型化SDK和MCP服务器。
+ * [jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) - 飞书里读懂对方、给出候选回复、一键填入输入框，发不发由你。非侵入，只读屏幕，不 hook 不改包。
 
 ## Langchain
 
@@ -2148,6 +2187,7 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
  * [pr-agent](https://github.com/the-pr-agent/pr-agent) - 🚀 公关代理：原始开源公关评论员。这个项目不是Qodo的免费版。
  * [FunASR](https://github.com/modelscope/funasr) - 开源语音识别工具包，用于训练、推断、流式ASR、VAD、标点符号、说话者分割管道，以及与OpenAI兼容/MCP服务。
  * [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) - 一个以隐私为先的应用程序，可以去除您拥有内容上的AI水印。
+ * [AIQuotaBar](https://github.com/yagcioglutoprak/aiquotabar) - 在您的 macOS 菜单栏中，Claude、ChatGPT、Cursor 和 Copilot 的使用限制：重置倒计时、节奏警告、零设置
 
 ## Others
 
@@ -2618,4 +2658,6 @@ _Updated on September 18, 2026_ (A total of 2700 repositories listed.)
  * [Maestro](https://github.com/runmaestro/maestro) - 代理编排命令中心
  * [bb](https://github.com/get-bb/bb) - 构建自身的代理IDE
  * [Ivy-Tendril](https://github.com/ivy-interactive/ivy-tendril) - AI代理现在可以编写99%的代码。这改变了开发者的含义。我们的角色转变为知道“好的代码是什么样的”。为了做到这一点，我们需要全新的开发者工具。Tendril是在代理时代取代您的IDE的工具。
+ * [one-switch](https://github.com/yinxulai/one-switch) - TRON区块链的Solidity智能合约 https://tron.network
+ * [openusage](https://github.com/robinebers/openusage) - 您的订阅速度太快了吗？支付您从未使用过的东西？停止猜测。OpenUsage是免费且开源的。
 
