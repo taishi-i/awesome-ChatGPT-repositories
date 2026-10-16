@@ -64,19 +64,25 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
+**Chatbots**
+ * [open-dots](https://github.com/anil-matcha/open-dots) - 开源、自托管的AI代理工作空间，是OpenAI Dots、Meta Muse、Grok Bot、Instinct、Manus Cue、Claude Cowork和ChatGPT代理的替代品。MIT许可证；包括聊天、连接器、批准和可选的计算机使用。早期原型。
+
 **Browser-extensions**
- * [quivr](https://github.com/the-vibe-company/quivr) - 一个开源引擎，可以将连续的内容流转换为搜索和监控。持久的摄入，混合搜索，警报以及用于格式，模型和业务规则的插件。
+ * [voyager](https://github.com/voyager-crew/voyager) - 针对 Gemini、AI Studio、Claude、ChatGPT 和 DeepSeek 的增强套件，以及任何网站的提示词管理器，包括 DeepSeek Harness。
 
 **CLIs**
- * [rea](https://github.com/morluto/rea) - 使用代理人逆向工程任何东西，从应用程序行为到本机二进制文件。
+ * [codex-multiple-env](https://github.com/masakaai/codex-multiple-env) - 在多个独立的Codex账户和ChatGPT工作区之间切换，无需重复登出/登录。
+ * [ouroboros](https://github.com/q00/ouroboros) - 代理操作系统：代理会自我学习变得更加智能。我们只需守住阵地：面试门槛、分阶段评估、预算演化循环。MCP服务器，14个运行时：克劳德代码、Codex命令行界面、Gemini命令行界面、OpenCode、Copilot、Kiro等等。
 
-**Langchain**
+**NLP**
+ * [bifrost](https://github.com/maximhq/bifrost) - 开源、高性能的AI网关，可作为您的LLM网关、MCP网关和代理网关。一个兼容OpenAI的API，支持10,000多个模型，具有故障转移、负载均衡、语义缓存、虚拟密钥、预算和MCP代码模式。与任何S兼容。
+ * [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) - 让一个AI模型使用一部真实的iPhone和一个7美元的ESP32：AirPlay眼睛，USB HID手，任何兼容OpenAI的视觉模型。无需Mac，无需开发者账户，无需越狱。
 
 **Others**
- * [loopx](https://github.com/loopx-project/loopx) - 一个具有耐用状态内核的控制平面，适用于长期计划的代理人和团队。在会话之间保持工作的进行和改进，减少人工干预。
- * [letta-code](https://github.com/letta-ai/letta-code) - 有记忆、身份和学习适应能力的有状态代理，就像人一样。
+ * [search-mcp](https://github.com/parallel-web/search-mcp) - 免费网络搜索和页面获取服务供代理商使用。托管MCP，无需API密钥。
+ * [supercov](https://github.com/supercorp-ai/supercov) - 编码代理的覆盖范围、安全性和代码质量
 
-_Updated on October 09, 2026_ (A total of 2724 repositories listed.)
+_Updated on October 16, 2026_ (A total of 2733 repositories listed.)
 
 ## Table of contents
 
@@ -737,6 +743,7 @@ _Updated on October 09, 2026_ (A total of 2724 repositories listed.)
  * [thoughtdag](https://github.com/chenxiachan/thoughtdag) - 您的思维值得一张地图：一个无限的画布，LLM对话可以在其中发展成可编辑的思维图。线条是上下文。
  * [rakazo](https://github.com/elie222/rakazo) - 开源的Grok Bot替代方案。选择您自己的模型和沙盒。
  * [Proma](https://github.com/proma-ai/proma) - Proma为您的工作流程带来了无缝的通用代理体验。专为100×专业人士和主动代理时代而打造。
+ * [open-dots](https://github.com/anil-matcha/open-dots) - 开源、自托管的AI代理工作空间，是OpenAI Dots、Meta Muse、Grok Bot、Instinct、Manus Cue、Claude Cowork和ChatGPT代理的替代品。MIT许可证；包括聊天、连接器、批准和可选的计算机使用。早期原型。
 
 ## Browser-extensions
 
@@ -980,6 +987,7 @@ _Updated on October 09, 2026_ (A total of 2724 repositories listed.)
  * [chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) - 跨平台本地MCP功能，与Chrome集成，目标，紧凑和恢复，以及耐用的多代理工作流程。
  * [jev-social](https://github.com/socai-io/jev-social) - 开源、本地优先的社交媒体研究代理，适用于Instagram、TikTok和LinkedIn。Jev路由只读步骤；socai CLI捕获引用的浏览器证据。
  * [quivr](https://github.com/the-vibe-company/quivr) - 一个开源引擎，可以将连续的内容流转换为搜索和监控。持久的摄入，混合搜索，警报以及用于格式，模型和业务规则的插件。
+ * [voyager](https://github.com/voyager-crew/voyager) - 针对 Gemini、AI Studio、Claude、ChatGPT 和 DeepSeek 的增强套件，以及任何网站的提示词管理器，包括 DeepSeek Harness。
 
 ## CLIs
 
@@ -1215,6 +1223,8 @@ _Updated on October 09, 2026_ (A total of 2724 repositories listed.)
  * [CPA-Manager-Plus](https://github.com/seakee/cpa-manager-plus) - 一个自托管的CPA / CLIProxyAPI管理面板和AI网关可观察性仪表板，用于请求、使用情况、成本、配额、故障和账户健康。
  * [skillshare](https://github.com/runkids/skillshare) - 📚 您的AI编码设置，无处不在。在一个地方管理技能、代理、规则、MCP连接和钩子，并通过桌面应用程序或CLI简化团队共享。
  * [rea](https://github.com/morluto/rea) - 使用代理人逆向工程任何东西，从应用程序行为到本机二进制文件。
+ * [codex-multiple-env](https://github.com/masakaai/codex-multiple-env) - 在多个独立的Codex账户和ChatGPT工作区之间切换，无需重复登出/登录。
+ * [ouroboros](https://github.com/q00/ouroboros) - 代理操作系统：代理会自我学习变得更加智能。我们只需守住阵地：面试门槛、分阶段评估、预算演化循环。MCP服务器，14个运行时：克劳德代码、Codex命令行界面、Gemini命令行界面、OpenCode、Copilot、Kiro等等。
 
 ## Reimplementations
 
@@ -1696,6 +1706,8 @@ _Updated on October 09, 2026_ (A total of 2724 repositories listed.)
  * [cindy](https://github.com/makecindy/cindy) - 想到，就能做到。开源、开箱即用的 AI 代理。
  * [cortex](https://github.com/cortex-docs/cortex) - Cortex - 从OpenAPI、AsyncAPI、GraphQL、gRPC、OpenRPC和Markdown生成交互式API文档、类型化SDK和MCP服务器。
  * [jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) - 装在手机上的对话副驾：在 QQ / X / 飞书里读懂对方、给出候选回复、一键填入输入框，发不发由你。非侵入，只读屏幕，不 hook 不改包。
+ * [bifrost](https://github.com/maximhq/bifrost) - 开源、高性能的AI网关，可作为您的LLM网关、MCP网关和代理网关。一个兼容OpenAI的API，支持10,000多个模型，具有故障转移、负载均衡、语义缓存、虚拟密钥、预算和MCP代码模式。与任何S兼容。
+ * [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) - 让一个AI模型使用一部真实的iPhone和一个7美元的ESP32：AirPlay眼睛，USB HID手，任何兼容OpenAI的视觉模型。无需Mac，无需开发者账户，无需越狱。
 
 ## Langchain
 
@@ -2662,4 +2674,6 @@ _Updated on October 09, 2026_ (A total of 2724 repositories listed.)
  * [openusage](https://github.com/robinebers/openusage) - 您的订阅速度太快了吗？支付您从未使用过的东西？停止猜测。OpenUsage是免费且开源的。
  * [loopx](https://github.com/loopx-project/loopx) - 一个具有耐用状态内核的控制平面，适用于长期计划的代理人和团队。在会话之间保持工作的进行和改进，减少人工干预。
  * [letta-code](https://github.com/letta-ai/letta-code) - 有记忆、身份和学习适应能力的有状态代理，就像人一样。
+ * [search-mcp](https://github.com/parallel-web/search-mcp) - 免费网络搜索和页面获取服务供代理商使用。托管MCP，无需API密钥。
+ * [supercov](https://github.com/supercorp-ai/supercov) - 编码代理的覆盖范围、安全性和代码质量
 
