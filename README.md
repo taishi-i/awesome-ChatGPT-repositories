@@ -725,6 +725,7 @@ _Updated on October 16, 2026_ (A total of 2733 repositories listed.)
  * [thoughtdag](https://github.com/chenxiachan/thoughtdag) - Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.
  * [rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
  * [Proma](https://github.com/proma-ai/proma) - Proma brings a seamless general-purpose Agent experience to your workflow. Built for 100× professionals and the proactive Agent era
+ * [ThreadShelf](https://github.com/ChrystianSchutz/ThreadShelf) - Local-first archive with semantic and exact search for ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chat exports, with a web UI, CLI, HTTP API, MCP server and optional thread continuation via llama.cpp or OpenRouter.
 
 ## Browser-extensions
 
