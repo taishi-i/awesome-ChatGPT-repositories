@@ -2542,7 +2542,7 @@ _Updated on October 16, 2026_ (A total of 2733 repositories listed.)
  * [codex-with-chatgpt](https://github.com/xiaoduoya/codex-with-chatgpt) - ChatGPT thinks.
  * [atlas](https://github.com/pacifio/atlas) - Source control for agents.
  * [Maestro](https://github.com/runmaestro/maestro) - Agent Orchestration Command Center
- * Any harness (Claude code, codex, +25 more). Desktop, web, mobile, and cloud agents.
+ * Desktop, web, mobile, and cloud agents.
  * [bb](https://github.com/get-bb/bb) - The agent IDE that builds itself
  * This changes what it means to be a developer. Our role shifts to knowing "what good looks like". To do that, we need completely new developer tools. Tendril is what replaces your IDE in an agentic era.
  * [one-switch](https://github.com/yinxulai/one-switch) - Solidity smart contracts for the TRON blockchain https://tron.network
