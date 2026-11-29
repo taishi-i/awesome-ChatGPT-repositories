@@ -74,33 +74,39 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
+**Prompts**
+ * [rea-video](https://github.com/juneyaooo/rea-video) - 逆向分析任何影片，逐鏡拆解：無論是實拍、AI 生成還是程式製作，並說明如何重製。拆解內容採用開放的 VIDEO.md 格式。
+
+
 **Chatbots**
- * [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - 透過 Claude、ChatGPT 和其他 AI 助理，設定並自動化 Home Assistant。
- * [LoopForge](https://github.com/tencent/loopforge) - 用於交付程式碼代理的自架工作流程。透過指令碼與人工核准關卡，協調 CodeBuddy、Codex 和 Claude Code。內含適用於程式碼助理的本機工作流程。
- * [Everywhere](https://github.com/sylinko/everywhere) - 具備螢幕感知能力的桌面 AI 助理。運用目前的應用程式脈絡、多個大型語言模型及 MCP 工具，協助你跨應用程式執行操作。
+ * [nod](https://github.com/n8n-io/nod) - 開源個人 AI 代理，擁有自己的電腦。它會追蹤發票、為你的通話做好準備，並在真實網站上取消試用服務；採取行動前會先詢問你。可在你的裝置上執行，並使用你選擇的模型。由 n8n 打造。
 
 
 **Browser-extensions**
- * [openbot](https://github.com/nightly-labs/openbot) - 以本機優先的桌面工作空間，讓 AI 隊友常駐協作。透過專屬工作區、任務佇列、檔案共享、瀏覽器控制，以及代理程式彼此協作，執行 Codex、Claude 和 Grok。
+ * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 用於評估 AI 代理程式技能與外掛程式的多層級架構，涵蓋品質閘門、安全性掃描、測試框架相容性檢查、語意重疊偵測、合成評估資料集生成，以及即時代理程式評估，以衡量技能如何影響……
+ * [claudian](https://github.com/yishentu/claudian) - 一款 Obsidian 外掛，可將 Claude Code、Codex 等代理程式整合至你的知識庫，成為 AI 協作者。
 
 
 **CLIs**
- * [apfel](https://github.com/arthur-ficial/apfel) - Mac 上已內建的免費 AI。CLI 工具、相容 OpenAI 的伺服器，以及互動式聊天——全都透過 Apple Intelligence 在裝置端執行。無需 API 金鑰、雲端服務或下載。
+ * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 將任何網站反向工程，產生具型別的 API 用戶端。支援 Claude Code、Codex、Cursor 和 OpenCode。
+ * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步將你的應用程式改寫為 Rust，並在每個步驟都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
 
 
 **NLP**
- * [archify](https://github.com/tt-a1i/archify) - 將任何想法、計畫或程式碼庫轉化為精美的互動式圖表。適用於 Claude Code、Codex 等工具的代理程式技能。
- * [failproofai](https://github.com/failproofai/failproofai) - 為 AI 代理程式執行框架提供可觀測性與政策強制執行。記錄每次執行，並透過政策控管確保執行階段的可靠性。
+ * [phonebox](https://github.com/ersinkoc/phonebox) - 將舊 Android 手機改造成可自訂的桌面面板與觸控控制台，適用於 Windows、Linux 和 macOS。提供 124 個小工具與 30 種範本，涵蓋系統資訊、AI 程式設計、多媒體和自動化，並支援 13 種語言。可透過 USB 或配對的 Wi‑Fi 連線，無需雲端服務。
+
+
+**Langchain**
+ * [switch](https://github.com/sandbox-quantum/switch) - 在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用開源 AI 團隊夥伴。邀請 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或使用任何模型的自訂代理加入，並將它們連接至 GitHub、Jira、Notion、Linear、Google Workspace 等更多服務。
 
 
 **Others**
- * [agent-orchestrator](https://github.com/orchestratorinc/agent-orchestrator) - 從任務規劃、執行到 PR 合併，全程調度並監督代理程式群組。提供桌面版（macOS、Windows、Linux）以及 iPhone 和 Android 應用程式。支援 Claude Code、Codex 及 35 種以上的程式碼代理程式。
- * [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - ⚚ 與你深度整合 AI 同事的超級工作代理
- * [openmotion](https://github.com/nexu-io/openmotion) - 開源的 Claude Motion 與 CapCut 替代方案。將參考影片轉化為可編輯的動態圖像，並套用你的品牌素材包。匯出 MP4，適用於 YouTube、YouTube Shorts、Instagram Reels 和 TikTok。內建 300 多份 Motion.md 指南的全端代理式影片工作室。
- * [nocobase](https://github.com/nocobase/nocobase) - NocoBase 是一個開源平台，讓您能運用 AI 建置、運行並持續演進業務系統。智能體負責編寫程式碼並執行工作，NocoBase 提供基礎架構與治理，而人們負責做出決策。
+ * [hyperframes](https://github.com/heygen-com/hyperframes) - 開源 AI 影片編輯器：編輯自己的影片素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式創作或重新製作任何影片。撰寫 HTML，輸出 MP4。HeyGen 出品。
+ * [claude-octopus](https://github.com/nyldn/claude-octopus) - 讓多個 AI 模型同時處理同一項研究、設計或程式開發任務。在交付前，先揭露彼此的歧見。
+ * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 供程式碼代理使用的本機影片編輯器：提供 42 種 FFmpeg 工具、機器可讀的契約規格與 MCP 伺服器，適用於 Claude Code、Cursor 和 Codex。支援剪輯、字幕、重新取景、響度調整及各平台格式輸出。無需雲端，也不需要 API 金鑰。
 
 
-_Updated on November 23, 2026_ (A total of 2755 repositories listed.)
+_Updated on November 30, 2026_ (A total of 2762 repositories listed.)
 
 ## Table of contents
 
@@ -416,6 +422,7 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 從入門到精通教程｜AI 結對編程工作流｜Prompt、Skill、Workflow、上下文管理、codex實戰指南
  * [agent-manager](https://github.com/yoanwai/agent-manager) - 為每個AI編碼代理提供最快速的開發工作流程。從一個tmux TUI中查看即時狀態、快速提示、工作樹和差異檢查。
  * [ChatGPT-Workflows](https://github.com/rongnianxin/chatgpt-workflows) - ChatGPT 與 Codex 的可驗證工作流、斷點交接、網頁增強和本地工具
+ * [rea-video](https://github.com/juneyaooo/rea-video) - 逆向分析任何影片，逐鏡拆解：無論是實拍、AI 生成還是程式製作，並說明如何重製。拆解內容採用開放的 VIDEO.md 格式。
 
 
 ## Chatbots
@@ -810,6 +817,7 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - 透過 Claude、ChatGPT 和其他 AI 助理，設定並自動化 Home Assistant。
  * [LoopForge](https://github.com/tencent/loopforge) - 用於交付程式碼代理的自架工作流程。透過指令碼與人工核准關卡，協調 CodeBuddy、Codex 和 Claude Code。內含適用於程式碼助理的本機工作流程。
  * [Everywhere](https://github.com/sylinko/everywhere) - 具備螢幕感知能力的桌面 AI 助理。運用目前的應用程式脈絡、多個大型語言模型及 MCP 工具，協助你跨應用程式執行操作。
+ * [nod](https://github.com/n8n-io/nod) - 開源個人 AI 代理，擁有自己的電腦。它會追蹤發票、為你的通話做好準備，並在真實網站上取消試用服務；採取行動前會先詢問你。可在你的裝置上執行，並使用你選擇的模型。由 n8n 打造。
 
 
 ## Browser-extensions
@@ -1080,6 +1088,8 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [voyager](https://github.com/voyager-crew/voyager) - 針對 Gemini、AI Studio、Claude、ChatGPT 和 DeepSeek 的增強套件，以及任何網站的提示詞管理器，包括 DeepSeek Harness。
  * [holaOS](https://github.com/holaboss-ai/holaos) - 開源的代理式工作空間，企業可自行打造。串接你現有的系統——100 多種整合、MCP、聊天工具、應用程式、瀏覽器與本機檔案——並共享記憶。支援任何代理程式（Claude Code、Codex）、任何模型，或自備 API 金鑰（BYOK）。只需點擊幾下即可完成設定，n
  * [openbot](https://github.com/nightly-labs/openbot) - 以本機優先的桌面工作空間，讓 AI 隊友常駐協作。透過專屬工作區、任務佇列、檔案共享、瀏覽器控制，以及代理程式彼此協作，執行 Codex、Claude 和 Grok。
+ * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 用於評估 AI 代理程式技能與外掛程式的多層級架構，涵蓋品質閘門、安全性掃描、測試框架相容性檢查、語意重疊偵測、合成評估資料集生成，以及即時代理程式評估，以衡量技能如何影響……
+ * [claudian](https://github.com/yishentu/claudian) - 一款 Obsidian 外掛，可將 Claude Code、Codex 等代理程式整合至你的知識庫，成為 AI 協作者。
 
 
 ## CLIs
@@ -1369,6 +1379,8 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [OmniRoute](https://github.com/cheaper-inference/omniroute) - 永不停止寫程式。免費的 MIT AI 閘道：單一端點、375 家供應商（150 家以上免費）、1,400 多種模型，涵蓋 Kimi、Claude、GPT、Gemini、GLM、DeepSeek、MiniMax。相容於 Claude Code、Codex、Cursor、OpenCode、Cline 和 Copilot。具備配額感知的自動備援切換、RTK+Caveman 壓縮……
  * [paperclip](https://github.com/paperclipai/paperclip) - 人人都在工作中用來管理 AI 代理的開源應用程式
  * [apfel](https://github.com/arthur-ficial/apfel) - Mac 上已內建的免費 AI。CLI 工具、相容 OpenAI 的伺服器，以及互動式聊天——全都透過 Apple Intelligence 在裝置端執行。無需 API 金鑰、雲端服務或下載。
+ * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 將任何網站反向工程，產生具型別的 API 用戶端。支援 Claude Code、Codex、Cursor 和 OpenCode。
+ * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步將你的應用程式改寫為 Rust，並在每個步驟都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
 
 
 ## Reimplementations
@@ -1885,6 +1897,7 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [claude-mem](https://github.com/thedotmack/claude-mem) - 為每個代理程式跨工作階段保留持續上下文——記錄代理程式在工作階段中的所有操作，運用 AI 壓縮內容，並在未來的工作階段中注入相關上下文。支援 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、Open】【。
  * [archify](https://github.com/tt-a1i/archify) - 將任何想法、計畫或程式碼庫轉化為精美的互動式圖表。適用於 Claude Code、Codex 等工具的代理程式技能。
  * [failproofai](https://github.com/failproofai/failproofai) - 為 AI 代理程式執行框架提供可觀測性與政策強制執行。記錄每次執行，並透過政策控管確保執行階段的可靠性。
+ * [phonebox](https://github.com/ersinkoc/phonebox) - 將舊 Android 手機改造成可自訂的桌面面板與觸控控制台，適用於 Windows、Linux 和 macOS。提供 124 個小工具與 30 種範本，涵蓋系統資訊、AI 程式設計、多媒體和自動化，並支援 13 種語言。可透過 USB 或配對的 Wi‑Fi 連線，無需雲端服務。
 
 
 ## Langchain
@@ -2070,6 +2083,7 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [GoModel](https://github.com/enterpilot/gomodel) - 使用Go编写的AI网关。轻量级统一的OpenAI兼容API，适用于OpenAI、Anthropic、Gemini、Groq、xAI和Ollama。具有可观察性、防护栏、流式传输、成本和使用跟踪的LiteLLM替代方案。
  * [harness-sdk](https://github.com/strands-agents/harness-sdk) - 一種以模型驅動的方法，在僅需幾行代碼中建立AI代理。
  * [LibreChat](https://github.com/librechat-ai/librechat) - 強化版 ChatGPT 克隆：功能代理、MCP、技能、DeepSeek、Anthropic、AWS、OpenAI、回應 API、Azure、Groq、o1、GPT-5、Mistral、OpenRouter、Vertex AI、Gemini、Artifacts、AI 模型切換、消息搜索、代碼解釋器、langchain、DALL-E-3、Ope
+ * [switch](https://github.com/sandbox-quantum/switch) - 在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用開源 AI 團隊夥伴。邀請 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或使用任何模型的自訂代理加入，並將它們連接至 GitHub、Jira、Notion、Linear、Google Workspace 等更多服務。
 
 
 ## Unity
@@ -2926,5 +2940,8 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - ⚚ 與你深度整合 AI 同事的超級工作代理
  * [openmotion](https://github.com/nexu-io/openmotion) - 開源的 Claude Motion 與 CapCut 替代方案。將參考影片轉化為可編輯的動態圖像，並套用你的品牌素材包。匯出 MP4，適用於 YouTube、YouTube Shorts、Instagram Reels 和 TikTok。內建 300 多份 Motion.md 指南的全端代理式影片工作室。
  * [nocobase](https://github.com/nocobase/nocobase) - NocoBase 是一個開源平台，讓您能運用 AI 建置、運行並持續演進業務系統。智能體負責編寫程式碼並執行工作，NocoBase 提供基礎架構與治理，而人們負責做出決策。
+ * [hyperframes](https://github.com/heygen-com/hyperframes) - 開源 AI 影片編輯器：編輯自己的影片素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式創作或重新製作任何影片。撰寫 HTML，輸出 MP4。HeyGen 出品。
+ * [claude-octopus](https://github.com/nyldn/claude-octopus) - 讓多個 AI 模型同時處理同一項研究、設計或程式開發任務。在交付前，先揭露彼此的歧見。
+ * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 供程式碼代理使用的本機影片編輯器：提供 42 種 FFmpeg 工具、機器可讀的契約規格與 MCP 伺服器，適用於 Claude Code、Cursor 和 Codex。支援剪輯、字幕、重新取景、響度調整及各平台格式輸出。無需雲端，也不需要 API 金鑰。
 
 
