@@ -2958,3 +2958,4 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 
+ * [orbi](https://orbi.build/?ref=dir-awesome-chatgpt-repositories) - Open-source AI agent that turns GitHub Issues into reviewed, merged code and tagged releases; self-host free or Orbi Cloud (14-day free trial).
