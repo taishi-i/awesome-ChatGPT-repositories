@@ -832,6 +832,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [LoopForge](https://github.com/tencent/loopforge) - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
  * [Everywhere](https://github.com/sylinko/everywhere) - On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps.
  * [nod](https://github.com/n8n-io/nod) - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+ * [Desktop LLM Helper](https://github.com/avin/desktop-llm-helper) - Windows app: select text in any program, press a hotkey and translate, fix or explain it with any OpenAI-compatible LLM, including local Ollama and LM Studio.
 
 
 ## Browser-extensions
