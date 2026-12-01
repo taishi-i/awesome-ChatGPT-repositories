@@ -2957,5 +2957,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
  * [claude-octopus](https://github.com/nyldn/claude-octopus) - Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+ * [dvera-plugin](https://github.com/SuresoftTechnologies/dvera-plugin) - Agent Skills and an MCP server for Codex CLI and other coding agents to run Suresoft CT C/C++ verification. Requires licensed CT 2026.06 or later.
+ * [statica-plugin](https://github.com/SuresoftTechnologies/statica-plugin) - Agent Skills and an MCP server that analyze changed files with Suresoft STATIC and can upload results. Requires licensed STATIC.
+ * [covera-plugin](https://github.com/SuresoftTechnologies/covera-plugin) - Agent Skills and an MCP server for Suresoft COVER EE coverage of C/C++, C# and Java. Requires a licensed COVER EE Local Agent.
 
 
