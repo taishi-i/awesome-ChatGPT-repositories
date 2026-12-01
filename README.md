@@ -1395,6 +1395,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [apfel](https://github.com/arthur-ficial/apfel) - The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+ * [scalekit-sdk-python](https://github.com/scalekit-inc/scalekit-sdk-python) - Python SDK for Scalekit, an AI agent integration platform: per-user OAuth, API key, and RSA key-pair credentials in a token vault (bring your own KMS key), 1,100+ connectors and 55,000+ tools, admin-configured virtual MCP servers, and an audit log of every tool call (SOC 2 Type II, HIPAA BAA).
 
 
 ## Reimplementations
