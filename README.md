@@ -2957,5 +2957,6 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
  * [claude-octopus](https://github.com/nyldn/claude-octopus) - Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+ * [CoWork OS](https://github.com/CoWork-OS/CoWork-OS) - Free, MIT-licensed desktop AI agent for macOS and Windows, an open-source alternative to Claude Cowork and OpenClaw. Works with files, the browser, desktop apps, scheduled tasks, local memory, MCP and chat channels (WhatsApp, Telegram, Slack). Bring your own API key or run local models via Ollama or MLX.
 
 
