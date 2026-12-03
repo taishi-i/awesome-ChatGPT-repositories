@@ -2957,5 +2957,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
  * [claude-octopus](https://github.com/nyldn/claude-octopus) - Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+ * [specstream-mcp-starter](https://github.com/specstream/specstream-mcp-starter) - Copy-paste configs that connect Claude, Cursor, Windsurf and Codex to SpecStream's hosted MCP server for live web search and page reading.
 
-
+|Name|Language|License|Stars|
+|-|-|-|-|
+|[specstream-mcp-starter](https://github.com/specstream/specstream-mcp-starter)|Python|MIT|![GitHub Repo stars](https://img.shields.io/github/stars/specstream/specstream-mcp-starter?style=social)|
