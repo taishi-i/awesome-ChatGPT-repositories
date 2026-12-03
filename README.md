@@ -1395,6 +1395,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [apfel](https://github.com/arthur-ficial/apfel) - The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+ * [Marmalade](https://github.com/AlexjComeau/marmalade) - Command-line tool that asks ChatGPT and six other AI engines your buyers' questions and shows which brands each answer names and cites.
 
 
 ## Reimplementations
