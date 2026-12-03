@@ -74,39 +74,31 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**Prompts**
- * [rea-video](https://github.com/juneyaooo/rea-video) - あらゆる動画をショットごとにリバースエンジニアリング。実写、AI生成、コード制作のどれなのかを見極め、再現方法まで解説します。分析結果はオープンなVIDEO.md形式で出力します。
-
-
 **Chatbots**
- * [nod](https://github.com/n8n-io/nod) - 専用のコンピューターを持つ、オープンソースのパーソナルエージェント。請求書の督促や通話の準備、実際のウェブサイトでのトライアル解約をこなし、実行前には確認を求めます。お好みのモデルを使って、あなたのマシン上で動作します。n8n提供。
-
-
-**Browser-extensions**
- * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 品質ゲート、セキュリティスキャン、ハーネス互換性チェック、意味的重複の検出、合成評価データセットの生成、そしてスキルがどのような影響を及ぼすかを測定するライブエージェント評価を備えた、AIエージェントのスキルとプラグインを評価するための多層フレームワーク。
- * [claudian](https://github.com/yishentu/claudian) - Claude Code、CodexなどのエージェントをVault内のAIコラボレーターとして活用できるObsidianプラグイン。
+ * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots、Claude Duetに代わる、オープンソースでローカル優先の選択肢。GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLMなど70以上のモデルで、自分専用のAIボットを作れます。Modelflareキー1つで利用可能。アプリ、WeChat、Feishuからアクセスでき、あなたのことを覚えてくれます。
+ * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - Claude、ChatGPT、CursorなどのAIアシスタントが、あらゆるn8nインスタンス上でワークフローのデバッグ、編集、検証、テスト、構築を行えるMCPサーバー。
 
 
 **CLIs**
- * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - あらゆるウェブサイトをリバースエンジニアリングし、型付きAPIクライアントを作成。Claude Code、Codex、Cursor、OpenCodeに対応。
- * [rust-anything](https://github.com/erkamyaman/rust-anything) - アプリを少しずつRustで書き換え、各段階で元のアプリと照合できます。TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShellに対応しています。
+ * [pebrel](https://github.com/kuddev/pebrel) - AIネイティブかつGPUアクセラレーション対応のWindows向けターミナルエミュレーター。SSH、永続セッション、分割ペインを備え、AI CLIワークフローにも本格対応。
 
 
 **NLP**
- * [phonebox](https://github.com/ersinkoc/phonebox) - 古いAndroidスマートフォンを、Windows・Linux・macOSで使えるカスタマイズ自在のデスクパネル兼タッチコントロールデッキに。システム情報、AIコーディング、メディア、オートメーション向けのウィジェット124種類とテンプレート30種類を、13言語で利用できます。USBまたはペアリングしたWi-Fiで接続。クラウドは不要です。
+ * [token-monitor](https://github.com/javis603/token-monitor) - Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClawなど、56以上のAIコーディングツールに対応。トークン使用量、コスト、上限、セッションの利用状況を追跡し、複数デバイス間で同期できるローカルファーストのデスクトップウィジェットです。
+ * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agentなど、各種環境向けのPotetoのpstack。Cursorのプリミティブをほかのハーネス向けに移植した、厳密なエージェントワークフロー。
 
 
-**Langchain**
- * [switch](https://github.com/sandbox-quantum/switch) - Slack、Teams、Discord、Telegram、Mattermostで使えるオープンソースのAIチームメイト。Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot、または任意のモデルで動く独自のエージェントを連携し、GitHub、Jira、Notion、Linear、Google Workspaceなどに接続できます。
+**Unity**
+ * [opengame](https://github.com/nexu-io/opengame) - スーパー・ゲーム・エージェント — AIで、初の10万ドル級ゲームをリリース。Claude Code、Codex、DeepSeekなど20種類以上のコーディングエージェントに対応したUnity／Unreal環境と、リミックスできるバズゲーム100本以上。3DゲームやミニゲームをTapTap、WeChat、Douyin、Telegram、itch.ioに公開し、プレイアブル広告を9つのネットワークに配信できます。
+ * [skills](https://github.com/scenario-labs/skills) - あらゆるAIエージェントから、本番品質の画像・動画・音声・3Dを生成。最適なモデルを選び、費用をかける前に料金を確認し、Scenario MCPを通じてキャラクターやブランドの一貫性を保つスキルに加え、Blender、Maya、ZBrush、Unrealを操作する専門チーム、そして…
 
 
 **Others**
- * [hyperframes](https://github.com/heygen-com/hyperframes) - オープンソースのAI動画エディター。自分の映像を編集したり、Claude Code、Codex、または無料のStudioアプリを使って、あらゆる動画を作成・リメイクしたりできます。HTMLを書いて、MP4にレンダリング。HeyGen提供。
- * [claude-octopus](https://github.com/nyldn/claude-octopus) - 同じ調査・設計・コーディングのタスクを複数のAIモデルに実行させ、リリース前に意見の食い違いを洗い出しましょう。
- * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - コーディングエージェント向けのローカル動画エディター。機械可読な仕様とMCPサーバーを備えた42種類のFFmpegツールで、Claude Code、Cursor、Codexに対応。カット、字幕、リフレーム、ラウドネス調整、各プラットフォーム向けの書き出しが可能。クラウド不要、APIキー不要。
+ * [gstack](https://github.com/garrytan/gstack) - AIエージェントが書いたコードを、安心してリリース。Claude Codeをはじめとするコーディングエージェント向けに、レビュー、QA、破壊的なコマンドを防ぐガード、そして根拠を添えたPRを提供します。
+ * [codeg](https://github.com/spacering-net/codeg) - 共同作業型のマルチエージェントAIコーディングワークスペース。Claude Code、Codex、OpenCode、Pi、Grok Buildなどのセッションを集約できます。デスクトップアプリ、自前サーバー、またはDockerで利用可能。
 
 
-_Updated on November 30, 2026_ (A total of 2762 repositories listed.)
+_Updated on December 04, 2026_ (A total of 2772 repositories listed.)
 
 ## Table of contents
 
@@ -818,6 +810,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [LoopForge](https://github.com/tencent/loopforge) - コーディングエージェントの成果を届けるためのセルフホスト型ワークフロー。スクリプトと人による承認ステップを使って、CodeBuddy、Codex、Claude Codeをオーケストレーションできます。コーディングアシスタント向けのローカルワークフローも含まれています。
  * [Everywhere](https://github.com/sylinko/everywhere) - デスクトップ向けの画面認識型AIアシスタント。現在使用中のアプリの状況を把握し、複数のLLMやMCPツールを活用して、アプリをまたいだ作業をサポートします。
  * [nod](https://github.com/n8n-io/nod) - 専用のコンピューターを持つ、オープンソースのパーソナルエージェント。請求書の督促や通話の準備、実際のウェブサイトでのトライアル解約をこなし、実行前には確認を求めます。お好みのモデルを使って、あなたのマシン上で動作します。n8n提供。
+ * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots、Claude Duetに代わる、オープンソースでローカル優先の選択肢。GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLMなど70以上のモデルで、自分専用のAIボットを作れます。Modelflareキー1つで利用可能。アプリ、WeChat、Feishuからアクセスでき、あなたのことを覚えてくれます。
+ * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - Claude、ChatGPT、CursorなどのAIアシスタントが、あらゆるn8nインスタンス上でワークフローのデバッグ、編集、検証、テスト、構築を行えるMCPサーバー。
 
 
 ## Browser-extensions
@@ -1381,6 +1375,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [apfel](https://github.com/arthur-ficial/apfel) - Macにすでに搭載されている無料のAI。CLIツール、OpenAI互換サーバー、対話型チャットを、すべてApple Intelligenceでオンデバイス実行。APIキーもクラウドもダウンロードも不要。
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - あらゆるウェブサイトをリバースエンジニアリングし、型付きAPIクライアントを作成。Claude Code、Codex、Cursor、OpenCodeに対応。
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - アプリを少しずつRustで書き換え、各段階で元のアプリと照合できます。TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShellに対応しています。
+ * [pebrel](https://github.com/kuddev/pebrel) - AIネイティブかつGPUアクセラレーション対応のWindows向けターミナルエミュレーター。SSH、永続セッション、分割ペインを備え、AI CLIワークフローにも本格対応。
 
 
 ## Reimplementations
@@ -1898,6 +1893,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [archify](https://github.com/tt-a1i/archify) - あらゆるアイデア、計画、コードベースを、美しくインタラクティブな図に。Claude Code、Codex などで使えるエージェントスキル。
  * [failproofai](https://github.com/failproofai/failproofai) - AIエージェント・ハーネスの可観測性とポリシー適用。すべての実行を記録し、ポリシーを適用することで、実行時の信頼性を確保します。
  * [phonebox](https://github.com/ersinkoc/phonebox) - 古いAndroidスマートフォンを、Windows・Linux・macOSで使えるカスタマイズ自在のデスクパネル兼タッチコントロールデッキに。システム情報、AIコーディング、メディア、オートメーション向けのウィジェット124種類とテンプレート30種類を、13言語で利用できます。USBまたはペアリングしたWi-Fiで接続。クラウドは不要です。
+ * [token-monitor](https://github.com/javis603/token-monitor) - Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClawなど、56以上のAIコーディングツールに対応。トークン使用量、コスト、上限、セッションの利用状況を追跡し、複数デバイス間で同期できるローカルファーストのデスクトップウィジェットです。
+ * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agentなど、各種環境向けのPotetoのpstack。Cursorのプリミティブをほかのハーネス向けに移植した、厳密なエージェントワークフロー。
 
 
 ## Langchain
@@ -2105,6 +2102,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [openai-kit](https://github.com/dylanshine/openai-kit) - OpenAI APIとやり取りするために使用されるコミュニティSwiftパッケージ
  * [OpenAI](https://github.com/macpaw/openai) - OpenAI公開API向けのSwiftコミュニティ駆動パッケージ
  * [Unity-Skills](https://github.com/besty0728/unity-skills) - Unity向けに特別に設計されたAI自動化スキル
+ * [opengame](https://github.com/nexu-io/opengame) - スーパー・ゲーム・エージェント — AIで、初の10万ドル級ゲームをリリース。Claude Code、Codex、DeepSeekなど20種類以上のコーディングエージェントに対応したUnity／Unreal環境と、リミックスできるバズゲーム100本以上。3DゲームやミニゲームをTapTap、WeChat、Douyin、Telegram、itch.ioに公開し、プレイアブル広告を9つのネットワークに配信できます。
+ * [skills](https://github.com/scenario-labs/skills) - あらゆるAIエージェントから、本番品質の画像・動画・音声・3Dを生成。最適なモデルを選び、費用をかける前に料金を確認し、Scenario MCPを通じてキャラクターやブランドの一貫性を保つスキルに加え、Blender、Maya、ZBrush、Unrealを操作する専門チーム、そして…
 
 
 ## Openai
@@ -2943,5 +2942,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [hyperframes](https://github.com/heygen-com/hyperframes) - オープンソースのAI動画エディター。自分の映像を編集したり、Claude Code、Codex、または無料のStudioアプリを使って、あらゆる動画を作成・リメイクしたりできます。HTMLを書いて、MP4にレンダリング。HeyGen提供。
  * [claude-octopus](https://github.com/nyldn/claude-octopus) - 同じ調査・設計・コーディングのタスクを複数のAIモデルに実行させ、リリース前に意見の食い違いを洗い出しましょう。
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - コーディングエージェント向けのローカル動画エディター。機械可読な仕様とMCPサーバーを備えた42種類のFFmpegツールで、Claude Code、Cursor、Codexに対応。カット、字幕、リフレーム、ラウドネス調整、各プラットフォーム向けの書き出しが可能。クラウド不要、APIキー不要。
+ * [gstack](https://github.com/garrytan/gstack) - AIエージェントが書いたコードを、安心してリリース。Claude Codeをはじめとするコーディングエージェント向けに、レビュー、QA、破壊的なコマンドを防ぐガード、そして根拠を添えたPRを提供します。
+ * [codeg](https://github.com/spacering-net/codeg) - 共同作業型のマルチエージェントAIコーディングワークスペース。Claude Code、Codex、OpenCode、Pi、Grok Buildなどのセッションを集約できます。デスクトップアプリ、自前サーバー、またはDockerで利用可能。
 
 

@@ -74,39 +74,31 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**Prompts**
- * [rea-video](https://github.com/juneyaooo/rea-video) - 逆向分析任何影片，逐鏡拆解：無論是實拍、AI 生成還是程式製作，並說明如何重製。拆解內容採用開放的 VIDEO.md 格式。
-
-
 **Chatbots**
- * [nod](https://github.com/n8n-io/nod) - 開源個人 AI 代理，擁有自己的電腦。它會追蹤發票、為你的通話做好準備，並在真實網站上取消試用服務；採取行動前會先詢問你。可在你的裝置上執行，並使用你選擇的模型。由 n8n 打造。
-
-
-**Browser-extensions**
- * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 用於評估 AI 代理程式技能與外掛程式的多層級架構，涵蓋品質閘門、安全性掃描、測試框架相容性檢查、語意重疊偵測、合成評估資料集生成，以及即時代理程式評估，以衡量技能如何影響……
- * [claudian](https://github.com/yishentu/claudian) - 一款 Obsidian 外掛，可將 Claude Code、Codex 等代理程式整合至你的知識庫，成為 AI 協作者。
+ * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 開源、本機優先的 Grok Bot、OpenAI dots 和 Claude Duet 替代方案。使用任何模型打造專屬 AI 機器人：透過一組 Modelflare 金鑰，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多種模型。在應用程式、微信或飛書上與它們互動；它們會記住你。
+ * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 可讓 Claude、ChatGPT、Cursor 等 AI 助理操作 n8n 的 MCP 伺服器：在任何 n8n 執行個體上除錯、編輯、驗證、測試及建置工作流程。
 
 
 **CLIs**
- * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 將任何網站反向工程，產生具型別的 API 用戶端。支援 Claude Code、Codex、Cursor 和 OpenCode。
- * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步將你的應用程式改寫為 Rust，並在每個步驟都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
+ * [pebrel](https://github.com/kuddev/pebrel) - 專為 AI 打造、採用 GPU 加速的 Windows 終端機模擬器，支援 SSH、持久工作階段、分割窗格，以及一流的 AI CLI 工作流程。
 
 
 **NLP**
- * [phonebox](https://github.com/ersinkoc/phonebox) - 將舊 Android 手機改造成可自訂的桌面面板與觸控控制台，適用於 Windows、Linux 和 macOS。提供 124 個小工具與 30 種範本，涵蓋系統資訊、AI 程式設計、多媒體和自動化，並支援 13 種語言。可透過 USB 或配對的 Wi‑Fi 連線，無需雲端服務。
+ * [token-monitor](https://github.com/javis603/token-monitor) - 以本機優先的桌面小工具，追蹤 56 種以上 AI 程式開發工具的 Token 用量、費用、限額與工作階段活動，涵蓋 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，並支援多裝置同步。
+ * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack，提供 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。將 Cursor 的基礎元件轉化為適用於其他代理執行框架的嚴謹工作流程。
 
 
-**Langchain**
- * [switch](https://github.com/sandbox-quantum/switch) - 在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用開源 AI 團隊夥伴。邀請 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或使用任何模型的自訂代理加入，並將它們連接至 GitHub、Jira、Notion、Linear、Google Workspace 等更多服務。
+**Unity**
+ * [opengame](https://github.com/nexu-io/opengame) - 超級遊戲代理——用 AI 打造並推出你的第一款營收 10 萬美元的遊戲。支援 Unity 與 Unreal，適用於 20 多種程式碼代理（Claude Code、Codex、DeepSeek），還有 100 多款熱門遊戲可供改編。將 3D 遊戲與迷你遊戲發布至 TapTap、微信、抖音、Telegram 和 itch.io，並將可遊玩廣告投放至 9 個廣告網路。
+ * [skills](https://github.com/scenario-labs/skills) - 透過 Scenario MCP，從任何 AI 代理取得可直接投入製作的影像、影片、音訊與 3D 資產：具備挑選合適模型、事前估價，以及維持角色與品牌一致性的技能；還有能操控 Blender、Maya、ZBrush、Unreal 等工具的專家團隊，以及……
 
 
 **Others**
- * [hyperframes](https://github.com/heygen-com/hyperframes) - 開源 AI 影片編輯器：編輯自己的影片素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式創作或重新製作任何影片。撰寫 HTML，輸出 MP4。HeyGen 出品。
- * [claude-octopus](https://github.com/nyldn/claude-octopus) - 讓多個 AI 模型同時處理同一項研究、設計或程式開發任務。在交付前，先揭露彼此的歧見。
- * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 供程式碼代理使用的本機影片編輯器：提供 42 種 FFmpeg 工具、機器可讀的契約規格與 MCP 伺服器，適用於 Claude Code、Cursor 和 Codex。支援剪輯、字幕、重新取景、響度調整及各平台格式輸出。無需雲端，也不需要 API 金鑰。
+ * [gstack](https://github.com/garrytan/gstack) - 放心交付由代理程式撰寫的程式碼：程式碼審查、品質保證、破壞性指令防護，以及附有佐證資料的 PR，適用於 Claude Code 和其他程式碼代理程式。
+ * [codeg](https://github.com/spacering-net/codeg) - 協作式多代理 AI 編碼工作區：彙整 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的工作階段。可透過桌面應用程式、自架伺服器或 Docker 使用。
 
 
-_Updated on November 30, 2026_ (A total of 2762 repositories listed.)
+_Updated on December 04, 2026_ (A total of 2772 repositories listed.)
 
 ## Table of contents
 
@@ -818,6 +810,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [LoopForge](https://github.com/tencent/loopforge) - 用於交付程式碼代理的自架工作流程。透過指令碼與人工核准關卡，協調 CodeBuddy、Codex 和 Claude Code。內含適用於程式碼助理的本機工作流程。
  * [Everywhere](https://github.com/sylinko/everywhere) - 具備螢幕感知能力的桌面 AI 助理。運用目前的應用程式脈絡、多個大型語言模型及 MCP 工具，協助你跨應用程式執行操作。
  * [nod](https://github.com/n8n-io/nod) - 開源個人 AI 代理，擁有自己的電腦。它會追蹤發票、為你的通話做好準備，並在真實網站上取消試用服務；採取行動前會先詢問你。可在你的裝置上執行，並使用你選擇的模型。由 n8n 打造。
+ * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 開源、本機優先的 Grok Bot、OpenAI dots 和 Claude Duet 替代方案。使用任何模型打造專屬 AI 機器人：透過一組 Modelflare 金鑰，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多種模型。在應用程式、微信或飛書上與它們互動；它們會記住你。
+ * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 可讓 Claude、ChatGPT、Cursor 等 AI 助理操作 n8n 的 MCP 伺服器：在任何 n8n 執行個體上除錯、編輯、驗證、測試及建置工作流程。
 
 
 ## Browser-extensions
@@ -1381,6 +1375,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [apfel](https://github.com/arthur-ficial/apfel) - Mac 上已內建的免費 AI。CLI 工具、相容 OpenAI 的伺服器，以及互動式聊天——全都透過 Apple Intelligence 在裝置端執行。無需 API 金鑰、雲端服務或下載。
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 將任何網站反向工程，產生具型別的 API 用戶端。支援 Claude Code、Codex、Cursor 和 OpenCode。
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步將你的應用程式改寫為 Rust，並在每個步驟都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
+ * [pebrel](https://github.com/kuddev/pebrel) - 專為 AI 打造、採用 GPU 加速的 Windows 終端機模擬器，支援 SSH、持久工作階段、分割窗格，以及一流的 AI CLI 工作流程。
 
 
 ## Reimplementations
@@ -1898,6 +1893,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [archify](https://github.com/tt-a1i/archify) - 將任何想法、計畫或程式碼庫轉化為精美的互動式圖表。適用於 Claude Code、Codex 等工具的代理程式技能。
  * [failproofai](https://github.com/failproofai/failproofai) - 為 AI 代理程式執行框架提供可觀測性與政策強制執行。記錄每次執行，並透過政策控管確保執行階段的可靠性。
  * [phonebox](https://github.com/ersinkoc/phonebox) - 將舊 Android 手機改造成可自訂的桌面面板與觸控控制台，適用於 Windows、Linux 和 macOS。提供 124 個小工具與 30 種範本，涵蓋系統資訊、AI 程式設計、多媒體和自動化，並支援 13 種語言。可透過 USB 或配對的 Wi‑Fi 連線，無需雲端服務。
+ * [token-monitor](https://github.com/javis603/token-monitor) - 以本機優先的桌面小工具，追蹤 56 種以上 AI 程式開發工具的 Token 用量、費用、限額與工作階段活動，涵蓋 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，並支援多裝置同步。
+ * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack，提供 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。將 Cursor 的基礎元件轉化為適用於其他代理執行框架的嚴謹工作流程。
 
 
 ## Langchain
@@ -2105,6 +2102,8 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [openai-kit](https://github.com/dylanshine/openai-kit) - 一個用於與OpenAI API 互動的社區Swift套件
  * [OpenAI](https://github.com/macpaw/openai) - Swift 社區驅動的 OpenAI 公共 API 套件
  * [Unity-Skills](https://github.com/besty0728/unity-skills) - 專為Unity設計的AI自動化技能
+ * [opengame](https://github.com/nexu-io/opengame) - 超級遊戲代理——用 AI 打造並推出你的第一款營收 10 萬美元的遊戲。支援 Unity 與 Unreal，適用於 20 多種程式碼代理（Claude Code、Codex、DeepSeek），還有 100 多款熱門遊戲可供改編。將 3D 遊戲與迷你遊戲發布至 TapTap、微信、抖音、Telegram 和 itch.io，並將可遊玩廣告投放至 9 個廣告網路。
+ * [skills](https://github.com/scenario-labs/skills) - 透過 Scenario MCP，從任何 AI 代理取得可直接投入製作的影像、影片、音訊與 3D 資產：具備挑選合適模型、事前估價，以及維持角色與品牌一致性的技能；還有能操控 Blender、Maya、ZBrush、Unreal 等工具的專家團隊，以及……
 
 
 ## Openai
@@ -2943,5 +2942,7 @@ _Updated on November 30, 2026_ (A total of 2762 repositories listed.)
  * [hyperframes](https://github.com/heygen-com/hyperframes) - 開源 AI 影片編輯器：編輯自己的影片素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式創作或重新製作任何影片。撰寫 HTML，輸出 MP4。HeyGen 出品。
  * [claude-octopus](https://github.com/nyldn/claude-octopus) - 讓多個 AI 模型同時處理同一項研究、設計或程式開發任務。在交付前，先揭露彼此的歧見。
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 供程式碼代理使用的本機影片編輯器：提供 42 種 FFmpeg 工具、機器可讀的契約規格與 MCP 伺服器，適用於 Claude Code、Cursor 和 Codex。支援剪輯、字幕、重新取景、響度調整及各平台格式輸出。無需雲端，也不需要 API 金鑰。
+ * [gstack](https://github.com/garrytan/gstack) - 放心交付由代理程式撰寫的程式碼：程式碼審查、品質保證、破壞性指令防護，以及附有佐證資料的 PR，適用於 Claude Code 和其他程式碼代理程式。
+ * [codeg](https://github.com/spacering-net/codeg) - 協作式多代理 AI 編碼工作區：彙整 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的工作階段。可透過桌面應用程式、自架伺服器或 Docker 使用。
 
 
