@@ -2957,5 +2957,6 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
  * [gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
  * [codeg](https://github.com/spacering-net/codeg) - Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.
+ * [setsuzei](https://github.com/ozko00/setsuzei) - MCP server, CLI and Agent Skill that estimates Japanese income tax and resident tax for freelancers (furusato nozei limit, iDeCo, tax return boxes), so the LLM passes the numbers to a tool instead of doing the arithmetic itself.
 
 
