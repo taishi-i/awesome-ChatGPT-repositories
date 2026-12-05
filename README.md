@@ -2959,3 +2959,4 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [codeg](https://github.com/spacering-net/codeg) - Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.
 
 
+ * [OpenMontage](https://github.com/charliewwdev/OpenMontage) - Self-hosted AI short-drama studio: an LLM (any OpenAI-compatible API) drafts the script, characters and storyboard, then images, video, voice and edit follow, with reference assets reused across shots for character consistency. AGPL-3.0.
