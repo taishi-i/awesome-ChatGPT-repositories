@@ -1389,6 +1389,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
+ * [iafri-x402-mcp](https://github.com/hpower2/iafri-x402-mcp) - Remote MCP server and 100+ live pay-per-call AI, DeFi, security, web, and macro APIs via x402 v2 & MPP (Base/Solana USDC, no API keys or signup required; hosted at https://x402.iafri.com/mcp).
 
 
 ## Reimplementations
