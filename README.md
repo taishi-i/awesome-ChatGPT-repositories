@@ -94,6 +94,7 @@ To update, run `npx skills update awesome-chatgpt-search`. You don't need this i
 
 **CLIs**
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
+ * [ap](https://github.com/xgbtxy/ap) - Zero-dependency pure-Rust 37-tool MCP server and CLI for AI coding agents — AST symbol read/edit, FTS5 log compression, headless CDP QA, and Win32 sandbox.
 
 
 **NLP**
