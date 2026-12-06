@@ -2455,6 +2455,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
 ## Others
 
  * [visual-chatgpt](https://github.com/microsoft/visual-chatgpt) - Official repo for the paper: Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models
+ * [openrouter-llm-pricing-mcp](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server querying live OpenRouter LLM pricing, context lengths, and model catalogs
  * [nanoGPT](https://github.com/karpathy/nanogpt) - The simplest, fastest repository for training/finetuning medium-sized GPTs.
  * [gpt_index](https://github.com/jerryjliu/gpt_index) - Tensors and Dynamic neural networks in Python  with strong GPU acceleration
  * [nebullvm](https://github.com/nebuly-ai/nebullvm) - Plug and play modules to optimize the performances of your AI systems 🚀
