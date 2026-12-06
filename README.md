@@ -428,6 +428,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [agent-manager](https://github.com/yoanwai/agent-manager) - The fastest developer workflow for every AI coding agent. Live status, quick prompts, worktrees, and diff review from one tmux TUI.
  * [ChatGPT-Workflows](https://github.com/rongnianxin/chatgpt-workflows) - ChatGPT 与 Codex 的可验证工作流、断点交接、网页增强和本地工具
  * [rea-video](https://github.com/juneyaooo/rea-video) - Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+ * [cliprelay-comfyui-nodes](https://github.com/cliprelay-ai/cliprelay-comfyui-nodes) - ComfyUI nodes that turn chat completions into prompts for image and video generation through the paid ClipRelay API.
 
 
 ## Chatbots
