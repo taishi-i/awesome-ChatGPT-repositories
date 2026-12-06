@@ -1389,6 +1389,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
+ * [ColdMemory](https://github.com/ColdStack-dev/coldstack) - Local-first MCP memory server and CLI for Markdown notes and Obsidian vaults with zero runtime dependencies, live file:line citations, keyed decisions, instant rm forget, and auto-wiring for Codex, Claude Code, Claude Desktop, Cursor, OpenBot, Hermes, and Grok CLI.
 
 
 ## Reimplementations
