@@ -7675,6 +7675,39 @@
                     "zh-hans": "ChatGPT 与 Codex 的可验证工作流、断点交接、网页增强和本地工具ChatGPT 与 Codex 的可验证工作流、断点交接、网页增强和本地工具",
                     "zh-hant": "ChatGPT 與 Codex 的可驗證工作流、斷點交接、網頁增強和本地工具"
                 }
+            },
+            "https://github.com/juneyaooo/rea-video": {
+                "repository_name": "rea-video",
+                "user_name": "JuneYaooo",
+                "language": "Python",
+                "license": "Apache License 2.0",
+                "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+                "topics": [
+                    "agent-skills",
+                    "ai-video",
+                    "aigc-detection",
+                    "claude-code",
+                    "codex",
+                    "ffmpeg",
+                    "prompt-engineering",
+                    "remotion",
+                    "reverse-engineering",
+                    "short-video",
+                    "shot-detection",
+                    "subtitles",
+                    "video-analysis",
+                    "video-breakdown",
+                    "video-editing",
+                    "video-generation",
+                    "videomd",
+                    "vlm"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+                    "ja": "あらゆる動画をショットごとにリバースエンジニアリング。実写、AI生成、コード制作のどれなのかを見極め、再現方法まで解説します。分析結果はオープンなVIDEO.md形式で出力します。",
+                    "zh-hans": "逐镜头逆向解析任何视频：判断画面是实拍、AI 生成还是代码制作，并说明如何复刻。拆解结果以开放的 VIDEO.md 格式呈现。",
+                    "zh-hant": "逆向分析任何影片，逐鏡拆解：無論是實拍、AI 生成還是程式製作，並說明如何重製。拆解內容採用開放的 VIDEO.md 格式。"
+                }
             }
         },
         "Chatbots": {
@@ -17941,6 +17974,95 @@
                     "zh-hans": "适用于桌面的屏幕感知型 AI 助手。它能结合当前应用上下文，调用多个大语言模型和 MCP 工具，帮你在不同应用间完成操作。",
                     "zh-hant": "具備螢幕感知能力的桌面 AI 助理。運用目前的應用程式脈絡、多個大型語言模型及 MCP 工具，協助你跨應用程式執行操作。"
                 }
+            },
+            "https://github.com/n8n-io/nod": {
+                "repository_name": "nod",
+                "user_name": "n8n-io",
+                "language": "TypeScript",
+                "license": "Apache License 2.0",
+                "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+                "topics": [
+                    "agents",
+                    "ai-agent",
+                    "ai-assistant",
+                    "anthropic",
+                    "automation",
+                    "browser-automation",
+                    "computer-use",
+                    "electron",
+                    "llm",
+                    "local-first",
+                    "mcp",
+                    "n8n",
+                    "openai",
+                    "personal-agent",
+                    "personal-assistant",
+                    "privacy",
+                    "self-hosted",
+                    "telegram-bot",
+                    "typescript",
+                    "whatsapp-bot"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+                    "ja": "専用のコンピューターを持つ、オープンソースのパーソナルエージェント。請求書の督促や通話の準備、実際のウェブサイトでのトライアル解約をこなし、実行前には確認を求めます。お好みのモデルを使って、あなたのマシン上で動作します。n8n提供。",
+                    "zh-hans": "开源个人智能体，拥有自己的电脑。它会跟进未付款发票、为你的通话做准备，还能在真实网站上取消试用；采取行动前会先征求你的同意。它运行在你的设备上，使用哪种模型由你选择。由 n8n 打造。",
+                    "zh-hant": "開源個人 AI 代理，擁有自己的電腦。它會追蹤發票、為你的通話做好準備，並在真實網站上取消試用服務；採取行動前會先詢問你。可在你的裝置上執行，並使用你選擇的模型。由 n8n 打造。"
+                }
+            },
+            "https://github.com/modelflare-ai/anymodelbot": {
+                "repository_name": "AnyModelBot",
+                "user_name": "modelflare-ai",
+                "language": "TypeScript",
+                "license": "MIT License",
+                "description": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.",
+                "topics": [
+                    "ai-agent",
+                    "ai-assistant",
+                    "chatbot",
+                    "claude",
+                    "computer-use",
+                    "deepseek",
+                    "desktop-app",
+                    "dsh",
+                    "electron",
+                    "feishu",
+                    "gemini",
+                    "gpt",
+                    "grok",
+                    "llm",
+                    "local-first",
+                    "modelflare",
+                    "multi-model",
+                    "openai-compatible",
+                    "personal-ai-agent",
+                    "wechat"
+                ],
+                "multilingual_descriptions": {
+                    "en": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember y",
+                    "ja": "🤖 Grok Bot、OpenAI dots、Claude Duetに代わる、オープンソースでローカル優先の選択肢。GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLMなど70以上のモデルで、自分専用のAIボットを作れます。Modelflareキー1つで利用可能。アプリ、WeChat、Feishuからアクセスでき、あなたのことを覚えてくれます。",
+                    "zh-hans": "🤖 Grok Bot、OpenAI dots 和 Claude Duet 的开源、本地优先替代方案。用任意模型打造属于你自己的 AI 机器人：通过一个 Modelflare 密钥，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多种模型。在应用、微信或飞书中联系它们；它们会记住你。",
+                    "zh-hant": "🤖 開源、本機優先的 Grok Bot、OpenAI dots 和 Claude Duet 替代方案。使用任何模型打造專屬 AI 機器人：透過一組 Modelflare 金鑰，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多種模型。在應用程式、微信或飛書上與它們互動；它們會記住你。"
+                }
+            },
+            "https://github.com/czlonkowski/n8n-mcp": {
+                "repository_name": "n8n-mcp",
+                "user_name": "czlonkowski",
+                "language": "TypeScript",
+                "license": "MIT License",
+                "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+                "topics": [
+                    "mcp",
+                    "mcp-server",
+                    "n8n",
+                    "workflows"
+                ],
+                "multilingual_descriptions": {
+                    "en": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+                    "ja": "Claude、ChatGPT、CursorなどのAIアシスタントが、あらゆるn8nインスタンス上でワークフローのデバッグ、編集、検証、テスト、構築を行えるMCPサーバー。",
+                    "zh-hans": "一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能够在任何 n8n 实例上操作 n8n：调试、编辑、验证、测试和构建工作流。",
+                    "zh-hant": "可讓 Claude、ChatGPT、Cursor 等 AI 助理操作 n8n 的 MCP 伺服器：在任何 n8n 執行個體上除錯、編輯、驗證、測試及建置工作流程。"
+                }
             }
         },
         "Browser-extensions": {
@@ -24589,6 +24711,66 @@
                     "ja": "AIチームメイトが継続的に活動する、ローカルファーストのデスクトップワークスペース。専用ワークスペース、タスクキュー、ファイル共有、ブラウザー操作、エージェント同士の連携機能を備え、Codex、Claude、Grokを実行できます。",
                     "zh-hans": "一款本地优先的桌面工作空间，让 AI 队友常驻协作。通过专属工作区、任务队列、文件共享、浏览器控制和智能体间协作，运行 Codex、Claude 和 Grok。",
                     "zh-hant": "以本機優先的桌面工作空間，讓 AI 隊友常駐協作。透過專屬工作區、任務佇列、檔案共享、瀏覽器控制，以及代理程式彼此協作，執行 Codex、Claude 和 Grok。"
+                }
+            },
+            "https://github.com/nvidia/skillevaluator": {
+                "repository_name": "SkillEvaluator",
+                "user_name": "NVIDIA",
+                "language": "Python",
+                "license": "Apache License 2.0",
+                "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+                "topics": [
+                    "agent-evaluation",
+                    "agent-plugins",
+                    "agent-security",
+                    "agent-skills",
+                    "agentic-ai",
+                    "ai-agents",
+                    "benchmark",
+                    "ci-templates",
+                    "claude-code",
+                    "codex",
+                    "evaluate",
+                    "evaluation",
+                    "harness",
+                    "plugin",
+                    "plugin-evaluation",
+                    "security-scanner",
+                    "skill-eval",
+                    "skill-evaluation",
+                    "skill-evaluator",
+                    "skills"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills aff",
+                    "ja": "品質ゲート、セキュリティスキャン、ハーネス互換性チェック、意味的重複の検出、合成評価データセットの生成、そしてスキルがどのような影響を及ぼすかを測定するライブエージェント評価を備えた、AIエージェントのスキルとプラグインを評価するための多層フレームワーク。",
+                    "zh-hans": "用于评估 AI 智能体技能和插件的多层框架，包含质量门禁、安全扫描、运行框架兼容性检查、语义重叠检测、合成评估数据集生成，以及实时智能体评估，用于衡量技能如何影响……",
+                    "zh-hant": "用於評估 AI 代理程式技能與外掛程式的多層級架構，涵蓋品質閘門、安全性掃描、測試框架相容性檢查、語意重疊偵測、合成評估資料集生成，以及即時代理程式評估，以衡量技能如何影響……"
+                }
+            },
+            "https://github.com/yishentu/claudian": {
+                "repository_name": "claudian",
+                "user_name": "YishenTu",
+                "language": "TypeScript",
+                "license": "MIT License",
+                "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+                "topics": [
+                    "claude-code",
+                    "codex",
+                    "deepseek-harness",
+                    "grok",
+                    "ide",
+                    "obsidian",
+                    "obsidian-plugin",
+                    "opencode",
+                    "pi",
+                    "productivity"
+                ],
+                "multilingual_descriptions": {
+                    "en": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+                    "ja": "Claude Code、CodexなどのエージェントをVault内のAIコラボレーターとして活用できるObsidianプラグイン。",
+                    "zh-hans": "一款 Obsidian 插件，可将 Claude Code、Codex 等智能体嵌入你的知识库，作为 AI 协作者。",
+                    "zh-hant": "一款 Obsidian 外掛，可將 Claude Code、Codex 等代理程式整合至你的知識庫，成為 AI 協作者。"
                 }
             }
         },
@@ -32075,6 +32257,87 @@
                     "ja": "Macにすでに搭載されている無料のAI。CLIツール、OpenAI互換サーバー、対話型チャットを、すべてApple Intelligenceでオンデバイス実行。APIキーもクラウドもダウンロードも不要。",
                     "zh-hans": "Mac 上自带的免费 AI。命令行工具、兼容 OpenAI 的服务器和交互式聊天——全部通过 Apple Intelligence 在设备本地运行。无需 API 密钥、无需云端、无需下载。",
                     "zh-hant": "Mac 上已內建的免費 AI。CLI 工具、相容 OpenAI 的伺服器，以及互動式聊天——全都透過 Apple Intelligence 在裝置端執行。無需 API 金鑰、雲端服務或下載。"
+                }
+            },
+            "https://github.com/kalil0321/reverse-api-engineer": {
+                "repository_name": "reverse-api-engineer",
+                "user_name": "kalil0321",
+                "language": "Python",
+                "license": "MIT License",
+                "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+                "topics": [],
+                "multilingual_descriptions": {
+                    "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+                    "ja": "あらゆるウェブサイトをリバースエンジニアリングし、型付きAPIクライアントを作成。Claude Code、Codex、Cursor、OpenCodeに対応。",
+                    "zh-hans": "将任意网站逆向工程为类型安全的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。",
+                    "zh-hant": "將任何網站反向工程，產生具型別的 API 用戶端。支援 Claude Code、Codex、Cursor 和 OpenCode。"
+                }
+            },
+            "https://github.com/erkamyaman/rust-anything": {
+                "repository_name": "rust-anything",
+                "user_name": "erkamyaman",
+                "language": "Rust",
+                "license": "Apache License 2.0",
+                "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+                "topics": [
+                    "agent-skills",
+                    "claude-code",
+                    "cli",
+                    "code-migration",
+                    "codex",
+                    "ffi",
+                    "golang",
+                    "java",
+                    "javascript",
+                    "mcp",
+                    "migration",
+                    "napi",
+                    "performance",
+                    "porting",
+                    "pyo3",
+                    "python",
+                    "rewrite",
+                    "ruby",
+                    "rust",
+                    "typescript"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+                    "ja": "アプリを少しずつRustで書き換え、各段階で元のアプリと照合できます。TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShellに対応しています。",
+                    "zh-hans": "逐步将你的应用重写为 Rust，并在每一步都与原始版本进行对比验证。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。",
+                    "zh-hant": "逐步將你的應用程式改寫為 Rust，並在每個步驟都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。"
+                }
+            },
+            "https://github.com/kuddev/pebrel": {
+                "repository_name": "pebrel",
+                "user_name": "Kuddev",
+                "language": "Rust",
+                "license": "GNU General Public License v3.0",
+                "description": "AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.",
+                "topics": [
+                    "ai-cli",
+                    "ai-terminal",
+                    "claude-code",
+                    "codex",
+                    "conpty",
+                    "developer-tools",
+                    "gpu-accelerated",
+                    "opengl",
+                    "powershell",
+                    "rust",
+                    "session-persistence",
+                    "split-panes",
+                    "ssh",
+                    "ssh-client",
+                    "terminal",
+                    "terminal-emulator",
+                    "windows"
+                ],
+                "multilingual_descriptions": {
+                    "en": "AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.",
+                    "ja": "AIネイティブかつGPUアクセラレーション対応のWindows向けターミナルエミュレーター。SSH、永続セッション、分割ペインを備え、AI CLIワークフローにも本格対応。",
+                    "zh-hans": "面向 Windows 的 AI 原生、GPU 加速终端模拟器，支持 SSH、持久会话、分屏窗格，并为 AI CLI 工作流提供一流支持。",
+                    "zh-hant": "專為 AI 打造、採用 GPU 加速的 Windows 終端機模擬器，支援 SSH、持久工作階段、分割窗格，以及一流的 AI CLI 工作流程。"
                 }
             }
         },
@@ -44321,6 +44584,108 @@
                     "zh-hans": "为 AI 智能体运行框架提供可观测性与策略管控。记录每次运行，并通过策略管控保障运行时可靠性。",
                     "zh-hant": "為 AI 代理程式執行框架提供可觀測性與政策強制執行。記錄每次執行，並透過政策控管確保執行階段的可靠性。"
                 }
+            },
+            "https://github.com/ersinkoc/phonebox": {
+                "repository_name": "phonebox",
+                "user_name": "ersinkoc",
+                "language": "JavaScript",
+                "license": "MIT License",
+                "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+                "topics": [
+                    "android",
+                    "claude-code",
+                    "codex",
+                    "dashboard",
+                    "desk-panel",
+                    "dotnet",
+                    "home-assistant",
+                    "linux",
+                    "macos",
+                    "old-phone",
+                    "smart-stack",
+                    "stream-deck",
+                    "system-monitor",
+                    "tailscale",
+                    "webhooks",
+                    "widgets",
+                    "windows"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+                    "ja": "古いAndroidスマートフォンを、Windows・Linux・macOSで使えるカスタマイズ自在のデスクパネル兼タッチコントロールデッキに。システム情報、AIコーディング、メディア、オートメーション向けのウィジェット124種類とテンプレート30種類を、13言語で利用できます。USBまたはペアリングしたWi-Fiで接続。クラウドは不要です。",
+                    "zh-hans": "将旧 Android 手机变成可自定义的桌面面板和触控控制台，适用于 Windows、Linux 和 macOS。提供 124 个组件和 30 套模板，涵盖系统状态、AI 编程、媒体和自动化，支持 13 种语言。可通过 USB 或配对 Wi‑Fi 连接，无需云服务。",
+                    "zh-hant": "將舊 Android 手機改造成可自訂的桌面面板與觸控控制台，適用於 Windows、Linux 和 macOS。提供 124 個小工具與 30 種範本，涵蓋系統資訊、AI 程式設計、多媒體和自動化，並支援 13 種語言。可透過 USB 或配對的 Wi‑Fi 連線，無需雲端服務。"
+                }
+            },
+            "https://github.com/javis603/token-monitor": {
+                "repository_name": "token-monitor",
+                "user_name": "Javis603",
+                "language": "JavaScript",
+                "license": "MIT License",
+                "description": "Local-first desktop widget for tracking token usage, costs, limits, and session activity across 56+ AI coding tools—including Claude Code, Codex, Antigravity, Cursor, OpenCode, OpenClaw, and more—with multi-device sync.",
+                "topics": [
+                    "ai",
+                    "ai-tools",
+                    "antigravity",
+                    "claude-code",
+                    "codex",
+                    "cursor",
+                    "deepseek",
+                    "deepseek-harness",
+                    "dsh",
+                    "hermes-agent",
+                    "linux",
+                    "llm",
+                    "local-first",
+                    "macos",
+                    "openclaw",
+                    "opencode",
+                    "self-hosted",
+                    "token-tracker",
+                    "token-usage",
+                    "windows"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Local-first desktop widget for tracking token usage, costs, limits, and session activity across 56+ AI coding tools—including Claude Code, Codex, Antigravity, Cursor, OpenCode, OpenClaw, and more—with multi-device sync.",
+                    "ja": "Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClawなど、56以上のAIコーディングツールに対応。トークン使用量、コスト、上限、セッションの利用状況を追跡し、複数デバイス間で同期できるローカルファーストのデスクトップウィジェットです。",
+                    "zh-hans": "一款本地优先的桌面小组件，可追踪 56 款以上 AI 编程工具的 Token 用量、费用、限额和会话活动，涵盖 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，并支持多设备同步。",
+                    "zh-hant": "以本機優先的桌面小工具，追蹤 56 種以上 AI 程式開發工具的 Token 用量、費用、限額與工作階段活動，涵蓋 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，並支援多裝置同步。"
+                }
+            },
+            "https://github.com/michael-denyer/pstack-claude": {
+                "repository_name": "pstack-claude",
+                "user_name": "michael-denyer",
+                "language": "JavaScript",
+                "license": "MIT License",
+                "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+                "topics": [
+                    "agent-plugin",
+                    "agent-skills",
+                    "agentic-ai",
+                    "anthropic",
+                    "antigravity-skills",
+                    "chatgpt",
+                    "claude",
+                    "claude-code",
+                    "claude-code-skills",
+                    "claude-plugin",
+                    "claude-skills",
+                    "code-review",
+                    "codex",
+                    "codex-cli",
+                    "codex-plugin",
+                    "codex-skills",
+                    "gemini-cli",
+                    "muse-plugin",
+                    "opencode",
+                    "pstack"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+                    "ja": "Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agentなど、各種環境向けのPotetoのpstack。Cursorのプリミティブをほかのハーネス向けに移植した、厳密なエージェントワークフロー。",
+                    "zh-hans": "Poteto 的 pstack 的 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。将 Cursor 的基础构件转化为适用于其他智能体运行框架的严谨工作流。",
+                    "zh-hant": "Poteto 的 pstack，提供 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。將 Cursor 的基礎元件轉化為適用於其他代理執行框架的嚴謹工作流程。"
+                }
             }
         },
         "Langchain": {
@@ -49102,6 +49467,41 @@
                     "zh-hans": "增强版ChatGPT克隆：功能代理，MCP，技能，DeepSeek，人类，AWS，OpenAI，响应API，Azure，Groq，o1，GPT-5，Mistral，OpenRouter，Vertex AI，Gemini，工件，AI模型切换，消息搜索，代码解释器，langchain，DALL-E-3，Ope",
                     "zh-hant": "強化版 ChatGPT 克隆：功能代理、MCP、技能、DeepSeek、Anthropic、AWS、OpenAI、回應 API、Azure、Groq、o1、GPT-5、Mistral、OpenRouter、Vertex AI、Gemini、Artifacts、AI 模型切換、消息搜索、代碼解釋器、langchain、DALL-E-3、Ope"
                 }
+            },
+            "https://github.com/sandbox-quantum/switch": {
+                "repository_name": "switch",
+                "user_name": "sandbox-quantum",
+                "language": "Python",
+                "license": "Other",
+                "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
+                "topics": [
+                    "agent-orchestration",
+                    "ai-agents",
+                    "anthropic",
+                    "chatops",
+                    "claude-code",
+                    "codex",
+                    "cursor",
+                    "discord",
+                    "gemini",
+                    "github-copilot",
+                    "langchain",
+                    "llm",
+                    "mcp",
+                    "microsoft-teams",
+                    "multi-agent",
+                    "open-source",
+                    "openai",
+                    "self-hosted",
+                    "slack",
+                    "telegram"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more.",
+                    "ja": "Slack、Teams、Discord、Telegram、Mattermostで使えるオープンソースのAIチームメイト。Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot、または任意のモデルで動く独自のエージェントを連携し、GitHub、Jira、Notion、Linear、Google Workspaceなどに接続できます。",
+                    "zh-hans": "在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用开源 AI 队友。接入 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或基于任意模型打造你自己的智能体，并将它们连接到 GitHub、Jira、Notion、Linear、Google Workspace 等更多平台。",
+                    "zh-hant": "在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用開源 AI 團隊夥伴。邀請 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或使用任何模型的自訂代理加入，並將它們連接至 GitHub、Jira、Notion、Linear、Google Workspace 等更多服務。"
+                }
             }
         },
         "Unity": {
@@ -49488,6 +49888,76 @@
                     "zh-hant": "專為Unity設計的AI自動化技能"
                 },
                 "star_count": 968
+            },
+            "https://github.com/nexu-io/opengame": {
+                "repository_name": "opengame",
+                "user_name": "nexu-io",
+                "language": "TypeScript",
+                "license": "Apache License 2.0",
+                "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+                "topics": [
+                    "agent-skills",
+                    "ai-agents",
+                    "ai-game-generator",
+                    "claude-code",
+                    "codex",
+                    "deepseek",
+                    "deepseek-harness",
+                    "dsh",
+                    "game-development",
+                    "game-engine",
+                    "indie-game",
+                    "local-first",
+                    "mcp",
+                    "mini-games",
+                    "playable-ads",
+                    "threejs",
+                    "unity",
+                    "unreal-engine",
+                    "vibe-coding",
+                    "wechat-minigame"
+                ],
+                "multilingual_descriptions": {
+                    "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 netw",
+                    "ja": "スーパー・ゲーム・エージェント — AIで、初の10万ドル級ゲームをリリース。Claude Code、Codex、DeepSeekなど20種類以上のコーディングエージェントに対応したUnity／Unreal環境と、リミックスできるバズゲーム100本以上。3DゲームやミニゲームをTapTap、WeChat、Douyin、Telegram、itch.ioに公開し、プレイアブル広告を9つのネットワークに配信できます。",
+                    "zh-hans": "超级游戏智能体——借助 AI，打造并发布你的首款营收 10 万美元的游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、DeepSeek），并提供 100 多款热门游戏供你改编。将 3D 游戏和小游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，还可将可玩广告投放到 9 个广告网络。",
+                    "zh-hant": "超級遊戲代理——用 AI 打造並推出你的第一款營收 10 萬美元的遊戲。支援 Unity 與 Unreal，適用於 20 多種程式碼代理（Claude Code、Codex、DeepSeek），還有 100 多款熱門遊戲可供改編。將 3D 遊戲與迷你遊戲發布至 TapTap、微信、抖音、Telegram 和 itch.io，並將可遊玩廣告投放至 9 個廣告網路。"
+                }
+            },
+            "https://github.com/scenario-labs/skills": {
+                "repository_name": "skills",
+                "user_name": "scenario-labs",
+                "language": "Python",
+                "license": "MIT License",
+                "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+                "topics": [
+                    "3d-models",
+                    "agent-skills",
+                    "ai-agents",
+                    "ai-art",
+                    "blender",
+                    "claude-code",
+                    "claude-skills",
+                    "codex",
+                    "game-assets",
+                    "game-development",
+                    "generative-ai",
+                    "image-generation",
+                    "maya",
+                    "mcp",
+                    "model-context-protocol",
+                    "skills-sh",
+                    "unity",
+                    "unreal-engine",
+                    "video-generation",
+                    "zbrush"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, an",
+                    "ja": "あらゆるAIエージェントから、本番品質の画像・動画・音声・3Dを生成。最適なモデルを選び、費用をかける前に料金を確認し、Scenario MCPを通じてキャラクターやブランドの一貫性を保つスキルに加え、Blender、Maya、ZBrush、Unrealを操作する専門チーム、そして…",
+                    "zh-hans": "为任何 AI 智能体生成可直接用于生产的图像、视频、音频和 3D 内容：通过 Scenario MCP 提供能够选择合适模型、预估费用后再开始花费，并保持角色与品牌一致性的技能；此外还有能操作 Blender、Maya、ZBrush、Unreal 等工具的专家团队，以及……",
+                    "zh-hant": "透過 Scenario MCP，從任何 AI 代理取得可直接投入製作的影像、影片、音訊與 3D 資產：具備挑選合適模型、事前估價，以及維持角色與品牌一致性的技能；還有能操控 Blender、Maya、ZBrush、Unreal 等工具的專家團隊，以及……"
+                }
             }
         },
         "Openai": {
@@ -67027,6 +67497,154 @@
                     "ja": "NocoBaseは、AIとともに業務システムを構築・運用し、進化させるためのオープンソースプラットフォームです。エージェントがコードを書き、作業を担い、NocoBaseが基盤とガバナンスを提供し、人が意思決定を行います。",
                     "zh-hans": "NocoBase 是一个开源平台，助力借助 AI 构建、运行并持续演进业务系统。智能体编写代码并执行工作，NocoBase 提供基础能力与治理机制，而人负责做出决策。",
                     "zh-hant": "NocoBase 是一個開源平台，讓您能運用 AI 建置、運行並持續演進業務系統。智能體負責編寫程式碼並執行工作，NocoBase 提供基礎架構與治理，而人們負責做出決策。"
+                }
+            },
+            "https://github.com/heygen-com/hyperframes": {
+                "repository_name": "hyperframes",
+                "user_name": "heygen-com",
+                "language": "TypeScript",
+                "license": "Apache License 2.0",
+                "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+                "topics": [
+                    "agent-skills",
+                    "ai",
+                    "ai-agents",
+                    "ai-video",
+                    "ai-video-editor",
+                    "animation",
+                    "claude-code",
+                    "ffmpeg",
+                    "gsap",
+                    "html",
+                    "html-to-video",
+                    "mcp",
+                    "motion-graphics",
+                    "puppeteer",
+                    "remotion-alternative",
+                    "rendering",
+                    "typescript",
+                    "video-editing",
+                    "video-editor",
+                    "video-generation"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+                    "ja": "オープンソースのAI動画エディター。自分の映像を編集したり、Claude Code、Codex、または無料のStudioアプリを使って、あらゆる動画を作成・リメイクしたりできます。HTMLを書いて、MP4にレンダリング。HeyGen提供。",
+                    "zh-hans": "开源 AI 视频编辑器：编辑自己的视频素材，或使用 Claude Code、Codex 或免费的 Studio 应用创作、复刻任意视频。编写 HTML，渲染为 MP4。HeyGen 出品。",
+                    "zh-hant": "開源 AI 影片編輯器：編輯自己的影片素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式創作或重新製作任何影片。撰寫 HTML，輸出 MP4。HeyGen 出品。"
+                }
+            },
+            "https://github.com/nyldn/claude-octopus": {
+                "repository_name": "claude-octopus",
+                "user_name": "nyldn",
+                "language": "Shell",
+                "license": "MIT License",
+                "description": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.",
+                "topics": [
+                    "ai-agents",
+                    "ai-orchestration",
+                    "claude-code",
+                    "claude-code-plugin",
+                    "codex",
+                    "copilot",
+                    "developer-tools",
+                    "double-diamond",
+                    "gemini",
+                    "multi-ai",
+                    "multi-llm",
+                    "ollama"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.",
+                    "ja": "同じ調査・設計・コーディングのタスクを複数のAIモデルに実行させ、リリース前に意見の食い違いを洗い出しましょう。",
+                    "zh-hans": "让多个 AI 模型针对同一项研究、设计或编码任务开展工作。在发布前，先呈现它们之间的分歧。",
+                    "zh-hant": "讓多個 AI 模型同時處理同一項研究、設計或程式開發任務。在交付前，先揭露彼此的歧見。"
+                }
+            },
+            "https://github.com/kajisho5/ffmpeg-skill": {
+                "repository_name": "ffmpeg-skill",
+                "user_name": "kajisho5",
+                "language": "Python",
+                "license": "MIT License",
+                "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+                "topics": [
+                    "agent-skills",
+                    "ai-agents",
+                    "audio-processing",
+                    "captions",
+                    "claude-code",
+                    "codex",
+                    "coding-agent",
+                    "cursor",
+                    "ffmpeg",
+                    "gemini-cli-extension",
+                    "loudness-normalization",
+                    "mcp",
+                    "mcp-server",
+                    "model-context-protocol",
+                    "python",
+                    "subtitles",
+                    "transcoding",
+                    "video",
+                    "video-editing",
+                    "whisper"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+                    "ja": "コーディングエージェント向けのローカル動画エディター。機械可読な仕様とMCPサーバーを備えた42種類のFFmpegツールで、Claude Code、Cursor、Codexに対応。カット、字幕、リフレーム、ラウドネス調整、各プラットフォーム向けの書き出しが可能。クラウド不要、APIキー不要。",
+                    "zh-hans": "面向编程智能体的本地视频编辑器：提供 42 项 FFmpeg 工具、机器可读接口规范和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画面重构、响度调整和多平台导出。无需云服务，无需 API 密钥。",
+                    "zh-hant": "供程式碼代理使用的本機影片編輯器：提供 42 種 FFmpeg 工具、機器可讀的契約規格與 MCP 伺服器，適用於 Claude Code、Cursor 和 Codex。支援剪輯、字幕、重新取景、響度調整及各平台格式輸出。無需雲端，也不需要 API 金鑰。"
+                }
+            },
+            "https://github.com/garrytan/gstack": {
+                "repository_name": "gstack",
+                "user_name": "garrytan",
+                "language": "TypeScript",
+                "license": "MIT License",
+                "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+                "topics": [
+                    "agent-skills",
+                    "ai-agents",
+                    "claude-code",
+                    "code-review",
+                    "codex"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+                    "ja": "AIエージェントが書いたコードを、安心してリリース。Claude Codeをはじめとするコーディングエージェント向けに、レビュー、QA、破壊的なコマンドを防ぐガード、そして根拠を添えたPRを提供します。",
+                    "zh-hans": "放心交付由编码代理编写的代码：提供代码审查、质量保障、破坏性命令防护，以及附带佐证材料的 PR，适用于 Claude Code 和其他编码代理。",
+                    "zh-hant": "放心交付由代理程式撰寫的程式碼：程式碼審查、品質保證、破壞性指令防護，以及附有佐證資料的 PR，適用於 Claude Code 和其他程式碼代理程式。"
+                }
+            },
+            "https://github.com/spacering-net/codeg": {
+                "repository_name": "codeg",
+                "user_name": "spacering-net",
+                "language": "Rust",
+                "license": "Apache License 2.0",
+                "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.",
+                "topics": [
+                    "acp",
+                    "ade",
+                    "agent",
+                    "agy",
+                    "antigravity-cli",
+                    "claude-code",
+                    "codex",
+                    "deepseek-harness",
+                    "grok-build",
+                    "gui",
+                    "multi-agent",
+                    "opencode",
+                    "personal-agent",
+                    "pi",
+                    "vibe-coding",
+                    "worktrees"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.",
+                    "ja": "共同作業型のマルチエージェントAIコーディングワークスペース。Claude Code、Codex、OpenCode、Pi、Grok Buildなどのセッションを集約できます。デスクトップアプリ、自前サーバー、またはDockerで利用可能。",
+                    "zh-hans": "协作式多智能体 AI 编码工作区：汇集 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的会话。可通过桌面应用、自托管服务器或 Docker 使用。",
+                    "zh-hant": "協作式多代理 AI 編碼工作區：彙整 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的工作階段。可透過桌面應用程式、自架伺服器或 Docker 使用。"
                 }
             }
         }

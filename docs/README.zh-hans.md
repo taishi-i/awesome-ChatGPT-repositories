@@ -75,32 +75,30 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 ## The latest additions 🎉
 
 **Chatbots**
- * [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - 使用 Claude、ChatGPT 和其他 AI 助手配置并自动化 Home Assistant。
- * [LoopForge](https://github.com/tencent/loopforge) - 面向编码智能体交付的自托管工作流。通过脚本和人工审批关卡，编排 CodeBuddy、Codex 和 Claude Code。还包含适用于编程助手的本地工作流。
- * [Everywhere](https://github.com/sylinko/everywhere) - 适用于桌面的屏幕感知型 AI 助手。它能结合当前应用上下文，调用多个大语言模型和 MCP 工具，帮你在不同应用间完成操作。
-
-
-**Browser-extensions**
- * [openbot](https://github.com/nightly-labs/openbot) - 一款本地优先的桌面工作空间，让 AI 队友常驻协作。通过专属工作区、任务队列、文件共享、浏览器控制和智能体间协作，运行 Codex、Claude 和 Grok。
+ * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots 和 Claude Duet 的开源、本地优先替代方案。用任意模型打造属于你自己的 AI 机器人：通过一个 Modelflare 密钥，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多种模型。在应用、微信或飞书中联系它们；它们会记住你。
+ * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能够在任何 n8n 实例上操作 n8n：调试、编辑、验证、测试和构建工作流。
 
 
 **CLIs**
- * [apfel](https://github.com/arthur-ficial/apfel) - Mac 上自带的免费 AI。命令行工具、兼容 OpenAI 的服务器和交互式聊天——全部通过 Apple Intelligence 在设备本地运行。无需 API 密钥、无需云端、无需下载。
+ * [pebrel](https://github.com/kuddev/pebrel) - 面向 Windows 的 AI 原生、GPU 加速终端模拟器，支持 SSH、持久会话、分屏窗格，并为 AI CLI 工作流提供一流支持。
 
 
 **NLP**
- * [archify](https://github.com/tt-a1i/archify) - 将任何想法、计划或代码库转化为精美的交互式图表。适用于 Claude Code、Codex 等工具的智能体技能。
- * [failproofai](https://github.com/failproofai/failproofai) - 为 AI 智能体运行框架提供可观测性与策略管控。记录每次运行，并通过策略管控保障运行时可靠性。
+ * [token-monitor](https://github.com/javis603/token-monitor) - 一款本地优先的桌面小组件，可追踪 56 款以上 AI 编程工具的 Token 用量、费用、限额和会话活动，涵盖 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，并支持多设备同步。
+ * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack 的 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。将 Cursor 的基础构件转化为适用于其他智能体运行框架的严谨工作流。
+
+
+**Unity**
+ * [opengame](https://github.com/nexu-io/opengame) - 超级游戏智能体——借助 AI，打造并发布你的首款营收 10 万美元的游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、DeepSeek），并提供 100 多款热门游戏供你改编。将 3D 游戏和小游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，还可将可玩广告投放到 9 个广告网络。
+ * [skills](https://github.com/scenario-labs/skills) - 为任何 AI 智能体生成可直接用于生产的图像、视频、音频和 3D 内容：通过 Scenario MCP 提供能够选择合适模型、预估费用后再开始花费，并保持角色与品牌一致性的技能；此外还有能操作 Blender、Maya、ZBrush、Unreal 等工具的专家团队，以及……
 
 
 **Others**
- * [agent-orchestrator](https://github.com/orchestratorinc/agent-orchestrator) - 从任务到 PR 合并，全程规划、运行并监督智能体团队。提供桌面端（macOS、Windows、Linux）以及 iPhone 和 Android 应用。支持 Claude Code、Codex 和 35 多种编程智能体。
- * [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - ⚚ 一款将 AI 同事深度融入你的超级工作智能体
- * [openmotion](https://github.com/nexu-io/openmotion) - 开源的 Claude Motion 和 CapCut 替代方案。使用你的品牌套件，将参考视频转化为可编辑的动态图形。导出适用于 YouTube、YouTube Shorts、Instagram Reels 和 TikTok 的 MP4 视频。配备 300 多份 Motion.md 指南的全栈智能体视频工作室。
- * [nocobase](https://github.com/nocobase/nocobase) - NocoBase 是一个开源平台，助力借助 AI 构建、运行并持续演进业务系统。智能体编写代码并执行工作，NocoBase 提供基础能力与治理机制，而人负责做出决策。
+ * [gstack](https://github.com/garrytan/gstack) - 放心交付由编码代理编写的代码：提供代码审查、质量保障、破坏性命令防护，以及附带佐证材料的 PR，适用于 Claude Code 和其他编码代理。
+ * [codeg](https://github.com/spacering-net/codeg) - 协作式多智能体 AI 编码工作区：汇集 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的会话。可通过桌面应用、自托管服务器或 Docker 使用。
 
 
-_Updated on November 23, 2026_ (A total of 2755 repositories listed.)
+_Updated on December 04, 2026_ (A total of 2772 repositories listed.)
 
 ## Table of contents
 
@@ -416,6 +414,7 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) - Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南
  * [agent-manager](https://github.com/yoanwai/agent-manager) - 为每个AI编码代理提供最快的开发工作流程。通过一个tmux TUI实时状态、快速提示、工作树和差异审查。
  * [ChatGPT-Workflows](https://github.com/rongnianxin/chatgpt-workflows) - ChatGPT 与 Codex 的可验证工作流、断点交接、网页增强和本地工具ChatGPT 与 Codex 的可验证工作流、断点交接、网页增强和本地工具
+ * [rea-video](https://github.com/juneyaooo/rea-video) - 逐镜头逆向解析任何视频：判断画面是实拍、AI 生成还是代码制作，并说明如何复刻。拆解结果以开放的 VIDEO.md 格式呈现。
 
 
 ## Chatbots
@@ -810,6 +809,9 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - 使用 Claude、ChatGPT 和其他 AI 助手配置并自动化 Home Assistant。
  * [LoopForge](https://github.com/tencent/loopforge) - 面向编码智能体交付的自托管工作流。通过脚本和人工审批关卡，编排 CodeBuddy、Codex 和 Claude Code。还包含适用于编程助手的本地工作流。
  * [Everywhere](https://github.com/sylinko/everywhere) - 适用于桌面的屏幕感知型 AI 助手。它能结合当前应用上下文，调用多个大语言模型和 MCP 工具，帮你在不同应用间完成操作。
+ * [nod](https://github.com/n8n-io/nod) - 开源个人智能体，拥有自己的电脑。它会跟进未付款发票、为你的通话做准备，还能在真实网站上取消试用；采取行动前会先征求你的同意。它运行在你的设备上，使用哪种模型由你选择。由 n8n 打造。
+ * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots 和 Claude Duet 的开源、本地优先替代方案。用任意模型打造属于你自己的 AI 机器人：通过一个 Modelflare 密钥，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多种模型。在应用、微信或飞书中联系它们；它们会记住你。
+ * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能够在任何 n8n 实例上操作 n8n：调试、编辑、验证、测试和构建工作流。
 
 
 ## Browser-extensions
@@ -1080,6 +1082,8 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [voyager](https://github.com/voyager-crew/voyager) - 针对 Gemini、AI Studio、Claude、ChatGPT 和 DeepSeek 的增强套件，以及任何网站的提示词管理器，包括 DeepSeek Harness。
  * [holaOS](https://github.com/holaboss-ai/holaos) - 企业可自行打造的开源智能体工作空间。将你现有的系统连接起来——100 多种集成、MCP、聊天工具、应用、浏览器和本地文件，并共享记忆。支持任意智能体（Claude Code、Codex）、任意模型，也支持自带密钥（BYOK）。点击几下即可完成设置，n
  * [openbot](https://github.com/nightly-labs/openbot) - 一款本地优先的桌面工作空间，让 AI 队友常驻协作。通过专属工作区、任务队列、文件共享、浏览器控制和智能体间协作，运行 Codex、Claude 和 Grok。
+ * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 用于评估 AI 智能体技能和插件的多层框架，包含质量门禁、安全扫描、运行框架兼容性检查、语义重叠检测、合成评估数据集生成，以及实时智能体评估，用于衡量技能如何影响……
+ * [claudian](https://github.com/yishentu/claudian) - 一款 Obsidian 插件，可将 Claude Code、Codex 等智能体嵌入你的知识库，作为 AI 协作者。
 
 
 ## CLIs
@@ -1369,6 +1373,9 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [OmniRoute](https://github.com/cheaper-inference/omniroute) - 永不停止编码。免费的 MIT AI 网关：一个端点，接入 375 家服务商（150 多家免费），提供 1,400 多个模型，包括 Kimi、Claude、GPT、Gemini、GLM、DeepSeek 和 MiniMax。兼容 Claude Code、Codex、Cursor、OpenCode、Cline 和 Copilot。支持配额感知自动回退，以及 RTK+Caveman 压缩】【。
  * [paperclip](https://github.com/paperclipai/paperclip) - 人人都在工作中用来管理智能体的开源应用
  * [apfel](https://github.com/arthur-ficial/apfel) - Mac 上自带的免费 AI。命令行工具、兼容 OpenAI 的服务器和交互式聊天——全部通过 Apple Intelligence 在设备本地运行。无需 API 密钥、无需云端、无需下载。
+ * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 将任意网站逆向工程为类型安全的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。
+ * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步将你的应用重写为 Rust，并在每一步都与原始版本进行对比验证。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
+ * [pebrel](https://github.com/kuddev/pebrel) - 面向 Windows 的 AI 原生、GPU 加速终端模拟器，支持 SSH、持久会话、分屏窗格，并为 AI CLI 工作流提供一流支持。
 
 
 ## Reimplementations
@@ -1885,6 +1892,9 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [claude-mem](https://github.com/thedotmack/claude-mem) - 为每个智能体提供跨会话持久上下文——记录智能体在会话期间所做的一切，利用 AI 进行压缩，并将相关上下文注入未来的会话。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、Open。
  * [archify](https://github.com/tt-a1i/archify) - 将任何想法、计划或代码库转化为精美的交互式图表。适用于 Claude Code、Codex 等工具的智能体技能。
  * [failproofai](https://github.com/failproofai/failproofai) - 为 AI 智能体运行框架提供可观测性与策略管控。记录每次运行，并通过策略管控保障运行时可靠性。
+ * [phonebox](https://github.com/ersinkoc/phonebox) - 将旧 Android 手机变成可自定义的桌面面板和触控控制台，适用于 Windows、Linux 和 macOS。提供 124 个组件和 30 套模板，涵盖系统状态、AI 编程、媒体和自动化，支持 13 种语言。可通过 USB 或配对 Wi‑Fi 连接，无需云服务。
+ * [token-monitor](https://github.com/javis603/token-monitor) - 一款本地优先的桌面小组件，可追踪 56 款以上 AI 编程工具的 Token 用量、费用、限额和会话活动，涵盖 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，并支持多设备同步。
+ * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack 的 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。将 Cursor 的基础构件转化为适用于其他智能体运行框架的严谨工作流。
 
 
 ## Langchain
@@ -2070,6 +2080,7 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [GoModel](https://github.com/enterpilot/gomodel) - 用Go编写的AI网关。轻量级统一的OpenAI兼容API，适用于OpenAI、Anthropic、Gemini、Groq、xAI和Ollama。具有可观察性、防护栏、流式传输、成本和使用跟踪的LiteLLM替代方案。
  * [harness-sdk](https://github.com/strands-agents/harness-sdk) - 一种基于模型驱动的方法，仅需几行代码即可构建AI代理。
  * [LibreChat](https://github.com/librechat-ai/librechat) - 增强版ChatGPT克隆：功能代理，MCP，技能，DeepSeek，人类，AWS，OpenAI，响应API，Azure，Groq，o1，GPT-5，Mistral，OpenRouter，Vertex AI，Gemini，工件，AI模型切换，消息搜索，代码解释器，langchain，DALL-E-3，Ope
+ * [switch](https://github.com/sandbox-quantum/switch) - 在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用开源 AI 队友。接入 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或基于任意模型打造你自己的智能体，并将它们连接到 GitHub、Jira、Notion、Linear、Google Workspace 等更多平台。
 
 
 ## Unity
@@ -2091,6 +2102,8 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [openai-kit](https://github.com/dylanshine/openai-kit) - 一个用于与OpenAI API交互的社区Swift软件包
  * [OpenAI](https://github.com/macpaw/openai) - Swift社区驱动的OpenAI公共API包
  * [Unity-Skills](https://github.com/besty0728/unity-skills) - 专为Unity设计的AI自动化技能
+ * [opengame](https://github.com/nexu-io/opengame) - 超级游戏智能体——借助 AI，打造并发布你的首款营收 10 万美元的游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、DeepSeek），并提供 100 多款热门游戏供你改编。将 3D 游戏和小游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，还可将可玩广告投放到 9 个广告网络。
+ * [skills](https://github.com/scenario-labs/skills) - 为任何 AI 智能体生成可直接用于生产的图像、视频、音频和 3D 内容：通过 Scenario MCP 提供能够选择合适模型、预估费用后再开始花费，并保持角色与品牌一致性的技能；此外还有能操作 Blender、Maya、ZBrush、Unreal 等工具的专家团队，以及……
 
 
 ## Openai
@@ -2926,5 +2939,10 @@ _Updated on November 23, 2026_ (A total of 2755 repositories listed.)
  * [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - ⚚ 一款将 AI 同事深度融入你的超级工作智能体
  * [openmotion](https://github.com/nexu-io/openmotion) - 开源的 Claude Motion 和 CapCut 替代方案。使用你的品牌套件，将参考视频转化为可编辑的动态图形。导出适用于 YouTube、YouTube Shorts、Instagram Reels 和 TikTok 的 MP4 视频。配备 300 多份 Motion.md 指南的全栈智能体视频工作室。
  * [nocobase](https://github.com/nocobase/nocobase) - NocoBase 是一个开源平台，助力借助 AI 构建、运行并持续演进业务系统。智能体编写代码并执行工作，NocoBase 提供基础能力与治理机制，而人负责做出决策。
+ * [hyperframes](https://github.com/heygen-com/hyperframes) - 开源 AI 视频编辑器：编辑自己的视频素材，或使用 Claude Code、Codex 或免费的 Studio 应用创作、复刻任意视频。编写 HTML，渲染为 MP4。HeyGen 出品。
+ * [claude-octopus](https://github.com/nyldn/claude-octopus) - 让多个 AI 模型针对同一项研究、设计或编码任务开展工作。在发布前，先呈现它们之间的分歧。
+ * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 面向编程智能体的本地视频编辑器：提供 42 项 FFmpeg 工具、机器可读接口规范和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画面重构、响度调整和多平台导出。无需云服务，无需 API 密钥。
+ * [gstack](https://github.com/garrytan/gstack) - 放心交付由编码代理编写的代码：提供代码审查、质量保障、破坏性命令防护，以及附带佐证材料的 PR，适用于 Claude Code 和其他编码代理。
+ * [codeg](https://github.com/spacering-net/codeg) - 协作式多智能体 AI 编码工作区：汇集 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的会话。可通过桌面应用、自托管服务器或 Docker 使用。
 
 
