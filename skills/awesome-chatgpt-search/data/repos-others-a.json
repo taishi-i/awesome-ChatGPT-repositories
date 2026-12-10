@@ -251,5 +251,7 @@
 {"u":"https://github.com/xianjianlf2/mindgeniusai","n":"MindGeniusAI","d":"Auto generate MindMap with ChatGPT","c":"Others","sc":4.5,"l":"Vue","t":"chatgpt,langchain-js,mindmap"},
 {"u":"https://github.com/asterecho/excelgpt","n":"ExcelGPT","d":"chatgpt for Excel, developed based on ExcelDNA.","c":"Others","sc":2.5,"l":"C#","st":360,"ns":5.1},
 {"u":"https://github.com/newfyu/opencopilot","n":"OpenCopilot","d":"Input: ChatGPT's cross-platform desktop client, with a clean user interface and an instantly accessible experience. It has features such as building a local knowledge base, web search, reading long...","c":"Others","sc":5.5,"l":"JavaScript","t":"chatgpt-app","st":52,"ns":3.4},
-{"u":"https://github.com/ucsd-ai4h/drugchat","n":"drugchat","d":"DrugChat: Towards Enabling ChatGPT-Like Capabilities on Drug Molecule Graphs","c":"Others","sc":3.5,"l":"Python"}
+{"u":"https://github.com/ucsd-ai4h/drugchat","n":"drugchat","d":"DrugChat: Towards Enabling ChatGPT-Like Capabilities on Drug Molecule Graphs","c":"Others","sc":3.5,"l":"Python"},
+{"u":"https://github.com/chengxs1994/chatgpt-sdimg-web","n":"ChatGPT-SDImg-Web","d":"Based on ChatGPT-Next-Web, integrate SD webui AI drawing to achieve functions such as registration, login, usage limits, recharge, and sharing.","c":"Others","sc":6.5,"l":"TypeScript","t":"ai,chatgpt,stable-diffusion","st":165,"ns":4.4},
+{"u":"https://github.com/techiesms/esp32-chatgpt","n":"ESP32-ChatGPT","d":"This Repo contains the code for using ChatGPT on ESP32 board along with Audio Response using i2s amplifier module","c":"Others","sc":3.5,"l":"C++","st":183,"ns":4.5}
 ]
