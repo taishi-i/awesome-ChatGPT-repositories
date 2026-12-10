@@ -2959,3 +2959,5 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [codeg](https://github.com/spacering-net/codeg) - Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.
 
 
+
+ * [APIClaw](https://apiclaw.biz) - Flat-rate OpenAI-compatible AI API for Claude, GPT, Kimi, Qwen, DeepSeek, and GLM models, with plans from $19/month.
