@@ -1097,6 +1097,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [openbot](https://github.com/nightly-labs/openbot) - A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
  * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
  * [claudian](https://github.com/yishentu/claudian) - An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
+ * [camera-prompt-quickcheck](https://github.com/287523023qq-hue/camera-prompt-quickcheck) - ShotGuard: 5ms offline AI video camera prompt physics linter, 1-click Motion Contract rewriter, browser extension (Chrome/Edge/Firefox/Tampermonkey), and zero-dependency MCP server for Kling AI, Runway, Sora, Veo 3, Hailuo & Jimeng. Free & MIT.
 
 
 ## CLIs
