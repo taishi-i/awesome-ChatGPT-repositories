@@ -2956,3 +2956,9 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
 
 
+
+ * [doc2x-mcp](https://github.com/NoEdgeAI/doc2x-mcp) - MIT-licensed TypeScript stdio MCP server exposing Doc2X cloud document parsing and export tools to AI agents; Node.js >=18 and your own DOC2X_API_KEY are required, and cloud API usage is billed separately.
+
+|Name|Language|License|Stars|
+|-|-|-|-|
+|[doc2x-mcp](https://github.com/NoEdgeAI/doc2x-mcp)|TypeScript|MIT|![GitHub Repo stars](https://img.shields.io/github/stars/NoEdgeAI/doc2x-mcp?style=social)|
