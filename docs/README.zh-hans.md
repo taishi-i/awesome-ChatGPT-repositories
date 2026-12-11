@@ -74,31 +74,22 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots 和 Claude Duet 的开源、本地优先替代方案。用任意模型打造属于你自己的 AI 机器人：通过一个 Modelflare 密钥，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多种模型。在应用、微信或飞书中联系它们；它们会记住你。
- * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能够在任何 n8n 实例上操作 n8n：调试、编辑、验证、测试和构建工作流。
-
-
-**CLIs**
- * [pebrel](https://github.com/kuddev/pebrel) - 面向 Windows 的 AI 原生、GPU 加速终端模拟器，支持 SSH、持久会话、分屏窗格，并为 AI CLI 工作流提供一流支持。
-
-
 **NLP**
- * [token-monitor](https://github.com/javis603/token-monitor) - 一款本地优先的桌面小组件，可追踪 56 款以上 AI 编程工具的 Token 用量、费用、限额和会话活动，涵盖 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，并支持多设备同步。
- * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack 的 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。将 Cursor 的基础构件转化为适用于其他智能体运行框架的严谨工作流。
+ * [LongMemory](https://github.com/caviraoss/longmemory) - 面向 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 应用的本地持久化记忆存储。
 
 
-**Unity**
- * [opengame](https://github.com/nexu-io/opengame) - 超级游戏智能体——借助 AI，打造并发布你的首款营收 10 万美元的游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、DeepSeek），并提供 100 多款热门游戏供你改编。将 3D 游戏和小游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，还可将可玩广告投放到 9 个广告网络。
- * [skills](https://github.com/scenario-labs/skills) - 为任何 AI 智能体生成可直接用于生产的图像、视频、音频和 3D 内容：通过 Scenario MCP 提供能够选择合适模型、预估费用后再开始花费，并保持角色与品牌一致性的技能；此外还有能操作 Blender、Maya、ZBrush、Unreal 等工具的专家团队，以及……
+**Openai**
+ * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - 面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。
 
 
 **Others**
- * [gstack](https://github.com/garrytan/gstack) - 放心交付由编码代理编写的代码：提供代码审查、质量保障、破坏性命令防护，以及附带佐证材料的 PR，适用于 Claude Code 和其他编码代理。
- * [codeg](https://github.com/spacering-net/codeg) - 协作式多智能体 AI 编码工作区：汇集 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的会话。可通过桌面应用、自托管服务器或 Docker 使用。
+ * [codex-host](https://github.com/bytepioneer-ai/codex-host) - 面向多智能体编程的 Codex 级图形界面——支持跨 Harness 无缝委派、多 Agent 群聊和跨机器 Agent 协作。
+ * [openfilm](https://github.com/openfilm/openfilm) - 开源 AI 视频智能体：可将任何编程智能体变成视频智能体，并提供编辑器来修改它生成的任何内容。
+ * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑风格图示设计。54 种图示类型。独立完整的 HTML + SVG。不要阴影。不要 Mermaid 式的劣质图表。
+ * [zeron](https://github.com/zeronsh/zeron) - 面向 Claude Code、Codex、Cursor、Devin 及其他编程智能体的原生控制平面。
 
 
-_Updated on December 04, 2026_ (A total of 2772 repositories listed.)
+_Updated on December 11, 2026_ (A total of 2777 repositories listed.)
 
 ## Table of contents
 
@@ -1895,6 +1886,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [phonebox](https://github.com/ersinkoc/phonebox) - 将旧 Android 手机变成可自定义的桌面面板和触控控制台，适用于 Windows、Linux 和 macOS。提供 124 个组件和 30 套模板，涵盖系统状态、AI 编程、媒体和自动化，支持 13 种语言。可通过 USB 或配对 Wi‑Fi 连接，无需云服务。
  * [token-monitor](https://github.com/javis603/token-monitor) - 一款本地优先的桌面小组件，可追踪 56 款以上 AI 编程工具的 Token 用量、费用、限额和会话活动，涵盖 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，并支持多设备同步。
  * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack 的 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。将 Cursor 的基础构件转化为适用于其他智能体运行框架的严谨工作流。
+ * [LongMemory](https://github.com/caviraoss/longmemory) - 面向 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 应用的本地持久化记忆存储。
 
 
 ## Langchain
@@ -2437,6 +2429,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [FunASR](https://github.com/modelscope/funasr) - 开源语音识别工具包，用于训练、推断、流式ASR、VAD、标点符号、说话者分割管道，以及与OpenAI兼容/MCP服务。
  * [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) - 一个以隐私为先的应用程序，可以去除您拥有内容上的AI水印。
  * [AIQuotaBar](https://github.com/yagcioglutoprak/aiquotabar) - 在您的 macOS 菜单栏中，Claude、ChatGPT、Cursor 和 Copilot 的使用限制：重置倒计时、节奏警告、零设置
+ * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - 面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。
 
 
 ## Others
@@ -2944,5 +2937,9 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 面向编程智能体的本地视频编辑器：提供 42 项 FFmpeg 工具、机器可读接口规范和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画面重构、响度调整和多平台导出。无需云服务，无需 API 密钥。
  * [gstack](https://github.com/garrytan/gstack) - 放心交付由编码代理编写的代码：提供代码审查、质量保障、破坏性命令防护，以及附带佐证材料的 PR，适用于 Claude Code 和其他编码代理。
  * [codeg](https://github.com/spacering-net/codeg) - 协作式多智能体 AI 编码工作区：汇集 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的会话。可通过桌面应用、自托管服务器或 Docker 使用。
+ * [codex-host](https://github.com/bytepioneer-ai/codex-host) - 面向多智能体编程的 Codex 级图形界面——支持跨 Harness 无缝委派、多 Agent 群聊和跨机器 Agent 协作。
+ * [openfilm](https://github.com/openfilm/openfilm) - 开源 AI 视频智能体：可将任何编程智能体变成视频智能体，并提供编辑器来修改它生成的任何内容。
+ * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑风格图示设计。54 种图示类型。独立完整的 HTML + SVG。不要阴影。不要 Mermaid 式的劣质图表。
+ * [zeron](https://github.com/zeronsh/zeron) - 面向 Claude Code、Codex、Cursor、Devin 及其他编程智能体的原生控制平面。
 
 

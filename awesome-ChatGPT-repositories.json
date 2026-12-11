@@ -44686,6 +44686,41 @@
                     "zh-hans": "Poteto 的 pstack 的 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。将 Cursor 的基础构件转化为适用于其他智能体运行框架的严谨工作流。",
                     "zh-hant": "Poteto 的 pstack，提供 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。將 Cursor 的基礎元件轉化為適用於其他代理執行框架的嚴謹工作流程。"
                 }
+            },
+            "https://github.com/caviraoss/longmemory": {
+                "repository_name": "LongMemory",
+                "user_name": "CaviraOSS",
+                "language": "TypeScript",
+                "license": "Apache License 2.0",
+                "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+                "topics": [
+                    "ai",
+                    "ai-agents",
+                    "ai-infrastructure",
+                    "ai-memory",
+                    "artificial-intelligence",
+                    "cognitive-architecture",
+                    "embeddings",
+                    "gemini",
+                    "llm",
+                    "long-term-memory",
+                    "longmemory",
+                    "memory",
+                    "memory-engine",
+                    "memory-retrieval",
+                    "ollama",
+                    "one-line",
+                    "openai",
+                    "rag",
+                    "supermemory",
+                    "vector-database"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+                    "ja": "Claude Desktop、GitHub Copilot、Codex、AntigravityなどのLLMアプリケーション向けローカル永続メモリストア。",
+                    "zh-hans": "面向 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 应用的本地持久化记忆存储。",
+                    "zh-hant": "適用於 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 應用程式的本機持久化記憶儲存庫。"
+                }
             }
         },
         "Langchain": {
@@ -57442,6 +57477,20 @@
                     "zh-hans": "在您的 macOS 菜单栏中，Claude、ChatGPT、Cursor 和 Copilot 的使用限制：重置倒计时、节奏警告、零设置",
                     "zh-hant": "在您的 macOS 菜单栏中，Claude、ChatGPT、Cursor 和 Copilot 的使用限制：重置倒计时、速度警告、零设置"
                 }
+            },
+            "https://github.com/basketikun/infinite-canvas": {
+                "repository_name": "infinite-canvas",
+                "user_name": "basketikun",
+                "language": "TypeScript",
+                "license": "MIT License",
+                "description": "面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。",
+                "topics": [],
+                "multilingual_descriptions": {
+                    "en": "An open-source infinite-canvas workspace for AI-powered creation, bringing together AI image generation, reference-image editing, video generation, AI agents, canvas-based workflows, conversational creation, a prompt library, and asset management. It supports visual creative workflows and multi-agent collaboration, and is compatible with the OpenAI API ecosystem, including integrations with chatgpt2api, grok2api, flow2api, and newapi.",
+                    "ja": "AI創作向けのオープンソース無限キャンバス型ワークスペースです。AI画像生成、参考画像の編集、動画生成、Agent型AIアシスタント、キャンバス上でのワークフロー構築、対話型の創作、プロンプトライブラリ、素材管理などの機能を統合し、ビジュアルな制作フローと複数のAgentによる協調作業をサポートします。OpenAI APIエコシステムと互換性があり、chatgpt2api、grok2api、flow2api、newapiなどの接続先を利用できます。",
+                    "zh-hans": "面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。",
+                    "zh-hant": "面向 AI 創作的開源無限畫布工作台，整合 AI 生圖、參考圖編輯、影片生成、Agent 智慧助理、畫布編排、對話創作、提示詞庫與素材管理等功能，支援視覺化創作流程與多 Agent 協同工作。相容 OpenAI 介面生態，支援透過 chatgpt2api、grok2api、flow2api、newapi 等管道接入。"
+                }
             }
         },
         "Others": {
@@ -67645,6 +67694,104 @@
                     "ja": "共同作業型のマルチエージェントAIコーディングワークスペース。Claude Code、Codex、OpenCode、Pi、Grok Buildなどのセッションを集約できます。デスクトップアプリ、自前サーバー、またはDockerで利用可能。",
                     "zh-hans": "协作式多智能体 AI 编码工作区：汇集 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的会话。可通过桌面应用、自托管服务器或 Docker 使用。",
                     "zh-hant": "協作式多代理 AI 編碼工作區：彙整 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的工作階段。可透過桌面應用程式、自架伺服器或 Docker 使用。"
+                }
+            },
+            "https://github.com/bytepioneer-ai/codex-host": {
+                "repository_name": "codex-host",
+                "user_name": "BytePioneer-AI",
+                "language": "TypeScript",
+                "license": "GNU Lesser General Public License v3.0",
+                "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+                "topics": [
+                    "agent-orchestration",
+                    "ai-coding",
+                    "antigravity",
+                    "claude-code",
+                    "codex",
+                    "codex-desktop",
+                    "codex-host",
+                    "codexhost",
+                    "coding-agent",
+                    "group-chat",
+                    "multi-agent",
+                    "pi-agent"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+                    "ja": "マルチエージェント開発向けのCodex級GUI — Harness間のシームレスな委任、マルチエージェントのグループチャット、マシンをまたいだエージェント連携。Codex級のシンプルな体験：Harness間の委任・複数エージェントのグループチャット・マシン間の連携。",
+                    "zh-hans": "面向多智能体编程的 Codex 级图形界面——支持跨 Harness 无缝委派、多 Agent 群聊和跨机器 Agent 协作。",
+                    "zh-hant": "媲美 Codex 的多 Agent 程式開發圖形介面——無縫跨 Harness 委派、多 Agent 群聊，以及跨機器 Agent 協作。Codex 級簡潔體驗：跨 Harness 委派 · 多 Agent 群聊 · 跨機器協作。"
+                }
+            },
+            "https://github.com/openfilm/openfilm": {
+                "repository_name": "openfilm",
+                "user_name": "openfilm",
+                "language": "TypeScript",
+                "license": "MIT License",
+                "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+                "topics": [
+                    "ai-video",
+                    "claude-code",
+                    "codex",
+                    "coding-agents",
+                    "html",
+                    "motion-graphics",
+                    "video-agent",
+                    "video-editor"
+                ],
+                "multilingual_descriptions": {
+                    "en": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+                    "ja": "オープンソースのAI動画エージェント。あらゆるコーディングエージェントを動画エージェントに変え、生成したものを自由に編集できます。",
+                    "zh-hans": "开源 AI 视频智能体：可将任何编程智能体变成视频智能体，并提供编辑器来修改它生成的任何内容。",
+                    "zh-hant": "開源 AI 影片代理：可將任何程式碼代理轉變為影片代理，並附帶編輯器，讓你修改它產出的任何內容。"
+                }
+            },
+            "https://github.com/cathrynlavery/diagram-design": {
+                "repository_name": "diagram-design",
+                "user_name": "cathrynlavery",
+                "language": "HTML",
+                "license": "MIT License",
+                "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+                "topics": [
+                    "agent-skills",
+                    "claude-code",
+                    "codex",
+                    "data-visualization",
+                    "diagrams",
+                    "drawio",
+                    "mermaid",
+                    "svg"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+                    "ja": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi向けのエディトリアルな図解デザイン。図解の種類は54種類。HTML＋SVGだけで完結。影は使わない。Mermaidの雑な図はなし。",
+                    "zh-hans": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑风格图示设计。54 种图示类型。独立完整的 HTML + SVG。不要阴影。不要 Mermaid 式的劣质图表。",
+                    "zh-hant": "為 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 設計的編輯風格圖表。共 54 種圖表類型。使用自包含的 HTML + SVG。不要陰影，也不要 Mermaid 式的粗糙圖表。"
+                }
+            },
+            "https://github.com/zeronsh/zeron": {
+                "repository_name": "zeron",
+                "user_name": "zeronsh",
+                "language": "Rust",
+                "license": "MIT License",
+                "description": "A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.",
+                "topics": [
+                    "ai",
+                    "claude-code",
+                    "codex",
+                    "coding-agent",
+                    "cursor",
+                    "developer-tools",
+                    "gpui",
+                    "local-first",
+                    "open-source",
+                    "rust"
+                ],
+                "multilingual_descriptions": {
+                    "en": "A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.",
+                    "ja": "Claude Code、Codex、Cursor、Devinなどのコーディングエージェント向けネイティブコントロールプレーン。",
+                    "zh-hans": "面向 Claude Code、Codex、Cursor、Devin 及其他编程智能体的原生控制平面。",
+                    "zh-hant": "為 Claude Code、Codex、Cursor、Devin 及其他程式設計代理打造的原生控制平面。"
                 }
             }
         }

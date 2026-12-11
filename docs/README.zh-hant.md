@@ -74,31 +74,22 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 開源、本機優先的 Grok Bot、OpenAI dots 和 Claude Duet 替代方案。使用任何模型打造專屬 AI 機器人：透過一組 Modelflare 金鑰，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多種模型。在應用程式、微信或飛書上與它們互動；它們會記住你。
- * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 可讓 Claude、ChatGPT、Cursor 等 AI 助理操作 n8n 的 MCP 伺服器：在任何 n8n 執行個體上除錯、編輯、驗證、測試及建置工作流程。
-
-
-**CLIs**
- * [pebrel](https://github.com/kuddev/pebrel) - 專為 AI 打造、採用 GPU 加速的 Windows 終端機模擬器，支援 SSH、持久工作階段、分割窗格，以及一流的 AI CLI 工作流程。
-
-
 **NLP**
- * [token-monitor](https://github.com/javis603/token-monitor) - 以本機優先的桌面小工具，追蹤 56 種以上 AI 程式開發工具的 Token 用量、費用、限額與工作階段活動，涵蓋 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，並支援多裝置同步。
- * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack，提供 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。將 Cursor 的基礎元件轉化為適用於其他代理執行框架的嚴謹工作流程。
+ * [LongMemory](https://github.com/caviraoss/longmemory) - 適用於 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 應用程式的本機持久化記憶儲存庫。
 
 
-**Unity**
- * [opengame](https://github.com/nexu-io/opengame) - 超級遊戲代理——用 AI 打造並推出你的第一款營收 10 萬美元的遊戲。支援 Unity 與 Unreal，適用於 20 多種程式碼代理（Claude Code、Codex、DeepSeek），還有 100 多款熱門遊戲可供改編。將 3D 遊戲與迷你遊戲發布至 TapTap、微信、抖音、Telegram 和 itch.io，並將可遊玩廣告投放至 9 個廣告網路。
- * [skills](https://github.com/scenario-labs/skills) - 透過 Scenario MCP，從任何 AI 代理取得可直接投入製作的影像、影片、音訊與 3D 資產：具備挑選合適模型、事前估價，以及維持角色與品牌一致性的技能；還有能操控 Blender、Maya、ZBrush、Unreal 等工具的專家團隊，以及……
+**Openai**
+ * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - 面向 AI 創作的開源無限畫布工作台，整合 AI 生圖、參考圖編輯、影片生成、Agent 智慧助理、畫布編排、對話創作、提示詞庫與素材管理等功能，支援視覺化創作流程與多 Agent 協同工作。相容 OpenAI 介面生態，支援透過 chatgpt2api、grok2api、flow2api、newapi 等管道接入。
 
 
 **Others**
- * [gstack](https://github.com/garrytan/gstack) - 放心交付由代理程式撰寫的程式碼：程式碼審查、品質保證、破壞性指令防護，以及附有佐證資料的 PR，適用於 Claude Code 和其他程式碼代理程式。
- * [codeg](https://github.com/spacering-net/codeg) - 協作式多代理 AI 編碼工作區：彙整 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的工作階段。可透過桌面應用程式、自架伺服器或 Docker 使用。
+ * [codex-host](https://github.com/bytepioneer-ai/codex-host) - 媲美 Codex 的多 Agent 程式開發圖形介面——無縫跨 Harness 委派、多 Agent 群聊，以及跨機器 Agent 協作。Codex 級簡潔體驗：跨 Harness 委派 · 多 Agent 群聊 · 跨機器協作。
+ * [openfilm](https://github.com/openfilm/openfilm) - 開源 AI 影片代理：可將任何程式碼代理轉變為影片代理，並附帶編輯器，讓你修改它產出的任何內容。
+ * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 為 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 設計的編輯風格圖表。共 54 種圖表類型。使用自包含的 HTML + SVG。不要陰影，也不要 Mermaid 式的粗糙圖表。
+ * [zeron](https://github.com/zeronsh/zeron) - 為 Claude Code、Codex、Cursor、Devin 及其他程式設計代理打造的原生控制平面。
 
 
-_Updated on December 04, 2026_ (A total of 2772 repositories listed.)
+_Updated on December 11, 2026_ (A total of 2777 repositories listed.)
 
 ## Table of contents
 
@@ -1895,6 +1886,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [phonebox](https://github.com/ersinkoc/phonebox) - 將舊 Android 手機改造成可自訂的桌面面板與觸控控制台，適用於 Windows、Linux 和 macOS。提供 124 個小工具與 30 種範本，涵蓋系統資訊、AI 程式設計、多媒體和自動化，並支援 13 種語言。可透過 USB 或配對的 Wi‑Fi 連線，無需雲端服務。
  * [token-monitor](https://github.com/javis603/token-monitor) - 以本機優先的桌面小工具，追蹤 56 種以上 AI 程式開發工具的 Token 用量、費用、限額與工作階段活動，涵蓋 Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClaw 等，並支援多裝置同步。
  * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Poteto 的 pstack，提供 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本。將 Cursor 的基礎元件轉化為適用於其他代理執行框架的嚴謹工作流程。
+ * [LongMemory](https://github.com/caviraoss/longmemory) - 適用於 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 應用程式的本機持久化記憶儲存庫。
 
 
 ## Langchain
@@ -2437,6 +2429,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [FunASR](https://github.com/modelscope/funasr) - 開源語音識別工具包，用於訓練、推斷、流式語音識別、語音活動檢測、標點符號、語者分割管道，以及與OpenAI兼容/MCP服務。
  * [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) - 一個以隱私為先的應用程式，可以從您擁有的內容中去除AI水印。
  * [AIQuotaBar](https://github.com/yagcioglutoprak/aiquotabar) - 在您的 macOS 菜单栏中，Claude、ChatGPT、Cursor 和 Copilot 的使用限制：重置倒计时、速度警告、零设置
+ * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - 面向 AI 創作的開源無限畫布工作台，整合 AI 生圖、參考圖編輯、影片生成、Agent 智慧助理、畫布編排、對話創作、提示詞庫與素材管理等功能，支援視覺化創作流程與多 Agent 協同工作。相容 OpenAI 介面生態，支援透過 chatgpt2api、grok2api、flow2api、newapi 等管道接入。
 
 
 ## Others
@@ -2944,5 +2937,9 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 供程式碼代理使用的本機影片編輯器：提供 42 種 FFmpeg 工具、機器可讀的契約規格與 MCP 伺服器，適用於 Claude Code、Cursor 和 Codex。支援剪輯、字幕、重新取景、響度調整及各平台格式輸出。無需雲端，也不需要 API 金鑰。
  * [gstack](https://github.com/garrytan/gstack) - 放心交付由代理程式撰寫的程式碼：程式碼審查、品質保證、破壞性指令防護，以及附有佐證資料的 PR，適用於 Claude Code 和其他程式碼代理程式。
  * [codeg](https://github.com/spacering-net/codeg) - 協作式多代理 AI 編碼工作區：彙整 Claude Code、Codex、OpenCode、Pi、Grok Build 等工具的工作階段。可透過桌面應用程式、自架伺服器或 Docker 使用。
+ * [codex-host](https://github.com/bytepioneer-ai/codex-host) - 媲美 Codex 的多 Agent 程式開發圖形介面——無縫跨 Harness 委派、多 Agent 群聊，以及跨機器 Agent 協作。Codex 級簡潔體驗：跨 Harness 委派 · 多 Agent 群聊 · 跨機器協作。
+ * [openfilm](https://github.com/openfilm/openfilm) - 開源 AI 影片代理：可將任何程式碼代理轉變為影片代理，並附帶編輯器，讓你修改它產出的任何內容。
+ * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 為 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 設計的編輯風格圖表。共 54 種圖表類型。使用自包含的 HTML + SVG。不要陰影，也不要 Mermaid 式的粗糙圖表。
+ * [zeron](https://github.com/zeronsh/zeron) - 為 Claude Code、Codex、Cursor、Devin 及其他程式設計代理打造的原生控制平面。
 
 
