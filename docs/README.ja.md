@@ -74,31 +74,22 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**Chatbots**
- * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots、Claude Duetに代わる、オープンソースでローカル優先の選択肢。GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLMなど70以上のモデルで、自分専用のAIボットを作れます。Modelflareキー1つで利用可能。アプリ、WeChat、Feishuからアクセスでき、あなたのことを覚えてくれます。
- * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - Claude、ChatGPT、CursorなどのAIアシスタントが、あらゆるn8nインスタンス上でワークフローのデバッグ、編集、検証、テスト、構築を行えるMCPサーバー。
-
-
-**CLIs**
- * [pebrel](https://github.com/kuddev/pebrel) - AIネイティブかつGPUアクセラレーション対応のWindows向けターミナルエミュレーター。SSH、永続セッション、分割ペインを備え、AI CLIワークフローにも本格対応。
-
-
 **NLP**
- * [token-monitor](https://github.com/javis603/token-monitor) - Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClawなど、56以上のAIコーディングツールに対応。トークン使用量、コスト、上限、セッションの利用状況を追跡し、複数デバイス間で同期できるローカルファーストのデスクトップウィジェットです。
- * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agentなど、各種環境向けのPotetoのpstack。Cursorのプリミティブをほかのハーネス向けに移植した、厳密なエージェントワークフロー。
+ * [LongMemory](https://github.com/caviraoss/longmemory) - Claude Desktop、GitHub Copilot、Codex、AntigravityなどのLLMアプリケーション向けローカル永続メモリストア。
 
 
-**Unity**
- * [opengame](https://github.com/nexu-io/opengame) - スーパー・ゲーム・エージェント — AIで、初の10万ドル級ゲームをリリース。Claude Code、Codex、DeepSeekなど20種類以上のコーディングエージェントに対応したUnity／Unreal環境と、リミックスできるバズゲーム100本以上。3DゲームやミニゲームをTapTap、WeChat、Douyin、Telegram、itch.ioに公開し、プレイアブル広告を9つのネットワークに配信できます。
- * [skills](https://github.com/scenario-labs/skills) - あらゆるAIエージェントから、本番品質の画像・動画・音声・3Dを生成。最適なモデルを選び、費用をかける前に料金を確認し、Scenario MCPを通じてキャラクターやブランドの一貫性を保つスキルに加え、Blender、Maya、ZBrush、Unrealを操作する専門チーム、そして…
+**Openai**
+ * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - AI創作向けのオープンソース無限キャンバス型ワークスペースです。AI画像生成、参考画像の編集、動画生成、Agent型AIアシスタント、キャンバス上でのワークフロー構築、対話型の創作、プロンプトライブラリ、素材管理などの機能を統合し、ビジュアルな制作フローと複数のAgentによる協調作業をサポートします。OpenAI APIエコシステムと互換性があり、chatgpt2api、grok2api、flow2api、newapiなどの接続先を利用できます。
 
 
 **Others**
- * [gstack](https://github.com/garrytan/gstack) - AIエージェントが書いたコードを、安心してリリース。Claude Codeをはじめとするコーディングエージェント向けに、レビュー、QA、破壊的なコマンドを防ぐガード、そして根拠を添えたPRを提供します。
- * [codeg](https://github.com/spacering-net/codeg) - 共同作業型のマルチエージェントAIコーディングワークスペース。Claude Code、Codex、OpenCode、Pi、Grok Buildなどのセッションを集約できます。デスクトップアプリ、自前サーバー、またはDockerで利用可能。
+ * [codex-host](https://github.com/bytepioneer-ai/codex-host) - マルチエージェント開発向けのCodex級GUI — Harness間のシームレスな委任、マルチエージェントのグループチャット、マシンをまたいだエージェント連携。Codex級のシンプルな体験：Harness間の委任・複数エージェントのグループチャット・マシン間の連携。
+ * [openfilm](https://github.com/openfilm/openfilm) - オープンソースのAI動画エージェント。あらゆるコーディングエージェントを動画エージェントに変え、生成したものを自由に編集できます。
+ * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi向けのエディトリアルな図解デザイン。図解の種類は54種類。HTML＋SVGだけで完結。影は使わない。Mermaidの雑な図はなし。
+ * [zeron](https://github.com/zeronsh/zeron) - Claude Code、Codex、Cursor、Devinなどのコーディングエージェント向けネイティブコントロールプレーン。
 
 
-_Updated on December 04, 2026_ (A total of 2772 repositories listed.)
+_Updated on December 11, 2026_ (A total of 2777 repositories listed.)
 
 ## Table of contents
 
@@ -1895,6 +1886,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [phonebox](https://github.com/ersinkoc/phonebox) - 古いAndroidスマートフォンを、Windows・Linux・macOSで使えるカスタマイズ自在のデスクパネル兼タッチコントロールデッキに。システム情報、AIコーディング、メディア、オートメーション向けのウィジェット124種類とテンプレート30種類を、13言語で利用できます。USBまたはペアリングしたWi-Fiで接続。クラウドは不要です。
  * [token-monitor](https://github.com/javis603/token-monitor) - Claude Code、Codex、Antigravity、Cursor、OpenCode、OpenClawなど、56以上のAIコーディングツールに対応。トークン使用量、コスト、上限、セッションの利用状況を追跡し、複数デバイス間で同期できるローカルファーストのデスクトップウィジェットです。
  * [pstack-claude](https://github.com/michael-denyer/pstack-claude) - Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agentなど、各種環境向けのPotetoのpstack。Cursorのプリミティブをほかのハーネス向けに移植した、厳密なエージェントワークフロー。
+ * [LongMemory](https://github.com/caviraoss/longmemory) - Claude Desktop、GitHub Copilot、Codex、AntigravityなどのLLMアプリケーション向けローカル永続メモリストア。
 
 
 ## Langchain
@@ -2437,6 +2429,7 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [FunASR](https://github.com/modelscope/funasr) - トレーニング、推論、ストリーミングASR、VAD、句読点、スピーカーダイアリゼーションパイプライン、およびOpenAI互換/MCPサービングのためのオープンソース音声認識ツールキット。
  * [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) - 所有するコンテンツからAIウォーターマークを削除するプライバシー重視のアプリ。
  * [AIQuotaBar](https://github.com/yagcioglutoprak/aiquotabar) - macOSメニューバーでのClaude、ChatGPT、Cursor＆Copilotの使用制限：カウントダウンのリセット、ペースの警告、セットアップ不要
+ * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - AI創作向けのオープンソース無限キャンバス型ワークスペースです。AI画像生成、参考画像の編集、動画生成、Agent型AIアシスタント、キャンバス上でのワークフロー構築、対話型の創作、プロンプトライブラリ、素材管理などの機能を統合し、ビジュアルな制作フローと複数のAgentによる協調作業をサポートします。OpenAI APIエコシステムと互換性があり、chatgpt2api、grok2api、flow2api、newapiなどの接続先を利用できます。
 
 
 ## Others
@@ -2944,5 +2937,9 @@ _Updated on December 04, 2026_ (A total of 2772 repositories listed.)
  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - コーディングエージェント向けのローカル動画エディター。機械可読な仕様とMCPサーバーを備えた42種類のFFmpegツールで、Claude Code、Cursor、Codexに対応。カット、字幕、リフレーム、ラウドネス調整、各プラットフォーム向けの書き出しが可能。クラウド不要、APIキー不要。
  * [gstack](https://github.com/garrytan/gstack) - AIエージェントが書いたコードを、安心してリリース。Claude Codeをはじめとするコーディングエージェント向けに、レビュー、QA、破壊的なコマンドを防ぐガード、そして根拠を添えたPRを提供します。
  * [codeg](https://github.com/spacering-net/codeg) - 共同作業型のマルチエージェントAIコーディングワークスペース。Claude Code、Codex、OpenCode、Pi、Grok Buildなどのセッションを集約できます。デスクトップアプリ、自前サーバー、またはDockerで利用可能。
+ * [codex-host](https://github.com/bytepioneer-ai/codex-host) - マルチエージェント開発向けのCodex級GUI — Harness間のシームレスな委任、マルチエージェントのグループチャット、マシンをまたいだエージェント連携。Codex級のシンプルな体験：Harness間の委任・複数エージェントのグループチャット・マシン間の連携。
+ * [openfilm](https://github.com/openfilm/openfilm) - オープンソースのAI動画エージェント。あらゆるコーディングエージェントを動画エージェントに変え、生成したものを自由に編集できます。
+ * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi向けのエディトリアルな図解デザイン。図解の種類は54種類。HTML＋SVGだけで完結。影は使わない。Mermaidの雑な図はなし。
+ * [zeron](https://github.com/zeronsh/zeron) - Claude Code、Codex、Cursor、Devinなどのコーディングエージェント向けネイティブコントロールプレーン。
 
 
