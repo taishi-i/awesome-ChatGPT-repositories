@@ -2956,3 +2956,4 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
 
 
+ * [OpenMontage](https://github.com/charliewwdev/OpenMontage) - Self-hosted AI short-drama studio: an LLM (any OpenAI-compatible API) drafts the script, characters and storyboard, then images, video, voice and edit follow, with reference assets reused across shots for character consistency. AGPL-3.0.
