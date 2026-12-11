@@ -1380,6 +1380,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
+ * [cocomem](https://github.com/cocoindex-io/cocomem) - Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI and stdio MCP server.
 
 
 ## Reimplementations
