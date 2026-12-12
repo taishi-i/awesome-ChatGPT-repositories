@@ -1381,6 +1381,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
 
+ * [teamlead](https://github.com/LittleChenLiya/teamlead) - Parallel team lead for Codex, Claude Code and OpenCode with dependency-aware task lines, artifact checks, resumable runs and a merged report.
 
 ## Reimplementations
 
