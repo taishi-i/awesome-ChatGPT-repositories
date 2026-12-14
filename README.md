@@ -816,6 +816,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [nod](https://github.com/n8n-io/nod) - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
  * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.
  * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance
+ * [kwant](https://github.com/alexsergivan/kwant) - Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI Dots. A team of AI bots on your laptop or server that hand work to each other, run routines and wait for your approval on risky steps, on the AI accounts you already have. One Rust binary with SQLite.
 
 
 ## Browser-extensions
