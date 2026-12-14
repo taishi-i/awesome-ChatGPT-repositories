@@ -818,6 +818,8 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance
  * [kwant](https://github.com/alexsergivan/kwant) - Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI Dots. A team of AI bots on your laptop or server that hand work to each other, run routines and wait for your approval on risky steps, on the AI accounts you already have. One Rust binary with SQLite.
 
+ * [ChatTable](https://github.com/Garyxie-ing/chattable) - Open-source multi-AI group chat: seat GPT, DeepSeek, Claude and other models at one table with customizable roles, meeting modes, minutes and cost tracking. Bilingual (Chinese/English), MIT.
+
 
 ## Browser-extensions
 
