@@ -2955,5 +2955,6 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openfilm](https://github.com/openfilm/openfilm) - The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
  * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
+ * [a7S Builder](https://github.com/A7s-AI/a7s-builder) - MIT-licensed, agent-native AI product and SaaS starter for Codex, Claude Code, Orca, and Antigravity: turn a single wish into a full-stack TanStack Start app on Cloudflare Workers, D1, R2, and Containers with auth, payments, credit ledger, and i18n.
 
 
