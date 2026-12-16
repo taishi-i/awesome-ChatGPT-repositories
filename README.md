@@ -374,6 +374,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [chatgpt-custom-instructions](https://github.com/denissergeevitch/chatgpt-custom-instructions) - My own Prompts for Custom instructions ChatGPT
  * [prompt-layer-library](https://github.com/magnivorg/prompt-layer-library) - 🍰 PromptLayer - Maintain a log of your prompts and OpenAI API requests. Track, debug, and replay old completions.
  * [langwatch](https://github.com/langwatch/langwatch) - The ultimate LLM Ops platform - Monitoring, Analytics, Evaluations, Datasets and Prompt Optimization ✨
+ * [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform that traces AI agent runs, checks them with LLM-judge detectors, and runs offline evals.
  * [phoenix](https://github.com/arize-ai/phoenix) - AI Observability & Evaluation
  * [DataDreamer](https://github.com/datadreamer-dev/datadreamer) - DataDreamer: Prompt. Generate Synthetic Data. Train & Align Models.    🤖💤
  * [LangChain](https://github.com/tryagi/langchain) - C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are open to new entities.
