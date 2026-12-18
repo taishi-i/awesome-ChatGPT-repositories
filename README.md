@@ -1104,6 +1104,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [shell-genie](https://github.com/dylanjcastillo/shell-genie) - Your wishes are my commands
  * [DirectAI](https://github.com/ustayready/directai) - ChatGPT queries via OpenAI API in your terminal
  * [GPTalk](https://github.com/0ut0flin3/gptalk) - GPT-3 client for Windows and Unix with memories management that supports both text and speech in any language.
+ * [youtube-transcript-toolkit](https://github.com/zhaolinnan12/youtube-transcript-toolkit) - Zero-dependency MIT CLI and caption parser that cleans YouTube WebVTT/SRT transcripts (stripping timestamps & rolling duplicates to cut LLM input tokens by 40–60%) for ChatGPT, Claude, and Obsidian, paired with a free Official Remote MCP server ([cleantranscript.com/mcp](https://cleantranscript.com/mcp)).
  * [Reptyl](https://github.com/0ut0flin3/reptyl) - Cross-platform command line shell that supports execution of commands in natural language
  * [wanna](https://github.com/hirokidaichi/wanna) - Shell command launcher with natural language
  * [datasetGPT](https://github.com/radi-cho/datasetgpt) - A command-line interface to generate textual and conversational datasets with LLMs.
