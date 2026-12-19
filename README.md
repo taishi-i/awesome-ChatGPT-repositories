@@ -2957,3 +2957,4 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
 
 
+ * [orbi](https://orbi.build/?ref=dir-awesome-chatgpt-repositories) - Open-source AI agent that turns GitHub Issues into reviewed, merged code and tagged releases; self-host free or Orbi Cloud (14-day free trial).
