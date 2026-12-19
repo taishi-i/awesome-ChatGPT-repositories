@@ -2955,5 +2955,5 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openfilm](https://github.com/openfilm/openfilm) - The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
  * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
-
-
+ * [tarot-card-data](https://github.com/TaroSchenker/tarot-card-data) - CC BY 4.0 dataset, no-key CORS REST API, npm/PyPI packages, and offline stdio plus hosted Streamable HTTP MCP server for all 78 tarot cards with public-domain 1909 Rider-Waite-Smith images.
+ * [facial-measurement-norms](https://github.com/TaroSchenker/facial-measurement-norms) - CC BY 4.0 pose-corrected facial measurement norms (n=36,895), 2M+ face shape statistics, 478 MediaPipe landmark definitions, and hosted read-only Streamable HTTP MCP server for face shape and styling recommendations.
