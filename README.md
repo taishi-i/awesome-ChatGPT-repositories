@@ -2966,5 +2966,6 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
  * [multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+ * [A7s Builder](https://github.com/A7s-AI/a7s-builder) - MIT-licensed, agent-native AI product and SaaS starter for Codex, Claude Code, Orca, and Antigravity: turn a single wish into a full-stack TanStack Start app on Cloudflare Workers, D1, R2, and Containers with auth, payments, credit ledger, and i18n.
 
 
