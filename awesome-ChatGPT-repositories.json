@@ -18063,6 +18063,29 @@
                     "zh-hans": "一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能够在任何 n8n 实例上操作 n8n：调试、编辑、验证、测试和构建工作流。",
                     "zh-hant": "可讓 Claude、ChatGPT、Cursor 等 AI 助理操作 n8n 的 MCP 伺服器：在任何 n8n 執行個體上除錯、編輯、驗證、測試及建置工作流程。"
                 }
+            },
+            "https://github.com/openbot-hub/openbot": {
+                "repository_name": "openbot",
+                "user_name": "openbot-hub",
+                "language": "TypeScript",
+                "license": "Other",
+                "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+                "topics": [
+                    "ai-agents",
+                    "bun",
+                    "codex",
+                    "electron",
+                    "local-first",
+                    "macos",
+                    "solidjs",
+                    "typescript"
+                ],
+                "multilingual_descriptions": {
+                    "en": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+                    "ja": "OpenBot — コンピューター上でAIエージェントのチームを動かそう。Codex、Claude Code、Gemini、Grokを、ローカルファーストのデスクトップワークスペースに集結。",
+                    "zh-hans": "OpenBot — 在你的电脑上运行一支 AI 智能体团队。将 Codex、Claude Code、Gemini 和 Grok 汇聚到一个本地优先的桌面工作区中。",
+                    "zh-hant": "OpenBot — 在你的電腦上執行一支 AI 代理團隊。將 Codex、Claude Code、Gemini 和 Grok 集結於同一個以本機優先的桌面工作空間。"
+                }
             }
         },
         "Browser-extensions": {
@@ -24771,6 +24794,32 @@
                     "ja": "Claude Code、CodexなどのエージェントをVault内のAIコラボレーターとして活用できるObsidianプラグイン。",
                     "zh-hans": "一款 Obsidian 插件，可将 Claude Code、Codex 等智能体嵌入你的知识库，作为 AI 协作者。",
                     "zh-hant": "一款 Obsidian 外掛，可將 Claude Code、Codex 等代理程式整合至你的知識庫，成為 AI 協作者。"
+                }
+            },
+            "https://github.com/leonxlnx/taste-skill": {
+                "repository_name": "taste-skill",
+                "user_name": "Leonxlnx",
+                "language": "JavaScript",
+                "license": "MIT License",
+                "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+                "topics": [
+                    "agent-skills",
+                    "ai-agents",
+                    "anti-slop",
+                    "claude-code",
+                    "codex",
+                    "cursor",
+                    "design-system",
+                    "frontend",
+                    "landing-page",
+                    "ui-design",
+                    "web-design"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+                    "ja": "コーディングエージェントにセンスを与えるエージェントスキル：ありきたりなAI生成ページから脱却する、アートディレクション・参考画像・ブラウザーでの確認",
+                    "zh-hans": "让编码智能体更有审美的技能：艺术指导、参考图片和浏览器检查，而非千篇一律的 AI 页面",
+                    "zh-hant": "讓程式碼代理也有設計品味的 Agent 技能：美術指導、參考圖片與瀏覽器檢查，告別千篇一律的 AI 頁面"
                 }
             }
         },
@@ -32338,6 +32387,41 @@
                     "ja": "AIネイティブかつGPUアクセラレーション対応のWindows向けターミナルエミュレーター。SSH、永続セッション、分割ペインを備え、AI CLIワークフローにも本格対応。",
                     "zh-hans": "面向 Windows 的 AI 原生、GPU 加速终端模拟器，支持 SSH、持久会话、分屏窗格，并为 AI CLI 工作流提供一流支持。",
                     "zh-hant": "專為 AI 打造、採用 GPU 加速的 Windows 終端機模擬器，支援 SSH、持久工作階段、分割窗格，以及一流的 AI CLI 工作流程。"
+                }
+            },
+            "https://github.com/gaurav-gosain/tuios": {
+                "repository_name": "tuios",
+                "user_name": "Gaurav-Gosain",
+                "language": "Go",
+                "license": "MIT License",
+                "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
+                "topics": [
+                    "ai-agents",
+                    "bubbletea",
+                    "charm",
+                    "claude-code",
+                    "codex",
+                    "coding-agents",
+                    "developer-tools",
+                    "go",
+                    "golang",
+                    "multiplexer",
+                    "omarchy",
+                    "ssh",
+                    "terminal",
+                    "terminal-emulator",
+                    "terminal-multiplexer",
+                    "tiling-window-manager",
+                    "tmux-alternative",
+                    "tui",
+                    "window-manager",
+                    "zellij-alternative"
+                ],
+                "multilingual_descriptions": {
+                    "en": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
+                    "ja": "エージェントの作業状況を把握できる、ターミナル向けウィンドウマネージャー。ペインのタイル配置、ワークスペース、再起動後も維持されるセッション、そしてすべてのコーディングエージェントに共通のインボックス。公式情報は tuios.dev とこのリポジトリのみです。tuios の X（Twitter）アカウントはありません。",
+                    "zh-hans": "一款了解你的智能体正在做什么的终端窗口管理器。支持平铺窗格、工作区、重启后仍保留的会话，以及供所有编码智能体使用的统一收件箱。官方渠道仅限 tuios.dev 和本仓库。tuios 没有 X/Twitter 账号。",
+                    "zh-hant": "一款能掌握代理程式動態的終端機視窗管理器。提供平鋪窗格、工作區、重新啟動後仍能保留的工作階段，以及一個供所有程式碼代理使用的收件匣。官方資訊僅見於 tuios.dev 和此儲存庫。tuios 沒有 X／Twitter 帳號。"
                 }
             }
         },
@@ -49536,6 +49620,39 @@
                     "ja": "Slack、Teams、Discord、Telegram、Mattermostで使えるオープンソースのAIチームメイト。Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot、または任意のモデルで動く独自のエージェントを連携し、GitHub、Jira、Notion、Linear、Google Workspaceなどに接続できます。",
                     "zh-hans": "在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用开源 AI 队友。接入 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或基于任意模型打造你自己的智能体，并将它们连接到 GitHub、Jira、Notion、Linear、Google Workspace 等更多平台。",
                     "zh-hant": "在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用開源 AI 團隊夥伴。邀請 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或使用任何模型的自訂代理加入，並將它們連接至 GitHub、Jira、Notion、Linear、Google Workspace 等更多服務。"
+                }
+            },
+            "https://github.com/lymvista/deskdive": {
+                "repository_name": "DeskDive",
+                "user_name": "lymvista",
+                "language": "Rust",
+                "license": "Apache License 2.0",
+                "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+                "topics": [
+                    "codex",
+                    "computer-use",
+                    "computer-use-agent",
+                    "deepseek",
+                    "desktop-agent",
+                    "desktop-automation",
+                    "gemini-live",
+                    "gui-agent",
+                    "linux",
+                    "macos",
+                    "mcp",
+                    "ollama",
+                    "openai-skydive",
+                    "rust",
+                    "skydive",
+                    "skydive-alternative",
+                    "voice-control",
+                    "windows"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+                    "ja": "Linux、Windows、macOS対応のオープンソースなRust製OpenAI Skydive代替ツール（約10〜14 MB）。6 ms未満でキャプチャし、DeepSeek / Gemini Live / Ollama / 任意のモデルに対応。stdio MCPも利用可能。",
+                    "zh-hans": "面向 Linux、Windows 和 macOS 的开源 Rust 替代方案，可替代 OpenAI Skydive，体积约 10–14 MB。捕获延迟低于 6 毫秒，支持 DeepSeek、Gemini Live、Ollama、任意模型及 stdio MCP。",
+                    "zh-hant": "適用於 Linux、Windows 與 macOS 的開源 Rust 替代方案，大小約 10–14 MB，可取代 OpenAI Skydive。擷取時間不到 6 毫秒，支援 DeepSeek、Gemini Live、Ollama、任何模型，以及 stdio MCP。"
                 }
             }
         },
@@ -67792,6 +67909,54 @@
                     "ja": "Claude Code、Codex、Cursor、Devinなどのコーディングエージェント向けネイティブコントロールプレーン。",
                     "zh-hans": "面向 Claude Code、Codex、Cursor、Devin 及其他编程智能体的原生控制平面。",
                     "zh-hant": "為 Claude Code、Codex、Cursor、Devin 及其他程式設計代理打造的原生控制平面。"
+                }
+            },
+            "https://github.com/multica-ai/multica": {
+                "repository_name": "multica",
+                "user_name": "multica-ai",
+                "language": "Go",
+                "license": "Other",
+                "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+                "topics": [],
+                "multilingual_descriptions": {
+                    "en": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+                    "ja": "コーディングエージェント向けのチームワークスペース。Antigravity、Claude Code、Codexなどをひとつの共有ボードに接続できます。セルフホストにも対応。",
+                    "zh-hans": "面向编程智能体的团队工作空间。将 Antigravity、Claude Code、Codex 等接入同一个共享看板。支持自托管。",
+                    "zh-hant": "專為程式碼代理打造的團隊工作空間。將 Antigravity、Claude Code、Codex 等工具連接至同一個共享看板。可自行架設。"
+                }
+            },
+            "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+                "repository_name": "ui-ux-pro-max-skill",
+                "user_name": "nextlevelbuilder",
+                "language": "Python",
+                "license": "MIT License",
+                "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+                "topics": [
+                    "ai-skills",
+                    "antigravity",
+                    "claude",
+                    "claude-code",
+                    "codex",
+                    "command-line",
+                    "copilot",
+                    "cursor-ai",
+                    "html5",
+                    "kiro",
+                    "landing-page",
+                    "mobile-ui",
+                    "qoder",
+                    "react",
+                    "tailwindcss",
+                    "trae",
+                    "ui-design",
+                    "uikit",
+                    "windsurf-ai"
+                ],
+                "multilingual_descriptions": {
+                    "en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+                    "ja": "複数のプラットフォームに対応したプロフェッショナルなUI/UXの構築に役立つ、デザインの知見を提供するAIスキル。",
+                    "zh-hans": "一项 AI 技能，为跨多个平台打造专业 UI/UX 提供设计智能支持。",
+                    "zh-hant": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。"
                 }
             }
         }
