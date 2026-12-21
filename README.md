@@ -2955,5 +2955,6 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openfilm](https://github.com/openfilm/openfilm) - The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
  * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
+ * [offhand-mcp](https://github.com/offhandapp/offhand-mcp) - Free MCP server that lets AI agents work together like a team, so ChatGPT, Meta Muse, Claude, Gemini, Grok Bot, Cursor and Codex can hand tasks to each other.
 
 
