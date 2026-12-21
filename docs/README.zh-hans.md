@@ -74,22 +74,28 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**NLP**
- * [LongMemory](https://github.com/caviraoss/longmemory) - 面向 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 应用的本地持久化记忆存储。
+**Chatbots**
+ * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — 在你的电脑上运行一支 AI 智能体团队。将 Codex、Claude Code、Gemini 和 Grok 汇聚到一个本地优先的桌面工作区中。
 
 
-**Openai**
- * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - 面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。
+**Browser-extensions**
+ * [taste-skill](https://github.com/leonxlnx/taste-skill) - 让编码智能体更有审美的技能：艺术指导、参考图片和浏览器检查，而非千篇一律的 AI 页面
+
+
+**CLIs**
+ * [tuios](https://github.com/gaurav-gosain/tuios) - 一款了解你的智能体正在做什么的终端窗口管理器。支持平铺窗格、工作区、重启后仍保留的会话，以及供所有编码智能体使用的统一收件箱。官方渠道仅限 tuios.dev 和本仓库。tuios 没有 X/Twitter 账号。
+
+
+**Langchain**
+ * [DeskDive](https://github.com/lymvista/deskdive) - 面向 Linux、Windows 和 macOS 的开源 Rust 替代方案，可替代 OpenAI Skydive，体积约 10–14 MB。捕获延迟低于 6 毫秒，支持 DeepSeek、Gemini Live、Ollama、任意模型及 stdio MCP。
 
 
 **Others**
- * [codex-host](https://github.com/bytepioneer-ai/codex-host) - 面向多智能体编程的 Codex 级图形界面——支持跨 Harness 无缝委派、多 Agent 群聊和跨机器 Agent 协作。
- * [openfilm](https://github.com/openfilm/openfilm) - 开源 AI 视频智能体：可将任何编程智能体变成视频智能体，并提供编辑器来修改它生成的任何内容。
- * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑风格图示设计。54 种图示类型。独立完整的 HTML + SVG。不要阴影。不要 Mermaid 式的劣质图表。
- * [zeron](https://github.com/zeronsh/zeron) - 面向 Claude Code、Codex、Cursor、Devin 及其他编程智能体的原生控制平面。
+ * [multica](https://github.com/multica-ai/multica) - 面向编程智能体的团队工作空间。将 Antigravity、Claude Code、Codex 等接入同一个共享看板。支持自托管。
+ * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 一项 AI 技能，为跨多个平台打造专业 UI/UX 提供设计智能支持。
 
 
-_Updated on December 11, 2026_ (A total of 2777 repositories listed.)
+_Updated on December 22, 2026_ (A total of 2784 repositories listed.)
 
 ## Table of contents
 
@@ -803,6 +809,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [nod](https://github.com/n8n-io/nod) - 开源个人智能体，拥有自己的电脑。它会跟进未付款发票、为你的通话做准备，还能在真实网站上取消试用；采取行动前会先征求你的同意。它运行在你的设备上，使用哪种模型由你选择。由 n8n 打造。
  * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots 和 Claude Duet 的开源、本地优先替代方案。用任意模型打造属于你自己的 AI 机器人：通过一个 Modelflare 密钥，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多种模型。在应用、微信或飞书中联系它们；它们会记住你。
  * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能够在任何 n8n 实例上操作 n8n：调试、编辑、验证、测试和构建工作流。
+ * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — 在你的电脑上运行一支 AI 智能体团队。将 Codex、Claude Code、Gemini 和 Grok 汇聚到一个本地优先的桌面工作区中。
 
 
 ## Browser-extensions
@@ -1075,6 +1082,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openbot](https://github.com/nightly-labs/openbot) - 一款本地优先的桌面工作空间，让 AI 队友常驻协作。通过专属工作区、任务队列、文件共享、浏览器控制和智能体间协作，运行 Codex、Claude 和 Grok。
  * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 用于评估 AI 智能体技能和插件的多层框架，包含质量门禁、安全扫描、运行框架兼容性检查、语义重叠检测、合成评估数据集生成，以及实时智能体评估，用于衡量技能如何影响……
  * [claudian](https://github.com/yishentu/claudian) - 一款 Obsidian 插件，可将 Claude Code、Codex 等智能体嵌入你的知识库，作为 AI 协作者。
+ * [taste-skill](https://github.com/leonxlnx/taste-skill) - 让编码智能体更有审美的技能：艺术指导、参考图片和浏览器检查，而非千篇一律的 AI 页面
 
 
 ## CLIs
@@ -1367,6 +1375,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 将任意网站逆向工程为类型安全的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步将你的应用重写为 Rust，并在每一步都与原始版本进行对比验证。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
  * [pebrel](https://github.com/kuddev/pebrel) - 面向 Windows 的 AI 原生、GPU 加速终端模拟器，支持 SSH、持久会话、分屏窗格，并为 AI CLI 工作流提供一流支持。
+ * [tuios](https://github.com/gaurav-gosain/tuios) - 一款了解你的智能体正在做什么的终端窗口管理器。支持平铺窗格、工作区、重启后仍保留的会话，以及供所有编码智能体使用的统一收件箱。官方渠道仅限 tuios.dev 和本仓库。tuios 没有 X/Twitter 账号。
 
 
 ## Reimplementations
@@ -2073,6 +2082,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [harness-sdk](https://github.com/strands-agents/harness-sdk) - 一种基于模型驱动的方法，仅需几行代码即可构建AI代理。
  * [LibreChat](https://github.com/librechat-ai/librechat) - 增强版ChatGPT克隆：功能代理，MCP，技能，DeepSeek，人类，AWS，OpenAI，响应API，Azure，Groq，o1，GPT-5，Mistral，OpenRouter，Vertex AI，Gemini，工件，AI模型切换，消息搜索，代码解释器，langchain，DALL-E-3，Ope
  * [switch](https://github.com/sandbox-quantum/switch) - 在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用开源 AI 队友。接入 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或基于任意模型打造你自己的智能体，并将它们连接到 GitHub、Jira、Notion、Linear、Google Workspace 等更多平台。
+ * [DeskDive](https://github.com/lymvista/deskdive) - 面向 Linux、Windows 和 macOS 的开源 Rust 替代方案，可替代 OpenAI Skydive，体积约 10–14 MB。捕获延迟低于 6 毫秒，支持 DeepSeek、Gemini Live、Ollama、任意模型及 stdio MCP。
 
 
 ## Unity
@@ -2941,5 +2951,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openfilm](https://github.com/openfilm/openfilm) - 开源 AI 视频智能体：可将任何编程智能体变成视频智能体，并提供编辑器来修改它生成的任何内容。
  * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑风格图示设计。54 种图示类型。独立完整的 HTML + SVG。不要阴影。不要 Mermaid 式的劣质图表。
  * [zeron](https://github.com/zeronsh/zeron) - 面向 Claude Code、Codex、Cursor、Devin 及其他编程智能体的原生控制平面。
+ * [multica](https://github.com/multica-ai/multica) - 面向编程智能体的团队工作空间。将 Antigravity、Claude Code、Codex 等接入同一个共享看板。支持自托管。
+ * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 一项 AI 技能，为跨多个平台打造专业 UI/UX 提供设计智能支持。
 
 
