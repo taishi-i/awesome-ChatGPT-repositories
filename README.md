@@ -1100,6 +1100,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
 
 ## CLIs
 
+ * [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android Codex CLI & real-time voice agent with Skydive-grade background virtual-screen control on any LLM without requiring a ChatGPT login (plus iOS & HarmonyOS apps).
  * [ChatGPT](https://github.com/acheong08/chatgpt) - Reverse engineered ChatGPT API
  * [shell_gpt](https://github.com/ther1d/shell_gpt) - A command-line productivity tool powered by ChatGPT, will help you accomplish your tasks faster and more efficiently.
  * [PyChatGPT](https://github.com/rawandahmad698/pychatgpt) - ⚡️ Python client for the unofficial ChatGPT API with auto token regeneration, conversation tracking, proxy support and more.
