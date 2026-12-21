@@ -89,6 +89,7 @@ To update, run `npx skills update awesome-chatgpt-search`. You don't need this i
 
 **Chatbots**
  * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
+ * [bebee-mcp-docs](https://github.com/jcamara-oink/bebee-mcp-docs) - Remote MCP server and OpenAPI 3.1 docs (13 read-only tools, no auth) for salary benchmarks, city purchasing power, skill premiums, and job search across 99 countries
 
 
 **Browser-extensions**
