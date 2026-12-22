@@ -425,6 +425,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [agent-manager](https://github.com/yoanwai/agent-manager) - The fastest developer workflow for every AI coding agent. Live status, quick prompts, worktrees, and diff review from one tmux TUI.
  * [ChatGPT-Workflows](https://github.com/rongnianxin/chatgpt-workflows) - ChatGPT 与 Codex 的可验证工作流、断点交接、网页增强和本地工具
  * [rea-video](https://github.com/juneyaooo/rea-video) - Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+ * [orca-starter](https://github.com/Tains-Max/orca-starter) - Open-source, zero-terminal plain-Markdown starter playbook and SKILL.md pack for ChatGPT, Claude, Gemini, Orca, Claude Code, Codex, and Cursor with 6 safety red lines, a quota cheat sheet, and persistent Never-Again memory.
 
 
 ## Chatbots
