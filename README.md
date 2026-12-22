@@ -2123,6 +2123,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
 
 ## Openai
 
+ * [genmagic-plugin](https://github.com/founden-bot/genmagic-plugin) - OpenAI-compatible multimodal AI media API and MCP server plugin for generating video (Veo 3.1, Wan 3.0, Seedance 2.5), images, speech, and music across 450+ models on one pay-as-you-go balance.
  * [Auto-GPT](https://github.com/torantulino/auto-gpt) - An experimental open-source attempt to make GPT-4 fully autonomous.
  * [BlenderGPT](https://github.com/gd3kr/blendergpt) - Use commands in English to control Blender with OpenAI's GPT-4
  * [evals](https://github.com/openai/evals) - Evals is a framework for evaluating OpenAI models and an open-source registry of benchmarks.
