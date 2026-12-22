@@ -2691,6 +2691,31 @@
                     "zh-hans": "329个代理技能（光标，克劳德代码和法典），5,380个OpenClaw技能，201个机器学习笔记本，9本教科书，82篇研究论文，85个策划项目，18份面向产品经理、设计师和开发人员的行业报告。",
                     "zh-hant": "329個代理技能（游標、克勞德代碼和代碼），5,380個OpenClaw技能，201個ML筆記本，9本教科書，82篇研究論文，85個精選項目，18份針對產品經理、設計師和開發人員的行業報告。"
                 }
+            },
+            "https://github.com/KJAI123/free-ai-tokens": {
+                "repository_name": "free-ai-tokens",
+                "user_name": "KJAI123",
+                "language": null,
+                "license": null,
+                "description": "Open dataset of free AI token and credit offers from official LLM providers, auto-synced from the TokenMost directory (https://tokenmost.com/en.html); served as deals.json, llms.txt, and RSS.",
+                "topics": [
+                    "ai",
+                    "chinese",
+                    "dataset",
+                    "deepseek",
+                    "free-api",
+                    "free-tokens",
+                    "llm",
+                    "llm-api",
+                    "open-data"
+                ],
+                "multilingual_descriptions": {
+                    "en": "Open dataset of free AI token and credit offers from official LLM providers, auto-synced from the TokenMost directory (https://tokenmost.com/en.html); served as deals.json, llms.txt, and RSS.",
+                    "ja": "公式プロバイダの無料AIトークン・クレジット情報をまとめたオープンデータセット。TokenMostディレクトリ（https://tokenmost.com/en.html）から自動同期され、deals.json・llms.txt・RSSとして提供されます。",
+                    "zh-hans": "官方渠道免费 AI 额度开放数据集，从 TokenMost 目录（https://tokenmost.com/en.html）自动同步，以 deals.json、llms.txt、RSS 提供。",
+                    "zh-hant": "官方管道免費 AI 額度開放資料集，從 TokenMost 目錄（https://tokenmost.com/en.html）自動同步，以 deals.json、llms.txt、RSS 提供。"
+                },
+                "star_count": 0
             }
         },
         "Prompts": {
