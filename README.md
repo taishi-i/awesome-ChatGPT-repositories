@@ -1388,6 +1388,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
+ * [PzzaCode](https://github.com/pzzaworks/pzza-code) - Desktop app that runs shells and 29 coding agent CLIs (Claude Code, Codex, Gemini CLI, OpenCode, Aider and more) in a grid of tmux-backed terminal tiles that keep running after the app closes, with git worktree tasks, Best of N, broadcast prompts and remote devices over SSH.
  * [tuios](https://github.com/gaurav-gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.
 
 
