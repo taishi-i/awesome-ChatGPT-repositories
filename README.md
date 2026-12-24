@@ -429,6 +429,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
 
 ## Chatbots
 
+ * [alook](https://github.com/alookai/alook) - Open-source multiplayer team and community chat platform ([alook.ai/multiplayer-ai](https://alook.ai/multiplayer-ai)) for collaborating with local AI coding agents (Codex, Claude Code, OpenCode) in shared channels.
  * [gpt4all](https://github.com/nomic-ai/gpt4all) - gpt4all: a chatbot trained on a massive collection of clean assistant data including code, stories and dialogue
  * [Open-Assistant](https://github.com/laion-ai/open-assistant) - OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.
  * [FastChat](https://github.com/lm-sys/fastchat) - The release repo for "Vicuna: An Open Chatbot Impressing GPT-4"
