@@ -1096,6 +1096,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
  * [claudian](https://github.com/yishentu/claudian) - An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
  * [taste-skill](https://github.com/leonxlnx/taste-skill) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+ * [ThreadDock](https://github.com/Juanwar89/threaddock) - 100% local Chrome Side Panel extension for ChatGPT, Claude, and Gemini with live table of contents, unified folders, turn bookmarking, and 1-click Obsidian Markdown/PDF export.
 
 
 ## CLIs
