@@ -1389,6 +1389,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
  * [tuios](https://github.com/gaurav-gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.
+ * [codex-cli-setup-and-billing-guide-zh](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh) - MIT open-source Chinese utility hub and zero-secret diagnostic scripts for OpenAI Codex CLI: local zero-upload `~/.codex/sessions` 5h/7d quota reset countdown, `@thsottiaux` reset tracker, Plus/Pro/API cost calculators, and `insufficient_quota` troubleshooting.
 
 
 ## Reimplementations
