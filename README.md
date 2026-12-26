@@ -106,6 +106,7 @@ To update, run `npx skills update awesome-chatgpt-search`. You don't need this i
 **Others**
  * [multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+ * [finhot-mcp](https://github.com/wangdada8208/finhot-mcp) - Free, no-auth, read-only bilingual (EN/ZH) financial news MCP server (Streamable HTTP, 7 tools) and OpenAPI 3.1 REST API for ChatGPT/OpenAI Agents, Codex, and RAG workflows, with RSS feeds, `llms.txt`, and MIT-licensed integration manifests/docs (closed-source hosted backend at https://finhot.wangdada8208.xyz/en/agent).
 
 
 _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
