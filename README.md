@@ -2055,7 +2055,8 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [autoview](https://github.com/wrtnlabs/autoview) - Automatic view component renderer by AI agent
  * [helix](https://github.com/helixml/helix) - ♾️ Helix is a private GenAI stack for building AI applications with declarative pipelines, knowledge (RAG), API bindings, and first-class testing.
  * [openinference](https://github.com/arize-ai/openinference) - OpenTelemetry Instrumentation for AI Observability
- * [WorkflowAI](https://github.com/workflowai/workflowai) - WorkflowAI is an open-source platform where product and engineering teams  collaborate to build and iterate on AI features.
+ * [WorkflowAI](https://github.com/workflowai/workflowai) - WorkflowAI is an open-source platform where product and engineering teams 
+collaborate to build and iterate on AI features.
  * [company-research-agent](https://github.com/guy-hartstein/company-research-agent) - An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework. It leverages Google's Gemini 2.0 Flash and OpenAI's GPT-4.1 on the backend for inference.
  * [zen-mcp-server](https://github.com/beehiveinnovations/zen-mcp-server) - All Of The Above] working as one.
  * [llm-ui](https://github.com/richardgill/llm-ui) - The React library for LLMs
@@ -2966,5 +2967,6 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
  * [multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+ * [BookTemplatesPro](https://www.booktemplatespro.com/) - LaTeX book templates and AI-assisted typesetting workflows designed for independent KDP and trade book authors
 
 
