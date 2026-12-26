@@ -2968,3 +2968,5 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 
+
+ * [APIClaw](https://apiclaw.biz) - Flat-rate OpenAI-compatible AI API for Claude, GPT, Kimi, Qwen, DeepSeek, and GLM models, with plans from $19/month.
