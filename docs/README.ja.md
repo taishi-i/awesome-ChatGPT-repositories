@@ -74,22 +74,28 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**NLP**
- * [LongMemory](https://github.com/caviraoss/longmemory) - Claude Desktop、GitHub Copilot、Codex、AntigravityなどのLLMアプリケーション向けローカル永続メモリストア。
+**Chatbots**
+ * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — コンピューター上でAIエージェントのチームを動かそう。Codex、Claude Code、Gemini、Grokを、ローカルファーストのデスクトップワークスペースに集結。
 
 
-**Openai**
- * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - AI創作向けのオープンソース無限キャンバス型ワークスペースです。AI画像生成、参考画像の編集、動画生成、Agent型AIアシスタント、キャンバス上でのワークフロー構築、対話型の創作、プロンプトライブラリ、素材管理などの機能を統合し、ビジュアルな制作フローと複数のAgentによる協調作業をサポートします。OpenAI APIエコシステムと互換性があり、chatgpt2api、grok2api、flow2api、newapiなどの接続先を利用できます。
+**Browser-extensions**
+ * [taste-skill](https://github.com/leonxlnx/taste-skill) - コーディングエージェントにセンスを与えるエージェントスキル：ありきたりなAI生成ページから脱却する、アートディレクション・参考画像・ブラウザーでの確認
+
+
+**CLIs**
+ * [tuios](https://github.com/gaurav-gosain/tuios) - エージェントの作業状況を把握できる、ターミナル向けウィンドウマネージャー。ペインのタイル配置、ワークスペース、再起動後も維持されるセッション、そしてすべてのコーディングエージェントに共通のインボックス。公式情報は tuios.dev とこのリポジトリのみです。tuios の X（Twitter）アカウントはありません。
+
+
+**Langchain**
+ * [DeskDive](https://github.com/lymvista/deskdive) - Linux、Windows、macOS対応のオープンソースなRust製OpenAI Skydive代替ツール（約10〜14 MB）。6 ms未満でキャプチャし、DeepSeek / Gemini Live / Ollama / 任意のモデルに対応。stdio MCPも利用可能。
 
 
 **Others**
- * [codex-host](https://github.com/bytepioneer-ai/codex-host) - マルチエージェント開発向けのCodex級GUI — Harness間のシームレスな委任、マルチエージェントのグループチャット、マシンをまたいだエージェント連携。Codex級のシンプルな体験：Harness間の委任・複数エージェントのグループチャット・マシン間の連携。
- * [openfilm](https://github.com/openfilm/openfilm) - オープンソースのAI動画エージェント。あらゆるコーディングエージェントを動画エージェントに変え、生成したものを自由に編集できます。
- * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi向けのエディトリアルな図解デザイン。図解の種類は54種類。HTML＋SVGだけで完結。影は使わない。Mermaidの雑な図はなし。
- * [zeron](https://github.com/zeronsh/zeron) - Claude Code、Codex、Cursor、Devinなどのコーディングエージェント向けネイティブコントロールプレーン。
+ * [multica](https://github.com/multica-ai/multica) - コーディングエージェント向けのチームワークスペース。Antigravity、Claude Code、Codexなどをひとつの共有ボードに接続できます。セルフホストにも対応。
+ * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 複数のプラットフォームに対応したプロフェッショナルなUI/UXの構築に役立つ、デザインの知見を提供するAIスキル。
 
 
-_Updated on December 11, 2026_ (A total of 2777 repositories listed.)
+_Updated on December 22, 2026_ (A total of 2784 repositories listed.)
 
 ## Table of contents
 
@@ -803,6 +809,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [nod](https://github.com/n8n-io/nod) - 専用のコンピューターを持つ、オープンソースのパーソナルエージェント。請求書の督促や通話の準備、実際のウェブサイトでのトライアル解約をこなし、実行前には確認を求めます。お好みのモデルを使って、あなたのマシン上で動作します。n8n提供。
  * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Grok Bot、OpenAI dots、Claude Duetに代わる、オープンソースでローカル優先の選択肢。GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLMなど70以上のモデルで、自分専用のAIボットを作れます。Modelflareキー1つで利用可能。アプリ、WeChat、Feishuからアクセスでき、あなたのことを覚えてくれます。
  * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - Claude、ChatGPT、CursorなどのAIアシスタントが、あらゆるn8nインスタンス上でワークフローのデバッグ、編集、検証、テスト、構築を行えるMCPサーバー。
+ * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — コンピューター上でAIエージェントのチームを動かそう。Codex、Claude Code、Gemini、Grokを、ローカルファーストのデスクトップワークスペースに集結。
 
 
 ## Browser-extensions
@@ -1075,6 +1082,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openbot](https://github.com/nightly-labs/openbot) - AIチームメイトが継続的に活動する、ローカルファーストのデスクトップワークスペース。専用ワークスペース、タスクキュー、ファイル共有、ブラウザー操作、エージェント同士の連携機能を備え、Codex、Claude、Grokを実行できます。
  * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 品質ゲート、セキュリティスキャン、ハーネス互換性チェック、意味的重複の検出、合成評価データセットの生成、そしてスキルがどのような影響を及ぼすかを測定するライブエージェント評価を備えた、AIエージェントのスキルとプラグインを評価するための多層フレームワーク。
  * [claudian](https://github.com/yishentu/claudian) - Claude Code、CodexなどのエージェントをVault内のAIコラボレーターとして活用できるObsidianプラグイン。
+ * [taste-skill](https://github.com/leonxlnx/taste-skill) - コーディングエージェントにセンスを与えるエージェントスキル：ありきたりなAI生成ページから脱却する、アートディレクション・参考画像・ブラウザーでの確認
 
 
 ## CLIs
@@ -1367,6 +1375,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - あらゆるウェブサイトをリバースエンジニアリングし、型付きAPIクライアントを作成。Claude Code、Codex、Cursor、OpenCodeに対応。
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - アプリを少しずつRustで書き換え、各段階で元のアプリと照合できます。TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShellに対応しています。
  * [pebrel](https://github.com/kuddev/pebrel) - AIネイティブかつGPUアクセラレーション対応のWindows向けターミナルエミュレーター。SSH、永続セッション、分割ペインを備え、AI CLIワークフローにも本格対応。
+ * [tuios](https://github.com/gaurav-gosain/tuios) - エージェントの作業状況を把握できる、ターミナル向けウィンドウマネージャー。ペインのタイル配置、ワークスペース、再起動後も維持されるセッション、そしてすべてのコーディングエージェントに共通のインボックス。公式情報は tuios.dev とこのリポジトリのみです。tuios の X（Twitter）アカウントはありません。
 
 
 ## Reimplementations
@@ -2073,6 +2082,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [harness-sdk](https://github.com/strands-agents/harness-sdk) - わずか数行のコードでAIエージェントを構築するモデル駆動アプローチ。
  * [LibreChat](https://github.com/librechat-ai/librechat) - 強化されたChatGPTクローン：機能エージェント、MCP、スキル、DeepSeek、Anthropic、AWS、OpenAI、Responses API、Azure、Groq、o1、GPT-5、Mistral、OpenRouter、Vertex AI、Gemini、Artifacts、AIモデル切り替え、メッセージ検索、コードインタプリタ、langchain、DALL-E-3、Ope
  * [switch](https://github.com/sandbox-quantum/switch) - Slack、Teams、Discord、Telegram、Mattermostで使えるオープンソースのAIチームメイト。Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot、または任意のモデルで動く独自のエージェントを連携し、GitHub、Jira、Notion、Linear、Google Workspaceなどに接続できます。
+ * [DeskDive](https://github.com/lymvista/deskdive) - 任意のモデルに対応。stdio MCPも利用可能。
 
 
 ## Unity
@@ -2941,5 +2951,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openfilm](https://github.com/openfilm/openfilm) - オープンソースのAI動画エージェント。あらゆるコーディングエージェントを動画エージェントに変え、生成したものを自由に編集できます。
  * [diagram-design](https://github.com/cathrynlavery/diagram-design) - Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi向けのエディトリアルな図解デザイン。図解の種類は54種類。HTML＋SVGだけで完結。影は使わない。Mermaidの雑な図はなし。
  * [zeron](https://github.com/zeronsh/zeron) - Claude Code、Codex、Cursor、Devinなどのコーディングエージェント向けネイティブコントロールプレーン。
+ * [multica](https://github.com/multica-ai/multica) - コーディングエージェント向けのチームワークスペース。Antigravity、Claude Code、Codexなどをひとつの共有ボードに接続できます。セルフホストにも対応。
+ * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 複数のプラットフォームに対応したプロフェッショナルなUI/UXの構築に役立つ、デザインの知見を提供するAIスキル。
 
 
