@@ -2966,5 +2966,6 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
  * [multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+ * [offhand-mcp](https://github.com/offhandapp/offhand-mcp) - Free MCP server that lets AI agents work together like a team, so ChatGPT, Meta Muse, Claude, Gemini, Grok Bot, Cursor and Codex can hand tasks to each other.
 
 
