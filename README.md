@@ -823,6 +823,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.
  * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance
  * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
+ * [doffice](https://github.com/YaakovTzedek/doffice) - Run Claude Code on your own computer from WhatsApp, with ChatGPT, Grok and Muse connected to the same office through one remote MCP endpoint. They review each other and ask before big steps.
 
 
 ## Browser-extensions
