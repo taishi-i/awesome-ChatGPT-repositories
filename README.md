@@ -2968,3 +2968,4 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 
+ * [orbi](https://orbi.build/?ref=dir-awesome-chatgpt-repositories) - Open-source AI agent that turns GitHub Issues into reviewed, merged code and tagged releases; self-host free or Orbi Cloud (14-day free trial).
