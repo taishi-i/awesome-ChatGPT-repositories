@@ -2966,5 +2966,6 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
  * [multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+ * [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Open-source, self-hosted document parser: PDFs, scans, images and Office files to Markdown, tables and JSON, with the page and position for most values. Uses Claude by default, or any OpenAI-compatible or local model. Python, CLI, REST API and MCP server.
 
 
