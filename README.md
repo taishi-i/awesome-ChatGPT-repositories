@@ -2968,3 +2968,4 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 
+ * [bowmark-mcp](https://github.com/bowmark-ai/mcp) - MCP server that gives agents typed, tested functions for live websites like LinkedIn, YouTube and Amazon, with structured results.
