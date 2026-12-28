@@ -74,22 +74,28 @@ npx skills add taishi-i/awesome-ChatGPT-repositories
 
 ## The latest additions 🎉
 
-**NLP**
- * [LongMemory](https://github.com/caviraoss/longmemory) - 適用於 Claude Desktop、GitHub Copilot、Codex、Antigravity 等 LLM 應用程式的本機持久化記憶儲存庫。
+**Chatbots**
+ * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — 在你的電腦上執行一支 AI 代理團隊。將 Codex、Claude Code、Gemini 和 Grok 集結於同一個以本機優先的桌面工作空間。
 
 
-**Openai**
- * [infinite-canvas](https://github.com/basketikun/infinite-canvas) - 面向 AI 創作的開源無限畫布工作台，整合 AI 生圖、參考圖編輯、影片生成、Agent 智慧助理、畫布編排、對話創作、提示詞庫與素材管理等功能，支援視覺化創作流程與多 Agent 協同工作。相容 OpenAI 介面生態，支援透過 chatgpt2api、grok2api、flow2api、newapi 等管道接入。
+**Browser-extensions**
+ * [taste-skill](https://github.com/leonxlnx/taste-skill) - 讓程式碼代理也有設計品味的 Agent 技能：美術指導、參考圖片與瀏覽器檢查，告別千篇一律的 AI 頁面
+
+
+**CLIs**
+ * [tuios](https://github.com/gaurav-gosain/tuios) - 一款能掌握代理程式動態的終端機視窗管理器。提供平鋪窗格、工作區、重新啟動後仍能保留的工作階段，以及一個供所有程式碼代理使用的收件匣。官方資訊僅見於 tuios.dev 和此儲存庫。tuios 沒有 X／Twitter 帳號。
+
+
+**Langchain**
+ * [DeskDive](https://github.com/lymvista/deskdive) - 適用於 Linux、Windows 與 macOS 的開源 Rust 替代方案，大小約 10–14 MB，可取代 OpenAI Skydive。擷取時間不到 6 毫秒，支援 DeepSeek、Gemini Live、Ollama、任何模型，以及 stdio MCP。
 
 
 **Others**
- * [codex-host](https://github.com/bytepioneer-ai/codex-host) - 媲美 Codex 的多 Agent 程式開發圖形介面——無縫跨 Harness 委派、多 Agent 群聊，以及跨機器 Agent 協作。Codex 級簡潔體驗：跨 Harness 委派 · 多 Agent 群聊 · 跨機器協作。
- * [openfilm](https://github.com/openfilm/openfilm) - 開源 AI 影片代理：可將任何程式碼代理轉變為影片代理，並附帶編輯器，讓你修改它產出的任何內容。
- * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 為 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 設計的編輯風格圖表。共 54 種圖表類型。使用自包含的 HTML + SVG。不要陰影，也不要 Mermaid 式的粗糙圖表。
- * [zeron](https://github.com/zeronsh/zeron) - 為 Claude Code、Codex、Cursor、Devin 及其他程式設計代理打造的原生控制平面。
+ * [multica](https://github.com/multica-ai/multica) - 專為程式碼代理打造的團隊工作空間。將 Antigravity、Claude Code、Codex 等工具連接至同一個共享看板。可自行架設。
+ * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。
 
 
-_Updated on December 11, 2026_ (A total of 2777 repositories listed.)
+_Updated on December 22, 2026_ (A total of 2784 repositories listed.)
 
 ## Table of contents
 
@@ -803,6 +809,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [nod](https://github.com/n8n-io/nod) - 開源個人 AI 代理，擁有自己的電腦。它會追蹤發票、為你的通話做好準備，並在真實網站上取消試用服務；採取行動前會先詢問你。可在你的裝置上執行，並使用你選擇的模型。由 n8n 打造。
  * [AnyModelBot](https://github.com/modelflare-ai/anymodelbot) - 🤖 開源、本機優先的 Grok Bot、OpenAI dots 和 Claude Duet 替代方案。使用任何模型打造專屬 AI 機器人：透過一組 Modelflare 金鑰，即可使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多種模型。在應用程式、微信或飛書上與它們互動；它們會記住你。
  * [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) - 可讓 Claude、ChatGPT、Cursor 等 AI 助理操作 n8n 的 MCP 伺服器：在任何 n8n 執行個體上除錯、編輯、驗證、測試及建置工作流程。
+ * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — 在你的電腦上執行一支 AI 代理團隊。將 Codex、Claude Code、Gemini 和 Grok 集結於同一個以本機優先的桌面工作空間。
 
 
 ## Browser-extensions
@@ -1075,6 +1082,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openbot](https://github.com/nightly-labs/openbot) - 以本機優先的桌面工作空間，讓 AI 隊友常駐協作。透過專屬工作區、任務佇列、檔案共享、瀏覽器控制，以及代理程式彼此協作，執行 Codex、Claude 和 Grok。
  * [SkillEvaluator](https://github.com/nvidia/skillevaluator) - 用於評估 AI 代理程式技能與外掛程式的多層級架構，涵蓋品質閘門、安全性掃描、測試框架相容性檢查、語意重疊偵測、合成評估資料集生成，以及即時代理程式評估，以衡量技能如何影響……
  * [claudian](https://github.com/yishentu/claudian) - 一款 Obsidian 外掛，可將 Claude Code、Codex 等代理程式整合至你的知識庫，成為 AI 協作者。
+ * [taste-skill](https://github.com/leonxlnx/taste-skill) - 讓程式碼代理也有設計品味的 Agent 技能：美術指導、參考圖片與瀏覽器檢查，告別千篇一律的 AI 頁面
 
 
 ## CLIs
@@ -1367,6 +1375,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - 將任何網站反向工程，產生具型別的 API 用戶端。支援 Claude Code、Codex、Cursor 和 OpenCode。
  * [rust-anything](https://github.com/erkamyaman/rust-anything) - 逐步將你的應用程式改寫為 Rust，並在每個步驟都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。
  * [pebrel](https://github.com/kuddev/pebrel) - 專為 AI 打造、採用 GPU 加速的 Windows 終端機模擬器，支援 SSH、持久工作階段、分割窗格，以及一流的 AI CLI 工作流程。
+ * [tuios](https://github.com/gaurav-gosain/tuios) - 一款能掌握代理程式動態的終端機視窗管理器。提供平鋪窗格、工作區、重新啟動後仍能保留的工作階段，以及一個供所有程式碼代理使用的收件匣。官方資訊僅見於 tuios.dev 和此儲存庫。tuios 沒有 X／Twitter 帳號。
 
 
 ## Reimplementations
@@ -2073,6 +2082,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [harness-sdk](https://github.com/strands-agents/harness-sdk) - 一種以模型驅動的方法，在僅需幾行代碼中建立AI代理。
  * [LibreChat](https://github.com/librechat-ai/librechat) - 強化版 ChatGPT 克隆：功能代理、MCP、技能、DeepSeek、Anthropic、AWS、OpenAI、回應 API、Azure、Groq、o1、GPT-5、Mistral、OpenRouter、Vertex AI、Gemini、Artifacts、AI 模型切換、消息搜索、代碼解釋器、langchain、DALL-E-3、Ope
  * [switch](https://github.com/sandbox-quantum/switch) - 在 Slack、Teams、Discord、Telegram 和 Mattermost 中使用開源 AI 團隊夥伴。邀請 Claude Code、Codex、Gemini（Antigravity）、Cursor、GitHub Copilot，或使用任何模型的自訂代理加入，並將它們連接至 GitHub、Jira、Notion、Linear、Google Workspace 等更多服務。
+ * [DeskDive](https://github.com/lymvista/deskdive) - 適用於 Linux、Windows 與 macOS 的開源 Rust 替代方案，大小約 10–14 MB，可取代 OpenAI Skydive。擷取時間不到 6 毫秒，支援 DeepSeek、Gemini Live、Ollama、任何模型，以及 stdio MCP。
 
 
 ## Unity
@@ -2941,5 +2951,7 @@ _Updated on December 11, 2026_ (A total of 2777 repositories listed.)
  * [openfilm](https://github.com/openfilm/openfilm) - 開源 AI 影片代理：可將任何程式碼代理轉變為影片代理，並附帶編輯器，讓你修改它產出的任何內容。
  * [diagram-design](https://github.com/cathrynlavery/diagram-design) - 為 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 設計的編輯風格圖表。共 54 種圖表類型。使用自包含的 HTML + SVG。不要陰影，也不要 Mermaid 式的粗糙圖表。
  * [zeron](https://github.com/zeronsh/zeron) - 為 Claude Code、Codex、Cursor、Devin 及其他程式設計代理打造的原生控制平面。
+ * [multica](https://github.com/multica-ai/multica) - 專為程式碼代理打造的團隊工作空間。將 Antigravity、Claude Code、Codex 等工具連接至同一個共享看板。可自行架設。
+ * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。
 
 
