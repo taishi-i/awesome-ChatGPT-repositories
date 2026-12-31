@@ -1390,6 +1390,7 @@ _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
  * [pebrel](https://github.com/kuddev/pebrel) - AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.
  * [tuios](https://github.com/gaurav-gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.
 
+ * [veselo-ai](https://github.com/KOLAYDER69/veselo-ai) - Zero-dependency Node CLI (`npx veselo-ai`), stdio & OAuth 2.1 MCP server, and multi-language SDKs for 306+ OpenAI/Anthropic-compatible text, image, video, and audio models.
 
 ## Reimplementations
 
