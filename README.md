@@ -89,6 +89,7 @@ To update, run `npx skills update awesome-chatgpt-search`. You don't need this i
 
 **Chatbots**
  * [openbot](https://github.com/openbot-hub/openbot) - OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
+ * [giftback-open-data](https://github.com/JohnLemonNFT/giftback-open-data) - Zero-auth hosted Streamable HTTP MCP server (`https://joingiftback.com/api/mcp`, 14 tools for budget-matched gift finding, Secret Santa/White Elephant draws, and baby/wedding registry planning) plus CC-BY-4.0 2026–2027 gifting fee & perks datasets.
 
 
 **Browser-extensions**
