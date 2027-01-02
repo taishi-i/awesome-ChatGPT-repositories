@@ -106,6 +106,7 @@ To update, run `npx skills update awesome-chatgpt-search`. You don't need this i
 **Others**
  * [multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
  * [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+ * [seal-gxp-mcp](https://github.com/opvia/seal-gxp-mcp) - Free zero-auth FDA & EU/UK GMP regulatory intelligence MCP server, ChatGPT App / OpenAPI 3.1 Actions spec, and Agent Skill (40 tools: CRLs, 510(k)s, CDMO dossiers, FY26 QMSR Form 483s, EU/UK GMP NCRs, and bioprocess calculators). MIT.
 
 
 _Updated on December 22, 2026_ (A total of 2784 repositories listed.)
